@@ -1,0 +1,56 @@
+{
+  "characters": {
+    "Chiharu": {
+      "name_jp": "チハル",
+      "name_zh": "千春",
+      "appearance": "Chiharu, a 16-year-old high school girl with shoulder-length warm chestnut-brown hair with a loose side braid tied by a yellow ribbon on her left, big bright emerald-green eyes with sparkling highlights, fair skin with a light blush, wearing an open coral-red cardigan over a white sailor school blouse with a navy collar and red ribbon, a navy pleated skirt, white socks and brown loafers, a brown leather sketchbook satchel with a small silver star charm",
+      "personality": "candid, warm, stubbornly hopeful; loves drawing skies; new transfer student who acts on feelings before thinking",
+      "sheet_prompt": "Full-color modern anime character design reference, exactly one single character only, full body standing facing viewer: Chiharu, a 16-year-old high school girl with shoulder-length warm chestnut-brown hair with a loose side braid tied by a yellow ribbon on her left, big bright emerald-green eyes, fair skin, open coral-red cardigan over a white sailor school blouse with navy collar and red ribbon, navy pleated skirt, white socks and brown loafers, a brown leather sketchbook satchel with a small silver star charm hanging at her hip, bright friendly smile, crisp bold black ink lineart with tapered strokes, flat cel shading, hard-edged 2-tone shadows, vivid jewel colors, clean pure white background, no text, no speech bubbles, no frame, no multiple views, no other characters",
+      "anchor_prompts": [
+        "Full-color modern anime character expression shot, one single character only, half body: Chiharu the high school girl with shoulder-length chestnut-brown hair, side braid with yellow ribbon, emerald-green eyes, coral-red cardigan over white sailor blouse, hugging her brown leather sketchbook, eyes sparkling with excitement and a big open smile, crisp bold ink lineart, flat cel shading, vivid colors, clean white background, no text, no speech bubbles, no frame, no other characters",
+        "Full-color modern anime character expression shot, one single character only, half body: Chiharu the high school girl with chestnut-brown hair, side braid with yellow ribbon, emerald-green eyes, coral-red cardigan over white sailor blouse, crying determined tears with a fierce bright smile, gripping her open sketchbook, crisp bold ink lineart, flat cel shading, vivid colors, clean white background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    },
+    "Sora": {
+      "name_jp": "ソラ",
+      "name_zh": "空",
+      "appearance": "Sora, a 17-year-old high school girl with a short sleek platinum-silver bob and a straight fringe, sharp ice-blue eyes with long lashes, pale skin, wearing a white long-sleeved blouse with rolled-up sleeves under a dark navy pinafore dress with a big front pocket full of colorful thread spools, a yellow measuring tape draped around her neck, a small spool-of-thread charm necklace, white socks and brown loafers; a giant glowing golden sewing needle as long as her forearm is her signature item",
+      "personality": "quiet, composed, self-sacrificing, gentle dry humor; president of the Sky Mending Club who sews torn sky with threads made from her own memory colors",
+      "sheet_prompt": "Full-color modern anime character design reference, exactly one single character only, full body standing facing viewer: Sora, a 17-year-old high school girl with a short sleek platinum-silver bob and straight fringe, sharp ice-blue eyes, pale skin, white long-sleeved blouse with rolled-up sleeves under a dark navy pinafore dress with a big front pocket full of colorful thread spools, a yellow measuring tape draped around her neck, a small spool-of-thread charm necklace, white socks and brown loafers, holding a giant glowing golden sewing needle as long as her forearm upright beside her, calm gentle expression, crisp bold black ink lineart with tapered strokes, flat cel shading, hard-edged 2-tone shadows, vivid jewel colors, clean pure white background, no text, no speech bubbles, no frame, no multiple views, no other characters",
+      "anchor_prompts": [
+        "Full-color modern anime character expression shot, one single character only, half body: Sora the high school girl with short sleek platinum-silver bob, ice-blue eyes, white blouse with rolled sleeves and dark navy pinafore dress, pocket of colorful thread spools, yellow measuring tape around her neck, holding a giant glowing golden needle, gentle serene closed-mouth smile, crisp bold ink lineart, flat cel shading, vivid colors, clean white background, no text, no speech bubbles, no frame, no other characters",
+        "Full-color modern anime character expression shot, one single character only, half body: Sora the high school girl with short sleek platinum-silver bob, ice-blue eyes, white blouse and dark navy pinafore dress with thread spools, yellow measuring tape, eyes wide and lonely with silent tears, biting her lip with resolve, crisp bold ink lineart, flat cel shading, vivid colors, clean white background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    }
+  },
+  "locations": {
+    "town": {
+      "description": "a bright seaside town in early summer seen from a hill road: blue sea, a small harbor, tiled roofs, a long staircase street, huge clear sky with towering white cumulus clouds, warm sunlight, green hillside",
+      "prompt": "Full-color modern anime background illustration, a bright seaside town in early summer seen from a hill road, blue sea, small harbor, tiled roofs, long staircase street, huge clear sky with towering white cumulus clouds, warm sunlight, green hillside, crisp bold ink lineart, flat cel shading, vivid cobalt blue and warm colors, clean graphic perspective, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "classroom": {
+      "description": "a bright Japanese high school classroom in early summer: rows of wooden desks, a green blackboard, open windows with white curtains, blue sky and the sea visible outside, sunlight patches on the floor",
+      "prompt": "Full-color modern anime background illustration, a bright Japanese high school classroom in early summer, rows of wooden desks, green blackboard, open windows with white curtains, blue sky and sea visible outside, sunlight patches on the floor, crisp bold ink lineart, flat cel shading, vivid colors, clean graphic perspective, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "corridor": {
+      "description": "a Japanese school staircase landing with tall windows overlooking the sea and sky, afternoon golden light slanting across the floor, worn cream walls, a metal door leading to the rooftop",
+      "prompt": "Full-color modern anime background illustration, a Japanese school staircase landing with tall windows overlooking the sea and sky, afternoon golden light slanting across the floor, worn cream walls, a metal door leading to the rooftop, crisp bold ink lineart, flat cel shading, vivid warm and blue colors, clean graphic perspective, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "rooftop": {
+      "description": "an old Japanese school rooftop club corner in summer: rusty green railings, a tiny corrugated metal clubhouse with a big window, clotheslines hung with colorful dyed cloth and thread spools, wooden crates and an old sewing table, a water tank, and an enormous open sky with towering clouds above the sea",
+      "prompt": "Full-color modern anime background illustration, an old Japanese school rooftop club corner in summer, rusty green railings, tiny corrugated metal clubhouse with a big window, clotheslines hung with colorful dyed cloth and thread spools, wooden crates, old sewing table, water tank, enormous open sky with towering white cumulus clouds above the blue sea, crisp bold ink lineart, flat cel shading, vivid cobalt blue and warm colors, clean graphic perspective, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "rooftop_night": {
+      "description": "the same school rooftop at night during a storm: wet reflective concrete, dark storm clouds split by a torn seam, cold blue and violet light, the clubhouse window glowing warm yellow, whipping wind",
+      "prompt": "Full-color modern anime background illustration, an old Japanese school rooftop at night in a storm, wet reflective concrete, dark storm clouds split by a torn seam of violet starry void, cold blue and violet light, the tiny clubhouse window glowing warm yellow, whipping wind, crisp bold ink lineart, flat cel shading with hard-edged dramatic shadows, dramatic cinematic mood, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "chiharu_room": {
+      "description": "a small student apartment room at dusk: desk lamp glowing warm, open sketchbook and colored pencils, moving boxes still unpacked, a window showing the twilight blue and orange sky over the town",
+      "prompt": "Full-color modern anime background illustration, a small student apartment room at dusk, desk lamp glowing warm, open sketchbook and colored pencils on the desk, moving boxes still unpacked, window showing the twilight blue and orange sky over the town, crisp bold ink lineart, flat cel shading, warm lamp glow against dusk blue, clean perspective, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "sky": {
+      "description": "a surreal sky world among giant cumulus clouds at twilight: torn cloud fabric revealing deep starry indigo space behind, glowing golden seams and rainbow threads hanging in the air, dreamlike vast scale",
+      "prompt": "Full-color modern anime background illustration, a surreal sky world among giant cumulus clouds at twilight, torn cloud fabric revealing deep starry indigo space behind, glowing golden seams and rainbow threads hanging in the air, dreamlike vast scale, crisp bold ink lineart, flat cel shading, vivid luminous colors, clean graphic perspective, no people, no text, no speech bubbles, wide shot, no frame"
+    }
+  }
+}

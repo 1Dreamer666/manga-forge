@@ -1,0 +1,2479 @@
+{
+  "work_id": "serial_tuesday",
+  "title_jp": "消された火曜日",
+  "title_zh": "被擦掉的星期二",
+  "kind": "serial",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t5_classic",
+      "scene": "classroom_tuesday",
+      "page_turn": "所有人都忘了莲，只有阳菜记得；笔袋里的纸条是她自己的字迹：“不要在大家面前说莲的名字。”",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "classroom",
+          "characters": [
+            "Hina"
+          ],
+          "location": "classroom_morning",
+          "action": "Morning classroom seen from the back: Hina enters through the door at the far left, classmates chat in small groups; the desk by the window on the right is empty and has no name tag",
+          "background": "high school classroom in the morning, rows of desks, large windows, sunlight",
+          "emotion": "ordinary morning with one gap",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "火曜日。朝。",
+              "text_zh": "星期二。早晨。",
+              "pos": [
+                0.14,
+                0.16
+              ],
+              "size": 0.9
+            }
+          ]
+        },
+        {
+          "id": "p01_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "classroom_morning",
+          "action": "Hina stands beside her desk in the middle of the classroom, looking toward the empty desk by the window with a slightly puzzled frown, bag still on her shoulder",
+          "background": "classroom desks, morning window light",
+          "emotion": "mild puzzlement",
+          "bubbles": []
+        },
+        {
+          "id": "p01_03",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "classroom_morning",
+          "action": "Hina leans toward a cheerful ponytail classmate sitting in front of her, asking a casual question; the classmate turns with a blank friendly smile",
+          "background": "classroom, students blurred in the background",
+          "emotion": "casual question",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "蓮、今日休み？",
+              "text_zh": "莲今天请假了？",
+              "pos": [
+                0.72,
+                0.17
+              ],
+              "tail": [
+                0.68,
+                0.36
+              ],
+              "size": 0.9
+            },
+            {
+              "type": "speech",
+              "text_jp": "レン？ だれ、それ。",
+              "text_zh": "莲？那是谁？",
+              "pos": [
+                0.2,
+                0.18
+              ],
+              "tail": [
+                0.42,
+                0.45
+              ],
+              "size": 0.95
+            }
+          ]
+        },
+        {
+          "id": "p01_04",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "classroom_morning",
+          "action": "Close-up: Hina's smile vanishes, eyes wide with disbelief, the background classmates blurred; the empty desk by the window is reflected in her eyes",
+          "background": "blurred classroom, morning light",
+          "emotion": "cold shock",
+          "bubbles": [
+            {
+              "type": "small",
+              "text_jp": "…え。",
+              "text_zh": "……诶。",
+              "pos": [
+                0.22,
+                0.22
+              ],
+              "tail": [
+                0.45,
+                0.42
+              ],
+              "size": 0.9
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ざわ…",
+              "text_zh": "嗡…",
+              "pos": [
+                0.76,
+                0.74
+              ],
+              "size": 40,
+              "angle": 0,
+              "style": "white"
+            }
+          ]
+        },
+        {
+          "id": "p01_05",
+          "shot": "detail",
+          "angle": "high",
+          "focus": "eraser",
+          "characters": [
+            "Hina"
+          ],
+          "location": "classroom_morning",
+          "action": "Close-up of Hina's hands at her desk: one hand holds a worn eraser with a letter R carved into it, the other unfolds a small note from her pencil case; her own handwriting covers the note",
+          "background": "wooden desk, notebook edge, pencil case",
+          "emotion": "creeping dread",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "『蓮の名前を、みんなの前で言うな。——陽菜』",
+              "text_zh": "“不要在大家面前说莲的名字。——阳菜”",
+              "pos": [
+                0.28,
+                0.28
+              ],
+              "style": "black",
+              "size": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t5_2_1_2",
+      "scene": "gate_monday_flashback",
+      "page_turn": "昨天的雨里，莲把刻着“R”的橡皮擦交给阳菜：“如果哪天我突然不见了——星期二，我就在旧广播室。”",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Ren",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "gate",
+          "flashback": true,
+          "action": "Flashback, soft white vignette: rainy Monday after school at the school gate; Ren stands on the left holding a transparent umbrella over both of them, Hina on the right with her school bag, walking close beside him",
+          "background": "school gate in the rain, wet pavement, gray sky, soft memory vignette",
+          "emotion": "quiet warmth",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "陽菜、傘、入りなよ。",
+              "text_zh": "阳菜，进来躲雨吧。",
+              "pos": [
+                0.34,
+                0.2
+              ],
+              "tail": [
+                0.63,
+                0.36
+              ],
+              "size": 0.9
+            }
+          ],
+          "captions": [
+            {
+              "text_jp": "昨日。月曜日。",
+              "text_zh": "昨天。星期一。",
+              "pos": [
+                0.14,
+                0.085
+              ],
+              "size": 0.85
+            }
+          ]
+        },
+        {
+          "id": "p02_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Ren",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "gate",
+          "flashback": true,
+          "action": "Under the umbrella, Ren on the left holds out a small worn eraser with the letter R carved into it, smiling gently; Hina on the right takes it with a puzzled look",
+          "background": "rainy school gate, umbrella, wet street",
+          "emotion": "gentle gift",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "これ、やるよ。忘れ物の多い陽菜に。",
+              "text_zh": "这个给你。给总是丢三落四的阳菜。",
+              "pos": [
+                0.76,
+                0.18
+              ],
+              "tail": [
+                0.69,
+                0.36
+              ],
+              "size": 0.9
+            },
+            {
+              "type": "speech",
+              "text_jp": "なにこれ、ラッキーアイテム？",
+              "text_zh": "什么啊，幸运道具吗？",
+              "pos": [
+                0.22,
+                0.18
+              ],
+              "tail": [
+                0.27,
+                0.42
+              ],
+              "size": 0.85
+            }
+          ]
+        },
+        {
+          "id": "p02_03",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Ren",
+          "characters": [
+            "Ren"
+          ],
+          "location": "gate",
+          "flashback": true,
+          "action": "One single continuous extreme close-up portrait of Ren, head and shoulders filling the frame, looking past the viewer toward the distance off-screen, rain dripping from the edge of a clear umbrella above him, thin silver glasses, unusually serious and sad foreboding expression; soft-focus background of gray rainy sky and a distant old school bell tower. Only one Ren, one single view.",
+          "background": "blurred rainy sky, distant school bell tower",
+          "emotion": "foreboding",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……もし俺が、急にいなくなったら。",
+              "text_zh": "……如果哪天我突然不见了。",
+              "pos": [
+                0.22,
+                0.18
+              ],
+              "tail": [
+                0.47,
+                0.55
+              ],
+              "size": 0.95
+            }
+          ],
+          "negative": "split screen, split panel, collage, inset image, duplicate person, two views, two copies, full body figure, multiple panels, comic page layout, extra characters"
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "gate",
+          "flashback": true,
+          "action": "Hina on the right frowns at Ren like he is being weird, half-joking and half-annoyed; Ren on the left smiles lightly, eyes hidden behind his glasses",
+          "background": "rainy school gate, umbrella",
+          "emotion": "awkward teasing",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "は？ どこ行くの。",
+              "text_zh": "哈？你要去哪？",
+              "pos": [
+                0.86,
+                0.14
+              ],
+              "tail": [
+                0.76,
+                0.42
+              ],
+              "size": 0.95
+            },
+            {
+              "type": "speech",
+              "text_jp": "古い放送室。火曜日は、あそこにいる。",
+              "text_zh": "旧广播室。星期二，我就在那里。",
+              "pos": [
+                0.19,
+                0.14
+              ],
+              "tail": [
+                0.27,
+                0.31
+              ],
+              "size": 0.85
+            }
+          ]
+        },
+        {
+          "id": "p02_05",
+          "shot": "detail",
+          "angle": "high",
+          "focus": "eraser",
+          "characters": [
+            "Hina"
+          ],
+          "location": "gate",
+          "flashback": true,
+          "action": "Close-up of Hina's open palm holding the small worn eraser with R carved on it, rain droplets on her hand; a soft white memory vignette around the edges",
+          "background": "rainy umbrella light, palm, small eraser",
+          "emotion": "a small anchor",
+          "bubbles": [
+            {
+              "type": "small",
+              "text_jp": "…なにそれ、意味深。",
+              "text_zh": "……什么啊，故弄玄虚。",
+              "pos": [
+                0.24,
+                0.18
+              ],
+              "tail": [
+                0.34,
+                0.42
+              ],
+              "size": 0.85
+            }
+          ],
+          "captions": [
+            {
+              "text_jp": "あの日、蓮は何かを知っていた。",
+              "text_zh": "那天，莲知道些什么。",
+              "pos": [
+                0.76,
+                0.16
+              ],
+              "size": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t5_1_2_2",
+      "scene": "classroom_tuesday",
+      "page_turn": "时间停在了4:44。椎名老师眼镜后的目光锁住了阳菜：“阳菜同学，放学后来一下。”",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "classroom",
+          "characters": [
+            "Shiina",
+            "Hina"
+          ],
+          "location": "classroom_morning",
+          "action": "First period seen from the back of the classroom: Ms. Shiina stands at the blackboard at the front, writing with chalk; students sit at their desks, the empty desk by the window prominent among them; Hina at her desk turns to look at the empty seat",
+          "background": "classroom, blackboard, rows of desks, morning light",
+          "emotion": "tense normalcy",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "一時間目。",
+              "text_zh": "第一节课。",
+              "pos": [
+                0.14,
+                0.16
+              ],
+              "size": 0.85
+            }
+          ]
+        },
+        {
+          "id": "p03_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "classroom_morning",
+          "action": "Hina stands at her desk to give the attendance report, hesitating, eyes lowered, one hand gripping her skirt; classmates look at her, the empty desk by the window at the edge of frame",
+          "background": "classroom, students seated, morning light",
+          "emotion": "forced composure",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……みんな、揃ってます。",
+              "text_zh": "……全员到齐。",
+              "pos": [
+                0.72,
+                0.18
+              ],
+              "tail": [
+                0.45,
+                0.27
+              ],
+              "size": 0.9
+            }
+          ]
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "high",
+          "focus": "eraser",
+          "characters": [
+            "Hina"
+          ],
+          "location": "classroom_morning",
+          "action": "Close-up under the desk: Hina's hand tightly gripping the small worn eraser with the letter R clearly carved on it, knuckles pale, a drop of sweat falling from her jaw onto her skirt",
+          "background": "under the desk, school uniform skirt, hands",
+          "emotion": "suppressed panic",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "なんで……みんな、蓮を忘れてる？",
+              "text_zh": "为什么……大家都忘了莲？",
+              "pos": [
+                0.68,
+                0.18
+              ],
+              "tail": [
+                0.48,
+                0.36
+              ],
+              "size": 0.85
+            }
+          ]
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Shiina",
+          "characters": [
+            "Shiina",
+            "Hina"
+          ],
+          "location": "classroom_morning",
+          "action": "Ms. Shiina stands at the podium on the left, lowering her chalk, looking over her thin glasses toward Hina on the right with a small unreadable smile",
+          "background": "classroom podium, blackboard, morning light",
+          "emotion": "knowing calm",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "陽菜さん。放課後、ちょっと。",
+              "text_zh": "阳菜同学。放学后来一下。",
+              "pos": [
+                0.46,
+                0.15
+              ],
+              "tail": [
+                0.34,
+                0.3
+              ],
+              "size": 0.9
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "くす…",
+              "text_zh": "轻笑…",
+              "pos": [
+                0.16,
+                0.72
+              ],
+              "size": 32,
+              "angle": 0,
+              "style": "white"
+            }
+          ]
+        },
+        {
+          "id": "p03_05",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "clock",
+          "characters": [],
+          "location": "classroom_morning",
+          "action": "Single continuous close-up of a round white classroom wall clock hanging on the classroom wall: the clock clearly shows 4:44, the short hour hand points between 4 and 5, the long minute hand points just past the 8 toward the 9; morning sunlight on the wall, green blackboard and empty desks softly blurred below. No people in this shot. One single clock, one unified scene, no split screen, no collage, no inset.",
+          "background": "classroom wall, round analog clock stopped at 4:44, blurred green blackboard and empty desks below, morning light",
+          "emotion": "eerie wrongness, frozen time",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "チク…タク…",
+              "text_zh": "滴答……",
+              "pos": [
+                0.84,
+                0.6
+              ],
+              "size": 36,
+              "angle": -4,
+              "style": "white"
+            }
+          ],
+          "captions": [
+            {
+              "text_jp": "——放課後。",
+              "text_zh": "——放学后。",
+              "pos": [
+                0.14,
+                0.12
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "split screen, split panel, collage, inset image, hard line, horizontal seam, people, girl, Hina, student, wrong time, 10:10, 12:00, three o'clock"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t5_classic",
+      "scene": "broadcast_room",
+      "page_turn": "广播室的木盒里全是无名名牌，其中一张写着“蓮”；录音机自己转了起来。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "hallway",
+          "action": "After school, an old dusty corridor in the old school wing; Hina walks alone toward a faded door at the far end labeled with a blank dusty plate, long window shadows across the wooden floor",
+          "background": "old school corridor, dusty light, faded door at the end",
+          "emotion": "uneasy quiet",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "旧校舎・放送室。",
+              "text_zh": "旧校舍·广播室。",
+              "pos": [
+                0.15,
+                0.1
+              ],
+              "size": 0.85
+            }
+          ]
+        },
+        {
+          "id": "p04_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "broadcast",
+          "action": "Inside the dusty old broadcast room: Hina on the right looks around at the reel-to-reel tape deck on a desk, a mixing console, a cracked wall speaker and shelves of tapes; dust floats in the dim light",
+          "background": "dusty broadcast room, tape deck, mixing console, shelves, small dirty window",
+          "emotion": "searching",
+          "bubbles": []
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "focus": "name tags",
+          "characters": [
+            "Hina"
+          ],
+          "location": "broadcast",
+          "action": "Close-up of an open wooden box on the desk full of old paper name tags, and a tape reel case beside it; Hina's hand lifts one name tag and the tape case",
+          "background": "wooden desk, box of name tags, tape reel case, dust",
+          "emotion": "discovery",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "「蓮」",
+              "text_zh": "“莲”",
+              "pos": [
+                0.24,
+                0.22
+              ],
+              "style": "black",
+              "size": 0.9
+            },
+            {
+              "text_jp": "「火曜日 七時間目」",
+              "text_zh": "“星期二 第七节课”",
+              "pos": [
+                0.72,
+                0.7
+              ],
+              "size": 0.85
+            }
+          ]
+        },
+        {
+          "id": "p04_04",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Kotatsu",
+          "characters": [
+            "Hina",
+            "Kotatsu"
+          ],
+          "location": "broadcast",
+          "action": "A sleek black cat with white paws and a white chest patch sits upright on the tape deck on the left, staring calmly at Hina on the right; Hina jolts back, startled, one hand raised",
+          "background": "broadcast room desk, tape deck, shelves",
+          "emotion": "startled vs knowing",
+          "bubbles": [
+            {
+              "type": "small",
+              "text_jp": "わっ…！",
+              "text_zh": "哇……！",
+              "pos": [
+                0.47,
+                0.11
+              ],
+              "tail": [
+                0.57,
+                0.25
+              ],
+              "size": 0.85
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "にゃー",
+              "text_zh": "喵——",
+              "pos": [
+                0.2,
+                0.72
+              ],
+              "size": 36,
+              "angle": -6,
+              "style": "white"
+            }
+          ]
+        },
+        {
+          "id": "p04_05",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "tape deck",
+          "characters": [
+            "Hina"
+          ],
+          "location": "broadcast",
+          "action": "Close-up of the old reel-to-reel tape deck: the reels begin to spin by themselves with a click, a small indicator lamp glows; Hina's trembling hand hovers over the play button",
+          "background": "tape deck, spinning reels, dusty desk",
+          "emotion": "dread and anticipation",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "カチッ…ジー…",
+              "text_zh": "咔哒……嗡……",
+              "pos": [
+                0.42,
+                0.78
+              ],
+              "size": 38,
+              "angle": -4,
+              "style": "white"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t5_2_1_2",
+      "scene": "broadcast_room",
+      "page_turn": "磁带里是莲的声音：“只要有一个不会忘记的人，被擦掉的人就能回来。” 笔记本上写着——第四次。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Kotatsu"
+          ],
+          "location": "broadcast",
+          "action": "Inside the dusty old school broadcast room, exactly ONE girl and ONE black cat: Hina (16-year-old, short black bob, small white ribbon hair clip, navy sailor uniform with red ribbon) sits on a stool in front of the desk on the right side, face lit by dusty amber window light, listening intently to the old reel-to-reel tape deck playing; Kotatsu, a sleek black cat with white paws, white chest patch, red collar and bright golden eyes, sits upright on the left beside the green tape deck, watching her; faint wavy sound lines drift from the cracked wall speaker on the upper left. Only Hina and one cat, no other people, no duplicate Hina.",
+          "background": "dusty old broadcast room, dark green reel-to-reel tape deck and mixing console, shelves of tape reels, cracked wall speaker, warm amber dust light from small window",
+          "emotion": "hushed listening",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……陽菜。これを聞いてるなら、また火曜日だ。",
+              "text_zh": "……阳菜。如果你在听这个，就又是星期二了。",
+              "pos": [
+                0.46,
+                0.12
+              ],
+              "tail": [
+                0.18,
+                0.32
+              ],
+              "size": 0.82
+            }
+          ],
+          "negative": "two girls, duplicate Hina, extra person, second cat, two cats, Ren, boy, crowd, split screen, collage, modern computer"
+        },
+        {
+          "id": "p05_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "broadcast",
+          "action": "Inside the broadcast room, exactly ONE person: Hina on the RIGHT half of the frame, short black bob, white ribbon hair clip, navy sailor uniform, both hands pressed over her mouth, eyes wide and shining with welling tears, shaken; she faces toward the LEFT where a dusty cracked old wall speaker sits high on the wall emitting faint wavy sound lines. Only one girl, no second person, no duplicate Hina, no Ren.",
+          "background": "dusty broadcast room, cracked old wall speaker on the upper left wall, shelves of tape reels, warm brown wood, dim amber light",
+          "emotion": "shaken",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "この学校の鐘は、火曜日に一人ずつ『消す』。みんな、忘れる。",
+              "text_zh": "这所学校的钟，每个星期二会“擦掉”一个人。所有人都会忘记。",
+              "pos": [
+                0.36,
+                0.16
+              ],
+              "tail": [
+                0.22,
+                0.32
+              ],
+              "size": 0.82
+            }
+          ],
+          "negative": "two girls, duplicate Hina, second person, Ren, boy, crowd, split screen, split panel, collage, smiling, calm"
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "high",
+          "focus": "eraser",
+          "characters": [
+            "Hina"
+          ],
+          "location": "broadcast",
+          "action": "High-angle close-up of Hina's two hands only in a warm beam of dusty light: her right hand holds an old small white worn eraser clearly carved with a capital letter R, her left hand is clenched into a fist resting on her navy skirt at her knee. The eraser with its clear carved R is the focal point. Only one girl's hands and lap, no face, no other people.",
+          "background": "broadcast room floor and navy skirt, wooden desk edge, dusty golden light beam, soft dark shelves far behind",
+          "emotion": "hope and fear",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "でも、『忘れない人間』が一人いれば、消されたやつは戻ってこられる。",
+              "text_zh": "但是，只要有一个“不会忘记的人”，被擦掉的人就能回来。",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "tail": [
+                0.28,
+                0.36
+              ],
+              "size": 0.82
+            }
+          ],
+          "negative": "two people, extra hands, extra fingers, wrong letter, B, P, K, blurry letters, full girl, face, split screen, collage, modern white eraser"
+        },
+        {
+          "id": "p05_04",
+          "shot": "reaction",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "broadcast",
+          "action": "Single continuous close-up of Hina's face and shoulders, ONE girl only, centered slightly right: short black bob, small white ribbon hair clip, navy sailor uniform collar with red ribbon; tears brimming and sparkling in her wide dark-brown eyes, lips trembling, a small desperate smile of relief breaking through, gazing toward the upper left. The entire background is one unified soft blur of warm amber broadcast room bokeh and dark shelves, no separate scenes, no speaker inset, no top band, no second girl, no Ren.",
+          "background": "one continuous soft blurred warm amber broadcast room background, gentle bokeh, dark shelves far behind",
+          "emotion": "tearful relief",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "陽菜。俺を、思い出してくれる？",
+              "text_zh": "阳菜。你会记得我吗？",
+              "pos": [
+                0.26,
+                0.1
+              ],
+              "tail": [
+                0.1,
+                0.3
+              ],
+              "size": 0.86
+            }
+          ],
+          "negative": "split screen, split panel, two scenes, horizontal dividing line, horizontal band, letterbox, top band, inset, collage, comic strip, two panels, second girl, duplicate Hina, Ren, boy, two people, full body, wide shot, smiling happily, calm",
+          "style_override": "full-color sleek modern anime anime manga panel, single unified close-up portrait illustration, one continuous background, no split panel, no horizontal divider, no collage, no inset image, soft blurred warm broadcast room bokeh, expressive eyes, crisp ink line art, no text, no speech bubbles"
+        },
+        {
+          "id": "p05_05",
+          "shot": "detail",
+          "angle": "high",
+          "focus": "notebook",
+          "characters": [],
+          "location": "broadcast",
+          "action": "High-angle close-up detail on the wooden broadcast desk: only a sleek black cat's single white paw reaches in from the upper left corner and pushes a small worn open notebook toward the viewer; the open notebook page is covered with the same handwritten name scribbled over and over in a girl's neat handwriting, with a larger heading at the top of the page; the edge of a dark green reel-to-reel tape deck and a scattered pencil at the right edge. Only the notebook, one white cat paw and desk items; no full cat, no people, no faces.",
+          "background": "old wooden broadcast desk, worn open notebook filled with repeated handwritten lines, dark green tape deck edge, pencil, warm amber lamp light",
+          "emotion": "chilling reveal",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "『四回目』",
+              "text_zh": "“第四次”",
+              "pos": [
+                0.75,
+                0.16
+              ],
+              "style": "black",
+              "size": 0.9
+            },
+            {
+              "text_jp": "……四回目の、火曜日。",
+              "text_zh": "……第四次星期二。",
+              "pos": [
+                0.24,
+                0.8
+              ],
+              "size": 0.8
+            }
+          ],
+          "negative": "full cat, two cats, two paws, people, girl, Hina, face, modern laptop, printed book, split screen, collage, extra notebooks"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t5_1_2_2",
+      "scene": "broadcast_room",
+      "page_turn": "广播响起椎名老师的声音：“第七节课，要开始了哦。” 走廊的颜色开始褪去。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "detail",
+          "angle": "high",
+          "focus": "notebook",
+          "characters": [],
+          "location": "broadcast",
+          "action": "Close-up of an old open school notebook filling the whole frame, viewed from slightly above: page after page covered with dense columns of the same handwritten Japanese character repeated over and over in slightly messy schoolgirl handwriting, in blue and black ink, some lines scribbled out, some shaky where tears have smudged the ink; a girl's two hands hold the pages flat at the left and right edges. Only paper and hands, no face, no full person, no other people.",
+          "background": "old lined notebook pages filled with repeated handwriting, worn wooden desk, dim warm light, smudged ink",
+          "emotion": "the weight of three failures",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "ノートには、わたしの字で『蓮』が何度も書かれていた。",
+              "text_zh": "笔记本上，是我的字迹，一遍又一遍写着“莲”。",
+              "pos": [
+                0.34,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "negative": "girl, woman, face, full person, two people, printed book, english alphabet, laptop, split screen, split panel, collage, inset, blank paper"
+        },
+        {
+          "id": "p06_02",
+          "shot": "medium",
+          "angle": "low",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Kotatsu"
+          ],
+          "location": "broadcast",
+          "action": "Medium-low shot inside the dusty broadcast room, exactly TWO characters: Hina (16-year-old girl, short black bob, small white ribbon hair clip, navy sailor uniform with red ribbon) stands up from the stool on the RIGHT, wiping her tears with her sleeve, jaw set with fierce determination; Kotatsu, a sleek black cat with white paws, white chest patch, red collar and golden eyes, jumps down toward the door on the LEFT and looks back over its shoulder at her. Exactly one girl on the right and one black cat on the left; no other people, no duplicate Hina, no second cat.",
+          "background": "dusty broadcast room, desk with tape deck, open door at left, dim warm light",
+          "emotion": "resolve",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……行く。",
+              "text_zh": "……走。",
+              "pos": [
+                0.66,
+                0.22
+              ],
+              "tail": [
+                0.56,
+                0.5
+              ],
+              "size": 0.95
+            }
+          ],
+          "negative": "two girls, duplicate Hina, extra person, Ren, second cat, two cats, split screen, collage, modern office"
+        },
+        {
+          "id": "p06_03",
+          "shot": "wide",
+          "angle": "dutch",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Kotatsu"
+          ],
+          "location": "hallway",
+          "action": "Wide dynamic shot of an old school hallway: exactly ONE girl and ONE black cat running. Hina (short black bob, white ribbon hair clip, navy sailor uniform with red ribbon) sprints toward the RIGHT, leaning forward, determined face; Kotatsu, a sleek black cat with white paws, white chest and red collar, bounds through the air beside her on the left; long afternoon shadows stretch across the wooden floor, sliding windows and classroom doors flash past, motion lines in the air. Empty hallway, no other people, no students, no duplicate Hina.",
+          "background": "old Japanese school hallway, wooden floorboards, sliding windows, classroom doors, warm orange afternoon light, long shadows, motion speed lines",
+          "emotion": "urgency",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "ダダッ",
+              "text_zh": "哒哒",
+              "pos": [
+                0.18,
+                0.14
+              ],
+              "size": 44,
+              "angle": -8,
+              "style": "white"
+            }
+          ],
+          "negative": "students, extra people, crowd, two girls, duplicate Hina, second cat, two cats, split screen, collage"
+        },
+        {
+          "id": "p06_04",
+          "shot": "detail",
+          "angle": "low",
+          "focus": "speaker",
+          "characters": [],
+          "location": "hallway",
+          "action": "Dramatic low-angle close-up of a single old round ceiling PA speaker mounted in the ceiling of the school hallway: its metal grille vibrates with faint wavy sound lines and a few dust specks; the ceiling around it is dark, old fluorescent light fixtures above flicker; no people, no faces, one speaker only.",
+          "background": "old hallway ceiling, single round PA speaker, vibrating grille, dusty dark corners, flickering fluorescent lights",
+          "emotion": "authority from above",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "陽菜さん。七時間目が、始まりますよ。",
+              "text_zh": "阳菜同学。第七节课，要开始了哦。",
+              "pos": [
+                0.46,
+                0.15
+              ],
+              "tail": [
+                0.55,
+                0.33
+              ],
+              "size": 0.85
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "キーンコーン…",
+              "text_zh": "叮咚……",
+              "pos": [
+                0.74,
+                0.74
+              ],
+              "size": 38,
+              "angle": -4,
+              "style": "white"
+            }
+          ],
+          "negative": "multiple speakers, grid of speakers, person, girl, face, split screen, split panel, collage, inset, modern sleek speaker"
+        },
+        {
+          "id": "p06_05",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "hallway",
+          "action": "Close-up of Hina's face, exactly ONE girl: she has stopped mid-run and twists her head to look back over her shoulder toward the upper left, eyes wide with dawning dread, face pale and drained of color, lips slightly parted; behind her the old school hallway turns lifeless pale gray, windows washed out, colors draining away, darkness closing in at the edges. No second person, no duplicate Hina, no Ren.",
+          "background": "old school hallway losing all color, pale gray windows, desaturated walls, dark vignette closing in",
+          "emotion": "dread",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "ざわ…ざわ…",
+              "text_zh": "沙……沙……",
+              "pos": [
+                0.15,
+                0.76
+              ],
+              "size": 36,
+              "angle": 0,
+              "style": "white"
+            }
+          ],
+          "negative": "two girls, duplicate Hina, second person, Ren, smiling, calm, bright saturated background, split screen, collage"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "t5_2_1_2",
+      "scene": "hallway_frozen",
+      "page_turn": "时间静止的走廊里，椎名老师在通往天台的楼梯上等着她，手里拿着写有“蓮”的名牌。",
+      "panels": [
+        {
+          "id": "p07_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Kotatsu"
+          ],
+          "location": "hallway",
+          "action": "Wide eerie shot of the old school hallway in the frozen seventh period: several students stand frozen mid-step like pale gray lifeless statues, completely desaturated like stone mannequins, dust motes hang motionless in the gray air; Hina (short black bob, white ribbon hair clip, navy sailor uniform) stands small in the middle of the aisle, looking around in confusion, the only person with normal color; Kotatsu the sleek black cat with white paws and red collar sits at her feet; the hallway stretches into cold gray darkness at the edges. One colored girl and one black cat among motionless gray background statues; no moving students, no other colored people.",
+          "background": "frozen school hallway, motionless pale gray student silhouettes like statues, suspended dust motes, cold gray light, dark edges",
+          "emotion": "eerie stillness",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "七時間目。時間が、止まった。",
+              "text_zh": "第七节课。时间，停止了。",
+              "pos": [
+                0.14,
+                0.12
+              ],
+              "style": "black",
+              "size": 0.86
+            }
+          ],
+          "negative": "normal colorful students moving, crowd rushing, extra girl, duplicate Hina, Ren, bright warm sunlight, split screen, collage"
+        },
+        {
+          "id": "p07_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "hallway",
+          "action": "Medium shot, exactly TWO people: Hina (short black bob, white ribbon hair clip, navy sailor uniform) on the RIGHT gently reaches out and touches the shoulder of a frozen classmate on the LEFT—a girl with a high ponytail in a gray school uniform, her whole body desaturated pale gray like a stone statue, eyes blank empty pale white, completely motionless, dust settled on her shoulders; Hina's brow is furrowed with worry and helplessness. One colored Hina on the right and one pale gray frozen classmate on the left; no other people, no extra students, no duplicate Hina.",
+          "background": "frozen hallway, pale gray light, faint motionless gray silhouettes far behind, dusty air",
+          "emotion": "helplessness",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……動かない。",
+              "text_zh": "……不动了。",
+              "pos": [
+                0.68,
+                0.15
+              ],
+              "tail": [
+                0.6,
+                0.36
+              ],
+              "size": 0.92
+            }
+          ],
+          "negative": "third person, extra people, duplicate Hina, second girl, colorful classmate, two ponytail girls, split screen, collage, crowd"
+        },
+        {
+          "id": "p07_03",
+          "shot": "wide",
+          "angle": "low",
+          "focus": "Shiina",
+          "characters": [
+            "Hina",
+            "Shiina",
+            "Kotatsu"
+          ],
+          "location": "hallway",
+          "action": "Wide low-angle shot at the end of the frozen hallway, exactly THREE characters: at the center-right a stairwell leads up toward the rooftop, Ms. Shiina (tall woman, long straight black hair, thin silver glasses, dark burgundy cardigan, long charcoal skirt) stands on the stairs with her back turned, perfectly still, one hand on the railing; at the lower left Hina (short black bob, white ribbon hair clip, navy sailor uniform) stands at the bottom of the stairs looking up at her, tense; Kotatsu the sleek black cat with white paws sits beside Hina's feet on the left, looking up. Tall window light falls on the stairs. Exactly one woman on the stairs, one girl below, one black cat; no extra people, no frozen crowd.",
+          "background": "stairwell leading up to rooftop at the end of a frozen gray hallway, tall window light, dusty air, pale walls",
+          "emotion": "confrontation",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "やはり、来ましたね。",
+              "text_zh": "果然，你来了。",
+              "pos": [
+                0.6,
+                0.12
+              ],
+              "tail": [
+                0.63,
+                0.34
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "extra people, crowd, frozen students, two women, duplicate Hina, second cat, two cats, split screen, collage, Shiina facing camera"
+        },
+        {
+          "id": "p07_04",
+          "shot": "medium",
+          "angle": "low",
+          "focus": "Shiina",
+          "characters": [
+            "Shiina"
+          ],
+          "location": "hallway",
+          "action": "ONE single continuous medium-low shot inside the stairwell, only ONE person and one scene: Ms. Shiina ALONE (tall woman in her late twenties, long straight black hair, thin silver rectangular glasses, dark burgundy cardigan over white blouse, long charcoal skirt) stands on the right-center stairs turning her upper body to look down toward the viewer, one hand calmly holding a small brass hand bell at her side; her face shows a polite faint cold smile, eyes utterly cool and composed. Simply the concrete stairwell, metal railing and one tall gray window directly behind her. No hallway view, no second scene beside her, no split band, no duplicate Shiina, no Hina, no students.",
+          "background": "one concrete school stairwell, metal railing, tall gray window directly behind her, dusty frozen air",
+          "emotion": "calm menace",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "この時間は、鐘のもの。わたしは、その番人。",
+              "text_zh": "这段时间属于钟。而我是它的看守人。",
+              "pos": [
+                0.6,
+                0.11
+              ],
+              "tail": [
+                0.64,
+                0.27
+              ],
+              "size": 0.84
+            }
+          ],
+          "negative": "split screen, split panel, split image, two scenes, diptych, two panels side by side, vertical divider, collage, inset, comic strip, duplicate Shiina, second woman, two women, Hina, girl, students, full hallway view, crowd, extra people, warm friendly smile, shouting",
+          "style_override": "full-color sleek modern anime anime manga panel, ONE single continuous unified illustration, one scene only, no split screen, no split panel, no diptych, no collage, no inset image, no multiple views, crisp ink line art, clean graphic background with crisp ink perspective, no text, no speech bubbles"
+        },
+        {
+          "id": "p07_05",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "name tag",
+          "characters": [
+            "Shiina"
+          ],
+          "location": "hallway",
+          "action": "ONE single continuous extreme close-up filling the whole frame, one scene only: in the center foreground, Ms. Shiina's hand in a dark glove holds up ONE completely blank cream paper name tag on a string toward the viewer; the tag is large and totally blank with no writing. Directly behind the tag, softly out of focus, only the upper half of Ms. Shiina's face is visible: long straight black hair framing it, thin silver rectangular glasses catching a cold glint, dark-brown eyes looking down coldly, a faint polite smile. No full figure, no hallway view beside it, no second scene, no split band, no duplicate Shiina, no text on the tag.",
+          "background": "one softly blurred gray stairwell and tall window directly behind her, cold glint, dusty air",
+          "emotion": "cold revelation",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "「蓮」",
+              "text_zh": "“莲”",
+              "pos": [
+                0.48,
+                0.46
+              ],
+              "style": "black",
+              "size": 0.9
+            },
+            {
+              "text_jp": "彼は、もう三回も消えました。しつこい子ですね。",
+              "text_zh": "他已经消失三次了。真是个执着的孩子。",
+              "pos": [
+                0.76,
+                0.13
+              ],
+              "size": 0.8
+            }
+          ],
+          "negative": "split screen, split panel, split image, two scenes, diptych, two panels, vertical divider, collage, inset, comic strip, full figure, full body, hallway view, walking, duplicate Shiina, two women, extra hand, extra fingers, writing on tag, readable letters, printed label, warm friendly smile",
+          "style_override": "full-color sleek modern anime anime manga panel, ONE single continuous unified illustration, one scene only, no split screen, no split panel, no diptych, no collage, no inset image, no multiple views, crisp ink line art, clean graphic background with crisp ink perspective, no text, no speech bubbles"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "t5_classic",
+      "scene": "rooftop",
+      "page_turn": "“要还回莲，就得付出真正的代价。可你前三次，都选择了忘记。”",
+      "panels": [
+        {
+          "id": "p08_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "bell tower",
+          "characters": [
+            "Hina",
+            "Shiina"
+          ],
+          "location": "rooftop",
+          "action": "Wide shot of the school rooftop in the frozen dusk, exactly TWO people: dark motionless clouds fill the sky; in the CENTER stands an old steel bell tower frame holding a huge green-patina brass school bell; Ms. Shiina (tall woman, long straight black hair, thin silver glasses, dark burgundy cardigan, long charcoal skirt) stands on the LEFT facing right, calm; Hina (16-year-old girl, short black bob, small white ribbon hair clip, navy sailor uniform with red ribbon) stands on the RIGHT facing left, fists clenched, tense. Chain-link fence at the edges, gray concrete floor, long violet shadows. Exactly one woman on the left and one girl on the right, no other people, no students, no duplicates.",
+          "background": "school rooftop at frozen dusk, old steel bell tower with large green-patina brass bell at center, motionless dark orange-violet clouds, chain-link fence, gray concrete, long shadows",
+          "emotion": "ominous standoff",
+          "bubbles": [],
+          "negative": "three people, extra person, duplicate Hina, second woman, two girls, students, crowd, split screen, split panel, collage, bright sunny sky"
+        },
+        {
+          "id": "p08_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Shiina",
+          "characters": [
+            "Shiina"
+          ],
+          "location": "rooftop",
+          "action": "Medium shot of Ms. Shiina ALONE on the rooftop: tall woman in her late twenties, long straight black hair hanging perfectly still, thin silver rectangular glasses, dark burgundy cardigan over white blouse, long charcoal skirt; she stands on the LEFT beside the old steel bell tower, one hand resting lightly on the steel frame, speaking calmly with a composed detached expression. Dim frozen dusk light, dark clouds behind. Only one person, no Hina, no students, no duplicate Shiina.",
+          "background": "rooftop bell tower steel frame and edge of brass bell, dark motionless sky, gray concrete, cold dusk light",
+          "emotion": "detached explanation",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "鐘は火曜日に一人を『消す』。消された子は、みんなの記憶から削られる。",
+              "text_zh": "钟会在星期二“擦掉”一个人。被擦掉的孩子，会从所有人的记忆里被抹去。",
+              "pos": [
+                0.72,
+                0.18
+              ],
+              "tail": [
+                0.36,
+                0.3
+              ],
+              "size": 0.78
+            }
+          ],
+          "negative": "Hina, girl, two women, duplicate Shiina, students, extra people, split screen, collage, angry shouting"
+        },
+        {
+          "id": "p08_03",
+          "shot": "close",
+          "angle": "low",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "rooftop",
+          "action": "Close-up low angle of Hina ALONE on the rooftop: 16-year-old girl, short black bob, small white ribbon hair clip, navy sailor uniform with red ribbon; she stands on the RIGHT side, leaning forward aggressively, both fists clenched at her sides, glaring toward the left with tears of anger shining in her fierce eyes, mouth open shouting defiantly; behind her the dark steel bell tower edge and frozen dusk clouds. Only one girl, no Shiina, no extra people, no duplicate Hina.",
+          "background": "rooftop, edge of steel bell tower, dark frozen dusk clouds, cold windless air",
+          "emotion": "fierce defiance",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ふざけないで！！ 蓮を返して！！",
+              "text_zh": "别开玩笑了！！把莲还回来！！",
+              "pos": [
+                0.8,
+                0.11
+              ],
+              "tail": [
+                0.72,
+                0.24
+              ],
+              "size": 0.85
+            }
+          ],
+          "negative": "Shiina, teacher, two girls, duplicate Hina, extra person, split screen, collage, calm smile, crying weakly"
+        },
+        {
+          "id": "p08_04",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Shiina",
+          "characters": [
+            "Shiina",
+            "Hina"
+          ],
+          "location": "rooftop",
+          "action": "Medium shot on the rooftop, exactly TWO people facing each other: on the LEFT, Ms. Shiina (long straight black hair, thin silver glasses, dark burgundy cardigan, charcoal skirt) pushes up her glasses with one finger, unbothered, a thin cold smile on her lips; on the RIGHT, Hina (short black bob, white ribbon hair clip, navy sailor uniform) stands tense with clenched fists, glaring back at her, still shaking with anger. Bell tower frame and frozen dark clouds behind them. Exactly one woman on the left and one girl on the right; no extra people, no students, no duplicates.",
+          "background": "rooftop bell tower, dark frozen dusk sky, cold gray concrete",
+          "emotion": "cold bargain",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "返せるわよ。あなたが『本当の代償』を払えばね。",
+              "text_zh": "可以还啊。只要你付出“真正的代价”。",
+              "pos": [
+                0.56,
+                0.13
+              ],
+              "tail": [
+                0.36,
+                0.28
+              ],
+              "size": 0.8
+            },
+            {
+              "type": "small",
+              "text_jp": "…代償？",
+              "text_zh": "……代价？",
+              "pos": [
+                0.82,
+                0.14
+              ],
+              "tail": [
+                0.74,
+                0.28
+              ],
+              "size": 0.84
+            }
+          ],
+          "negative": "three people, extra person, duplicate Hina, second woman, two girls, students, crowd, split screen, collage"
+        },
+        {
+          "id": "p08_05",
+          "shot": "reaction",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Shiina",
+            "Hina"
+          ],
+          "location": "rooftop",
+          "action": "Extreme close-up of exactly TWO faces filling the whole frame, almost cheek to cheek: on the LEFT, Ms. Shiina's face huge and close to the camera, three-quarter view facing toward the right, long straight black hair framing her face, thin silver glasses with a plain cold white glint on the lenses, dark-brown eyes cold and knowing, a thin chilling smile; on the RIGHT, Hina's face huge and close to the camera, facing toward the left, short black bob, white ribbon hair clip, eyes wide with shock, face pale, lips slightly parted in devastation. Between and behind their two heads there is ONLY a narrow gap of soft blurred orange-violet sunset clouds. Nothing else in the picture: no rooftop, no fence, no bell, no tower, no standing person, no distant figure, no tiny person, no full body, no shoulders below the neck. Just these two faces.",
+          "background": "pure soft blurred orange-violet sunset clouds filling the entire background behind the two faces",
+          "emotion": "devastating reveal, cold triumph vs shock",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "今まで、あなたは三回とも『忘れる側』を選んだ。",
+              "text_zh": "到现在为止，你三次都选择了“遗忘”。",
+              "pos": [
+                0.46,
+                0.115
+              ],
+              "tail": [
+                0.36,
+                0.24
+              ],
+              "size": 0.74
+            },
+            {
+              "type": "speech",
+              "text_jp": "今回は……どうする？",
+              "text_zh": "这一次……你要怎么选？",
+              "pos": [
+                0.25,
+                0.165
+              ],
+              "tail": [
+                0.3,
+                0.255
+              ],
+              "size": 0.86
+            }
+          ],
+          "negative": "third person, third woman, three women, duplicate Shiina, second Shiina, full body, full-body figure, standing figure, distant figure, small figure, tiny person, person in background, background character, rooftop, fence, chain-link fence, bell, bell tower, tower, hand bell, reflection of person in glasses, extra person, extra woman, second Hina, crowd, students, split screen, split panel, split image, diptych, collage, inset, wide shot, full shot, medium shot",
+          "style_override": "full-color sleek modern anime dramatic anime manga panel, extreme close-up of two faces filling the entire frame edge to edge, no third figure, no split screen, no collage, no inset, intense expressions, crisp ink line art, no text, no speech bubbles"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "t5_1_3_1",
+      "scene": "rooftop",
+      "page_turn": "阳菜想起前三次自己都选择了忘记；这一次她握紧橡皮擦：“我绝对不会忘。” 钟，敲响了第一次。",
+      "panels": [
+        {
+          "id": "p09_01",
+          "shot": "reaction",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "rooftop",
+          "action": "Close-up reaction shot of Hina ALONE on the rooftop: 16-year-old girl, short black bob, small white ribbon hair clip, navy sailor uniform with red ribbon; she staggers back half a step, one hand pressed to her temple, eyes unfocused and glassy as fragmented memories flood in, brow twisted in confusion and pain, cold dusk light on her pale face; blurred steel bell tower and dark clouds behind. Only one girl, no Shiina, no extra people, no duplicate Hina, no ghostly double.",
+          "background": "rooftop, blurred steel bell tower, dark frozen dusk clouds, cold light",
+          "emotion": "memory overload",
+          "bubbles": [
+            {
+              "type": "small",
+              "text_jp": "…三回とも？",
+              "text_zh": "……三次都？",
+              "pos": [
+                0.3,
+                0.14
+              ],
+              "tail": [
+                0.45,
+                0.25
+              ],
+              "size": 0.92
+            }
+          ],
+          "negative": "Shiina, teacher, two girls, duplicate Hina, ghost double, extra person, split screen, split panel, collage, smiling"
+        },
+        {
+          "id": "p09_02",
+          "shot": "medium",
+          "angle": "high",
+          "focus": "Hina",
+          "characters": [
+            "Hina"
+          ],
+          "location": "classroom_sunset",
+          "flashback": true,
+          "action": "Flashback panel with soft white vignette around the edges: an empty high school classroom at dusk, exactly ONE girl. A younger-looking Hina (short black bob, white ribbon hair clip, navy sailor uniform) kneels on the floor beside an empty wooden desk, crying with tears streaming down her face, clutching a marker and writing a name over and over across the desktop; empty desks and chairs around her, warm orange sunset light through the windows, no students, no teacher. Only one crying girl, no other people, no duplicate Hina.",
+          "background": "empty classroom at frozen sunset, rows of empty desks, orange light through windows, soft white memory vignette",
+          "emotion": "first attempt",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "一回目。",
+              "text_zh": "第一次。",
+              "pos": [
+                0.16,
+                0.11
+              ],
+              "style": "black",
+              "size": 0.84
+            }
+          ],
+          "negative": "students, teacher, extra people, duplicate Hina, two girls, Shiina, split screen, split panel, collage, bright morning"
+        },
+        {
+          "id": "p09_03",
+          "shot": "detail",
+          "angle": "high",
+          "focus": "note",
+          "characters": [],
+          "location": "broadcast",
+          "flashback": true,
+          "action": "Flashback panel with soft white vignette around the edges: close-up of a wooden broadcast desk, only a girl's two small hands in navy sailor uniform sleeve cuffs enter from the lower left, carefully taping a small handwritten paper note onto her own pencil case with a piece of tape; the dark green reel-to-reel tape deck sits in the background at the right, and Kotatsu—a sleek black cat with white chest, white paws, red collar and golden eyes—sits upright in soft-focus background watching; no face, no full girl, no other people.",
+          "background": "broadcast desk, pencil case, handwritten note, dark green tape deck, shelves, soft white memory vignette",
+          "emotion": "second attempt",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "二回目。",
+              "text_zh": "第二次。",
+              "pos": [
+                0.16,
+                0.11
+              ],
+              "style": "black",
+              "size": 0.84
+            }
+          ],
+          "negative": "girl face, full person, Hina face, two girls, teacher, extra cats, two cats, split screen, split panel, collage, inset, printed note"
+        },
+        {
+          "id": "p09_04",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Shiina"
+          ],
+          "location": "classroom_morning",
+          "flashback": true,
+          "action": "Flashback panel with soft white vignette around the edges: a morning high school classroom, exactly TWO people. Hina (16-year-old girl, short black bob, white ribbon hair clip, navy sailor uniform) stands at her desk on the LEFT, wearing a blank, polite, empty smile as she speaks; Ms. Shiina (tall woman, long straight black hair, thin silver glasses, dark burgundy cardigan) stands at the teacher's podium on the RIGHT, watching Hina with a faint knowing smile. Empty classroom, no students, no other people, no duplicate Hina or Shiina.",
+          "background": "morning high school classroom, green blackboard, podium, wooden desks, warm morning sunlight, soft white memory vignette",
+          "emotion": "third attempt: surrender",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……誰も、いません。",
+              "text_zh": "……没有人缺席。",
+              "pos": [
+                0.42,
+                0.13
+              ],
+              "tail": [
+                0.32,
+                0.3
+              ],
+              "size": 0.84
+            }
+          ],
+          "captions": [
+            {
+              "text_jp": "三回目。",
+              "text_zh": "第三次。",
+              "pos": [
+                0.16,
+                0.11
+              ],
+              "style": "black",
+              "size": 0.84
+            }
+          ],
+          "negative": "students, extra people, third person, duplicate Hina, second teacher, two women, split screen, split panel, collage, dramatic anger"
+        },
+        {
+          "id": "p09_05",
+          "shot": "close",
+          "angle": "low",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Shiina"
+          ],
+          "location": "rooftop",
+          "action": "Dramatic close-up shot on the rooftop, exactly TWO characters: in the foreground RIGHT-CENTER, Hina (short black bob, white ribbon hair clip, navy sailor uniform, torn between tears and fury) clenches the worn white eraser in her fist against her chest, tears streaming down her cheeks but eyes burning with fierce resolve, glaring toward the left; behind her on the LEFT, slightly out of focus, Ms. Shiina (long black hair, silver glasses, burgundy cardigan) watches with a slight cold smile and calmly raises a small brass hand bell in one hand. Exactly one girl in front on the right and one woman behind on the left; no extra people, no students, no duplicates.",
+          "background": "rooftop, dark frozen bell tower, heavy dark clouds, cold dusk light",
+          "emotion": "vow",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……なら、今回は忘れない。",
+              "text_zh": "……那这次，我绝对不会忘。",
+              "pos": [
+                0.72,
+                0.12
+              ],
+              "tail": [
+                0.6,
+                0.29
+              ],
+              "size": 0.9
+            },
+            {
+              "type": "small",
+              "text_jp": "その言葉、待ってたわ。",
+              "text_zh": "这句话，我等着呢。",
+              "pos": [
+                0.14,
+                0.14
+              ],
+              "tail": [
+                0.22,
+                0.26
+              ],
+              "size": 0.8
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ゴーン…",
+              "text_zh": "咚……",
+              "pos": [
+                0.88,
+                0.8
+              ],
+              "size": 42,
+              "angle": 0,
+              "style": "white"
+            }
+          ],
+          "negative": "third person, duplicate Hina, second Shiina, students, extra people, split screen, split panel, collage, Hina smiling, Shiina shouting"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout": "t4_1_1_2",
+      "scene": "rooftop",
+      "page_turn": "第一次钟响；阳菜必须在第二次钟响前让莲想起自己，她转身冲下楼梯。",
+      "panels": [
+        {
+          "id": "p10_01",
+          "shot": "wide",
+          "angle": "low",
+          "focus": "bell tower",
+          "characters": [
+            "Hina",
+            "Shiina"
+          ],
+          "location": "rooftop",
+          "action": "Wide dramatic low-angle shot on the rooftop in frozen dusk, exactly TWO people: the huge green-patina brass bell swings violently in its steel frame at the top center, releasing a visible ring of white shockwave lines across the sky; on the RIGHT, Hina (short black bob, white ribbon hair clip, navy sailor uniform) clamps both hands over her ears, hair and skirt blown back by the force, teeth gritted; on the LEFT, Ms. Shiina (long straight black hair, silver glasses, burgundy cardigan, charcoal skirt) stands perfectly calm facing the bell, hair still. Dark frozen clouds, chain-link fence. Exactly one girl on the right and one woman on the left; no extra people, no students, no duplicates.",
+          "background": "rooftop bell tower, great brass bell swinging violently, white shockwave ring lines blasting across dark frozen clouds, steel frame, gray concrete, chain-link fence",
+          "emotion": "overwhelming force",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "ゴォーン!!",
+              "text_zh": "轰——！！",
+              "pos": [
+                0.68,
+                0.56
+              ],
+              "size": 46,
+              "angle": -4,
+              "style": "white"
+            }
+          ],
+          "captions": [
+            {
+              "text_jp": "鐘が、一度鳴る。",
+              "text_zh": "钟，敲响了第一次。",
+              "pos": [
+                0.14,
+                0.11
+              ],
+              "style": "black",
+              "size": 0.86
+            }
+          ],
+          "negative": "three people, extra person, duplicate Hina, second woman, students, crowd, split screen, split panel, collage, calm Hina, ringing bell absent"
+        },
+        {
+          "id": "p10_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Shiina",
+          "characters": [
+            "Shiina"
+          ],
+          "location": "rooftop",
+          "action": "ONE single continuous medium shot of Ms. Shiina ALONE on the rooftop: tall woman in her late twenties, long straight black hair settling around her shoulders, thin silver rectangular glasses, dark burgundy cardigan over white blouse, long charcoal skirt; she stands slightly left of center in one single pose, lowering a small brass hand bell to her side, speaking calmly with cool composed eyes; directly behind her the huge brass school bell hangs still in its steel frame against dark frozen dusk clouds. One woman, one scene, one single view only: no inset portrait, no second portrait box, no border, no split screen, no duplicate Shiina, no Hina, no students.",
+          "background": "rooftop steel bell tower with the huge still brass bell directly behind her, dark frozen dusk sky, gray concrete",
+          "emotion": "rules of the game",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "七時間目が終わるまでに、彼に『自分』を思い出させること。でなければ、二度目の鐘で完全に消える。",
+              "text_zh": "在第七节课结束前，让他想起“自己”。否则第二次钟响，他就会彻底消失。",
+              "pos": [
+                0.68,
+                0.2
+              ],
+              "tail": [
+                0.33,
+                0.3
+              ],
+              "size": 0.7
+            }
+          ],
+          "negative": "split screen, split panel, split image, inset, inset portrait, picture in picture, framed portrait, white border, two views, two panels, diptych, collage, duplicate Shiina, second woman, two Shiinas, two women, Hina, girl, students, extra people, crowd, big smile, shouting",
+          "style_override": "full-color sleek modern anime anime manga panel, ONE single continuous medium shot, one character only, one view only, no split screen, no split panel, no inset, no inset portrait, no picture-in-picture, no border frame, crisp ink line art, clean graphic background with crisp ink perspective, no text, no speech bubbles"
+        },
+        {
+          "id": "p10_03",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Shiina"
+          ],
+          "location": "rooftop",
+          "action": "Extreme close-up, exactly TWO faces only at the SAME huge scale, close together almost cheek to cheek: on the LEFT half, Ms. Shiina's face HUGE in close foreground, three-quarter profile facing toward the right, long straight black hair framing her face, thin silver glasses catching a cold glint, cold knowing eyes, a thin cold smile; on the RIGHT half, Hina's face HUGE in close foreground, facing toward the left, short black bob, white ribbon hair clip, navy sailor uniform collar, shouting desperately, tears at the corners of her wide eyes, brows knitted in anguish, mouth open. Between and behind their two heads there is only a narrow gap of soft blurred dark orange-violet sunset clouds. NOTHING ELSE in the picture: no third figure, no full-body Shiina, no standing woman in the background, no small person, no distant figure, no waist-up body behind them, no bell tower, no fence, no rooftop floor. Just these two huge faces filling the frame.",
+          "background": "pure soft blurred dark orange-violet sunset clouds filling the entire background behind the two faces",
+          "emotion": "desperation vs cold amusement, two-face confrontation",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "どうやって！？",
+              "text_zh": "要怎么做！？",
+              "pos": [
+                0.8,
+                0.12
+              ],
+              "tail": [
+                0.72,
+                0.25
+              ],
+              "size": 0.95
+            },
+            {
+              "type": "speech",
+              "text_jp": "簡単よ。あなただって、忘れていたいでしょう？",
+              "text_zh": "很简单。你也想忘掉吧？",
+              "pos": [
+                0.52,
+                0.13
+              ],
+              "tail": [
+                0.4,
+                0.25
+              ],
+              "size": 0.72
+            },
+            {
+              "type": "speech",
+              "text_jp": "一番楽な方に、逃げればいい。",
+              "text_zh": "逃向最轻松的那边就好。",
+              "pos": [
+                0.23,
+                0.15
+              ],
+              "tail": [
+                0.28,
+                0.26
+              ],
+              "size": 0.78
+            }
+          ],
+          "negative": "third person, third figure, extra person, full-body Shiina, standing woman in background, woman behind them, small figure, tiny person, background character, distant figure, waist-up figure behind them, second Shiina, duplicate Shiina, second Hina, rooftop, fence, chain-link fence, bell, bell tower, tower, hand bell, crowd, students, split screen, split panel, split image, inset, collage, diptych, wide shot, full body, medium shot, smiling Hina",
+          "style_override": "full-color sleek modern anime dramatic anime manga panel, extreme close-up of two faces filling the entire frame edge to edge at the same large scale, exactly two faces only, one continuous soft blurred sunset cloud background, no background figure, no full-body person, no split screen, no collage, no inset, crisp ink line art, intense expressions, no text, no speech bubbles"
+        },
+        {
+          "id": "p10_04",
+          "shot": "wide",
+          "angle": "dutch",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Kotatsu"
+          ],
+          "location": "rooftop",
+          "action": "Wide dynamic Dutch-angle shot on the rooftop, exactly TWO figures only: Hina (16-year-old girl, short black bob, small white ribbon hair clip, navy sailor uniform with red ribbon) sprints toward the open stairwell doorway at the lower left foreground, leaning hard into her run, hair and skirt flying, determined face, one hand reaching toward the doorway; Kotatsu, a sleek black cat with white paws, white chest patch, red collar and golden eyes, bounds beside her through the air on the right foreground; loose papers and dust swirl in the wind, the steel bell tower looms behind. Only ONE girl and ONE black cat; the doorway behind her is completely EMPTY (no small girl, no figure at the door, no second Hina, no Shiina, no students, no crowd).",
+          "background": "rooftop at frozen dusk, open empty stairwell doorway at lower left, steel bell tower behind, swirling papers and dust, long shadows, motion speed lines",
+          "emotion": "race against time",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "ダダダッ",
+              "text_zh": "哒哒哒",
+              "pos": [
+                0.76,
+                0.13
+              ],
+              "size": 46,
+              "angle": -8,
+              "style": "white"
+            }
+          ],
+          "negative": "extra girl, second Hina, duplicate Hina, small figure, girl in background, figure at door, person in doorway, Shiina, students, people, crowd, second cat, two cats, split screen, split panel, split image, collage, inset, standing still, calm walking",
+          "style_override": "full-color sleek modern anime dynamic action anime manga panel, ONE single continuous scene, exactly one girl and one black cat only, no extra people, no background figures, no split screen, no split panel, no inset, no collage, speed lines, dusk rooftop, no text, no speech bubbles"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout": "t5_2_1_2",
+      "scene": "classroom_frozen",
+      "page_turn": "莲认出了橡皮擦上的“R”，想起了自己的名字；阳菜握住他的手：“想起来。我是阳菜。”",
+      "panels": [
+        {
+          "id": "p11_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Ren",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "classroom_sunset",
+          "action": "Wide shot of the frozen seventh-period classroom bathed in cold gray-blue dusk light: exactly TWO people. Hina (16-year-old girl, short black bob, small white ribbon hair clip, navy sailor uniform with red ribbon) bursts in through the classroom door on the LEFT, breathless, one hand on the door frame; by the tall windows on the RIGHT, Ren (16-year-old boy, messy light ash-brown hair, thin silver rectangular glasses, beige cardigan over white school shirt) sits alone at his desk, looking up toward her, his figure slightly pale and faintly translucent at the edges, dust motes hanging motionless. All other desks empty, no students. Exactly one girl at the door and one boy at the desk; no extra people, no duplicates.",
+          "background": "frozen school classroom at gray dusk, empty wooden desks, tall windows with dim blue-gray light, hanging dust motes, long still shadows, door at left",
+          "emotion": "hushed reunion",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "蓮！！",
+              "text_zh": "莲！！",
+              "pos": [
+                0.2,
+                0.14
+              ],
+              "tail": [
+                0.3,
+                0.36
+              ],
+              "size": 0.98
+            }
+          ],
+          "negative": "students, extra people, third person, duplicate Hina, duplicate Ren, crowd, split screen, split panel, collage, warm bright classroom, daytime sun"
+        },
+        {
+          "id": "p11_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Ren",
+          "characters": [
+            "Ren",
+            "Hina"
+          ],
+          "location": "classroom_sunset",
+          "action": "Medium shot in the frozen gray dusk classroom, exactly TWO characters: Ren (16-year-old boy, messy light ash-brown hair, thin silver glasses, beige cardigan, white shirt) sits at his desk by the tall window on the RIGHT, head tilted slightly, looking up at Hina with polite, blank, empty eyes like a stranger, no recognition in his face; Hina (short black bob, white ribbon hair clip, navy sailor uniform with red ribbon) stands before his desk on the LEFT, leaning forward breathless, searching his face desperately. Exactly one boy on the right and one girl on the left; no extra people, no students, no duplicates.",
+          "background": "frozen classroom by tall windows, cold gray-blue dusk light, empty desks behind, dust motes",
+          "emotion": "painful unfamiliarity",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……だれ？ この教室、何の時間？",
+              "text_zh": "……你是谁？这个教室，现在是第几节？",
+              "pos": [
+                0.76,
+                0.12
+              ],
+              "tail": [
+                0.68,
+                0.3
+              ],
+              "size": 0.84
+            }
+          ],
+          "negative": "students, third person, extra people, duplicate Ren, duplicate Hina, two boys, crowd, split screen, collage, warm smile of recognition"
+        },
+        {
+          "id": "p11_03",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "classroom_sunset",
+          "action": "Close-up in the gray dusk classroom, exactly TWO characters: on the LEFT, Hina (short black bob, white ribbon hair clip, navy sailor uniform) sits on the edge of the desk beside Ren, leaning toward him with tear-filled gentle eyes and a tender smile, holding out her open palm with a small old worn white eraser clearly carved with a capital letter R in the center of her hand; on the RIGHT edge, Ren (messy ash-brown hair, silver glasses, beige cardigan) looks down at the eraser in her palm, curious and uncertain. The eraser with the clear carved R is the focus between them. Exactly one girl on the left and one boy on the right; no extra people, no duplicates.",
+          "background": "classroom desk by a dusky window, cold blue-gray light with a soft warm glow on the eraser, blurred empty desks",
+          "emotion": "tender offering",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "蓮。これ、わたしにくれたでしょ。",
+              "text_zh": "莲。这个，是你给我的吧。",
+              "pos": [
+                0.15,
+                0.1
+              ],
+              "tail": [
+                0.27,
+                0.27
+              ],
+              "size": 0.84
+            }
+          ],
+          "negative": "third person, extra people, duplicate Hina, duplicate Ren, wrong letter, B, P, K, blurry eraser, students, split screen, collage"
+        },
+        {
+          "id": "p11_04",
+          "shot": "reaction",
+          "angle": "eye",
+          "focus": "Ren",
+          "characters": [
+            "Ren"
+          ],
+          "location": "classroom_sunset",
+          "action": "Close-up reaction shot of Ren ALONE: 16-year-old boy, messy light ash-brown hair, thin silver rectangular glasses, beige cardigan over white shirt, face centered and filling most of the frame; he stares down toward the lower left at something just out of frame, his blank empty eyes trembling as a flicker of warmth, confusion and memory returns, lips parting slightly, a single faint tear forming at the corner of one eye. Cold gray dusk window light behind him, soft dust motes. Only one boy, no Hina, no students, no duplicate Ren, no reflection.",
+          "background": "blurred dusty classroom window at cold gray dusk, soft blue-gray bokeh, faint warm edge light",
+          "emotion": "flicker of memory",
+          "bubbles": [
+            {
+              "type": "small",
+              "text_jp": "……俺の、名前。",
+              "text_zh": "……我的，名字。",
+              "pos": [
+                0.3,
+                0.13
+              ],
+              "tail": [
+                0.4,
+                0.36
+              ],
+              "size": 0.92
+            }
+          ],
+          "negative": "Hina, girl, two boys, duplicate Ren, second face, students, extra people, split screen, split panel, collage, wide smile, blank dead eyes completely"
+        },
+        {
+          "id": "p11_05",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "classroom_sunset",
+          "action": "Close-up in the gray dusk classroom, exactly TWO characters: on the LEFT, Hina (short black bob, white ribbon hair clip, navy sailor uniform with red ribbon) grips Ren's hand firmly with both of her hands, a small white eraser with a carved R pressed between their palms; her face is fierce and tearful, eyes burning with refusal to let go; on the RIGHT edge, Ren (messy ash-brown hair, thin silver glasses, beige cardigan) is partly visible looking down at their joined hands, expression beginning to soften. A round wall clock on the classroom wall behind them has small motion lines around its hands as if starting to tick forward. Exactly one girl on the left and one boy on the right; no extra people, no students, no duplicates.",
+          "background": "frozen classroom, round wall clock on wall behind, gray-blue dusk window light, dust motes",
+          "emotion": "refusal to let go",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "思い出して。わたしは、陽菜。",
+              "text_zh": "想起来。我是阳菜。",
+              "pos": [
+                0.24,
+                0.12
+              ],
+              "tail": [
+                0.34,
+                0.34
+              ],
+              "size": 0.9
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "チク…タク…",
+              "text_zh": "滴答……",
+              "pos": [
+                0.14,
+                0.84
+              ],
+              "size": 36,
+              "angle": 0,
+              "style": "white"
+            }
+          ],
+          "negative": "third person, extra people, duplicate Hina, duplicate Ren, students, wrong extra hands, extra fingers, split screen, collage, Hina smiling softly, calm"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout": "t5_1_2_2",
+      "scene": "classroom_frozen",
+      "page_turn": "“阳菜，你又忘带伞了吧。”“嗯……忘带了。” 第二次钟响，莲被拉向天台。",
+      "panels": [
+        {
+          "id": "p12_01",
+          "shot": "wide",
+          "angle": "dutch",
+          "focus": "Ren",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "classroom_sunset",
+          "action": "Wide Dutch-angle shot inside the frozen seventh-period classroom beginning to warp, exactly TWO characters: loose papers lift off the desks and swirl into the air, the tall window glass cracks with thin lines of pale light, desks tremble slightly and dust motes shiver; in the CENTER, Ren (16-year-old boy, messy ash-brown hair, silver glasses, beige cardigan, white shirt) stands up from his desk, his body flickering pale and translucent at the edges like a ghost; on the RIGHT, Hina (short black bob, white ribbon hair clip, navy sailor uniform with red ribbon) clings tightly to his hand with both of hers, feet planted, desperate. Cold gray-blue dusk light through cracked windows. Empty classroom, no students. Exactly one boy and one girl; no extra people, no duplicates.",
+          "background": "frozen classroom beginning to distort, floating papers, cracked window glass with thin lines of light, trembling desks, cold gray-blue dusk, swirling dust",
+          "emotion": "world coming apart",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "ミシッ…",
+              "text_zh": "咔嚓……",
+              "pos": [
+                0.12,
+                0.8
+              ],
+              "size": 40,
+              "angle": -4,
+              "style": "white"
+            }
+          ],
+          "negative": "students, extra people, third person, duplicate Ren, duplicate Hina, crowd, split screen, split panel, collage, calm peaceful room, broken shattered glass shards everywhere, fire"
+        },
+        {
+          "id": "p12_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Ren",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "gate",
+          "flashback": true,
+          "action": "Flashback with a soft white vignette around the edges: rainy afternoon at the high school gate, exactly TWO characters under one clear transparent umbrella. On the LEFT, Ren (16-year-old boy, messy light ash-brown hair, thin silver rectangular glasses, beige cardigan, white shirt) holds out a small old white eraser toward Hina with a gentle warm smile; on the RIGHT, Hina (16-year-old girl, short black bob, white ribbon hair clip, navy sailor uniform) blushes, looking at the eraser in surprise, her school bag on her shoulder. Wet pavement, gray-blue rainy sky, green trees. Exactly one boy on the left and one girl on the right; no other people, no students, no crowd, no duplicates.",
+          "background": "high school gate in the rain, wet reflective pavement, gray-blue rainy sky, green trees, clear transparent umbrella overhead, soft white memory vignette around edges",
+          "emotion": "gentle teasing warmth, the promise returns",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……陽菜。傘、忘れてたな。",
+              "text_zh": "……阳菜。你又忘带伞了吧。",
+              "pos": [
+                0.25,
+                0.13
+              ],
+              "tail": [
+                0.36,
+                0.36
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "students, extra people, third person, duplicate Ren, duplicate Hina, crowd, sunny blue sky, split screen, split panel, collage, inset, sad crying"
+        },
+        {
+          "id": "p12_03",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "classroom_sunset",
+          "action": "Close-up in the warping classroom, exactly TWO characters: on the LEFT-CENTER, Hina (short black bob, white ribbon hair clip, navy sailor uniform with red ribbon) laughs through streaming tears, eyes squeezed with joy, nodding, her hand still gripping Ren's hand in the lower foreground; at the RIGHT edge, Ren (messy ash-brown hair, thin silver glasses, beige cardigan) smiles faintly, warmth returning to his eyes as he remembers her. Cold gray classroom turning warm with soft golden light on their hands, floating dust. Exactly one girl on the left-center and one boy at the right edge; no extra people, no students, no duplicates.",
+          "background": "distorting classroom, soft warm light glowing on their joined hands, floating papers and dust, blurred dusk window",
+          "emotion": "tearful laughter",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "うん。……忘れてた。",
+              "text_zh": "嗯。……忘带了。",
+              "pos": [
+                0.3,
+                0.12
+              ],
+              "tail": [
+                0.4,
+                0.34
+              ],
+              "size": 0.92
+            }
+          ],
+          "negative": "third person, extra people, students, duplicate Hina, duplicate Ren, crowd, split screen, split panel, collage, sad Hina, angry Hina, calm Ren blank eyes"
+        },
+        {
+          "id": "p12_04",
+          "shot": "detail",
+          "angle": "high",
+          "focus": "name tag",
+          "characters": [],
+          "location": "classroom_sunset",
+          "action": "High-angle close-up detail on a wooden classroom desk: in the lower right, a girl's hand in a navy sailor sleeve cuff and a boy's hand in a beige cardigan cuff are clasped together, holding a small old white eraser between their palms, soft warm golden light seeping out between their fingers; in the center-left on the desk lies a small blank cream paper name tag, glowing faintly with soft golden light and a few floating ink-like sparkles (the paper itself has no readable writing); blurred frozen classroom and floating papers behind. Only two hands and the desk, no faces, no full figures, no other people, no students.",
+          "background": "wooden classroom desk, blank pale name tag glowing softly, joined hands, warm golden light between fingers, blurred gray dusk classroom",
+          "emotion": "memory restored, warm glow",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "「蓮」",
+              "text_zh": "“莲”",
+              "pos": [
+                0.23,
+                0.43
+              ],
+              "style": "black",
+              "size": 0.9
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ポウッ",
+              "text_zh": "呼——",
+              "pos": [
+                0.12,
+                0.8
+              ],
+              "size": 40,
+              "angle": 0,
+              "style": "white"
+            }
+          ],
+          "negative": "faces, full girl, full boy, students, extra people, extra hands, extra fingers, readable text on tag, printed name tag, split screen, split panel, collage, inset, cold dark light"
+        },
+        {
+          "id": "p12_05",
+          "shot": "wide",
+          "angle": "low",
+          "focus": "bell tower",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "classroom_sunset",
+          "action": "Wide low-angle dramatic shot in the classroom, exactly TWO characters: the second bell tolls outside and a huge shockwave of blinding pale-gold light blasts in through the tall windows from the rooftop bell tower visible outside; papers fly everywhere, desks slide; on the CENTER-RIGHT, Ren (messy ash-brown hair, silver glasses, beige cardigan) is being pulled upward and toward the bright windows by an invisible wind, feet barely touching the floor, reaching back toward Hina; on the LEFT-CENTER, Hina (short black bob, white ribbon hair clip, navy sailor uniform) throws both arms around his arm and clings with all her strength, feet braced, shouting desperately. No students, exactly one boy and one girl, no extra people, no duplicates, no split screen.",
+          "background": "classroom, tall windows blasting pale-gold light and wind, rooftop bell tower silhouette outside, flying papers, sliding desks, shockwave lines",
+          "emotion": "sudden separation",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "行かせない！！",
+              "text_zh": "我不会让你走的！！",
+              "pos": [
+                0.46,
+                0.12
+              ],
+              "tail": [
+                0.31,
+                0.29
+              ],
+              "size": 0.95
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ゴーン!!",
+              "text_zh": "咚——！！",
+              "pos": [
+                0.22,
+                0.28
+              ],
+              "size": 56,
+              "angle": -6,
+              "style": "white"
+            }
+          ],
+          "negative": "students, extra people, third person, duplicate Ren, duplicate Hina, crowd, split screen, split panel, collage, calm standing figures, night darkness"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout": "t5_2_1_2",
+      "scene": "rooftop",
+      "page_turn": "“莲——！！莲！！莲！！” 钟裂开了，莲落回阳菜怀里。",
+      "panels": [
+        {
+          "id": "p13_01",
+          "shot": "wide",
+          "angle": "low",
+          "focus": "bell tower",
+          "characters": [
+            "Hina",
+            "Ren",
+            "Shiina"
+          ],
+          "location": "rooftop",
+          "action": "Wide dramatic low-angle shot on the rooftop in the frozen dusk, exactly THREE characters: the huge green-patina brass bell swings violently by itself in its steel frame at the top, howling wind whipping loose papers through the air; in the CENTER, Ren (16-year-old boy, messy ash-brown hair, silver glasses, beige cardigan) glows pale gold and is lifted off his feet into midair, body pulled upward toward the bell, one arm stretched down toward Hina; below on the RIGHT, Hina (short black bob, white ribbon hair clip, navy sailor uniform) grips his hand with both of hers and pulls with all her weight, feet braced on the concrete, screaming up at him; at the far LEFT, Ms. Shiina (long black hair whipping, burgundy cardigan, charcoal skirt) stands watching, one hand raised, coldly composed. Exactly three characters: Ren midair, Hina pulling below right, Shiina at far left; no extra people, no students, no duplicates.",
+          "background": "rooftop, wildly swinging brass bell in steel tower, swirling wind, flying papers and dust, dark dramatic storm clouds breaking with pale gold light, chain-link fence",
+          "emotion": "climax",
+          "bubbles": [],
+          "negative": "four people, extra person, students, crowd, duplicate Hina, duplicate Ren, second Shiina, split screen, split panel, collage, calm standing Ren, Hina letting go, fourth person"
+        },
+        {
+          "id": "p13_02",
+          "shot": "medium",
+          "angle": "dutch",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "rooftop",
+          "action": "Close-medium Dutch-angle shot on the rooftop, exactly TWO characters: on the RIGHT, Hina (short black bob, white ribbon hair clip, navy sailor uniform, hair flying in disarray, tears streaming sideways) braces both feet on the concrete and pulls Ren's arm with both hands, leaning back with all her might, mouth wide open screaming upward with everything she has; on the LEFT, Ren's body is mostly out of frame above, only his beige cardigan sleeve and pale gold translucent arm are in her grip as he is pulled upward. Wind lines, flying papers, dark clouds and steel bell tower behind. Exactly one girl on the right and Ren's arm from the upper left; no extra people, no students, no duplicate Hina.",
+          "background": "rooftop, wind lines, steel bell tower behind, flying papers, dark stormy clouds, pale gold glow from above",
+          "emotion": "all-out desperate scream, refusing to let go",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "蓮——！！ 蓮！！ 蓮！！",
+              "text_zh": "莲——！！莲！！莲！！",
+              "pos": [
+                0.6,
+                0.12
+              ],
+              "tail": [
+                0.5,
+                0.36
+              ],
+              "size": 1.05
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ゴゴゴゴ…",
+              "text_zh": "轰轰轰……",
+              "pos": [
+                0.16,
+                0.22
+              ],
+              "size": 46,
+              "angle": 0,
+              "style": "white"
+            }
+          ],
+          "negative": "third person, extra people, students, duplicate Hina, Shiina, full second boy standing, crowd, split screen, split panel, collage, calm face, smiling"
+        },
+        {
+          "id": "p13_03",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "bell",
+          "characters": [],
+          "location": "rooftop",
+          "action": "Wide spectacular shot of the school rooftop bell tower at the breaking point: the huge green-patina brass bell cracks open with a blinding flash of pure white light and sharp black radial speed lines exploding outward across the whole frame; hundreds of small paper name tags and notebook pages burst outward like confetti into the dramatic dusk sky; at the very bottom right corner stand only TWO TINY distant figures seen from behind, holding hands—a girl in a navy sailor uniform with a short black bob and a boy in a beige cardigan with messy ash-brown hair, each only a small fraction of the frame height. Only the rooftop, the bell tower and those two tiny back-view figures at the bottom right corner: NO large foreground characters, NO close-up faces, NO medium shot figures, NO giant people, NO extra people, NO third figure, NO duplicates.",
+          "background": "rooftop bell tower, brass bell cracking open with blinding white light, sharp black radial speed lines, swirling name tags and notebook pages, dark dramatic clouds",
+          "emotion": "the curse breaking, explosive release",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "ビキッ!!",
+              "text_zh": "咔——！！",
+              "pos": [
+                0.26,
+                0.24
+              ],
+              "size": 54,
+              "angle": -8,
+              "style": "black"
+            }
+          ],
+          "negative": "foreground character, large face, close-up face, huge person, giant figure, medium shot people, large bust, second Hina, duplicate Hina, second Ren, duplicate Ren, extra people, third figure, crowd, students, split screen, split panel, split image, collage, inset, two panels, multiple bells, character portrait in foreground",
+          "style_override": "full-color sleek modern anime spectacular anime manga wide impact shot, blinding white flash, sharp black radial speed lines, cracking giant brass bell, swirling paper name tags and notebook pages, no foreground characters, no close-up faces, no giant people, no split screen, no collage, no inset, clean graphic background with crisp ink perspective, no text, no speech bubbles"
+        },
+        {
+          "id": "p13_04",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "rooftop",
+          "action": "Medium shot on the rooftop as the light fades, exactly TWO characters: the cracked brass bell hangs silent and dark in its steel tower behind them, clouds begin to drift again, loose papers settle to the concrete; in the foreground, Hina (short black bob, white ribbon hair clip, navy sailor uniform, tears on her cheeks) kneels on the concrete on the LEFT, cradling Ren's head and shoulders in her arms, leaning over him with fragile hope; Ren (messy ash-brown hair, thin silver glasses, beige cardigan, white shirt) lies limp in her arms, eyes closed, his face peaceful. Exactly one girl on the left and one boy in her arms; no extra people, no students, no duplicates.",
+          "background": "rooftop, cracked silent brass bell in steel tower, clouds beginning to drift, settling papers, soft first warm light breaking through gray clouds",
+          "emotion": "fragile hope after the storm",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……蓮？",
+              "text_zh": "……莲？",
+              "pos": [
+                0.68,
+                0.14
+              ],
+              "tail": [
+                0.52,
+                0.36
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "third person, extra people, students, crowd, duplicate Hina, duplicate Ren, split screen, split panel, collage, standing figures, huge smile"
+        },
+        {
+          "id": "p13_05",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Ren",
+          "characters": [
+            "Ren",
+            "Hina"
+          ],
+          "location": "rooftop",
+          "action": "Close-up shot on the rooftop as warm dusk light breaks through the clouds, exactly TWO characters: Hina (short black bob, white ribbon hair clip, navy sailor uniform) is on the LEFT, leaning over Ren, crying with tears falling from her wide eyes; Ren (16-year-old boy, messy light ash-brown hair, thin silver rectangular glasses, beige cardigan) is cradled on the RIGHT, his eyes slowly open and look up at her with a weak, warm, teasing smile; his hand weakly lifts to gently touch her cheek. Their faces are close. Exactly one girl on the left and one boy on the right; no extra people, no students, no duplicates, no split screen.",
+          "background": "rooftop at dusk, warm golden light breaking through soft clouds, blurred cracked bell tower behind",
+          "emotion": "warm return, tearful reunion",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……陽菜。なんで泣いてるの。",
+              "text_zh": "……阳菜。你怎么哭了。",
+              "pos": [
+                0.66,
+                0.12
+              ],
+              "tail": [
+                0.58,
+                0.34
+              ],
+              "size": 0.88
+            },
+            {
+              "type": "small",
+              "text_jp": "うるさい！！",
+              "text_zh": "要你管！！",
+              "pos": [
+                0.22,
+                0.14
+              ],
+              "tail": [
+                0.34,
+                0.36
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "third person, extra people, students, crowd, duplicate Hina, duplicate Ren, split screen, split panel, collage, cold expression, angry"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "layout": "t5_1_2_2",
+      "scene": "classroom_normal",
+      "page_turn": "莲回来了，一切恢复日常；但星期三的早晨，钟又响了一次——只有阳菜听见。课桌上的黑猫说：“下一个，是你。” 次回、第二話「消される火曜日」。",
+      "final_hook": true,
+      "panels": [
+        {
+          "id": "p14_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Ren",
+          "characters": [
+            "Ren",
+            "Hina"
+          ],
+          "location": "classroom_sunset",
+          "action": "Wide warm sunset classroom restored to normal, lively and bright: students pack their bags and chat cheerfully in the background; on the LEFT, Hina (16-year-old girl, short black bob, white ribbon hair clip, navy sailor uniform) stands at her desk watching with a quiet relieved smile; on the RIGHT by the window, Ren (16-year-old boy, messy ash-brown hair, thin silver glasses, beige cardigan) sits at his desk, his paper name tag back on the desk edge, smiling politely as a cheerful classmate girl with a high ponytail leans toward his desk talking to him. Warm orange sunset light through the windows. Main focus: Hina left, Ren and the ponytail classmate right; background classmates are ordinary students; no frozen gray people, no duplicates of Hina or Ren.",
+          "background": "high school classroom at warm sunset, students packing bags and chatting, desks, tall windows glowing orange, lively normal atmosphere",
+          "emotion": "back to normal, quiet relief",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "蓮、今日日直でしょ！",
+              "text_zh": "莲，今天你值日吧！",
+              "pos": [
+                0.73,
+                0.12
+              ],
+              "tail": [
+                0.8,
+                0.26
+              ],
+              "size": 0.84
+            }
+          ],
+          "negative": "frozen gray statues, empty classroom, horror, third main girl, duplicate Hina, duplicate Ren, sad crying, split screen, split panel, collage, night darkness"
+        },
+        {
+          "id": "p14_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Ren",
+          "characters": [
+            "Hina",
+            "Ren",
+            "Kotatsu"
+          ],
+          "location": "rooftop",
+          "action": "Medium shot on the school rooftop at golden sunset, exactly THREE characters: the sky breaks into soft orange and pink clouds, warm sunlight washing the concrete; Hina (short black bob, white ribbon hair clip, navy sailor uniform) sits on the RIGHT and Ren (messy ash-brown hair, silver glasses, beige cardigan) sits on the LEFT, side by side on the concrete beside the cracked silent bell tower, both relaxed, looking toward the sunset; Kotatsu, a sleek black cat with white paws, white chest patch and red collar, sits upright on the low concrete wall at the far right watching them with golden eyes. Exactly one girl on the right, one boy on the left, one black cat on the wall; no extra people, no students, no duplicates.",
+          "background": "school rooftop at golden sunset, cracked silent bell tower, soft orange and pink clouds, warm light over city below, low concrete wall",
+          "emotion": "quiet peace, warmth",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "変な夢見たんだ。俺が消えて、陽菜がずっと名前を呼んでる夢。",
+              "text_zh": "做了个奇怪的梦。梦到我消失了，阳菜一直在叫我的名字。",
+              "pos": [
+                0.28,
+                0.12
+              ],
+              "tail": [
+                0.38,
+                0.34
+              ],
+              "size": 0.82
+            }
+          ],
+          "negative": "four people, extra person, students, crowd, duplicate Hina, duplicate Ren, second cat, two cats, split screen, split panel, collage, dark stormy sky, crying"
+        },
+        {
+          "id": "p14_03",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "rooftop",
+          "action": "Close-up on the sunset rooftop, exactly TWO characters: on the LEFT, Hina (short black bob, white ribbon hair clip, navy sailor uniform) looks away toward the left with a hidden shy smile, cheeks slightly pink, holding the small worn white eraser with a carved R in her lap; at the RIGHT edge, Ren (messy ash-brown hair, silver glasses, beige cardigan) watches her with a softly amused smile, one eyebrow slightly raised. Warm golden sunset light, soft blurred clouds and rooftop behind. Exactly one girl on the left and one boy at the right edge; no extra people, no duplicates.",
+          "background": "rooftop at golden sunset, warm orange light, soft blurred clouds, gentle lens glow",
+          "emotion": "secret relief, shy warmth",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "へえ。どんな名前？",
+              "text_zh": "哦。叫什么名字？",
+              "pos": [
+                0.68,
+                0.13
+              ],
+              "tail": [
+                0.58,
+                0.35
+              ],
+              "size": 0.9
+            },
+            {
+              "type": "speech",
+              "text_jp": "……言わない。",
+              "text_zh": "……不告诉你。",
+              "pos": [
+                0.22,
+                0.15
+              ],
+              "tail": [
+                0.34,
+                0.37
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "third person, extra people, students, crowd, duplicate Hina, duplicate Ren, split screen, split panel, collage, sad tears, angry"
+        },
+        {
+          "id": "p14_04",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Hina",
+            "Ren"
+          ],
+          "location": "classroom_morning",
+          "action": "Wide shot of the classroom on a bright fresh Wednesday morning: normal lively students chat and settle into their seats; on the LEFT near the open door, Hina (short black bob, white ribbon hair clip, navy sailor uniform) has just stepped in and frozen in place, head slightly turned as if hearing something faint, eyes uneasy; on the RIGHT by the window, Ren (messy ash-brown hair, silver glasses, beige cardigan) sits at his desk looking toward her with a puzzled frown. Wide bright windows, warm morning light, ordinary cheerful classroom. No frozen gray statues, no horror shadows, no extra Hina or Ren.",
+          "background": "high school classroom in fresh morning light, bright wide windows with blue sky, ordinary chatting students, wooden desks",
+          "emotion": "an echo only she hears, faint unease in a normal morning",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……今、鐘……？",
+              "text_zh": "……刚才，钟……？",
+              "pos": [
+                0.2,
+                0.12
+              ],
+              "tail": [
+                0.32,
+                0.34
+              ],
+              "size": 0.88
+            },
+            {
+              "type": "speech",
+              "text_jp": "鐘？ 鳴ってないよ。",
+              "text_zh": "钟？没响啊。",
+              "pos": [
+                0.7,
+                0.12
+              ],
+              "tail": [
+                0.6,
+                0.34
+              ],
+              "size": 0.84
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ゴーン…",
+              "text_zh": "咚……",
+              "pos": [
+                0.49,
+                0.12
+              ],
+              "size": 38,
+              "angle": 0,
+              "style": "black"
+            }
+          ],
+          "negative": "frozen gray statues, horror, empty classroom, duplicate Hina, duplicate Ren, third main girl, crowd of clones, split screen, split panel, collage, night, sunset orange"
+        },
+        {
+          "id": "p14_05",
+          "shot": "reaction",
+          "angle": "eye",
+          "focus": "Hina",
+          "characters": [
+            "Kotatsu",
+            "Hina"
+          ],
+          "location": "classroom_morning",
+          "action": "Dramatic reaction close-up in the morning classroom, exactly TWO characters: on the LEFT-CENTER, Kotatsu—a sleek black cat with white paws, white chest patch, thin red collar with a small silver bell and round golden eyes—sits upright on Hina's wooden desk, staring directly outward at Hina with an unnaturally knowing, cold gaze, tail curled; on the RIGHT, Hina (short black bob, white ribbon hair clip, navy sailor uniform) has gone pale, eyes wide with dawning horror, lips parted, cold sweat on her temple, staring back at the cat. Blurred normal classmates far behind; the edges of the classroom begin to drain slightly gray. Exactly one black cat on the desk and one girl on the right; no extra people, no duplicate Hina, no second cat.",
+          "background": "classroom desk in morning light, blurred students in background, edges of frame beginning to gray and desaturate",
+          "emotion": "chilling cliffhanger, the cat's knowing stare",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "次は、きみだ。",
+              "text_zh": "下一个，是你。",
+              "pos": [
+                0.3,
+                0.13
+              ],
+              "tail": [
+                0.36,
+                0.36
+              ],
+              "size": 0.95
+            }
+          ],
+          "captions": [
+            {
+              "text_jp": "次回、第二話「消される火曜日」",
+              "text_zh": "下回，第二话《被擦掉的星期二》",
+              "pos": [
+                0.68,
+                0.87
+              ],
+              "style": "black",
+              "size": 0.78
+            }
+          ],
+          "negative": "two girls, duplicate Hina, second cat, two cats, extra people, students in focus, split screen, split panel, collage, smiling cat, cute happy scene, warm orange sunset"
+        }
+      ]
+    }
+  ]
+}

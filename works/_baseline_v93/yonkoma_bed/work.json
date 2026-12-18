@@ -1,0 +1,39 @@
+{
+  "work_id": "yonkoma_bed",
+  "title_jp": "ベッドの下の面接",
+  "title_zh": "床底下的面试",
+  "kind": "yonkoma",
+  "style": "yonkoma",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.85,
+  "default_crop": [
+    0.5,
+    0.42
+  ],
+  "style_prompt": "full-color cute comedic anime 4-koma manga panel, bright pastel colors, clean bold ink line art with colored fills, soft cel shading, expressive faces, simple clear background, crisp outlines, no text, no speech bubbles",
+  "negative": "monochrome, greyscale, black and white, lineart only, 3d, cgi, photorealistic, blurry, lowres, text, letters, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters",
+  "visual_style": "full-color cute comedic 4-koma: rounded ink lines, bright pastel fills, soft cel shading",
+  "cast_axis": "In the bedroom: bed and Moko are on the LEFT, Yui's desk and Yui are on the RIGHT. When both appear, Yui is on the right and Moko is on the left.",
+  "target_panels_per_page": 8,
+  "notes": "Only one 4-koma work in the portfolio. 8 strips / 4 pages, 4 panels per strip (起承転結).",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "full-color anime cover illustration, cute comedic style, Yui a 21-year-old college student with messy dark hair in a loose bun, round glasses, oversized gray hoodie, sitting at her desk looking exhausted, and Moko a small round fluffy black monster with tiny horns, huge round eyes and a small crooked necktie peeking out from under the bed holding a paper, cozy bedroom at night, warm lamp light, pastel colors, clean anime lines, composition with open space at the top for a title, no text, no letters, no speech bubbles",
+  "cover_negative": "3d, cgi, blurry, lowres, text, watermark, extra fingers, bad anatomy",
+  "max_refs": 1,
+  "panel_mode": "t2i",
+  "panel_steps": 6,
+  "panel_min_megapixels": 0.32,
+  "panel_megapixels": 0.9,
+  "panel_batch": 8
+}

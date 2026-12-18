@@ -1,0 +1,38 @@
+{
+  "characters": {
+    "Yui": {
+      "name_jp": "ユイ",
+      "name_zh": "小唯",
+      "appearance": "Yui, a 21-year-old Japanese college senior with messy dark-brown hair tied in a loose bun, hazel eyes, round tortoiseshell glasses, an oversized light-gray hoodie, dark navy shorts, tired but very expressive eyes",
+      "personality": "pragmatic, deadpan, desperate for a job, accidentally terrifying during interviews",
+      "sheet_prompt": "full-color anime character reference sheet, one single character only, Yui a 21-year-old Japanese college student, messy dark-brown hair tied in a loose bun, hazel eyes, round tortoiseshell glasses, oversized light-gray hoodie, dark navy shorts, tired but expressive eyes, slouched posture, standing facing viewer, clean bold anime line art, flat bright colors with soft cel shading, white background, full body, no text, no speech bubbles, no frame, no multiple views",
+      "anchor_prompts": [
+        "full-color anime character expression sheet, one single character only, Yui a 21-year-old Japanese college student, messy dark-brown hair in a loose bun, hazel eyes, round tortoiseshell glasses, oversized light-gray hoodie, deadpan unimpressed expression, half body, clean bold anime line art, flat bright colors with soft cel shading, white background, no text, no frame, no multiple views"
+      ]
+    },
+    "Moko": {
+      "name_jp": "モコ",
+      "name_zh": "莫可",
+      "appearance": "Moko, a small round fluffy deep-purple-black under-bed monster the size of a cat, two tiny stubby cream horns, huge round amber-yellow eyes with black pupils, tiny white fangs, wearing a small crooked red necktie, two stubby lavender feet",
+      "personality": "polite, anxious, wants to be a good scarer but is too cute to be scary",
+      "sheet_prompt": "full-color anime character reference sheet, one single cute monster character only, Moko a small round fuzzy under-bed monster the size of a cat, round fluffy deep-purple-black body with soft fur, two tiny stubby cream horns, huge round amber-yellow eyes with black pupils, tiny white fangs, wearing a small crooked red necktie, two stubby lavender feet, cute and harmless, standing facing viewer, clean bold anime line art, flat bright colors with soft cel shading, white background, full body, no text, no speech bubbles, no frame, no multiple views",
+      "anchor_prompts": [
+        "full-color anime character expression sheet, one single cute monster character only, Moko a small round fluffy deep-purple-black under-bed monster, two tiny cream horns, huge amber-yellow eyes, small crooked red necktie, nervous sweating expression, half body, clean bold anime line art, flat bright colors with soft cel shading, white background, no text, no frame, no multiple views"
+      ]
+    },
+    "Boss": {
+      "name_jp": "課長",
+      "name_zh": "课长",
+      "appearance": "Moko's boss, a tall shadowy indigo monster in a charcoal business suit with a crimson necktie, long dark shadow body, two glowing yellow eyes, small curved horns, holding a clipboard, stern face",
+      "personality": "bureaucratic, easily flustered by labor law",
+      "sheet_prompt": "full-color anime character reference sheet, one single monster character only, a tall shadowy indigo monster boss in a charcoal business suit, long dark shadow body, two glowing yellow eyes, small curved horns, crimson necktie, holding a clipboard, stern bureaucratic expression, clean bold anime line art, flat bright colors with soft cel shading, white background, full body, no text, no speech bubbles, no frame, no multiple views",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "room": {
+      "description": "Yui's small apartment bedroom at night: bed with a purple rumpled blanket on the left, small wooden desk with a glowing laptop and cream papers on the right, window with blue night city lights, warm orange lamp",
+      "prompt": "full-color anime background illustration, a small Japanese college student's bedroom at night, bed with a purple rumpled blanket on the left, small wooden desk with open glowing laptop and scattered papers on the right, window with warm city lights, cluttered cozy room, warm orange lamp light, blue shadows, clean bold anime line art, soft cel shaded colors, no people, no text, no speech bubbles, wide shot, no frame"
+    }
+  }
+}

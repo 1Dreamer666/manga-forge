@@ -1,0 +1,1399 @@
+{
+  "work_id": "yonkoma_bed",
+  "title_jp": "ベッドの下の面接",
+  "title_zh": "床底下的面试",
+  "kind": "yonkoma",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "yonkoma",
+      "page_turn": "小唯反客为主点评怪物简历，怪物开始反问她公司待遇（下一页：压力面试）。",
+      "strips": [
+        {
+          "title_jp": "その1 自己PR",
+          "title_zh": "第1条 自我介绍",
+          "panels": [
+            {
+              "id": "p01_01",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Yui",
+              "characters": [
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Yui sits at her desk on the right side of the bedroom, holding up a resume paper and practicing a forced polite smile, other papers scattered on the desk; the bed is on the left",
+              "background": "small bedroom at night, desk on the right, bed on the left, window with city lights",
+              "emotion": "trying to sound impressive",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "私の長所は…忍耐力です！",
+                  "text_zh": "我的优点是……有耐心！",
+                  "pos": [
+                    0.7,
+                    0.24
+                  ],
+                  "tail": [
+                    0.66,
+                    0.46
+                  ],
+                  "size": 1.0
+                }
+              ]
+            },
+            {
+              "id": "p01_02",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Yui",
+              "characters": [
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Yui pauses mid-sentence and glances sideways toward the bed on the left, suspicious; she is on the right by her desk",
+              "background": "same bedroom, bed on the left with blanket hanging down to the floor",
+              "emotion": "suspicious",
+              "bubbles": [
+                {
+                  "type": "small",
+                  "text_jp": "…？",
+                  "text_zh": "……？",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "tail": [
+                    0.66,
+                    0.42
+                  ],
+                  "size": 0.9
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ゴソゴソ",
+                  "text_zh": "窸窸窣窣",
+                  "pos": [
+                    0.18,
+                    0.72
+                  ],
+                  "size": 46,
+                  "angle": -8,
+                  "style": "black"
+                }
+              ]
+            },
+            {
+              "id": "p01_03",
+              "shot": "medium",
+              "angle": "low",
+              "focus": "Moko",
+              "characters": [
+                "Moko",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Moko pops out from under the bed on the left, holding a paper up with both stubby hands and sparkling hopeful eyes; Yui on the right turns in her chair to look, surprised",
+              "background": "bed on the left, desk on the right, dark gap under the bed",
+              "emotion": "Moko hopeful, Yui startled",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "すみません、この自己アピール…添削お願いできますか？",
+                  "text_zh": "不好意思，这份自我介绍……能帮我改改吗？",
+                  "pos": [
+                    0.3,
+                    0.25
+                  ],
+                  "tail": [
+                    0.3,
+                    0.55
+                  ],
+                  "size": 1.05
+                }
+              ]
+            },
+            {
+              "id": "p01_04",
+              "shot": "close",
+              "angle": "eye",
+              "focus": "Yui",
+              "characters": [
+                "Yui",
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Close-up: Yui holds Moko's paper and adjusts her round glasses with a deadpan expression, on the right; Moko's small hopeful face peeks from the lower left edge",
+              "background": "blurred bedroom desk and papers",
+              "emotion": "deadpan critique",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "『怖がらせ業3年目』…具体的に。",
+                  "text_zh": "“吓人行业三年经验”……说具体点。",
+                  "pos": [
+                    0.64,
+                    0.26
+                  ],
+                  "tail": [
+                    0.6,
+                    0.48
+                  ],
+                  "size": 1.0
+                },
+                {
+                  "type": "small",
+                  "text_jp": "はい！",
+                  "text_zh": "好的！",
+                  "pos": [
+                    0.14,
+                    0.2
+                  ],
+                  "tail": [
+                    0.22,
+                    0.48
+                  ],
+                  "size": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title_jp": "その2 圧迫面接",
+          "title_zh": "第2条 压力面试",
+          "panels": [
+            {
+              "id": "p01_05",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Moko stands on the floor on the left with stubby arms raised high, mouth open in a tiny roar showing small fangs, trying to be scary; Yui sits at her desk on the right, completely unimpressed",
+              "background": "bedroom at night, bed on the left, desk on the right",
+              "emotion": "Moko eager, Yui unimpressed",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "うおおお!! 怖いか!!",
+                  "text_zh": "嗷嗷嗷！！怕了吗！！",
+                  "pos": [
+                    0.25,
+                    0.24
+                  ],
+                  "tail": [
+                    0.28,
+                    0.5
+                  ],
+                  "size": 0.95
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ガオー",
+                  "text_zh": "嗷呜",
+                  "pos": [
+                    0.16,
+                    0.76
+                  ],
+                  "size": 50,
+                  "angle": -10,
+                  "style": "white"
+                }
+              ]
+            },
+            {
+              "id": "p01_06",
+              "shot": "close",
+              "angle": "eye",
+              "focus": "Yui",
+              "characters": [
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Close-up: Yui alone on the right side of the frame holds a canned coffee and looks toward the viewer with a flat analytical gaze; absolutely no other people, no second girl",
+              "background": "blurred bedroom, desk edge, papers",
+              "emotion": "deadpan",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "圧迫面接ですね。御社は残業多いですか？",
+                  "text_zh": "这是压力面试吧。贵公司加班多吗？",
+                  "pos": [
+                    0.62,
+                    0.26
+                  ],
+                  "tail": [
+                    0.58,
+                    0.48
+                  ],
+                  "size": 1.0
+                }
+              ],
+              "negative": "extra people, second girl, another person, face at edge"
+            },
+            {
+              "id": "p01_07",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Moko on the left sweats nervously, fidgeting with its crooked necktie and holding a tiny clipboard, eyes darting away",
+              "background": "bedroom, edge of the bed on the left",
+              "emotion": "flustered",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "えっ…えっと、月に40時間…",
+                  "text_zh": "呃……那个，每个月40小时……",
+                  "pos": [
+                    0.32,
+                    0.26
+                  ],
+                  "tail": [
+                    0.34,
+                    0.52
+                  ],
+                  "size": 1.0
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "たら…",
+                  "text_zh": "汗…",
+                  "pos": [
+                    0.1,
+                    0.74
+                  ],
+                  "size": 34,
+                  "angle": 0,
+                  "style": "black"
+                }
+              ]
+            },
+            {
+              "id": "p01_08",
+              "shot": "close",
+              "angle": "low",
+              "focus": "Yui",
+              "characters": [
+                "Yui",
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Yui on the right snaps her fingers sharply and points at Moko with a serious prosecutorial expression; Moko on the left recoils in shock",
+              "background": "bedroom, dark window behind",
+              "emotion": "Yui righteous, Moko shocked",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "それは違法です。是正勧告ものです。",
+                  "text_zh": "那是违法的。够劳动局发整改警告了。",
+                  "pos": [
+                    0.62,
+                    0.25
+                  ],
+                  "tail": [
+                    0.56,
+                    0.48
+                  ],
+                  "size": 0.95
+                },
+                {
+                  "type": "small",
+                  "text_jp": "!!",
+                  "text_zh": "！！",
+                  "pos": [
+                    0.12,
+                    0.2
+                  ],
+                  "tail": [
+                    0.24,
+                    0.46
+                  ],
+                  "size": 0.9
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ピシッ",
+                  "text_zh": "啪",
+                  "pos": [
+                    0.8,
+                    0.74
+                  ],
+                  "size": 44,
+                  "angle": 12,
+                  "style": "white"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "yonkoma",
+      "page_turn": "小唯的应聘理由过于诚实反而被录用；怪物说出黑心公司内情（下一页：面接前夜）。",
+      "strips": [
+        {
+          "title_jp": "その3 志望動機",
+          "title_zh": "第3条 应聘理由",
+          "panels": [
+            {
+              "id": "p02_01",
+              "shot": "wide",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Moko sits upright on a pile of books beside the bed on the left like a tiny interviewer, holding a clipboard; Yui sits on a cushion on the floor on the right facing Moko, hands on her knees, attentive",
+              "background": "bedroom at night, bed on the left, desk on the right",
+              "emotion": "formal interview mood",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "では、志望動機を。",
+                  "text_zh": "那么，说说应聘理由。",
+                  "pos": [
+                    0.27,
+                    0.22
+                  ],
+                  "tail": [
+                    0.31,
+                    0.48
+                  ],
+                  "size": 0.95
+                }
+              ]
+            },
+            {
+              "id": "p02_02",
+              "shot": "close",
+              "angle": "low",
+              "focus": "Yui",
+              "characters": [
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Close-up: Yui leans forward on the right, fists clenched on her knees, eyes burning with fierce determination",
+              "background": "blurred bedroom",
+              "emotion": "dead serious",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "お金のためです。",
+                  "text_zh": "为了钱。",
+                  "pos": [
+                    0.68,
+                    0.26
+                  ],
+                  "tail": [
+                    0.62,
+                    0.5
+                  ],
+                  "size": 1.0
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "キリッ",
+                  "text_zh": "坚定",
+                  "pos": [
+                    0.82,
+                    0.74
+                  ],
+                  "size": 42,
+                  "angle": 10,
+                  "style": "white"
+                }
+              ]
+            },
+            {
+              "id": "p02_03",
+              "shot": "close",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Moko on the left is moved to tears, clutching the clipboard to its chest with sparkling eyes; Yui on the right tilts her head, confused",
+              "background": "bedroom, bed edge",
+              "emotion": "Moko touched, Yui confused",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "……正直でよろしい。",
+                  "text_zh": "……非常诚实，很好。",
+                  "pos": [
+                    0.3,
+                    0.26
+                  ],
+                  "tail": [
+                    0.32,
+                    0.52
+                  ],
+                  "size": 1.0
+                },
+                {
+                  "type": "small",
+                  "text_jp": "？",
+                  "text_zh": "？",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "tail": [
+                    0.66,
+                    0.44
+                  ],
+                  "size": 0.9
+                }
+              ]
+            },
+            {
+              "id": "p02_04",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Moko on the left stamps a paper with a big dramatic stamp, sparkles around it; Yui on the right jolts back in surprise",
+              "background": "bedroom at night, bed on the left",
+              "emotion": "Moko triumphant, Yui startled",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "では内定です。明日から来てください。",
+                  "text_zh": "那么你被录用了。明天来上班。",
+                  "pos": [
+                    0.3,
+                    0.24
+                  ],
+                  "tail": [
+                    0.34,
+                    0.5
+                  ],
+                  "size": 0.95
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "えっ、そっちの話？",
+                  "text_zh": "诶，说的是你那边？",
+                  "pos": [
+                    0.72,
+                    0.26
+                  ],
+                  "tail": [
+                    0.64,
+                    0.48
+                  ],
+                  "size": 0.95
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ドン",
+                  "text_zh": "咚",
+                  "pos": [
+                    0.12,
+                    0.76
+                  ],
+                  "size": 48,
+                  "angle": -8,
+                  "style": "white"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title_jp": "その4 黒い会社",
+          "title_zh": "第4条 黑心企业",
+          "panels": [
+            {
+              "id": "p02_05",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Yui",
+              "characters": [
+                "Yui",
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Yui on the right raises her hand like a student asking a question, skeptical; Moko on the left stands holding its clipboard",
+              "background": "bedroom at night, bed on the left, desk on the right",
+              "emotion": "skeptical",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "待って。残業代、出るんですか？",
+                  "text_zh": "等等。有加班费吗？",
+                  "pos": [
+                    0.28,
+                    0.22
+                  ],
+                  "tail": [
+                    0.48,
+                    0.54
+                  ],
+                  "size": 0.95
+                }
+              ]
+            },
+            {
+              "id": "p02_06",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko"
+              ],
+              "location": "room",
+              "action": "A single close-up portrait of Moko, the small round purple monster, alone against a plain soft pink wall; Moko sweats nervously and wrings its stubby hands, looking down ashamed; absolutely no humans, no girl, no furniture, no other characters",
+              "background": "plain soft pink wall, no furniture, no humans",
+              "emotion": "ashamed",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ノルマが…月30人怖がらせないと…",
+                  "text_zh": "指标是……每月必须吓到30个人……",
+                  "pos": [
+                    0.34,
+                    0.26
+                  ],
+                  "tail": [
+                    0.34,
+                    0.56
+                  ],
+                  "size": 1.0
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "たら…",
+                  "text_zh": "汗…",
+                  "pos": [
+                    0.1,
+                    0.74
+                  ],
+                  "size": 34,
+                  "angle": 0,
+                  "style": "black"
+                }
+              ],
+              "negative": "human, girl, woman, extra characters, bedroom furniture"
+            },
+            {
+              "id": "p02_07",
+              "shot": "medium",
+              "angle": "low",
+              "focus": "Yui",
+              "characters": [
+                "Yui",
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Yui on the right stands up and points at Moko accusingly, eyes flashing with anger; Moko on the left flinches",
+              "background": "bedroom, papers scattered on the floor",
+              "emotion": "righteous anger",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "完全にブラックですよ！",
+                  "text_zh": "这完全是黑心企业啊！",
+                  "pos": [
+                    0.66,
+                    0.24
+                  ],
+                  "tail": [
+                    0.58,
+                    0.48
+                  ],
+                  "size": 1.0
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ビシッ",
+                  "text_zh": "指",
+                  "pos": [
+                    0.84,
+                    0.74
+                  ],
+                  "size": 44,
+                  "angle": 14,
+                  "style": "white"
+                }
+              ]
+            },
+            {
+              "id": "p02_08",
+              "shot": "close",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Moko on the left leans in close with huge sparkling hopeful eyes, holding out a small paper flyer; Yui on the right blinks, caught off guard",
+              "background": "blurred bedroom",
+              "emotion": "Moko hopeful, Yui stunned",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "……求人、出してるんですけど。",
+                  "text_zh": "……其实我们正在招人。",
+                  "pos": [
+                    0.34,
+                    0.26
+                  ],
+                  "tail": [
+                    0.36,
+                    0.54
+                  ],
+                  "size": 1.0
+                },
+                {
+                  "type": "small",
+                  "text_jp": "え。",
+                  "text_zh": "诶。",
+                  "pos": [
+                    0.78,
+                    0.22
+                  ],
+                  "tail": [
+                    0.68,
+                    0.44
+                  ],
+                  "size": 0.9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "yonkoma",
+      "page_turn": "面试前夜怪物用温柔的“吓人”把小唯哄睡；次日她拿到内定，怪物的祝贺方式依然是吓人（下一页：社畜生活）。",
+      "strips": [
+        {
+          "title_jp": "その5 面接前夜",
+          "title_zh": "第5条 面试前夜",
+          "panels": [
+            {
+              "id": "p03_01",
+              "shot": "wide",
+              "angle": "high",
+              "focus": "Yui",
+              "characters": [
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Yui lies in bed on the left under a rumpled blanket, eyes wide open staring at the ceiling, unable to sleep; small clock on the nightstand, city lights in the window",
+              "background": "bedroom at night, bed on the left, window with city lights",
+              "emotion": "insomnia",
+              "bubbles": [
+                {
+                  "type": "thought",
+                  "text_jp": "明日が本番…眠れない…",
+                  "text_zh": "明天就是正式面试……睡不着……",
+                  "pos": [
+                    0.68,
+                    0.25
+                  ],
+                  "tail": [
+                    0.48,
+                    0.52
+                  ],
+                  "size": 0.95
+                }
+              ]
+            },
+            {
+              "id": "p03_02",
+              "shot": "medium",
+              "angle": "low",
+              "focus": "Moko",
+              "characters": [
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Moko peeks out from under the bed at the bottom left, only head and stubby hands visible, polite and concerned, looking up toward Yui",
+              "background": "bed on the left, dark underside of the bed, bedroom floor",
+              "emotion": "polite concern",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "よかったら…怖がらせましょうか？",
+                  "text_zh": "如果可以的话……我来吓吓你？",
+                  "pos": [
+                    0.3,
+                    0.25
+                  ],
+                  "tail": [
+                    0.32,
+                    0.6
+                  ],
+                  "size": 0.95
+                }
+              ]
+            },
+            {
+              "id": "p03_03",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Yui",
+              "characters": [
+                "Yui",
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Yui sits up in bed on the left and turns to Moko with a tired, gentle smile, hands clasped hopefully; Moko peeks from under the bed",
+              "background": "bedroom at night, bed on the left",
+              "emotion": "tired hope",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "お願いします。優しめで。",
+                  "text_zh": "拜托了。温柔一点。",
+                  "pos": [
+                    0.64,
+                    0.25
+                  ],
+                  "tail": [
+                    0.46,
+                    0.5
+                  ],
+                  "size": 0.95
+                }
+              ]
+            },
+            {
+              "id": "p03_04",
+              "shot": "wide",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Moko on the left gently raises its stubby hands and says a tiny peekaboo; Yui is already fast asleep on the bed on the right, blanket up to her nose, completely peaceful",
+              "background": "bedroom at night, bed on the left, soft darkness",
+              "emotion": "soft comedy",
+              "bubbles": [
+                {
+                  "type": "small",
+                  "text_jp": "ばあ。",
+                  "text_zh": "哇。",
+                  "pos": [
+                    0.2,
+                    0.22
+                  ],
+                  "tail": [
+                    0.29,
+                    0.5
+                  ],
+                  "size": 0.85
+                },
+                {
+                  "type": "small",
+                  "text_jp": "すー…",
+                  "text_zh": "呼……",
+                  "pos": [
+                    0.8,
+                    0.24
+                  ],
+                  "tail": [
+                    0.62,
+                    0.52
+                  ],
+                  "size": 0.8
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "すぴー",
+                  "text_zh": "呼噜",
+                  "pos": [
+                    0.62,
+                    0.78
+                  ],
+                  "size": 38,
+                  "angle": -4,
+                  "style": "black"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title_jp": "その6 面接当日",
+          "title_zh": "第6条 面试当天",
+          "panels": [
+            {
+              "id": "p03_05",
+              "shot": "wide",
+              "angle": "eye",
+              "focus": "Yui",
+              "characters": [
+                "Yui",
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Morning light: Yui stands at the apartment door on the right in a black job-hunting suit with a bag, pumping her fist with determination; Moko peeks from under the bed on the left waving",
+              "background": "bedroom in morning light, bed on the left, door on the right",
+              "emotion": "determined",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "面接、行ってきます！",
+                  "text_zh": "面试，我出发了！",
+                  "pos": [
+                    0.66,
+                    0.24
+                  ],
+                  "tail": [
+                    0.62,
+                    0.48
+                  ],
+                  "size": 0.95
+                },
+                {
+                  "type": "small",
+                  "text_jp": "がんばれー",
+                  "text_zh": "加油——",
+                  "pos": [
+                    0.18,
+                    0.22
+                  ],
+                  "tail": [
+                    0.27,
+                    0.5
+                  ],
+                  "size": 0.8
+                }
+              ]
+            },
+            {
+              "id": "p03_06",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Yui",
+              "characters": [
+                "Yui"
+              ],
+              "location": "office_hall",
+              "action": "Yui stands in an office hallway before a closed interview room door on the right, one hand pressed to her chest, nervous, a sweat drop on her cheek",
+              "background": "quiet company hallway, chairs, closed door, fluorescent ceiling lights",
+              "emotion": "nervous",
+              "bubbles": [
+                {
+                  "type": "thought",
+                  "text_jp": "緊張する…",
+                  "text_zh": "好紧张……",
+                  "pos": [
+                    0.66,
+                    0.26
+                  ],
+                  "tail": [
+                    0.58,
+                    0.5
+                  ],
+                  "size": 0.95
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ゴクリ",
+                  "text_zh": "咽口水",
+                  "pos": [
+                    0.82,
+                    0.74
+                  ],
+                  "size": 40,
+                  "angle": 8,
+                  "style": "white"
+                }
+              ]
+            },
+            {
+              "id": "p03_07",
+              "shot": "wide",
+              "angle": "eye",
+              "focus": "Yui",
+              "characters": [
+                "Yui",
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Night: Yui bursts in through the apartment door on the right, arms raised in triumph, huge grin; Moko peeks from under the bed on the left, startled",
+              "background": "bedroom at night, door on the right, bed on the left",
+              "emotion": "ecstatic",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "内定!! 内定もらった!!",
+                  "text_zh": "内定！！拿到内定了！！",
+                  "pos": [
+                    0.63,
+                    0.24
+                  ],
+                  "tail": [
+                    0.62,
+                    0.48
+                  ],
+                  "size": 1.0
+                },
+                {
+                  "type": "small",
+                  "text_jp": "！",
+                  "text_zh": "！",
+                  "pos": [
+                    0.13,
+                    0.22
+                  ],
+                  "tail": [
+                    0.25,
+                    0.5
+                  ],
+                  "size": 0.9
+                }
+              ]
+            },
+            {
+              "id": "p03_08",
+              "shot": "wide",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Moko leaps out from under the bed on the left with stubby arms up in a surprise scare; Yui on the right screams comically, arms flailing, bag flying",
+              "background": "bedroom at night, bed on the left, door on the right",
+              "emotion": "slapstick",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "…今の、3年で一番いい悲鳴。",
+                  "text_zh": "……刚才那声，是三年里最棒的惨叫。",
+                  "pos": [
+                    0.3,
+                    0.25
+                  ],
+                  "tail": [
+                    0.35,
+                    0.52
+                  ],
+                  "size": 1.0
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ぎゃああ!!",
+                  "text_zh": "呀啊啊！！",
+                  "pos": [
+                    0.72,
+                    0.76
+                  ],
+                  "size": 54,
+                  "angle": 10,
+                  "style": "white"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "yonkoma",
+      "page_turn": "小唯入职后变成加班社畜，反而想跳槽去怪物公司；最终面试她靠“论破面试官”被录用，结尾留下循环梗。",
+      "strips": [
+        {
+          "title_jp": "その7 社会人",
+          "title_zh": "第7条 社会人",
+          "panels": [
+            {
+              "id": "p04_01",
+              "shot": "wide",
+              "angle": "eye",
+              "focus": "Yui",
+              "characters": [
+                "Yui",
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Midnight: Yui in her suit stands slumped at the apartment door on the right, tie loose, dark circles under her eyes, completely drained; Moko peeks from under the bed on the left",
+              "background": "dark bedroom at night, door on the right, bed on the left",
+              "emotion": "exhausted",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ただいま…",
+                  "text_zh": "我回来了……",
+                  "pos": [
+                    0.66,
+                    0.25
+                  ],
+                  "tail": [
+                    0.6,
+                    0.5
+                  ],
+                  "size": 0.95
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ヨロヨロ",
+                  "text_zh": "摇摇晃晃",
+                  "pos": [
+                    0.8,
+                    0.76
+                  ],
+                  "size": 38,
+                  "angle": -6,
+                  "style": "white"
+                }
+              ]
+            },
+            {
+              "id": "p04_02",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko"
+              ],
+              "location": "room",
+              "action": "A single close-up portrait of Moko, the small round purple monster, alone against a plain soft cream wall, holding a mug with both stubby hands and looking up worried; absolutely no humans, no girl, no furniture, no other characters",
+              "background": "plain soft cream wall, no furniture, no humans",
+              "emotion": "worried",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "おかえり。って、顔が死んでますよ。",
+                  "text_zh": "欢迎回来。话说，你脸都死掉了。",
+                  "pos": [
+                    0.34,
+                    0.24
+                  ],
+                  "tail": [
+                    0.34,
+                    0.56
+                  ],
+                  "size": 1.0
+                }
+              ],
+              "negative": "human, girl, woman, extra characters, bedroom furniture"
+            },
+            {
+              "id": "p04_03",
+              "shot": "wide",
+              "angle": "high",
+              "focus": "Yui",
+              "characters": [
+                "Yui",
+                "Moko"
+              ],
+              "location": "room",
+              "action": "Yui face-plants onto the bed on the left, arms and legs sprawled, a little white soul wisp floating out of her mouth; Moko stands beside the bed holding the mug",
+              "background": "bedroom at night, bed on the left, desk on the right",
+              "emotion": "comic despair",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "残業…60時間…",
+                  "text_zh": "加班……60小时……",
+                  "pos": [
+                    0.66,
+                    0.24
+                  ],
+                  "tail": [
+                    0.5,
+                    0.46
+                  ],
+                  "size": 0.95
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "バタッ",
+                  "text_zh": "趴",
+                  "pos": [
+                    0.24,
+                    0.8
+                  ],
+                  "size": 44,
+                  "angle": -8,
+                  "style": "white"
+                }
+              ]
+            },
+            {
+              "id": "p04_04",
+              "shot": "close",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Moko on the left nervously offers a cup noodle to Yui, whose half-buried face peeks from the bed on the right with dull eyes",
+              "background": "bedroom at night, edge of the bed",
+              "emotion": "tentative",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あの…転職、考えます？",
+                  "text_zh": "那个……要不要考虑跳槽？",
+                  "pos": [
+                    0.28,
+                    0.25
+                  ],
+                  "tail": [
+                    0.33,
+                    0.52
+                  ],
+                  "size": 0.95
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "御社、募集してます？",
+                  "text_zh": "贵公司还在招人吗？",
+                  "pos": [
+                    0.72,
+                    0.25
+                  ],
+                  "tail": [
+                    0.62,
+                    0.48
+                  ],
+                  "size": 0.95
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title_jp": "その8 最終面接",
+          "title_zh": "第8条 最终面试",
+          "panels": [
+            {
+              "id": "p04_05",
+              "shot": "wide",
+              "angle": "low",
+              "focus": "Boss",
+              "characters": [
+                "Boss",
+                "Yui",
+                "Moko"
+              ],
+              "location": "room",
+              "action": "The tall shadowy Boss monster sits behind a cardboard-box desk on the left holding a clipboard, stern; Yui sits seiza on the floor on the right, back straight; Moko watches nervously from the far right",
+              "background": "bedroom at night, bed on the left, desk on the right, cardboard box desk in the middle",
+              "emotion": "formal final interview",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "最終面接です。特技は？",
+                  "text_zh": "这是最终面试。特长是？",
+                  "pos": [
+                    0.27,
+                    0.24
+                  ],
+                  "tail": [
+                    0.34,
+                    0.48
+                  ],
+                  "size": 0.95
+                }
+              ]
+            },
+            {
+              "id": "p04_06",
+              "shot": "close",
+              "angle": "low",
+              "focus": "Yui",
+              "characters": [
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Close-up: Yui on the right pushes up her glasses with one finger, eyes glinting with cold confidence",
+              "background": "blurred bedroom, dark tones",
+              "emotion": "confident",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "御社の面接官を論破できます。",
+                  "text_zh": "我能把贵公司的面试官驳倒。",
+                  "pos": [
+                    0.64,
+                    0.26
+                  ],
+                  "tail": [
+                    0.58,
+                    0.5
+                  ],
+                  "size": 0.95
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "キラリ",
+                  "text_zh": "闪",
+                  "pos": [
+                    0.22,
+                    0.62
+                  ],
+                  "size": 42,
+                  "angle": -10,
+                  "style": "white"
+                }
+              ]
+            },
+            {
+              "id": "p04_07",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Boss",
+              "characters": [
+                "Boss",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Boss on the left panics, sweating bullets, waving both hands frantically with the clipboard flying; Yui on the right calmly raises a finger, about to speak",
+              "background": "bedroom at night, cardboard box desk",
+              "emotion": "Boss panicking, Yui calm",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "採用!! 採用します!!",
+                  "text_zh": "录用！！立刻录用！！",
+                  "pos": [
+                    0.28,
+                    0.24
+                  ],
+                  "tail": [
+                    0.34,
+                    0.5
+                  ],
+                  "size": 1.0
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "では、改善案を。",
+                  "text_zh": "那么，说下整改方案。",
+                  "pos": [
+                    0.74,
+                    0.26
+                  ],
+                  "tail": [
+                    0.64,
+                    0.48
+                  ],
+                  "size": 0.9
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "たらたら…",
+                  "text_zh": "汗如雨下",
+                  "pos": [
+                    0.14,
+                    0.74
+                  ],
+                  "size": 32,
+                  "angle": 0,
+                  "style": "black"
+                }
+              ]
+            },
+            {
+              "id": "p04_08",
+              "shot": "medium",
+              "angle": "eye",
+              "focus": "Moko",
+              "characters": [
+                "Moko",
+                "Yui"
+              ],
+              "location": "room",
+              "action": "Moko on the left proudly holds up a new employee badge on a lanyard toward Yui with sparkling eyes; Yui on the right stares with a flat deadpan expression",
+              "background": "bedroom at night, bed on the left",
+              "emotion": "Moko proud, Yui deadpan",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ようこそ、恐怖課へ！",
+                  "text_zh": "欢迎加入恐怖科！",
+                  "pos": [
+                    0.28,
+                    0.24
+                  ],
+                  "tail": [
+                    0.34,
+                    0.5
+                  ],
+                  "size": 0.95
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "…人事部希望です。",
+                  "text_zh": "……我希望去人事部。",
+                  "pos": [
+                    0.72,
+                    0.26
+                  ],
+                  "tail": [
+                    0.62,
+                    0.48
+                  ],
+                  "size": 0.95
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ズーン",
+                  "text_zh": "无语",
+                  "pos": [
+                    0.8,
+                    0.78
+                  ],
+                  "size": 40,
+                  "angle": 0,
+                  "style": "white"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

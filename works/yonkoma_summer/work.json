@@ -1,0 +1,64 @@
+{
+  "work_id": "yonkoma_summer",
+  "title_jp": "真夏の幽霊さん",
+  "title_zh": "盛夏的幽灵同学",
+  "kind": "yonkoma",
+  "style": "yonkoma",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.85,
+  "default_crop": [
+    0.5,
+    0.42
+  ],
+  "style_prompt": "Style: 2025 modern top-Pixiv full-color 4-koma anime comedy panel, crisp bold black ink lineart with lively tapered strokes, clean flat cel shading, hard-edged 2-tone shadows, vivid summer palette of clear sky blue, sunflower yellow, coral red and mint green, sharp expressive anime eyes, exaggerated comedic faces, clean bright flat-color backgrounds, crisp foreground linework, no text, no speech bubbles",
+  "negative": "monochrome, greyscale, black and white, lineart only, 3d, cgi, photorealistic, blurry, lowres, text, letters, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, collage, inset image, duplicate person, two views, glossy digital painting, airbrushed gradients, Studio Ghibli, Ghibli style, watercolor painting, gouache illustration, storybook art, children's picture book, soft pastel painterly, loose wash, muddy muted colors",
+  "visual_style": "v10 modern Pixiv full-color 4-koma anime comedy: bold crisp ink lineart, flat cel shading, hard-edged 2-tone shadows, vivid summer palette",
+  "cast_axis": "In Sota's room and most two-shots: Mio is on the LEFT, Sota is on the RIGHT. In school/festival two-shots keep Mio LEFT, Sota RIGHT unless the action states otherwise. Mio's small glowing blue will-o-wisp orb always floats near her upper-left shoulder. Mio's straw sunhat always has a sky-blue ribbon and a small sunflower.",
+  "target_panels_per_page": 8,
+  "notes": "v10 sole 4-koma work: 4 pages / 8 strips / 32 panels (起承転結 each strip, 4th panel = oochi/turn). Summer ghost comedy with heartwarming finale. New original work replacing yonkoma_bed as the portfolio's only 4-koma.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Cover illustration, 2025 modern top-Pixiv full-color anime comedy key visual: crisp bold black ink lineart, flat cel shading, hard-edged 2-tone shadows, vivid summer palette of sky blue, sunflower yellow and coral red. Mio, 17-year-old ghost girl with long wavy deep-teal hair, big bright turquoise eyes, white short-sleeved summer sailor blouse with pale-blue collar and blue ribbon, light-blue pleated skirt, wide straw sunhat with sky-blue ribbon and a small sunflower, sitting on the right side of a classroom desk with a bright mischievous smile and one finger raised, her tiny glowing pale-blue will-o-wisp orb floating beside her; Sota, 17-year-old boy with short spiky black hair, amber eyes, open white short-sleeve shirt over an orange T-shirt, standing on the left with a deadpan sweating face; background of a bright blue summer sky with towering white clouds, a sunflower field and the sea, open sky space across the top quarter for the title, no text, no letters, no speech bubbles",
+  "cover_negative": "3d, cgi, blurry, lowres, text, watermark, extra fingers, bad anatomy, Studio Ghibli, watercolor, painterly, storybook, soft pastel, round cheeks",
+  "max_refs": 2,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.52,
+  "panel_steps": 8,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.85,
+  "small_megapixels": 0.42,
+  "small_steps": 7,
+  "small_candidates": 2,
+  "hero_megapixels": 0.64,
+  "hero_steps": 8,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 8,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 9,
+  "fonts_override": {
+    "font_size": 22,
+    "min_font_size": 12
+  },
+  "afterword_jp": "真夏の幽霊さん、最後まで読んでいただきありがとうございます。\n暑い季節に、ちょっとひんやりして、ちょっとあったかい幽霊さんのお話を描きたくなりました。\nミオのいたずらと、ソウタのツッコミが、また夏のどこかで続きますように。",
+  "afterword_zh": "感谢读到最后。《盛夏的幽灵同学》讲的是一个在炎炎夏日里有点凉飕飕、又有点暖烘烘的幽灵故事。\n希望米奥的小恶作剧和苍太的吐槽，还能在某个夏天继续下去。"
+}

@@ -1,0 +1,67 @@
+{
+  "characters": {
+    "Hina": {
+      "name_jp": "陽菜",
+      "name_zh": "阳菜",
+      "appearance": "Hina, 16-year-old anime schoolgirl, sleek short black bob with pointed tips, small white ribbon clip on left, glossy dark-brown anime eyes with sharp highlights, slender face, navy sailor uniform, white collar, red ribbon tie",
+      "personality": "stubborn, observant, loyal; refuses to forget her childhood friend",
+      "sheet_prompt": "full-color anime character reference sheet, one single character only, Hina a 16-year-old Japanese high school girl, short black bob haircut, small white ribbon hair clip on the left side, sharp dark-brown eyes, navy sailor-style school uniform with white collar and red ribbon tie, calm serious expression, standing facing viewer, sharp clean anime line art, flat colors with soft cel shading, white background, full body, no text, no speech bubbles, no frame, no multiple views",
+      "anchor_prompts": [
+        "full-color anime character expression sheet, one single character only, Hina a 16-year-old Japanese high school girl with short black bob hair and a small white ribbon hair clip, navy sailor uniform with red ribbon, wide-eyed shocked expression, half body, sharp clean anime line art, flat colors with soft cel shading, white background, no text, no frame, no multiple views",
+        "full-color anime character expression sheet, one single character only, Hina a 16-year-old Japanese high school girl with short black bob hair and a small white ribbon hair clip, navy sailor uniform with red ribbon, fierce determined expression with tears in her eyes, half body, sharp clean anime line art, flat colors with soft cel shading, white background, no text, no frame, no multiple views"
+      ]
+    },
+    "Ren": {
+      "name_jp": "蓮",
+      "name_zh": "莲",
+      "appearance": "Ren, 16-year-old anime schoolboy, messy light ash-brown hair, warm-brown anime eyes behind thin silver rectangular glasses, beige cardigan over white school shirt, dark gray trousers, quiet gentle smile",
+      "personality": "gentle, perceptive, self-sacrificing; knew about the Tuesday phenomenon",
+      "sheet_prompt": "full-color anime character reference sheet, one single character only, Ren a 16-year-old Japanese high school boy, messy light ash-brown hair, warm brown eyes, thin silver rectangular glasses, beige cardigan over a white school shirt and dark gray trousers, gentle eyes, quiet smile, standing facing viewer, sharp clean anime line art, flat colors with soft cel shading, white background, full body, no text, no speech bubbles, no frame, no multiple views",
+      "anchor_prompts": [
+        "full-color anime character expression sheet, one single character only, Ren a 16-year-old Japanese high school boy with messy light ash-brown hair and thin silver rectangular glasses, beige cardigan, lonely gentle smile, half body, sharp clean anime line art, flat colors with soft cel shading, white background, no text, no frame, no multiple views"
+      ]
+    },
+    "Shiina": {
+      "name_jp": "椎名先生",
+      "name_zh": "椎名老师",
+      "appearance": "Ms. Shiina, tall homeroom teacher, long straight black hair, sharp dark-brown anime eyes behind thin silver glasses, burgundy cardigan, white blouse, charcoal skirt, cold smile, small brass hand bell",
+      "personality": "calm, cryptic, the keeper of the Tuesday bell; speaks politely and never raises her voice",
+      "sheet_prompt": "full-color anime character reference sheet, one single character only, Ms. Shiina a tall woman in her late twenties with long straight black hair, thin silver glasses, dark brown eyes, dark burgundy cardigan over a white blouse and long charcoal skirt, calm cold smile, holding a small brass hand bell, standing facing viewer, sharp clean anime line art, flat colors with soft cel shading, white background, full body, no text, no speech bubbles, no frame, no multiple views",
+      "anchor_prompts": []
+    },
+    "Kotatsu": {
+      "name_jp": "コタツ",
+      "name_zh": "被炉",
+      "appearance": "Kotatsu, sleek black cat with white paws and chest patch, bright golden round eyes, thin red collar with small silver bell, unnaturally knowing gaze",
+      "personality": "mysterious cat that appears wherever the Tuesday phenomenon occurs",
+      "sheet_prompt": "full-color anime animal reference sheet, one single black cat only, sleek black fur, white paws and white chest patch, bright golden round eyes, thin red collar with a small silver bell, sitting upright with an unnaturally knowing gaze, sharp clean anime line art, soft cel shading, white background, full body, no text, no speech bubbles, no frame, no multiple views",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "classroom_morning": {
+      "description": "Japanese high school classroom in morning light, rows of wooden desks, large windows on the right with blue sky, green blackboard, cream walls",
+      "prompt": "full-color anime background illustration, a Japanese high school classroom in the morning, rows of honey-colored wooden desks, large windows with warm morning sunlight, blue sky and green trees outside, green blackboard at the front, cream walls, clean detailed anime line art, soft painted colors, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "classroom_sunset": {
+      "description": "same high school classroom at frozen dusk, deep orange-purple sunset through the windows, long violet shadows, empty desks, glowing dust motes, eerie stillness",
+      "prompt": "full-color anime background illustration, a Japanese high school classroom at frozen dusk, deep orange and purple sunset light through large windows, long violet shadows, empty wooden desks and chairs, glowing dust motes, eerie still atmosphere, high contrast cinematic lighting, clean detailed anime line art, rich painted colors, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "broadcast": {
+      "description": "dusty old school broadcast room, warm brown wood, reel-to-reel tape deck and mixing console, cracked wall speaker, shelves of tape reels, scattered yellowed papers, dim amber light",
+      "prompt": "full-color anime background illustration, a dusty old school broadcast room, warm brown wood, old reel-to-reel tape deck with dark green metal casing and mixing console on a wooden desk, cracked wall speaker, shelves of tape reels, yellowed scattered papers, dim amber light from a small dirty window, floating dust, clean detailed anime line art, rich painted colors, no people, no text, no speech bubbles, no frame"
+    },
+    "hallway": {
+      "description": "old Japanese school hallway, honey-colored wooden floorboards, sliding windows, classroom doors, warm afternoon light, long shadows, ceiling speaker",
+      "prompt": "full-color anime background illustration, an old Japanese school hallway with honey-colored wooden floorboards, sliding windows along one side, classroom doors, warm afternoon orange light and long violet shadows, old ceiling speaker, clean detailed anime line art, soft painted colors, no people, no text, no speech bubbles, one-point perspective, no frame"
+    },
+    "rooftop": {
+      "description": "school rooftop at dusk, chain-link fence, old steel bell tower with large green-patina brass bell, deep orange-violet clouds, concrete floor, distant town lights",
+      "prompt": "full-color anime background illustration, a school rooftop at dusk with a chain-link fence and an old steel bell tower holding a large green-patina brass school bell, deep orange and violet dramatic clouds, gray concrete floor, distant town lights below, cinematic lighting, clean detailed anime line art, rich painted colors, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "gate": {
+      "description": "Japanese high school gate on a rainy Monday afternoon, wet reflective pavement, green trees, cream school building, gray-blue sky, puddles",
+      "prompt": "full-color anime background illustration, a Japanese high school gate on a rainy afternoon, wet reflective pavement, green trees and a cream school building behind, gray-blue rainy sky, puddles reflecting the gate, clean detailed anime line art, soft painted colors, no people, no text, no speech bubbles, no frame"
+    }
+  }
+}

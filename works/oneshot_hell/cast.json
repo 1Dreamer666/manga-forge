@@ -1,0 +1,40 @@
+{
+  "characters": {
+    "Kondo": {
+      "name_jp": "コンドウ",
+      "name_zh": "近藤",
+      "appearance": "Kondo, a 29-year-old dead salaryman ghost with pale mint-blue slightly glowing skin, messy short black hair, tired dark eyes with faint bags behind thin silver round glasses, wearing a rumpled white dress shirt with a loosened black necktie, grey slacks, black loafers, clutching a worn black leather document folder",
+      "personality": "polite, overworked, unable to refuse overtime, deadpan honest, secretly wants to rest; died of overwork at 29",
+      "sheet_prompt": "Full-color modern anime character design reference, exactly one single character only, full body standing facing viewer: Kondo, a 29-year-old dead salaryman ghost with pale mint-blue slightly glowing skin, messy short black hair, tired dark eyes with faint bags behind thin silver round glasses, rumpled white dress shirt with loosened black necktie, grey slacks, black loafers, clutching a worn black leather document folder under one arm, exhausted polite posture, crisp bold black ink lineart with tapered strokes, flat cel shading with hard-edged 2-tone shadows, vivid colors, clean pure white background, no text, no speech bubbles, no frame, no multiple views, no other characters",
+      "anchor_prompts": [
+        "Full-color modern anime character expression shot, one single character only, half body: Kondo the salaryman ghost with pale mint-blue glowing skin, messy black hair, thin silver round glasses, rumpled white shirt and loosened black necktie, blank hollow eyes with deep dark circles, cold sweat, tiny white soul puff escaping his mouth, crisp bold ink lineart, flat cel shading, vivid colors, clean white background, no text, no speech bubbles, no frame, no other characters",
+        "Full-color modern anime character expression shot, one single character only, half body: Kondo the salaryman ghost with pale mint-blue glowing skin, messy black hair, thin silver round glasses, rumpled white shirt and loosened black necktie, crying comically with fountains of happy tears and a bright relieved smile, crisp bold ink lineart, flat cel shading, vivid colors, clean white background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    },
+    "Beru": {
+      "name_jp": "ベル",
+      "name_zh": "贝尔",
+      "appearance": "Beru, a young-looking female demon HR interviewer with pale lavender-gray skin, short choppy white hair, two small curved black horns, pointed ears, sharp gold eyes with slit pupils, one small white fang, a long thin black demon tail with a spade tip, wearing a tailored black blazer over a crisp crimson shirt, a small flame-shaped enamel lapel pin, holding a clipboard with a flaming clip",
+      "personality": "cheerful, sharp-tongued, theatrical, secretly kind; Hell's HR interviewer who tests overwork victims",
+      "sheet_prompt": "Full-color modern anime character design reference, exactly one single character only, full body standing facing viewer: Beru, a young-looking female demon HR interviewer with pale lavender-gray skin, short choppy white hair, two small curved black horns, pointed ears, sharp gold eyes with slit pupils, one small white fang, a long thin black demon tail with a spade tip, tailored black blazer over crisp crimson shirt, small flame-shaped enamel lapel pin, holding a clipboard with a flaming clip, confident playful grin, crisp bold black ink lineart with tapered strokes, flat cel shading with hard-edged 2-tone shadows, vivid colors, clean pure white background, no text, no speech bubbles, no frame, no multiple views, no other characters",
+      "anchor_prompts": [
+        "Full-color modern anime character expression shot, one single character only, half body: Beru the demon HR interviewer with pale lavender-gray skin, short choppy white hair, two small curved black horns, pointed ears, gold slit-pupil eyes, one small fang, black blazer over crimson shirt, flame lapel pin, dramatic shocked face with jaw dropped and hands up in comedic horror, crisp bold ink lineart, flat cel shading, vivid colors, clean white background, no text, no speech bubbles, no frame, no other characters",
+        "Full-color modern anime character expression shot, one single character only, half body: Beru the demon HR interviewer with pale lavender-gray skin, short choppy white hair, two small curved black horns, pointed ears, gold slit-pupil eyes, one small fang, black blazer over crimson shirt, flame lapel pin, warm genuine soft smile, holding her clipboard to her chest, crisp bold ink lineart, flat cel shading, vivid colors, clean white background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    }
+  },
+  "locations": {
+    "hell_corridor": {
+      "description": "a long waiting corridor in Hell's HR department: crimson velvet ropes, dark stone floor with glowing orange cracks, tall arched windows glowing with molten lava, rows of empty wooden chairs, blank framed notices, floating embers, dramatic dark red and orange palette",
+      "prompt": "Full-color modern anime background illustration, a long waiting corridor in Hell's HR department, crimson velvet ropes, dark stone floor with glowing orange cracks, tall arched windows glowing with molten lava, rows of empty wooden chairs, blank framed notices, floating embers, dramatic dark red and orange palette, crisp bold angular ink lineart, flat cel shading with hard-edged shadows, clean graphic perspective, no people, no text, no legible signs, no speech bubbles, wide shot, no frame"
+    },
+    "hell_office": {
+      "description": "an infernal HR interview room in Hell: charcoal-black desk with a red leather chair, a tall arched window behind glowing with molten lava and floating embers, steel filing cabinets, neat stacks of documents, a brass desk lamp with a green shade, dark crimson walls, warm lava rim light; looks like a modern office in hell",
+      "prompt": "Full-color modern anime background illustration, an infernal HR interview room in Hell, charcoal-black desk with a red leather chair, tall arched window behind glowing with molten lava and floating embers, steel filing cabinets, neat stacks of documents, brass desk lamp with green shade, dark crimson walls, warm lava rim light, modern office in hell, crisp bold angular ink lineart, flat cel shading with hard-edged shadows, clean graphic perspective, no people, no text, no legible signs, no speech bubbles, wide shot, no frame"
+    },
+    "elevator_hall": {
+      "description": "a golden elevator lobby between Hell and Heaven: polished cream marble floor, tall golden elevator doors glowing with warm white-gold light, a small potted plant, floating embers on the left side and soft white clouds on the right, clean bright atmosphere",
+      "prompt": "Full-color modern anime background illustration, a golden elevator lobby between Hell and Heaven, polished cream marble floor, tall golden elevator doors glowing with warm white-gold light, a small potted plant, floating embers on the left side and soft white clouds on the right, clean bright atmosphere, crisp bold angular ink lineart, flat cel shading, warm gold and soft cream palette, clean perspective, no people, no text, no legible signs, no speech bubbles, wide shot, no frame"
+    }
+  }
+}

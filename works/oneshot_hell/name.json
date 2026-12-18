@@ -1,0 +1,1489 @@
+{
+  "work_id": "oneshot_hell",
+  "title_jp": "地獄の面接、はじめます",
+  "title_zh": "地狱面试，现在开始",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "hell_corridor",
+      "page_role": "hook",
+      "page_turn": "中から聞こえたのは、やけに陽気な女性の声だった。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_corridor",
+          "expected_people": 1,
+          "action": "Wide establishing shot of a vast waiting corridor in Hell's HR department: rows of empty wooden chairs, crimson velvet ropes, dark stone floor with glowing orange cracks, towering arched windows glowing with molten lava, floating embers; Kondo, a pale mint-blue ghost salaryman with messy black hair, thin silver round glasses, rumpled white shirt and loosened black tie, sits small on a chair in the lower right hugging a worn black document folder, looking around nervously",
+          "background": "long infernal waiting corridor, rows of wooden chairs, crimson velvet ropes, glowing lava windows, floating embers, dark stone floor with orange cracks",
+          "emotion": "dead and waiting for an interview",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "過労で倒れて、気づけば地獄の待合室。まさかの面接待ちである。",
+              "text_zh": "过劳倒下后，回过神来已在等候地狱面试。居然还要面试。",
+              "pos": [
+                0.5,
+                0.11
+              ],
+              "size": 0.9
+            }
+          ],
+          "quality": "hero",
+          "composition": "Kondo small at lower right on a chair, huge lava-lit corridor receding to the left",
+          "lighting": "molten orange lava glow and deep charcoal shadows"
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_corridor",
+          "expected_people": 1,
+          "action": "Close-up of Kondo's ghostly pale mint-blue face, thin silver round glasses, tired dark eyes, cold sweat running down his temple as he stares toward an offscreen speaker; ember lights reflected in his glasses; right side open space",
+          "background": "blurred infernal corridor with embers and lava glow, dark red shadows",
+          "emotion": "dread",
+          "bubbles": [
+            {
+              "type": "box",
+              "text_jp": "第404号、コンドウさん。面接室へ。",
+              "text_zh": "404号，近藤先生。请到面试室。",
+              "pos": [
+                0.32,
+                0.18
+              ],
+              "size": 0.86,
+              "tail": [
+                0.12,
+                0.46
+              ]
+            }
+          ],
+          "composition": "Kondo on the right side of the frame looking left toward someone offscreen, blurred lava-lit corridor behind him",
+          "no_bubble_hint": true
+        },
+        {
+          "id": "p01_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_corridor",
+          "expected_people": 1,
+          "action": "Kondo stands stiffly before a tall black door with a small flame emblem, holding his black document folder to his chest, wiping sweat with a handkerchief; his ghostly lower body trails into a soft wispy mint glow instead of feet; lava window glow on the left; no speech balloons, no empty balloons, no text",
+          "background": "infernal corridor, tall black door with a small flame emblem, lava glow, floating embers",
+          "emotion": "nervous politeness",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ここで断られたら、俺はどこへ…",
+              "text_zh": "要是在这儿被拒，我该去哪儿……",
+              "pos": [
+                0.28,
+                0.2
+              ],
+              "size": 0.88,
+              "tail": [
+                0.4,
+                0.48
+              ]
+            }
+          ],
+          "no_bubble_hint": true,
+          "composition": "Kondo on the right side of the frame at the black door, lava glow on the left"
+        },
+        {
+          "id": "p01_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_corridor",
+          "expected_people": 1,
+          "action": "Extreme close-up of Kondo's face, pale mint-blue skin, hollow deadpan eyes with deep dark circles behind round glasses, a tiny white soul puff escaping his open mouth; flat comedic horror lighting",
+          "background": "dark corridor bokeh, lava glow rim light",
+          "emotion": "deadpan realization",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "いや、もう死んでる。",
+              "text_zh": "不对，我已经死了。",
+              "pos": [
+                0.66,
+                0.2
+              ],
+              "size": 0.95,
+              "tail": [
+                0.5,
+                0.48
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t5_1_2_2",
+      "scene": "hell_office",
+      "page_role": "establish",
+      "page_turn": "“特技：残業”——その一行で、空気が変わった。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Infernal HR interview room in Hell: Beru, a cheerful young-looking demon woman with pale lavender-gray skin, short choppy white hair, two small curved black horns, pointed ears, sharp gold eyes, one small fang, black blazer over a crisp crimson shirt, flame-shaped lapel pin, sits on the left behind a charcoal-black desk in a red leather chair holding a clipboard with a flaming clip, grinning brightly; Kondo stands on the right inside the doorway bowing stiffly with his folder; a tall arched window behind glows with molten lava",
+          "background": "charcoal desk, red leather chair, towering arched lava window with floating embers, steel filing cabinets, stacks of documents, crimson walls",
+          "emotion": "cheerful welcome in hell",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "よく来たね！ 地獄人材開発部へようこそ！",
+              "text_zh": "来得好！欢迎来到地狱人才开发部！",
+              "pos": [
+                0.27,
+                0.18
+              ],
+              "size": 1.0,
+              "tail": [
+                0.38,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p02_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Beru on the left gestures toward a chair with a toothy friendly grin, gold slit-pupil eyes sparkling, tail curling up; Kondo on the right sits stiffly on the very edge of the chair holding his folder, back straight, nervous",
+          "background": "interview room, charcoal desk, lava window, documents, warm ember light",
+          "emotion": "awkward formality",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "今日は“第二新卒”枠の面接だよ。リラックスしてね〜",
+              "text_zh": "今天是“第二新卒”岗位的面试。放轻松～",
+              "pos": [
+                0.3,
+                0.14
+              ],
+              "size": 0.92,
+              "tail": [
+                0.21,
+                0.31
+              ],
+              "font_size": 18
+            },
+            {
+              "type": "speech",
+              "text_jp": "リラックス…？",
+              "text_zh": "放轻松……？",
+              "pos": [
+                0.78,
+                0.24
+              ],
+              "size": 0.85,
+              "tail": [
+                0.72,
+                0.52
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p02_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the right, leaning forward with a deeply confused polite frown, round glasses glinting, hands folded on his knees over the folder; lava window glow on his pale mint-blue face",
+          "background": "office bokeh, warm lava window glow, dark red walls",
+          "emotion": "polite confusion",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あの、俺、地獄に落ちる側だと思ってたんですけど。",
+              "text_zh": "那个，我以为我是下地狱的那一边啊。",
+              "pos": [
+                0.36,
+                0.18
+              ],
+              "size": 0.92,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p02_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Beru"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Beru on the left with an exaggerated comedic shocked face, jaw dropped, one hand raised, then slipping into a sharp confident smirk, white hair bouncing, black horns and gold eyes bright; right side open space",
+          "background": "office bokeh, lava-orange rim light, floating embers",
+          "emotion": "comedic disbelief",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "は？ 地獄も人手不足なんだよ。むしろ売り手市場！",
+              "text_zh": "哈？地狱也缺人手啊。简直是卖方市场！",
+              "pos": [
+                0.62,
+                0.18
+              ],
+              "size": 0.92,
+              "tail": [
+                0.44,
+                0.4
+              ],
+              "font_size": 20
+            }
+          ]
+        },
+        {
+          "id": "p02_05",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Beru on the left leans her elbows on the desk with her chin in one hand, grinning expectantly, tail flicking behind her; Kondo on the right opens his worn black document folder and starts to hand over a paper; lava window glow behind",
+          "background": "interview room, charcoal desk, brass lamp, lava window, stacks of documents",
+          "emotion": "interview begins",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "さっそく書類を見せて。……ふむふむ。",
+              "text_zh": "赶紧让我看文件。……嗯嗯。",
+              "pos": [
+                0.28,
+                0.18
+              ],
+              "size": 0.92,
+              "tail": [
+                0.38,
+                0.48
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t5_classic",
+      "scene": "hell_office",
+      "page_role": "dialogue",
+      "page_turn": "悪徳企業・地獄。提示された条件は——",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Beru on the left holds up a sheet of paper with a raised amused eyebrow, smirking; Kondo on the right sits upright watching nervously; charcoal desk, lava window glow",
+          "background": "interview room, charcoal desk, lava window, embers",
+          "emotion": "reading the resume",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "特技：残業。月200時間、対応可能…",
+              "text_zh": "特长：加班。每月200小时，可对应……",
+              "pos": [
+                0.5,
+                0.17
+              ],
+              "size": 0.92,
+              "tail": [
+                0.27,
+                0.28
+              ],
+              "font_size": 18
+            }
+          ]
+        },
+        {
+          "id": "p03_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Beru"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Beru on the left looking up over the paper with wide awkward gold eyes and a big sweat drop, one eyebrow twitching, forcing a polite smile; right side open space",
+          "background": "office bokeh, warm lava glow",
+          "emotion": "awkward concern",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あの…これ、死因ですよね？",
+              "text_zh": "那个……这是你的死因吧？",
+              "pos": [
+                0.64,
+                0.22
+              ],
+              "size": 0.95,
+              "tail": [
+                0.46,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the right sitting perfectly straight with a proud, serene, completely deadpan smile, glasses gleaming, hands folded politely, a faint ghostly glow around him; left side open space",
+          "background": "office bokeh, lava window glow, dark red wall",
+          "emotion": "proud deadpan",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "はい。誇りです。",
+              "text_zh": "是的。是我的骄傲。",
+              "pos": [
+                0.34,
+                0.24
+              ],
+              "size": 0.95,
+              "tail": [
+                0.58,
+                0.42
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Beru on the left recoils dramatically in her red leather chair, white hair blown back, hands thrown up, clipboard flying, dark comedic shock lines and a burst of embers behind her, jaw dropped in horror; Kondo on the right still sits politely confused; comedic exaggerated staging",
+          "background": "interview room, dynamic comedic shock effects, embers, lava window, red walls",
+          "emotion": "comedic horror",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "誇り？！ え、これ誇りなの？！ 地獄でも引くレベルなんだけど！",
+              "text_zh": "骄傲？！诶，这算骄傲吗？！这程度连地狱都怕啊！",
+              "pos": [
+                0.42,
+                0.18
+              ],
+              "size": 0.9,
+              "tail": [
+                0.26,
+                0.34
+              ],
+              "font_size": 17
+            }
+          ]
+        },
+        {
+          "id": "p03_05",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Wide bottom panel: Beru on the left has recovered and leans far over the desk with sparkling gold eyes and a sharp impressed grin, tail wagging; Kondo on the right leans back sweating awkwardly; lava window behind",
+          "background": "interview room, charcoal desk, lava window, documents",
+          "emotion": "dangerous interest",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……いや、逆にすごい。ウチより働く気だ。",
+              "text_zh": "……不，反而很厉害。你是打算比我们还能干啊。",
+              "pos": [
+                0.36,
+                0.16
+              ],
+              "size": 0.92,
+              "tail": [
+                0.23,
+                0.24
+              ],
+              "font_size": 18
+            },
+            {
+              "type": "speech",
+              "text_jp": "えっ",
+              "text_zh": "诶",
+              "pos": [
+                0.79,
+                0.24
+              ],
+              "size": 0.85,
+              "tail": [
+                0.72,
+                0.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t5_2_1_2",
+      "scene": "hell_office",
+      "page_role": "dialogue",
+      "page_turn": "ペンを握ったその瞬間、あの日の記憶がよみがえる——",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Beru on the left cheerfully flips a contract sheet across the desk toward Kondo, the paper bearing only a big blank red seal circle and abstract lines (no readable text); Kondo on the right picks it up with both hands; lava window glow behind",
+          "background": "interview room, charcoal desk, contract paper with a big red seal circle, lava window",
+          "emotion": "cheerful pitch",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "条件は明快！ 残業代、なし！ 休日、なし！ 離職率、ゼロ！",
+              "text_zh": "条件很明确！加班费，没有！休息日，没有！离职率，零！",
+              "pos": [
+                0.5,
+                0.2
+              ],
+              "size": 0.9,
+              "tail": [
+                0.33,
+                0.34
+              ],
+              "font_size": 16
+            }
+          ]
+        },
+        {
+          "id": "p04_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the right holding the contract paper, sweating, tugging his collar with one finger, glasses slipping down his nose; left side open space",
+          "background": "office bokeh, warm lava glow",
+          "emotion": "nervous question",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "離職率ゼロ、って…",
+              "text_zh": "离职率零，是说……",
+              "pos": [
+                0.34,
+                0.22
+              ],
+              "size": 0.92,
+              "tail": [
+                0.48,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p04_03",
+          "shot": "reaction",
+          "angle": "eye",
+          "characters": [
+            "Beru"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Big center panel: Close-up of Beru seated on the left side of the frame with a bright cheerful evil smile, a single fang glinting, gold slit-pupil eyes gleaming, chin propped on one hand, flame-shaped lapel pin glowing, lava embers swirling behind her; right side open space",
+          "background": "office bokeh with swirling embers and lava glow, dramatic red light, right side open",
+          "emotion": "sweet devilish smile",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "魂は辞められないからね！ 永久に働けるよ！",
+              "text_zh": "毕竟灵魂可没法辞职嘛！可以永远工作哦！",
+              "pos": [
+                0.66,
+                0.22
+              ],
+              "size": 0.95,
+              "tail": [
+                0.44,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the right with blank hollow eyes and deep dark circles, glasses askew, ghost body flickering like a bad hologram with faint horizontal glitch lines, sweat pouring; left side open space",
+          "background": "office bokeh, glitchy cool blue ghost light mixing with lava glow",
+          "emotion": "dead inside",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "……これ、前の会社より…",
+              "text_zh": "……这比上一家公司……",
+              "pos": [
+                0.34,
+                0.22
+              ],
+              "size": 0.92,
+              "tail": [
+                0.48,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p04_05",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Top-down close-up of Kondo's hand automatically, out of zombie-like habit, reaching for a pen on the charcoal desk, fingers trembling; the contract paper with the red seal circle lies beneath; ghostly pale mint skin",
+          "background": "charcoal desk top, contract paper with red seal circle, pen, lava glow reflections",
+          "emotion": "conditioned reflex",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "手が、勝手にペンを…！",
+              "text_zh": "我的手，擅自拿起了笔……！",
+              "pos": [
+                0.6,
+                0.22
+              ],
+              "size": 0.92,
+              "tail": [
+                0.5,
+                0.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_big_right_3",
+      "scene": "hell_office",
+      "page_role": "quiet",
+      "page_turn": "——“残業は、いたしません。”",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Memory-tinted vision: Kondo's old office at night in cold grey-blue colors, an empty swivel chair toppled over on the floor, a spilled mug of coffee, towering stacks of documents on desks, a loosened necktie draped over a keyboard, flickering fluorescent light; present-day ghost Kondo stands at the right side looking at the scene, gripping his chest, his pale mint glow the only warm light; a translucent dark veil frames the memory",
+          "background": "old office at night in memory, toppled swivel chair, spilled coffee mug, towering document stacks, flickering fluorescent light, cold grey-blue palette",
+          "emotion": "the cost of saying yes",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あの日、俺は“はい”と言い続けた結果、ここにいる。",
+              "text_zh": "那天，我不断说“好的”的结果，就是站在这儿。",
+              "pos": [
+                0.5,
+                0.11
+              ],
+              "size": 0.9
+            }
+          ],
+          "quality": "hero",
+          "composition": "memory office filling the left two-thirds, present-day Kondo standing at the right looking at it",
+          "lighting": "cold desaturated blue-grey memory palette, Kondo's faint mint glow"
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the left, eyes behind round glasses trembling with a welling tear, jaw clenched, hand clenched over his chest; muted office tones with faint blue glow",
+          "background": "office bokeh, cold blue-grey memory light",
+          "emotion": "quiet grief",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "……もう、嫌だ。",
+              "text_zh": "……够了。",
+              "pos": [
+                0.62,
+                0.22
+              ],
+              "size": 0.92,
+              "tail": [
+                0.46,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the left clenching his jaw with quiet resolve, eyes sharpening behind his glasses, a single tear sliding down, pale mint glow steadying; right side open space",
+          "background": "office bokeh, warm lava rim light returning",
+          "emotion": "resolve forming",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "俺は、もう…",
+              "text_zh": "我已经……",
+              "pos": [
+                0.62,
+                0.24
+              ],
+              "size": 0.92,
+              "tail": [
+                0.46,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p05_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kondo",
+            "Beru"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Back in the hell interview room: Kondo on the right calmly sets the pen down on the desk and looks straight at Beru with steady eyes, hands folded over his folder; Beru on the left raises an eyebrow, intrigued, chin on hand; lava window glow",
+          "background": "interview room, charcoal desk, contract paper and pen, lava window, embers",
+          "emotion": "calm before the refusal",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "面接官、ひとつだけ言ってもいいですか。",
+              "text_zh": "面试官，我能说一件事吗？",
+              "pos": [
+                0.68,
+                0.2
+              ],
+              "size": 0.92,
+              "tail": [
+                0.56,
+                0.5
+              ]
+            },
+            {
+              "type": "speech",
+              "text_jp": "ほう？",
+              "text_zh": "哦？",
+              "pos": [
+                0.27,
+                0.24
+              ],
+              "size": 0.88,
+              "tail": [
+                0.38,
+                0.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t5_classic",
+      "scene": "hell_office",
+      "page_role": "dialogue",
+      "page_turn": "この面接、実は——“魂のカウンセリング”だった。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kondo",
+            "Beru"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Kondo on the right stands up from his chair and bows deeply at a perfect forty-five degrees, eyes closed, hands at his sides, black document folder tucked under one arm, pale ghost glow calm; Beru on the left behind the desk watches with an unreadable little smile; lava window behind",
+          "background": "interview room, charcoal desk, red leather chair, lava window, embers",
+          "emotion": "firm refusal",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "——残業は、いたしません。",
+              "text_zh": "——我不加班。",
+              "pos": [
+                0.46,
+                0.19
+              ],
+              "size": 1.05,
+              "tail": [
+                0.65,
+                0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Beru"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Beru on the left, face half in dark crimson shadow, eyes hidden by her white fringe, only a small sharp smile and the glint of one fang visible; flame lapel pin glowing in the gloom; right side open dark space",
+          "background": "dark interview room bokeh, deep red shadows, glowing flame pin",
+          "emotion": "dangerous silence",
+          "bubbles": []
+        },
+        {
+          "id": "p06_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the right still bowing, eyes squeezed shut, rivers of nervous sweat pouring down his pale mint face, round glasses fogging, inner panic; left side open space",
+          "background": "office bokeh, lava glow",
+          "emotion": "panicking inside",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "（言った…！ 死後の職歴、ここで終わった…！）",
+              "text_zh": "（说了……！死后的职业生涯，到这里就结束了……！）",
+              "pos": [
+                0.34,
+                0.22
+              ],
+              "size": 0.9,
+              "tail": [
+                0.48,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p06_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Beru on the left springs up from her chair and slams both hands on the desk, leaning forward with a huge fanged grin and blazing gold eyes, her tail standing straight up, a comic burst of bright flames and sparkles erupting behind her; Kondo on the right flinches in shock; dynamic comedic staging",
+          "background": "interview room, comic burst of bright flames behind Beru, lava window, desk, flying documents",
+          "emotion": "explosive pass",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "——合格！！",
+              "text_zh": "——合格！！",
+              "pos": [
+                0.44,
+                0.19
+              ],
+              "size": 1.15,
+              "tail": [
+                0.3,
+                0.33
+              ]
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ドンッ",
+              "text_zh": "咚！",
+              "pos": [
+                0.78,
+                0.78
+              ],
+              "size": 58,
+              "style": "white"
+            }
+          ]
+        },
+        {
+          "id": "p06_05",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kondo",
+            "Beru"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Wide bottom panel: Kondo on the right straightens up with his glasses askew and a completely baffled face; Beru on the left grins widely leaning on the desk; lava window and embers behind",
+          "background": "interview room, charcoal desk, lava window, embers",
+          "emotion": "baffled relief",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "えっ、合格…？ 残業しないのに？",
+              "text_zh": "诶，合格……？我明明不加班啊？",
+              "pos": [
+                0.46,
+                0.2
+              ],
+              "size": 0.95,
+              "tail": [
+                0.6,
+                0.25
+              ]
+            }
+          ],
+          "crop": [
+            0.5,
+            0.24
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "t4_bleed_hero",
+      "scene": "hell_office",
+      "page_role": "dialogue",
+      "page_turn": "地獄の窓の外に、金色の扉が開く。",
+      "panels": [
+        {
+          "id": "p07_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Wide interview room shot: Beru on the left leans back in her red leather chair with both arms spread in a grand theatrical 'ta-da' gesture, grinning brightly, tail curled; Kondo on the right stands holding his folder looking stunned; behind her the tall lava window flares with golden sparks and embers",
+          "background": "interview room, charcoal desk, grand lava window, golden sparks, filing cabinets, documents",
+          "emotion": "theatrical reveal",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ここは“過労死予備軍”の死後カウンセリング面接！",
+              "text_zh": "这里是“过劳死预备军”的死后面谈！",
+              "pos": [
+                0.28,
+                0.16
+              ],
+              "size": 0.95,
+              "tail": [
+                0.38,
+                0.46
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p07_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Beru"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Beru on the left smiling wryly and shaking her head, one finger raised, clipboard held against her chest, flame pin glowing; right side open space",
+          "background": "office bokeh, warm lava glow",
+          "emotion": "playful scolding",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ブラック契約にサインしてたら、来世はブラック企業の部長でした！",
+              "text_zh": "要是签了黑心合同，来世就会转生为黑心企业的部长！",
+              "pos": [
+                0.3,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.44,
+                0.46
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p07_03",
+          "shot": "reaction",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the right, eyes wide with shock, glasses sliding down, mouth agape, cold sweat, ghostly mint aura flaring; left side open space",
+          "background": "office bokeh, warm lava glow",
+          "emotion": "shocked",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ええっ！？",
+              "text_zh": "诶诶！？",
+              "pos": [
+                0.64,
+                0.22
+              ],
+              "size": 1.0,
+              "tail": [
+                0.48,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p07_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Beru"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Beru on the left pointing one finger upward with a big bright fanged smile and sparkling gold eyes, tail wagging, warm golden light glowing behind her; right side open space",
+          "background": "office bokeh, warm golden glow, floating sparkles",
+          "emotion": "bright verdict",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "サインしなかったので——天国・行き！！",
+              "text_zh": "你没签——所以——上天堂！！",
+              "pos": [
+                0.32,
+                0.18
+              ],
+              "size": 0.95,
+              "tail": [
+                0.44,
+                0.46
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "t5_1_2_2",
+      "scene": "hell_office",
+      "page_role": "quiet",
+      "page_turn": "いざ、天国のエレベーターへ——",
+      "panels": [
+        {
+          "id": "p08_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Interview room: Beru on the left cheerfully slams a big round red seal stamp onto Kondo's form on the desk, a comic burst of golden sparkles and a small flame-shaped flash popping from the stamp; Kondo on the right watches with hopeful eyes; lava window glow behind",
+          "background": "interview room, charcoal desk, form with big red seal, stamp flash, golden sparkles, lava window",
+          "emotion": "official approval",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "はい、手続き完了！ 天国は定時退社、完全週休二日！",
+              "text_zh": "好，手续完成！天堂准时下班、双休！",
+              "pos": [
+                0.28,
+                0.16
+              ],
+              "size": 0.92,
+              "tail": [
+                0.38,
+                0.46
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p08_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the right crying comically with dramatic fountains of happy tears streaming from behind his glasses, hands clasped together, beaming; left side open space",
+          "background": "office bokeh, warm golden glow, comedic tear fountain",
+          "emotion": "tears of joy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……夢みたいだ…",
+              "text_zh": "……像做梦一样……",
+              "pos": [
+                0.34,
+                0.22
+              ],
+              "size": 0.9,
+              "tail": [
+                0.48,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p08_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Beru"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Close-up of Beru on the left with a soft genuine smile, hugging her clipboard to her chest, gold eyes gentle, white hair soft in warm light; right side open space",
+          "background": "office bokeh, warm golden lava glow",
+          "emotion": "kind sincerity",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "次は、ちゃんと休んでね。休むのは、サボりじゃないよ。",
+              "text_zh": "下次要好好休息哦。休息可不是偷懒。",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "size": 0.92,
+              "tail": [
+                0.44,
+                0.46
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p08_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 1,
+          "action": "Kondo on the right stands and bows deeply toward Beru with a bright tearful smile, comically sparkling eyes, folder hugged to his chest; lava window glow behind",
+          "background": "interview room, lava window, warm embers",
+          "emotion": "grateful bow",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "はいっ…！ ありがとうございます！",
+              "text_zh": "好……！谢谢您！",
+              "pos": [
+                0.68,
+                0.2
+              ],
+              "size": 0.95,
+              "tail": [
+                0.54,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p08_05",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "hell_office",
+          "expected_people": 2,
+          "action": "Beru on the left grins with one fang and points toward the right side of the room with a thumb, hand on hip, tail curved; Kondo on the right turns to look where she points; doorway glows warm gold",
+          "background": "interview room, glowing doorway at the right, lava window, embers",
+          "emotion": "next stop",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "それじゃ、エレベーターはこちら。天国まで直通だよ。",
+              "text_zh": "那么电梯在这边。直达天堂哦。",
+              "pos": [
+                0.28,
+                0.18
+              ],
+              "size": 0.92,
+              "tail": [
+                0.38,
+                0.48
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "t4_big_right_3",
+      "scene": "elevator_hall",
+      "page_role": "afterglow",
+      "page_turn": "天国行きか、それとも——労働環境改革の仕事か。",
+      "panels": [
+        {
+          "id": "p09_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "elevator_hall",
+          "expected_people": 1,
+          "action": "Golden elevator lobby between Hell and Heaven: tall golden elevator doors glowing with warm white-gold light; Kondo stands small in the lower right facing the doors, folder under arm, pale mint ghost glow turning warm; floating embers on the left, soft white clouds on the right, polished cream marble floor reflecting gold",
+          "background": "golden elevator doors glowing, cream marble floor, floating embers left, soft clouds right, warm gold light",
+          "emotion": "a well-earned reward",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "地獄の廊下の先に、天国行きのエレベーターがあった。",
+              "text_zh": "地狱走廊的尽头，是通往天堂的电梯。",
+              "pos": [
+                0.5,
+                0.11
+              ],
+              "size": 0.9
+            }
+          ],
+          "quality": "hero",
+          "composition": "tall golden elevator doors centered-left, Kondo small at lower right, clouds and embers framing",
+          "lighting": "warm golden glow, soft white-gold rim light"
+        },
+        {
+          "id": "p09_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Beru",
+            "Kondo"
+          ],
+          "location": "elevator_hall",
+          "expected_people": 2,
+          "action": "Beru on the left stands beside Kondo, hands in her blazer pockets, tail swaying, looking at him with a small genuine smile; Kondo on the right looks at the golden doors, holding his folder; warm light",
+          "background": "golden elevator lobby, glowing doors, embers and soft clouds",
+          "emotion": "one more thing",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あ、そうだ。コンドウさんに、ひとつ相談があるんだよね。",
+              "text_zh": "啊，对了。近藤先生，有件事想跟你商量一下。",
+              "pos": [
+                0.47,
+                0.15
+              ],
+              "size": 0.92,
+              "tail": [
+                0.3,
+                0.33
+              ],
+              "font_size": 18
+            }
+          ]
+        },
+        {
+          "id": "p09_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "elevator_hall",
+          "expected_people": 1,
+          "action": "Single close-up portrait of Kondo only: head and shoulders on the right half of the frame, he turns his head toward the left toward an offscreen speaker, puzzled raised eyebrow behind thin silver round glasses with glinting lenses, one leftover happy tear on his cheek, pale mint-blue ghost skin, messy black hair, rumpled white shirt and loosened black tie; the left half of the frame is open warm golden elevator lobby light and soft bokeh; exactly one Kondo in the frame, no full-body figure behind him, no second person, no duplicate character",
+          "background": "warm golden elevator lobby bokeh, glowing doors, soft light",
+          "emotion": "curious",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "相談…？ 天国のこと、ですか？",
+              "text_zh": "商量……？是关于天堂的事吗？",
+              "pos": [
+                0.34,
+                0.22
+              ],
+              "size": 0.92,
+              "tail": [
+                0.48,
+                0.5
+              ]
+            }
+          ],
+          "composition": "single character close-up on the right half of frame, head and shoulders facing toward the left, left half open golden lobby bokeh",
+          "no_bubble_hint": true
+        },
+        {
+          "id": "p09_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Beru"
+          ],
+          "location": "elevator_hall",
+          "expected_people": 1,
+          "action": "Close-up of Beru on the left grinning widely with one finger raised, gold eyes sparkling, flame pin glinting, tail curling playfully; right side open golden light",
+          "background": "golden lobby bokeh, warm gold sparkle, embers",
+          "emotion": "mischievous offer",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "天国、労働環境改革の担当者が足りなくてね。うちの紹介で——どう？",
+              "text_zh": "天堂缺劳动环境改革的负责人呢。由我们介绍——去吗？",
+              "pos": [
+                0.76,
+                0.22
+              ],
+              "size": 0.9,
+              "tail": [
+                0.41,
+                0.41
+              ],
+              "font_size": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout": "t5_big_left_4",
+      "scene": "elevator_hall",
+      "page_role": "afterglow",
+      "page_turn": "死後のキャリアパスは、自分で選べる。——了",
+      "panels": [
+        {
+          "id": "p10_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Kondo",
+            "Beru"
+          ],
+          "location": "elevator_hall",
+          "expected_people": 2,
+          "action": "Golden elevator lobby: Kondo on the right holds his chin with a serious salaryman negotiating face, eyes sharp behind glasses; Beru on the left waits with an amused smirk, arms crossed; golden elevator doors glowing behind them, embers and soft clouds around",
+          "background": "golden elevator lobby, glowing elevator doors, marble floor, embers and soft clouds",
+          "emotion": "salaryman negotiation mode",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……時給と、残業代、あと有給の日数で相談させてください。",
+              "text_zh": "……请让我按小时工资、加班费，还有带薪年假天数来谈。",
+              "pos": [
+                0.22,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.55,
+                0.27
+              ],
+              "font_size": 16
+            }
+          ]
+        },
+        {
+          "id": "p10_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Beru"
+          ],
+          "location": "elevator_hall",
+          "expected_people": 1,
+          "action": "Close-up of Beru on the left laughing heartily with one hand on her forehead, fang showing, eyes crinkled shut, tail wagging, shoulders shaking with delight; right side open golden light",
+          "background": "golden lobby bokeh, warm gold sparkles",
+          "emotion": "delighted laugh",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ははっ！ 交渉できる魂、久しぶりだよ。天国も変わるかもね。",
+              "text_zh": "哈哈！好久没看到敢谈判的灵魂了。天堂说不定真要变样呢。",
+              "pos": [
+                0.78,
+                0.26
+              ],
+              "size": 0.9,
+              "tail": [
+                0.43,
+                0.36
+              ],
+              "font_size": 18
+            }
+          ]
+        },
+        {
+          "id": "p10_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "elevator_hall",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the right smiling with quiet confidence, glasses gleaming, one hand adjusting his tie, pale mint ghost glow warm and steady; left side open golden light",
+          "background": "golden lobby bokeh, warm gold light",
+          "emotion": "quiet confidence",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "残業は、しません。でも、仕事は、ちゃんとします。",
+              "text_zh": "我不会加班。但工作，我会好好做。",
+              "pos": [
+                0.34,
+                0.18
+              ],
+              "size": 0.9,
+              "tail": [
+                0.48,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p10_04",
+          "shot": "reaction",
+          "angle": "eye",
+          "characters": [
+            "Kondo"
+          ],
+          "location": "elevator_hall",
+          "expected_people": 1,
+          "action": "Close-up of Kondo on the right with a genuinely relaxed bright smile, happy eyes behind his glasses, pale ghost skin glowing warm turquoise, tears of relief sparkling; left side open golden light",
+          "background": "golden lobby bokeh, warm gold light, floating sparkles",
+          "emotion": "at peace",
+          "bubbles": []
+        },
+        {
+          "id": "p10_05",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Kondo",
+            "Beru"
+          ],
+          "location": "elevator_hall",
+          "expected_people": 2,
+          "action": "Final key visual in a grand vertical composition: the golden elevator doors stand open in the upper center spilling warm white-gold light and soft clouds; Kondo in the lower center steps forward toward the elevator with his black folder under his arm, looking up with a hopeful smile, while Beru stands at the lower left behind him waving goodbye with her clipboard and a big fang grin; embers drift on the left, soft clouds and golden sparkles on the right, polished marble floor reflecting the glow",
+          "background": "open golden elevator doors spilling warm light and clouds, cream marble floor, embers left, clouds right, golden sparkles",
+          "emotion": "hopeful new beginning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "死後のキャリアパスは、自分で選べる。——まずは、定時退社から。",
+              "text_zh": "死后的职业道路，可以自己选择。——先从准时下班开始。",
+              "pos": [
+                0.5,
+                0.09
+              ],
+              "size": 0.9
+            }
+          ],
+          "quality": "hero",
+          "composition": "vertical poster composition, elevator light in the top center, Kondo stepping forward at lower center, Beru waving at lower left",
+          "lighting": "radiant warm gold and white light with soft clouds"
+        }
+      ]
+    }
+  ]
+}

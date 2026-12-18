@@ -1,0 +1,60 @@
+{
+  "work_id": "oneshot_sky",
+  "title_jp": "空を縫う放課後",
+  "title_zh": "放学后缝补天空",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "Style: 2025 modern top-Pixiv full-color anime key visual manga: crisp bold black ink lineart with lively tapered strokes, clean flat cel shading, hard-edged 2-tone shadows, luminous flat-colored skies and crisp cumulus clouds with clean gradients, vivid jewel palette of cobalt blue, sunset orange, coral red and gold, sharp expressive anime eyes with sparkling highlights, sleek detailed hair, clean graphic perspective backgrounds, no text, no speech bubbles",
+  "negative": "monochrome, greyscale, black and white, lineart only, 3d, cgi, photorealistic, blurry, lowres, text, letters, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage, inset image, duplicate person, two views, glossy digital painting, airbrushed gradients, 3D render, plastic skin sheen, generic AI anime polish, Studio Ghibli, Ghibli style, watercolor painting, gouache illustration, storybook art, children's picture book, soft pastel painterly, loose wash, muddy muted colors",
+  "visual_style": "v10 modern Pixiv full-color magical-realism youth manga: bold crisp ink, flat cel shading, hard-edged 2-tone shadows, luminous cobalt-to-sunset-coral sky palette",
+  "cast_axis": "On the rooftop and in two-shots, Chiharu is usually on the RIGHT and Sora on the LEFT when they face each other; keep this left-right axis throughout unless the action says otherwise. Sora's giant glowing golden needle and the yellow measuring tape around her neck are her signature items; Chiharu's brown leather sketchbook satchel with the silver star charm is hers.",
+  "target_panels_per_page": 5,
+  "notes": "v10 14-page full-color oneshot: a transfer student discovers the rooftop Sky Mending Club, whose president sews torn clouds with threads made from her own memory colors. Emotional arc: wonder -> bond -> rule/cost -> crisis (forgotten name) -> shared sewing climax -> repaired sky -> aftermath -> new color returns.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Cover illustration, 2025 modern top-Pixiv full-color anime key visual: crisp bold black ink lineart, flat cel shading, hard-edged 2-tone shadows, luminous sky palette of cobalt blue, sunset orange, coral red and gold. Sora, a 17-year-old girl with short sleek platinum-silver bob, sharp ice-blue eyes, white long-sleeved blouse with rolled sleeves under a dark navy pinafore dress with a pocket full of colorful thread spools, yellow measuring tape around her neck, holding a giant glowing golden sewing needle, standing on the left; Chiharu, a 16-year-old girl with shoulder-length chestnut-brown hair with a loose side braid tied by a yellow ribbon, bright emerald-green eyes, coral-red cardigan over white sailor blouse, holding an open sketchbook, standing on the right; above them an enormous twilight sky of towering clouds with a glowing rainbow seam being stitched across it, a tiny thread swallow flying, rooftop railings below, open sky space across the top quarter for the title, no text, no letters, no speech bubbles",
+  "cover_negative": "3d, cgi, blurry, lowres, text, watermark, extra fingers, bad anatomy, Studio Ghibli, watercolor, painterly, storybook, soft pastel, round cheeks",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.54,
+  "panel_steps": 8,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 7,
+  "small_candidates": 2,
+  "hero_megapixels": 0.78,
+  "hero_steps": 9,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 9,
+  "afterword_jp": "空を縫う放課後、最後まで読んでいただきありがとうございます。\n夕焼けの色も、誰かと見た記憶も、きっと縫い直せる。そんな気持ちを込めて描きました。\nチハルのスケッチブックとソラの針が、また新しい空の色を見つけますように。",
+  "afterword_zh": "感谢读到最后。《放学后缝补天空》想表达的是：晚霞的颜色、与人共赏的记忆，一定都能重新缝补回来。\n希望千春的速写本和空的针，还能找到新的天空颜色。"
+}

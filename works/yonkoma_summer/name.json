@@ -1,0 +1,1505 @@
+{
+  "work_id": "yonkoma_summer",
+  "title_jp": "真夏の幽霊さん",
+  "title_zh": "盛夏的幽灵同学",
+  "kind": "yonkoma",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "yonkoma",
+      "scene": "room",
+      "page_turn": "幽灵少女澪住进颯太家：蹭空调、拍合影，还把合影拍成了灵异照片！",
+      "strips": [
+        {
+          "title_jp": "その1 冷房は正義",
+          "title_zh": "第1条 冷气即正义",
+          "panels": [
+            {
+              "id": "p01_01",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Summer afternoon in Sota's bedroom; Sota sits on the floor at the low table on the right holding a watermelon slice, looking annoyed; Mio pokes her upper body out of the wall on the left behind him, waving a round paper fan with a bright cheerful grin; her glowing blue wisp orb floats beside her straw hat",
+              "background": "wooden floor, low table with watermelon, electric fan, open window with blue sky and white clouds",
+              "emotion": "hot summer day, playful intrusion",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ソウタ〜、クーラーつけて〜！",
+                  "text_zh": "颯太～，开空调嘛～！",
+                  "pos": [
+                    0.28,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.32,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "幽霊に暑さはないだろ",
+                  "text_zh": "幽灵又不会觉得热吧",
+                  "pos": [
+                    0.75,
+                    0.24
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.55
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p01_02",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Mio leans in close beside Sota from the left, pointing at the electric fan with a pouty insisting face; Sota sits on the right holding his watermelon slice with a deadpan unimpressed face, his cowlick fluttering in the fan breeze",
+              "background": "electric fan in the foreground, bright window light, simple room background",
+              "emotion": "stubborn vs deadpan",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あるよ！ 汗もかいたし！",
+                  "text_zh": "有的！我还出汗了呢！",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.33,
+                    0.48
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "それ、ただの水滴",
+                  "text_zh": "那只是水滴吧",
+                  "pos": [
+                    0.76,
+                    0.24
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.5
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p01_03",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Mio darts excitedly across the room toward an old white refrigerator on the right, her long teal hair and straw hat ribbon streaming behind her, the blue wisp trailing sparkles; Sota watches from the left at the low table with a raised eyebrow",
+              "background": "sunlit wooden floor, white refrigerator on the right, motion feel",
+              "emotion": "eureka moment",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "涼しいところ、見つけた！",
+                  "text_zh": "我找到凉快的地方了！",
+                  "pos": [
+                    0.3,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.5,
+                    0.5
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ぴゅーん",
+                  "text_zh": "嗖——",
+                  "pos": [
+                    0.48,
+                    0.72
+                  ],
+                  "size": 62
+                }
+              ],
+              "composition": "diagonal motion line from left to right, clean open space",
+              "camera": "dynamic panning feel, slight motion streaks"
+            },
+            {
+              "id": "p01_04",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Mio sits curled up inside the open freezer compartment of the refrigerator on the left with a blissful relaxed face, hugging a bag of frozen peas, frosty white air drifting out; Sota stands on the right holding the refrigerator door open, staring at her with a flat expression",
+              "background": "kitchen corner of the room, open refrigerator glowing cold white and blue, warm room behind",
+              "emotion": "absurd bliss",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "冷蔵庫、平和…",
+                  "text_zh": "冰箱里，好和平……",
+                  "pos": [
+                    0.27,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.35,
+                    0.55
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "そこ、アイスの場所なんだけど",
+                  "text_zh": "那里是放冰淇淋的地方啊",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ],
+              "lighting": "cold blue freezer glow on Mio, warm afternoon light on Sota"
+            }
+          ]
+        },
+        {
+          "title_jp": "その2 記念写真",
+          "title_zh": "第2条 纪念合影",
+          "panels": [
+            {
+              "id": "p01_05",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Mio hovers on the left beside Sota, tugging his sleeve and pointing at Sota's red-cased smartphone on the low table; Sota sits on the right holding the phone reluctantly with a skeptical look",
+              "background": "low table, watermelon plate, electric fan, bright window",
+              "emotion": "eager vs reluctant",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ソウタ、写真撮って！",
+                  "text_zh": "颯太，拍张照嘛！",
+                  "pos": [
+                    0.27,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.33,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "写らないだろ",
+                  "text_zh": "又拍不到你",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.52
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p01_06",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Mio leans in beside Sota from the left, making a big cheerful peace sign with a bright sparkling smile, her straw hat tilted; Sota sits on the right holding his smartphone up toward the viewer with a bored face; the blue wisp orb poses above Mio's shoulder making a tiny sparkle",
+              "background": "Sota's bedroom, low table, electric fan, blue summer sky through the window",
+              "emotion": "cheerful posing",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "いくよー、はい、チーズ！",
+                  "text_zh": "来啦——茄子！",
+                  "pos": [
+                    0.27,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.5
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p01_07",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Sota stares at his smartphone screen on the right with a surprised raised eyebrow; Mio leans in from the left eagerly trying to peek, her turquoise eyes sparkling with hope, hands clasped; the wisp glows softly",
+              "background": "simple warm room background, soft window light",
+              "emotion": "hopeful suspense",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "どう？ 写ってる？",
+                  "text_zh": "怎么样？拍到了吗？",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.32,
+                    0.52
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……お、写ってる",
+                  "text_zh": "……哦，拍到了",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p01_08",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Mio on the left has involuntarily transformed into a terrifying comedic ghost after trying too hard to appear in the photo: bluish pale face, deep black shadow over her upper face, hollow glowing white eyes, a wide jagged shark-tooth grin, wild floating teal hair, straw hat askew, dark teal ghost flames swirling around her like a horror manga panel; Sota on the right holds up his smartphone toward her with a completely deadpan unimpressed face, one eyebrow raised",
+              "background": "dimmed blue-purple room with ghostly aura, furniture silhouettes",
+              "emotion": "horror gag punchline",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ほら、バッチリ写ってる",
+                  "text_zh": "看，拍得清清楚楚",
+                  "pos": [
+                    0.76,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "怖すぎ！ 消して！",
+                  "text_zh": "太吓人了！快删掉！",
+                  "pos": [
+                    0.28,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.48
+                  ]
+                }
+              ],
+              "lighting": "eerie cyan underlight on Mio's face, normal room light on Sota",
+              "style_override": "Comedic horror-gag anime panel: Mio drawn as a terrifying ghost with deep black hollow eye sockets, glowing pinprick pupils, a wide jagged toothy grin and wild floating hair, dramatic dark teal ghost flames and horror screentone aura swirling on the left side; Sota on the right is drawn in normal bright flat comedy style, completely deadpan; crisp bold black ink lineart, flat cel shading, hard-edged shadows, vivid colors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "yonkoma",
+      "scene": "school",
+      "page_turn": "课堂点名被老师抓包，幽灵也要交作业；回到家，颯太发现了澪的致命弱点——空调遥控器。",
+      "strips": [
+        {
+          "title_jp": "その3 出席番号ゼロ番",
+          "title_zh": "第3条 学号零号",
+          "panels": [
+            {
+              "id": "p02_01",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "school",
+              "expected_people": 2,
+              "action": "Summer classroom; Sota sits at his desk on the right looking toward the blackboard; Mio sits casually on top of the desk beside him on the left, swinging her bare feet and raising her hand cheerfully; the blue wisp floats by the window",
+              "background": "rows of wooden desks, green blackboard, open windows with white curtains and blue sky, ceiling fan",
+              "emotion": "ordinary class, secret ghost",
+              "bubbles": [
+                {
+                  "type": "box",
+                  "text_jp": "出席とるぞ。…ソウタ",
+                  "text_zh": "开始点名。……颯太",
+                  "pos": [
+                    0.5,
+                    0.13
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.78,
+                    0.18
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "はい",
+                  "text_zh": "到",
+                  "pos": [
+                    0.82,
+                    0.56
+                  ],
+                  "size": 0.85,
+                  "tail": [
+                    0.76,
+                    0.64
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_02",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "school",
+              "expected_people": 2,
+              "action": "Mio on the left waves her hand high with a big proud grin, calling out loudly with a sparkling face; Sota on the right turns toward her with a panicked hushing gesture, finger to his lips and cold sweat on his cheek",
+              "background": "classroom desks, blackboard, bright windows",
+              "emotion": "panic",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "はーい！",
+                  "text_zh": "到——！",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.3,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "大声出すな！",
+                  "text_zh": "别这么大声！",
+                  "pos": [
+                    0.75,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_03",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "school",
+              "expected_people": 2,
+              "action": "Sota on the right freezes stiffly with a big cold sweat drop on his cheek, staring straight ahead; Mio on the left leans on the desk with an innocent angelic smile, hands folded; a dark comedic aura looms near the blackboard",
+              "background": "classroom, dark comedic aura at the right edge from the offscreen teacher's direction",
+              "emotion": "caught",
+              "bubbles": [
+                {
+                  "type": "box",
+                  "text_jp": "ソウタ、一人二役とは熱心だな",
+                  "text_zh": "颯太，一人分饰两角，很用功嘛",
+                  "pos": [
+                    0.72,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.95,
+                    0.4
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "ち、違います、その子は…",
+                  "text_zh": "不、不是的，她其实……",
+                  "pos": [
+                    0.5,
+                    0.72
+                  ],
+                  "size": 0.88,
+                  "tail": [
+                    0.72,
+                    0.72
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_04",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "school",
+              "expected_people": 2,
+              "action": "Mio on the left freezes in horror with wide blank eyes and a pale blue gloom aura, her straw hat popping up on her head, the wisp shivering; Sota on the right slumps over his desk facepalming",
+              "background": "classroom, pale blue gloom around Mio, bright windows",
+              "emotion": "ghost meets homework",
+              "bubbles": [
+                {
+                  "type": "box",
+                  "text_jp": "お前も出席扱いだ。明日から宿題な",
+                  "text_zh": "你也算出席。明天起也有作业",
+                  "pos": [
+                    0.72,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.95,
+                    0.4
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "幽霊に宿題…！？",
+                  "text_zh": "幽灵也要写作业……！？",
+                  "pos": [
+                    0.27,
+                    0.24
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.31,
+                    0.55
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title_jp": "その4 弱点は室温26度",
+          "title_zh": "第4条 弱点是26度",
+          "panels": [
+            {
+              "id": "p02_05",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Back in Sota's bedroom; Mio on the left folds her arms with a smug confident grin, eyes closed; Sota on the right sits on the floor holding the air-conditioner remote with a half-lidded skeptical look; the blue wisp floats near Mio",
+              "background": "bedroom, air conditioner on the wall, electric fan, bright window",
+              "emotion": "overconfident",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "幽霊に弱点なんてないんだから！",
+                  "text_zh": "幽灵可是没有弱点的！",
+                  "pos": [
+                    0.27,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.33,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "ふーん",
+                  "text_zh": "哦——",
+                  "pos": [
+                    0.76,
+                    0.24
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_06",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Sota on the right points the air-conditioner remote at the wall unit and presses the button with a sly smirk; Mio on the left still has her arms crossed proudly with eyes closed, not noticing; the blue wisp turns to stare at the remote",
+              "background": "bedroom, wall-mounted air conditioner, simple bright background",
+              "emotion": "sly setup",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "じゃ、消すね",
+                  "text_zh": "那，我关掉咯",
+                  "pos": [
+                    0.75,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.5
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ピッ",
+                  "text_zh": "嘀",
+                  "pos": [
+                    0.55,
+                    0.14
+                  ],
+                  "size": 48
+                }
+              ]
+            },
+            {
+              "id": "p02_07",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Mio on the left slumps down like melting jelly, her long teal hair drooping and her body sagging, pale ghostly mist leaking out of her, straw hat sliding down; the blue wisp spins dizzily; Sota on the right watches with mild surprise and a sweat drop",
+              "background": "bedroom, warm room light, drooping comedic aura",
+              "emotion": "instant defeat",
+              "bubbles": [
+                {
+                  "type": "shaky",
+                  "text_jp": "あー…",
+                  "text_zh": "啊——……",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 0.85,
+                  "tail": [
+                    0.3,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "あ、溶けた",
+                  "text_zh": "啊，化掉了",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ふにゃぁ…",
+                  "text_zh": "软趴趴……",
+                  "pos": [
+                    0.3,
+                    0.76
+                  ],
+                  "size": 54
+                }
+              ]
+            },
+            {
+              "id": "p02_08",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Mio springs back up on the left, clinging to the air-conditioner remote with both hands and sparkling pleading eyes, her straw hat tilted; the blue wisp orbits her excitedly; Sota sits on the right leaning back with a flat unimpressed face, arms crossed",
+              "background": "bedroom, bright summer light, simple clear background",
+              "emotion": "new weakness unlocked",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "弱点は…室温26度！",
+                  "text_zh": "弱点是……室温26度！",
+                  "pos": [
+                    0.27,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.33,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "その設定、地球にもやさしいな",
+                  "text_zh": "这设定，对地球也挺友好的",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "yonkoma",
+      "scene": "festival",
+      "page_turn": "夏日祭的摊位前，澪馋得飘了起来；夜里的试胆大会，她讲出了全世界最恐怖的怪谈——暑假作业。",
+      "strips": [
+        {
+          "title_jp": "その5 屋台の匂い",
+          "title_zh": "第5条 摊位的香味",
+          "panels": [
+            {
+              "id": "p03_01",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Seaside summer festival street at night; Mio on the left presses her hands together with sparkling turquoise eyes, staring at the glowing food stalls; Sota on the right stands with hands in his pockets, looking at her with a flat face; warm red lanterns glow behind them",
+              "background": "festival stalls with red paper lanterns, warm gold lights, night sky, distant fireworks",
+              "emotion": "food wonder",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "焼きそば、たこ焼き、りんご飴…！",
+                  "text_zh": "炒面、章鱼烧、苹果糖……！",
+                  "pos": [
+                    0.27,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.32,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "食えないだろ",
+                  "text_zh": "你又吃不了",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p03_02",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Mio on the left floats a little off the ground, eyes closed in bliss, leaning toward the food stalls and sniffing the delicious aroma with a big happy face, little sparkles around her; Sota on the right watches her with a half-smile, holding his own tray; festival lanterns glow",
+              "background": "festival stalls, drifting steam and aroma swirls, red lanterns, night sky",
+              "emotion": "blissful aroma",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "匂いは嗅げるの！ 至福…",
+                  "text_zh": "香味还是闻得到的！真幸福……",
+                  "pos": [
+                    0.27,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.32,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "浮いてるけど",
+                  "text_zh": "你飘起来了",
+                  "pos": [
+                    0.77,
+                    0.24
+                  ],
+                  "size": 0.85,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p03_03",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Mio on the left proudly holds up a shiny coin toward a festival stall, beaming; Sota on the right lunges and grabs her arm in panic, sweating, trying to stop her; on the stall counter a tray of takoyaki and a blank price board; other stall details simple",
+              "background": "festival stall counter, takoyaki tray, red lanterns, night",
+              "emotion": "chaos",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あ",
+                  "text_zh": "啊",
+                  "pos": [
+                    0.26,
+                    0.24
+                  ],
+                  "size": 0.85,
+                  "tail": [
+                    0.3,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "shout",
+                  "text_jp": "待て待て、それ宙に浮く！",
+                  "text_zh": "等等等等，那硬币会飘起来！",
+                  "pos": [
+                    0.72,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.5
+                  ]
+                }
+              ],
+              "composition": "diagonal reach from right to left, clear silhouettes"
+            },
+            {
+              "id": "p03_04",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Mio on the left holds a takoyaki with both hands right up to Sota's mouth with a bright expectant smile; Sota on the right leans back flustered with a red blush and an open mouth, holding his tray; warm lantern light",
+              "background": "festival street, red lanterns, warm glow, simple night background",
+              "emotion": "flustered kindness",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ほら、あーん",
+                  "text_zh": "来，啊——",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.33,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "shout",
+                  "text_jp": "自分で食う！",
+                  "text_zh": "我自己吃！",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.5
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title_jp": "その6 夏の怪談",
+          "title_zh": "第6条 夏日怪谈",
+          "panels": [
+            {
+              "id": "p03_05",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "hallway_night",
+              "expected_people": 2,
+              "action": "Dark school hallway at night; Sota on the right walks nervously holding a flashlight, shoulders tense; Mio on the left floats beside him with a cheerful relaxed smile, her pale blue glow lighting the floor; long blue shadows",
+              "background": "dark school hallway, cold moonlight through windows, classroom doors, reflective floor",
+              "emotion": "spooky test of courage",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "肝試し？ 私が一番怖いらしいよ",
+                  "text_zh": "试胆大会？据说我最吓人呢",
+                  "pos": [
+                    0.2,
+                    0.16
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.3,
+                    0.38
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "お前は友達だろ",
+                  "text_zh": "你是不是朋友啊",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ],
+              "lighting": "cold blue moonlight plus Mio's pale cyan glow"
+            },
+            {
+              "id": "p03_06",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "hallway_night",
+              "expected_people": 2,
+              "action": "Mio on the left leans in with a playful eerie grin, pale blue ghostly aura flickering around her, one finger raised as she begins a scary story; Sota on the right looks unimpressed with a hand in his pocket, holding the flashlight",
+              "background": "dark hallway, moonlight, eerie blue aura around Mio",
+              "emotion": "eerie storytelling",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "とっておきの怖い話ね…夏休みの最終日",
+                  "text_zh": "给你讲个超恐怖的……暑假最后一天",
+                  "pos": [
+                    0.27,
+                    0.17
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.32,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "おう",
+                  "text_zh": "嗯",
+                  "pos": [
+                    0.78,
+                    0.24
+                  ],
+                  "size": 0.8,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p03_07",
+              "shot": "close",
+              "angle": "dutch",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "hallway_night",
+              "expected_people": 2,
+              "action": "Close dramatic shot: Mio on the left with glowing eerie turquoise eyes and a dark teal shadow over her face, holding up two fingers, ghostly aura swirling; on the right Sota begins to sweat and grips his flashlight tightly, eyes wide",
+              "background": "dark hallway, deep shadows, moonlit window stripes",
+              "emotion": "creeping dread",
+              "bubbles": [
+                {
+                  "type": "shaky",
+                  "text_jp": "宿題が、全部終わってないのに…夜中の3時…",
+                  "text_zh": "作业全都没写完……却已经凌晨3点……",
+                  "pos": [
+                    0.27,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.32,
+                    0.48
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "や、やめろ…",
+                  "text_zh": "别、别说了……",
+                  "pos": [
+                    0.77,
+                    0.22
+                  ],
+                  "size": 0.88,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ],
+              "composition": "tight close-up, Dutch tilt, claustrophobic framing"
+            },
+            {
+              "id": "p03_08",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "hallway_night",
+              "expected_people": 2,
+              "action": "Sota on the right has collapsed to his knees on the hallway floor, clutching his head in exaggerated despair, his flashlight rolling on the floor and a little white soul puff escaping his mouth; Mio on the left stands with a bright satisfied smile and her blue wisp, totally normal",
+              "background": "dark hallway, rolling flashlight beam, blue moonlight, comedic despair aura around Sota",
+              "emotion": "comic despair",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "一番怖いのは、これでしょ？",
+                  "text_zh": "最恐怖的，是这个吧？",
+                  "pos": [
+                    0.27,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.32,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "shout",
+                  "text_jp": "叫びたくなるほど怖い！",
+                  "text_zh": "吓到想尖叫啊！",
+                  "pos": [
+                    0.74,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.55
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "がーん",
+                  "text_zh": "哐——",
+                  "pos": [
+                    0.62,
+                    0.72
+                  ],
+                  "size": 58,
+                  "style": "white"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "yonkoma",
+      "scene": "festival",
+      "page_turn": "浴衣的腰带居然是毛巾！花火之下，澪说自己没有遗憾了……真的吗？",
+      "strips": [
+        {
+          "title_jp": "その7 浴衣と帯",
+          "title_zh": "第7条 浴衣与腰带",
+          "panels": [
+            {
+              "id": "p04_01",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Festival street at night; Mio on the left twirls proudly in a pale sky-blue yukata with white wave patterns and sunflower prints, wide yellow obi, straw hat with sky-blue ribbon, hair in a half-up bun; her blue wisp orb circles happily; Sota on the right in his usual white shirt over orange T-shirt looks at her, mildly impressed",
+              "background": "festival street with red lanterns, warm lights, night sky, distant fireworks",
+              "emotion": "proud of her yukata",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "どう？ 浴衣、似合う？",
+                  "text_zh": "怎么样？浴衣合身吗？",
+                  "pos": [
+                    0.24,
+                    0.12
+                  ],
+                  "size": 0.82,
+                  "tail": [
+                    0.28,
+                    0.36
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "…悪くない",
+                  "text_zh": "……还不错",
+                  "pos": [
+                    0.8,
+                    0.13
+                  ],
+                  "size": 0.8,
+                  "tail": [
+                    0.75,
+                    0.33
+                  ]
+                }
+              ],
+              "appearance_override": {
+                "Mio": "Mio, a 17-year-old ghost girl with long wavy deep-teal hair styled in a loose half-up bun, big bright turquoise eyes, pale skin, wearing a pale sky-blue summer yukata with white wave patterns and sunflower prints, a wide yellow obi sash, a wide straw sunhat with a sky-blue ribbon and a small sunflower on the band; a tiny glowing pale-blue will-o-wisp orb floats near her shoulder"
+              }
+            },
+            {
+              "id": "p04_02",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Mio on the left beams with sparkling eyes and twirls happily, yukata sleeves fluttering; Sota on the right narrows his eyes suspiciously, looking at her back with a raised eyebrow",
+              "background": "festival street, red lanterns, warm night lights",
+              "emotion": "happy twirl, suspicious glance",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "えへへ、褒めてくれた！",
+                  "text_zh": "嘿嘿，你夸我了！",
+                  "pos": [
+                    0.24,
+                    0.14
+                  ],
+                  "size": 0.86,
+                  "tail": [
+                    0.29,
+                    0.38
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……ん？",
+                  "text_zh": "……嗯？",
+                  "pos": [
+                    0.78,
+                    0.24
+                  ],
+                  "size": 0.85,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ],
+              "appearance_override": {
+                "Mio": "Mio, a 17-year-old ghost girl with long wavy deep-teal hair styled in a loose half-up bun, big bright turquoise eyes, pale skin, wearing a pale sky-blue summer yukata with white wave patterns and sunflower prints, a wide yellow obi sash, a wide straw sunhat with a sky-blue ribbon and a small sunflower on the band; a tiny glowing pale-blue will-o-wisp orb floats near her shoulder"
+              }
+            },
+            {
+              "id": "p04_03",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Sota on the right points at Mio's back with a raised eyebrow and a suspicious face; Mio on the left freezes stiffly with a nervous sweating smile, hugging her yukata collar; her wisp hovers nervously",
+              "background": "festival street, red lanterns, night",
+              "emotion": "nervous freeze",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "その帯、なんか変だぞ",
+                  "text_zh": "你那个腰带，好像有点怪",
+                  "pos": [
+                    0.77,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "え、えへへ…",
+                  "text_zh": "诶、嘿嘿……",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 0.85,
+                  "tail": [
+                    0.32,
+                    0.5
+                  ]
+                }
+              ],
+              "appearance_override": {
+                "Mio": "Mio, a 17-year-old ghost girl with long wavy deep-teal hair styled in a loose half-up bun, big bright turquoise eyes, pale skin, wearing a pale sky-blue summer yukata with white wave patterns and sunflower prints, a wide yellow obi sash, a wide straw sunhat with a sky-blue ribbon and a small sunflower on the band; a tiny glowing pale-blue will-o-wisp orb floats near her shoulder"
+              }
+            },
+            {
+              "id": "p04_04",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Mio on the left turns her back to the viewer and looks over her shoulder with a nervous grin, showing a huge fluffy white bath towel tied in a big bow on the back of her yukata in place of an obi sash; Sota on the right stares with a flat deadpan face, hand on his forehead",
+              "background": "festival street, red lanterns, warm night, simple background",
+              "emotion": "punchline reveal",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "吸水性抜群だよ！",
+                  "text_zh": "吸水性超好的！",
+                  "pos": [
+                    0.27,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.33,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "帯、タオルじゃん",
+                  "text_zh": "那腰带，是毛巾吧",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ],
+              "appearance_override": {
+                "Mio": "Mio, a 17-year-old ghost girl with long wavy deep-teal hair styled in a loose half-up bun, big bright turquoise eyes, pale skin, wearing a pale sky-blue summer yukata with white wave patterns and sunflower prints, a wide yellow obi sash, a wide straw sunhat with a sky-blue ribbon and a small sunflower on the band; a tiny glowing pale-blue will-o-wisp orb floats near her shoulder"
+              }
+            }
+          ]
+        },
+        {
+          "title_jp": "その8 夏はまだ終わらない",
+          "title_zh": "第8条 夏天还没结束",
+          "panels": [
+            {
+              "id": "p04_05",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Quiet seaside corner away from the festival crowd; Mio on the left in her pale-blue yukata holds a sparkling handheld sparkler with a gentle smile; Sota on the right holds the sparkler stick together with her, looking at the sparks; her blue wisp glows softly beside them; distant festival lanterns and the dark sea behind",
+              "background": "seaside at night, distant red festival lanterns, dark sea, starry sky",
+              "emotion": "quiet tender moment",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "線香花火、きれいだね…",
+                  "text_zh": "线香烟花，真好看呢……",
+                  "pos": [
+                    0.27,
+                    0.18
+                  ],
+                  "size": 0.92,
+                  "tail": [
+                    0.34,
+                    0.5
+                  ]
+                }
+              ],
+              "appearance_override": {
+                "Mio": "Mio, a 17-year-old ghost girl with long wavy deep-teal hair styled in a loose half-up bun, big bright turquoise eyes, pale skin, wearing a pale sky-blue summer yukata with white wave patterns and sunflower prints, a wide yellow obi sash, a wide straw sunhat with a sky-blue ribbon and a small sunflower on the band; a tiny glowing pale-blue will-o-wisp orb floats near her shoulder"
+              },
+              "composition": "calm centered two-shot, large quiet night sky",
+              "lighting": "soft sparkler glow, deep blue night"
+            },
+            {
+              "id": "p04_06",
+              "shot": "medium",
+              "angle": "low",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Big colorful fireworks bloom across the night sky above the sea; Mio on the left looks up in wonder with sparkling eyes and happy tears, her yukata and teal hair glowing in pink and gold firework light; Sota on the right watches her quietly with a soft expression",
+              "background": "night sky filled with large colorful fireworks, dark sea reflecting lights, festival lanterns far behind",
+              "emotion": "awe and bittersweet",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "夏、終わらなきゃいいのにって…",
+                  "text_zh": "夏天……要是永远不结束就好了……",
+                  "pos": [
+                    0.27,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.5
+                  ]
+                }
+              ],
+              "appearance_override": {
+                "Mio": "Mio, a 17-year-old ghost girl with long wavy deep-teal hair styled in a loose half-up bun, big bright turquoise eyes, pale skin, wearing a pale sky-blue summer yukata with white wave patterns and sunflower prints, a wide yellow obi sash, a wide straw sunhat with a sky-blue ribbon and a small sunflower on the band; a tiny glowing pale-blue will-o-wisp orb floats near her shoulder"
+              },
+              "composition": "low angle looking up, fireworks filling upper half",
+              "lighting": "vivid pink, gold and cyan firework glow on faces"
+            },
+            {
+              "id": "p04_07",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "festival",
+              "expected_people": 2,
+              "action": "Mio on the left turns to Sota with a gentle warm smile, her body surrounded by a soft pale-blue light as if about to pass on, still holding the small sparkler; Sota on the right reaches out toward her with a worried wide-eyed expression",
+              "background": "night seaside, soft pale-blue glow around Mio, fireworks bokeh behind",
+              "emotion": "farewell tension",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "でも、もう未練ないかも。ありがと、ソウタ",
+                  "text_zh": "不过，我好像没遗憾了。谢谢你，颯太",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.32,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "お、おい…",
+                  "text_zh": "喂、喂……",
+                  "pos": [
+                    0.78,
+                    0.24
+                  ],
+                  "size": 0.88,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ],
+              "appearance_override": {
+                "Mio": "Mio, a 17-year-old ghost girl with long wavy deep-teal hair styled in a loose half-up bun, big bright turquoise eyes, pale skin, wearing a pale sky-blue summer yukata with white wave patterns and sunflower prints, a wide yellow obi sash, a wide straw sunhat with a sky-blue ribbon and a small sunflower on the band; a tiny glowing pale-blue will-o-wisp orb floats near her shoulder"
+              },
+              "lighting": "gentle pale blue backlight on Mio, warm firework rim light on Sota"
+            },
+            {
+              "id": "p04_08",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 2,
+              "action": "Next morning in Sota's bright bedroom; Mio on the left is back in her white summer sailor blouse, light-blue skirt and straw hat, sitting blissfully in front of the electric fan with a big grin; Sota on the right sits at the low table with a flat tired face; the blue wisp floats lazily",
+              "background": "sunny bedroom, electric fan, low table with watermelon, open window with blue sky",
+              "emotion": "status quo, summer continues",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "あつい！ クーラーつけて！",
+                  "text_zh": "好热！开空调嘛！",
+                  "pos": [
+                    0.27,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.32,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "未練、あったんじゃ…",
+                  "text_zh": "你这不是还有遗憾吗……",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.52
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

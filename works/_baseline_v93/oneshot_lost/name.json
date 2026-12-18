@@ -1,0 +1,2168 @@
+{
+  "work_id": "oneshot_lost",
+  "title_jp": "妹の落とし物",
+  "title_zh": "妹妹的失物",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t5_classic",
+      "scene": "living_rainy",
+      "page_turn": "门口出现的旧纸牌与神秘小屋：她把弟弟“交出去”了？",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "living",
+          "action": "Rainy afternoon in the family living room; Naho sits at the low table on the right staring at an empty pudding cup, while little Souta sits on the floor on the left with pudding smeared on his cheek and a spoon in hand, his oversized cap on his head",
+          "background": "bright modern living room, low table, kitchen counter, refrigerator with crayon drawings, rain outside the glass door",
+          "emotion": "calm before a storm",
+          "bubbles": []
+        },
+        {
+          "id": "p01_02",
+          "shot": "detail",
+          "angle": "high",
+          "focus": "pudding cup",
+          "characters": [],
+          "location": "living",
+          "action": "Insert detail close-up still life of one single empty pudding cup with a spoon resting on the wooden low table, a few caramel crumbs left inside; absolutely no people, no faces, no hands, no characters in this shot",
+          "background": "warm wooden table surface, empty pudding cup with spoon, softly blurred living room and rainy window far behind",
+          "emotion": "ominous emptiness, quiet still life",
+          "bubbles": [],
+          "negative": "girl, woman, child, person, people, face, face close-up, hands, character, full cup"
+        },
+        {
+          "id": "p01_03",
+          "shot": "reaction",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "living",
+          "action": "Extreme close-up of Naho ENRAGED and SCREAMING in comedic fury: eyebrows sharply slanted down in a hard V, eyes glaring wide, mouth wide open in a shout showing clenched teeth, red cartoon anger vein mark popping on her temple, cheeks flushed bright red, leaning forward aggressively",
+          "background": "blurred living room",
+          "emotion": "explosive comedic rage",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "私のプリン！！",
+              "text_zh": "我的布丁！！",
+              "pos": [
+                0.13,
+                0.17
+              ],
+              "tail": [
+                0.25,
+                0.31
+              ],
+              "size": 1.0
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "プチッ",
+              "text_zh": "啪嚓",
+              "pos": [
+                0.9,
+                0.66
+              ],
+              "size": 46,
+              "angle": -8,
+              "style": "white"
+            }
+          ],
+          "negative": "smiling, happy, calm, gentle, surprised, worried, sad, soft expression, closed mouth, serene, blank stare, cute idle pose",
+          "style_override": "full-color sleek modern anime exaggerated comedic anime manga panel, bold ink outlines, intense cartoon facial expressions, sharp V-shaped angry eyebrows, wide open shouting mouth, red anger vein popping, dynamic energetic staging, saturated bright colors, no text, no speech bubbles",
+          "prompt": "She is definitely NOT smiling, NOT calm, NOT surprised; clear angry shouting expression."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "living",
+          "action": "Naho on the right lunges forward chasing Souta, arm outstretched pointing at him, face flushed red with comedic rage, eyebrows sharply slanted down, mouth wide open yelling; little Souta runs away to the left behind the sofa, pudding smeared on his cheek, a spoon in his hand, looking back cheekily",
+          "background": "living room, sofa, low table",
+          "emotion": "explosive comedic accusation, sibling chase",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "この泥棒ネコ！！",
+              "text_zh": "你这个小偷猫！！",
+              "pos": [
+                0.46,
+                0.15
+              ],
+              "tail": [
+                0.62,
+                0.32
+              ],
+              "size": 0.95
+            },
+            {
+              "type": "small",
+              "text_jp": "ネコじゃないもん！",
+              "text_zh": "我才不是猫！",
+              "pos": [
+                0.2,
+                0.18
+              ],
+              "tail": [
+                0.27,
+                0.4
+              ],
+              "size": 0.85
+            }
+          ],
+          "negative": "smiling, happy, calm, gentle expression, soft smile, serene, surprised, peaceful, closed mouth",
+          "style_override": "full-color sleek modern anime exaggerated comedic anime manga panel, bold ink outlines, intense cartoon facial expressions, sharp V-shaped angry eyebrows, wide open shouting mouth, red anger vein popping, dynamic energetic staging, saturated bright colors, no text, no speech bubbles",
+          "prompt": "Naho is shouting angrily, definitely NOT smiling and NOT calm."
+        },
+        {
+          "id": "p01_05",
+          "shot": "wide",
+          "angle": "high",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "living",
+          "action": "At the open front door in the rain, Naho still fuming looks down; on the doorstep lies a small old paper tag with a ribbon; Souta peeks from behind her with a pout",
+          "background": "genkan entrance hall, open front door, rainy street outside",
+          "emotion": "curious",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…なにこれ？",
+              "text_zh": "……这是什么？",
+              "pos": [
+                0.64,
+                0.17
+              ],
+              "tail": [
+                0.43,
+                0.34
+              ],
+              "size": 0.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t5_1_2_2",
+      "scene": "booth",
+      "page_turn": "小奈穗把纸牌拍在柜台：“那么——我弟弟，宗太。” 乌鸦店员盖下了章。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "booth",
+          "characters": [
+            "Naho"
+          ],
+          "location": "booth",
+          "action": "Rainy riverside alley; a tiny old wooden Lost and Found booth stands between a shop and the riverbank; Naho stands in front of it holding the paper tag, umbrella in the other hand, looking up at the booth",
+          "background": "rainy riverside lane, tiny wooden booth with a blank sign, wet stone path, river and grass",
+          "emotion": "mysterious",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "商店街の外れ、川沿いの古い小屋。",
+              "text_zh": "商店街尽头，河边的一间旧小屋。",
+              "pos": [
+                0.26,
+                0.13
+              ],
+              "size": 0.9
+            }
+          ]
+        },
+        {
+          "id": "p02_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Tobi",
+          "characters": [
+            "Tobi"
+          ],
+          "location": "booth",
+          "action": "Inside the Lost and Found booth: Tobi the crow-headed clerk stands ALONE behind the wooden counter, round gold spectacles, navy stationmaster cap, faded indigo uniform jacket, a big open ledger and wooden rubber stamp in front of him, shelves of colorful umbrellas and gloves behind him; a hanging lantern lights the dusty interior. One single character only (Tobi) in the entire frame; no customer, no second crow, no other bird person.",
+          "background": "booth interior, wooden counter, shelves of lost items, hanging lamp",
+          "emotion": "polite and deadpan",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "いらっしゃい。落とし物ですか？",
+              "text_zh": "欢迎光临。是来交失物的吗？",
+              "pos": [
+                0.2,
+                0.19
+              ],
+              "tail": [
+                0.42,
+                0.42
+              ],
+              "size": 0.95
+            }
+          ],
+          "negative": "two crows, second crow, second bird, duplicate character, customer, extra bird person, two birds, multiple characters, crowd, second person"
+        },
+        {
+          "id": "p02_03",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Tobi",
+          "characters": [
+            "Naho",
+            "Tobi"
+          ],
+          "location": "booth",
+          "action": "Naho stands on the right in front of the counter holding out the paper tag; Tobi on the left leans in, adjusting his round spectacles with one wing, examining the tag",
+          "background": "booth counter, ledger, shelves",
+          "emotion": "explaining",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "これは『不要品引取券』。いらない物を、何でも引き取ります。",
+              "text_zh": "这是“不需要物品回收券”。不需要的东西，什么都能收走。",
+              "pos": [
+                0.32,
+                0.21
+              ],
+              "tail": [
+                0.57,
+                0.44
+              ],
+              "size": 0.85
+            }
+          ]
+        },
+        {
+          "id": "p02_04",
+          "shot": "close",
+          "angle": "low",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "booth",
+          "action": "Close-up: Naho's face lights up with a mischievous grin, eyes sparkling, she leans toward the counter on the right side of the frame",
+          "background": "blurred booth interior",
+          "emotion": "mischievous delight",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "何でも？",
+              "text_zh": "什么都可以？",
+              "pos": [
+                0.76,
+                0.16
+              ],
+              "tail": [
+                0.6,
+                0.38
+              ],
+              "size": 1.0
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "キラッ",
+              "text_zh": "闪亮",
+              "pos": [
+                0.24,
+                0.64
+              ],
+              "size": 44,
+              "angle": -10,
+              "style": "white"
+            }
+          ]
+        },
+        {
+          "id": "p02_05",
+          "shot": "close",
+          "angle": "high",
+          "focus": "Tobi",
+          "characters": [
+            "Tobi",
+            "Naho"
+          ],
+          "location": "booth",
+          "action": "Close-up of the counter from above: Naho's hand slams the tag down; behind it Tobi's hand brings the big rubber stamp down onto the paper with a dramatic stamp mark, Tobi's glasses glinting",
+          "background": "wooden counter, ledger papers, stamp",
+          "emotion": "deal sealed",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "じゃあ——弟。ソウタ。",
+              "text_zh": "那么——我弟弟。宗太。",
+              "pos": [
+                0.7,
+                0.24
+              ],
+              "tail": [
+                0.58,
+                0.5
+              ],
+              "size": 0.95
+            },
+            {
+              "type": "small",
+              "text_jp": "…承りました。",
+              "text_zh": "……收下了。",
+              "pos": [
+                0.24,
+                0.26
+              ],
+              "tail": [
+                0.34,
+                0.52
+              ],
+              "size": 0.9
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ドン!!",
+              "text_zh": "咚！！",
+              "pos": [
+                0.3,
+                0.76
+              ],
+              "size": 56,
+              "angle": -8,
+              "style": "white"
+            }
+          ],
+          "captions": [
+            {
+              "text_jp": "消えた。弟が、いない。",
+              "text_zh": "消失了。弟弟不见了。",
+              "pos": [
+                0.76,
+                0.84
+              ],
+              "style": "black",
+              "size": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t5_2_1_2",
+      "scene": "living_evening",
+      "page_turn": "家里谁都不记得宗太；只有冰箱上的蜡笔画证明他存在过。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Mom",
+            "Dad"
+          ],
+          "location": "living",
+          "action": "Evening at home, exactly THREE people in the whole frame: Naho (black bob hair, red hairpin, white blouse with red ribbon, navy skirt) enters from the right carrying her school bag; in the background Mom (short dark brown hair tied back, beige apron) is cooking at the kitchen counter; in the foreground Dad (short black hair, glasses, gray sweater vest) sits at the low wooden table reading a newspaper. Only three dinner bowls are on the table. No fourth person, no other woman, no sister.",
+          "background": "living room evening, kitchen, low table with three place settings",
+          "emotion": "ordinary family evening, warm but slightly lonely",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ただいまー。",
+              "text_zh": "我回来啦——。",
+              "pos": [
+                0.45,
+                0.1
+              ],
+              "tail": [
+                0.63,
+                0.21
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "four people, extra woman, extra person, duplicate mother, second woman, sister, fourth person, extra bowls, crowd"
+        },
+        {
+          "id": "p03_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "living",
+          "action": "Naho stands at the open sliding door looking into Souta's small room; the small bed is neatly made and completely empty, toys untouched on the shelf, a lone little pillow; Naho looks confused and worried",
+          "background": "small child's bedroom, empty small bed, toy shelf",
+          "emotion": "confused",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ソウタ、いないの？",
+              "text_zh": "宗太不在吗？",
+              "pos": [
+                0.16,
+                0.17
+              ],
+              "tail": [
+                0.52,
+                0.35
+              ],
+              "size": 0.9
+            }
+          ]
+        },
+        {
+          "id": "p03_03",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Mom",
+            "Dad"
+          ],
+          "location": "living",
+          "action": "Naho stands in front of the open refrigerator on the right, her back half turned to her parents; Mom at the kitchen turns her head with a puzzled polite smile; Dad lowers his newspaper; the refrigerator door is covered with a child's crayon drawing of a big sister and a little brother",
+          "background": "kitchen and refrigerator with crayon drawings",
+          "emotion": "casual dismissal that cuts deep",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ソウタ？ 誰、それ。",
+              "text_zh": "宗太？那是谁？",
+              "pos": [
+                0.17,
+                0.12
+              ],
+              "tail": [
+                0.22,
+                0.27
+              ],
+              "size": 0.9
+            }
+          ]
+        },
+        {
+          "id": "p03_04",
+          "shot": "detail",
+          "angle": "eye",
+          "focus": "drawing",
+          "characters": [],
+          "location": "living",
+          "action": "Close-up of a child's crayon drawing taped to the refrigerator door with magnets: a naive wax-crayon drawing of a smiling girl with a red hairpin holding hands with a small boy in a big yellow cap; wobbly colorful crayon lines on paper, clearly a child's artwork, the boy's figure is clear and innocent",
+          "background": "refrigerator door, colorful magnets, sheet of paper with child's crayon drawing",
+          "emotion": "tender memory",
+          "bubbles": [],
+          "allow_people": true,
+          "negative": "3d, cgi, photorealistic, photograph, real children, realistic people, text, letters"
+        },
+        {
+          "id": "p03_05",
+          "shot": "reaction",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "living",
+          "action": "Close-up of Naho's face in front of the open refrigerator, eyes wide, tears welling up, hand pressed over her mouth, the child's crayon drawing reflected faintly in her eyes",
+          "background": "refrigerator with drawing, soft focus",
+          "emotion": "shock and grief",
+          "bubbles": [
+            {
+              "type": "small",
+              "text_jp": "…ウソ。",
+              "text_zh": "……骗人。",
+              "pos": [
+                0.22,
+                0.2
+              ],
+              "tail": [
+                0.4,
+                0.37
+              ],
+              "size": 0.9
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ざわ…",
+              "text_zh": "嗡…",
+              "pos": [
+                0.78,
+                0.76
+              ],
+              "size": 44,
+              "angle": 0,
+              "style": "white"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t5_2_2_1",
+      "scene": "living_night",
+      "page_turn": "自由的代价：餐桌上多出的一只小碗，让奈穗抓住收据冲进雨里。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "living",
+          "action": "Night in the living room: Naho sits on the sofa on the right, shaking her head with a conflicted look, then glances at a whole untouched pudding cup on the low wooden table and a TV remote; she smiles awkwardly, trying to convince herself",
+          "background": "cozy bedroom corner, bed, desk with pudding and remote, dark window with rain",
+          "emotion": "forced cheer",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "……いや、ラッキーじゃん。",
+              "text_zh": "……不对，这不是挺走运的吗。",
+              "pos": [
+                0.37,
+                0.15
+              ],
+              "tail": [
+                0.62,
+                0.24
+              ],
+              "size": 0.9
+            }
+          ]
+        },
+        {
+          "id": "p04_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "living",
+          "action": "Naho lies comfortably on the sofa on the right, feet up, spooning pudding into her mouth with a blissful face, TV glow in front of her",
+          "background": "living room sofa, TV, dim lamp light",
+          "emotion": "blissful",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "プリン、全部わたしの！",
+              "text_zh": "布丁全归我！",
+              "pos": [
+                0.22,
+                0.17
+              ],
+              "tail": [
+                0.44,
+                0.32
+              ],
+              "size": 0.9
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ウキウキ",
+              "text_zh": "美滋滋",
+              "pos": [
+                0.12,
+                0.5
+              ],
+              "size": 40,
+              "angle": -8,
+              "style": "white"
+            }
+          ]
+        },
+        {
+          "id": "p04_03",
+          "shot": "medium",
+          "angle": "high",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "living",
+          "action": "Naho sprawls across the sofa on her back like a starfish, remote in hand, laughing with her mouth open, a comic happy aura around her",
+          "background": "living room, sofa, TV, ceiling lamp",
+          "emotion": "carefree",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "テレビも独占！ 静かで最高！",
+              "text_zh": "电视也包场！安静，太爽了！",
+              "pos": [
+                0.23,
+                0.16
+              ],
+              "tail": [
+                0.48,
+                0.3
+              ],
+              "size": 0.82
+            }
+          ]
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "living",
+          "action": "Close-up of Naho ALONE in the living room at night: only one single girl in the whole frame. Her smile fades as she notices how quiet the room is; she turns her head to look toward the rainy window on the left, her eyes lonely and thoughtful, a faint small reflection of her own face in the dark glass. No second girl, no friend, no sister, no clone.",
+          "background": "rain-streaked window, dark living room",
+          "emotion": "hollow silence",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "しーん…",
+              "text_zh": "寂静…",
+              "pos": [
+                0.78,
+                0.5
+              ],
+              "size": 38,
+              "angle": 0,
+              "style": "white"
+            }
+          ],
+          "negative": "two girls, two girls facing each other, duplicate person, second girl, clone, sister, friend, smiling, happy, two faces, mirror image, split screen"
+        },
+        {
+          "id": "p04_05",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Mom",
+            "Dad"
+          ],
+          "location": "living",
+          "action": "Dinner table seen from the side, exactly THREE people in the whole frame: Mom stands on the left holding one extra small rice bowl with a puzzled look; Dad sits in the middle; Naho (one girl, black bob, red hairpin, white blouse with red ribbon) sits on the right, staring at a small empty chair with a child's cushion, eyes wide. The table has four rice bowls for only three people. Only three people: Mom, Dad, Naho. No fourth person, no sister, no second girl, no child.",
+          "background": "dinner table with four rice bowls, small empty chair with a child's cushion, warm evening living room",
+          "emotion": "dawning unease, something is missing",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あれ？ こんなの出してたっけ。",
+              "text_zh": "咦？我什么时候拿了这个小碗？",
+              "pos": [
+                0.38,
+                0.11
+              ],
+              "tail": [
+                0.26,
+                0.22
+              ],
+              "size": 0.85
+            },
+            {
+              "type": "small",
+              "text_jp": "…！",
+              "text_zh": "……！",
+              "pos": [
+                0.88,
+                0.13
+              ],
+              "tail": [
+                0.84,
+                0.27
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "fourth person, extra woman, duplicate mother, two women, extra girl, extra bowls",
+          "style_override": "full-color modern anime manga panel, dinner table side view, EXACTLY THREE people only: Mom standing on the left holding one small rice bowl, Dad seated in the center, Naho seated on the right with black bob and red hairpin; no fourth person, no other woman, no duplicate mother, one empty chair for Souta"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t5_1_2_2",
+      "scene": "booth_night",
+      "page_turn": "乌鸦店员开出代价：“你还没说出口的一句话。”日没之前。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "booth",
+          "action": "Dark stormy night in heavy pouring rain on the riverside path. Exactly ONE girl: Naho (12-year-old, short black bob plastered wet against her cheeks, red hairpin, soaked white blouse clinging to her shoulders, red ribbon, navy skirt, wet school bag) sprints toward the tiny old wooden booth on the LEFT, leaning forward mid-run, splashing through puddles, one arm stretched forward holding up the small paper tag; her mouth is wide open in a desperate shout, eyebrows raised in panic, tears mixed with rain on her cheeks. The booth's single lantern glows warm orange in the deep blue darkness, river and reeds barely visible in shadow. Only one girl, no other people, no duplicate Naho.",
+          "background": "dark blue rainy night, heavy rain streaks, riverside path with puddles reflecting orange lantern light, tiny old wooden booth glowing warm at left, dark river and reeds",
+          "emotion": "desperate panic, shouting through pouring rain",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ま、待って！！",
+              "text_zh": "等、等等！！",
+              "pos": [
+                0.68,
+                0.13
+              ],
+              "tail": [
+                0.67,
+                0.3
+              ],
+              "size": 0.95
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ダダダッ",
+              "text_zh": "哒哒哒",
+              "pos": [
+                0.2,
+                0.8
+              ],
+              "size": 44,
+              "angle": -8,
+              "style": "white"
+            }
+          ],
+          "negative": "daytime, blue sky, bright green grass, sunlight, sunny, dry hair, dry clothes, smiling, happy, gentle, calm, relaxed, two girls, duplicate Naho, extra person, split screen, split panel, collage, crowd",
+          "style_override": "full-color sleek modern anime dramatic anime manga panel, dark stormy rainy night scene, deep indigo and cold blue shadows, warm orange lantern glow, heavy rain streaks and wet reflective surfaces, intense cinematic atmosphere, crisp ink line art, expressive faces, no text, no speech bubbles"
+        },
+        {
+          "id": "p05_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Tobi",
+          "characters": [
+            "Naho",
+            "Tobi"
+          ],
+          "location": "booth",
+          "action": "Rainy night inside the tiny wooden booth, exactly TWO characters facing each other across the counter: on the RIGHT, Naho (short black bob dripping wet, red hairpin, soaked white blouse with red ribbon, navy skirt) SLAMS both palms flat down on the wooden counter with a loud bang, white impact lines bursting under her hands; she leans far forward, shoulders hunched, ENRAGED and glaring furiously at Tobi with eyebrows sharply slanted down in a hard V, eyes blazing wide, mouth wide open shouting at the top of her lungs, cheeks flushed red, water dripping from her wet hair and chin; on the LEFT, Tobi (tall thin crow-headed clerk, glossy black feathers, round gold spectacles, faded indigo uniform jacket, navy stationmaster cap) stands calmly behind the counter, one wing raised to steady the warm hanging lantern, completely unbothered, deadpan. Exactly two characters: furious wet girl on the right, calm crow-headed clerk on the left; no extra people, no duplicate Naho, no second crow.",
+          "background": "tiny wooden booth interior at night, wet wooden counter, warm hanging lantern, shelves of umbrellas behind, dark blue rainy night outside",
+          "emotion": "furious desperate demand, about to explode",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "返して！！弟返して！！",
+              "text_zh": "还给我！！把弟弟还给我！！",
+              "pos": [
+                0.74,
+                0.1
+              ],
+              "tail": [
+                0.71,
+                0.28
+              ],
+              "size": 0.9
+            },
+            {
+              "type": "speech",
+              "text_jp": "返品ですか。……できなくはないですが。",
+              "text_zh": "退货吗。……也不是不行。",
+              "pos": [
+                0.24,
+                0.1
+              ],
+              "tail": [
+                0.32,
+                0.3
+              ],
+              "size": 0.82
+            }
+          ],
+          "negative": "calm Naho, smiling Naho, gentle expression, soft face, worried polite look, dry hair, dry clothes, daytime, blue sky, green grass, sunlight, three people, extra person, second girl, duplicate Naho, two crows, second crow, customer, split screen, split panel, collage, crowd",
+          "style_override": "full-color sleek modern anime comedic-dramatic anime manga panel, exaggerated furious expression, sharp V-shaped angry eyebrows, wide open shouting mouth, flushed red cheeks, small cartoon anger vein on temple, bold clean ink outlines, dynamic action impact lines, rainy night inside a tiny old wooden booth, deep indigo shadows, warm orange lantern glow, crisp ink lineart, flat vivid colors, no text, no speech bubbles"
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "high",
+          "focus": "ledger",
+          "characters": [],
+          "location": "booth",
+          "action": "High-angle close-up of a huge thick open ledger lying on the wooden booth counter, filling most of the frame: an old dark-brown leather cover, thick cream pages covered in dense illegible handwritten ink rows, ruled columns and small red stamped seals; a round black ink pad and a wooden rubber stamp rest on the counter beside the book; a warm brass lantern glows at the upper right corner, shelves of colorful umbrellas softly blurred in the dark booth behind. Only the ledger and counter items: no crow, no bird, no wing, no hand, no person, no girl.",
+          "background": "huge old open ledger with ruled columns and illegible ink script on wooden counter, round ink pad, wooden rubber stamp, warm lantern glow upper right, dark shelves of umbrellas blurred behind",
+          "emotion": "bureaucratic gravity",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "取り戻すには、『それより大事なもの』を一つ。",
+              "text_zh": "要取回它，得留下一样“比它更重要的东西”。",
+              "pos": [
+                0.52,
+                0.13
+              ],
+              "tail": [
+                0.3,
+                0.3
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "crow, bird, wing, feathers, talon, claw, crow head, bird face, clerk, person, girl, Naho, hands, fingers, two crows, split screen, split panel, collage, inset, modern book, laptop, readable english text"
+        },
+        {
+          "id": "p05_04",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Tobi",
+          "characters": [
+            "Tobi",
+            "Naho"
+          ],
+          "location": "booth",
+          "action": "Inside the dim booth at night, exactly TWO characters: Tobi (tall thin crow-headed clerk, round gold spectacles, indigo uniform, navy cap) on the LEFT lazily spreads both feathered wings outward in a casual shrug, head tilted, offering an easy option; Naho (short black bob, red hairpin, soaked white blouse) on the RIGHT stands tense, gripping her own wet sleeves, eyes wide with dread and temptation, listening. One crow-headed clerk on the left, one girl on the right; no extra people, no duplicate characters.",
+          "background": "night booth interior, shelves of lost umbrellas and gloves, hanging warm lantern, dark window with rain",
+          "emotion": "temptation",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "一番楽なのは…ソウタ君の記憶。忘れてしまえば、苦しくない。",
+              "text_zh": "最省事的是……关于宗太的记忆。忘掉就不会痛苦了。",
+              "pos": [
+                0.28,
+                0.15
+              ],
+              "tail": [
+                0.33,
+                0.36
+              ],
+              "size": 0.88
+            }
+          ],
+          "negative": "three people, extra person, duplicate Naho, second girl, two crows, second crow, smiling girl, split screen, collage, crowd"
+        },
+        {
+          "id": "p05_05",
+          "shot": "close",
+          "angle": "low",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "booth",
+          "action": "Inside the dim wooden booth at night, close-up of Naho ALONE in the center-right foreground: short wet black bob, red hairpin, soaked white blouse with red ribbon; she clutches a folded child's crayon drawing tightly against her chest with both hands; tears stream down her cheeks, but her eyebrows are sharply angled down in a fierce V, her eyes glare upward toward the left with blazing determination, her mouth pressed into a hard defiant line, lower lip thrust out, refusing to give in. At the far LEFT edge, only a vague dark out-of-focus silhouette of a tall figure in a uniform and cap with a dark wing shape, completely shadowed, NO visible face, NO eyes, NO glasses, NO beak detail. Dark shelves with umbrellas and a warm lantern glow behind Naho. Only ONE girl (Naho) and one vague dark silhouette; no second girl, no duplicate Naho, no visible crow face.",
+          "background": "dark wooden booth interior at night, shelves with umbrellas in deep shadow, warm orange lantern rim light from the right, dark indigo shadows",
+          "emotion": "fierce defiant resolve through tears",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…いや。",
+              "text_zh": "……不要。",
+              "pos": [
+                0.67,
+                0.12
+              ],
+              "tail": [
+                0.58,
+                0.29
+              ],
+              "size": 0.95
+            },
+            {
+              "type": "small",
+              "text_jp": "では、『まだ言えてない言葉』を。日没までに。",
+              "text_zh": "那就用“你还没说出口的话”来换。日落之前。",
+              "pos": [
+                0.24,
+                0.25
+              ],
+              "tail": [
+                0.08,
+                0.38
+              ],
+              "size": 0.72
+            }
+          ],
+          "negative": "smiling, soft expression, gentle sad smile, weak crying, daytime, bright green grass, blue sky, sunlight, dry hair, two girls, second girl, clone, duplicate Naho, sister, crow face, visible bird face, visible eyes, glasses, beak, two crows, split screen, split panel, collage",
+          "style_override": "full-color sleek modern anime dramatic anime manga panel, tense dark booth interior at night, deep indigo shadows, warm orange lantern rim light, intense determined expression, crisp ink line art, vivid flat cel colors, no text, no speech bubbles"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t5_classic",
+      "scene": "storage",
+      "page_turn": "在“不需要的东西”仓库里，奈穗看到了宗太送伞的记忆——但那还不是代价。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "storage",
+          "characters": [
+            "Naho",
+            "Tobi"
+          ],
+          "location": "storage",
+          "action": "Wide shot inside the Lost & Found storage: exactly TWO characters. Tobi (tall thin crow-headed clerk, round gold spectacles, indigo uniform jacket, navy stationmaster cap) stands on the LEFT holding a small lantern and gestures ahead with one wing toward a doorway that opens into an endless dim storage aisle; Naho (12-year-old girl, short black bob, red hairpin, white blouse with red ribbon, navy skirt, school bag) stands just inside the entrance on the RIGHT, looking up in awe. Towering wooden shelves piled high with colorful umbrellas, hats, boots, toys and clocks recede into warm golden darkness; hanging lamps glow far down the aisle. Exactly one crow-headed clerk on the left and one girl on the right; no extra people, no duplicate characters, one continuous scene.",
+          "background": "vast dim lost-property storage aisle, towering shelves of umbrellas hats boots toys and clocks, hanging golden lamps, deep perspective, cobwebs at edges",
+          "emotion": "wondrous and eerie",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ここは、誰かに『いらない』と言われた物の置き場です。",
+              "text_zh": "这里，是被别人说“不需要”的东西的存放处。",
+              "pos": [
+                0.5,
+                0.2
+              ],
+              "tail": [
+                0.26,
+                0.38
+              ],
+              "size": 0.76
+            }
+          ],
+          "negative": "three people, extra person, duplicate Naho, second girl, two crows, second crow, split screen, split panel, collage, modern warehouse, cardboard boxes only"
+        },
+        {
+          "id": "p06_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Tobi"
+          ],
+          "location": "storage",
+          "action": "Medium shot in the dim storage aisle: exactly TWO characters walking. Naho (short black bob, red hairpin, white blouse with red ribbon, navy skirt) walks in front on the RIGHT, looking around curiously at the shelves; Tobi (tall thin crow-headed clerk, round gold spectacles, indigo uniform, navy cap) follows behind on the LEFT holding a small glowing lantern that lights the aisle. Paper tags hang from every shelf edge; towering shelves of old lost items surround them. Exactly one girl on the right and one crow-headed clerk on the left; no extra people, no duplicates.",
+          "background": "dim storage aisle, towering shelves with hanging paper tags, warm lantern light, deep blue-green shadows, lost umbrellas and toys",
+          "emotion": "searching",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "お探しの物は、あなたが『いらない』と言ったものの中に。",
+              "text_zh": "你要找的，就在你亲口说过“不需要”的东西里。",
+              "pos": [
+                0.34,
+                0.22
+              ],
+              "tail": [
+                0.4,
+                0.5
+              ],
+              "size": 0.85
+            }
+          ],
+          "negative": "three people, extra person, duplicate Naho, second girl, two crows, second crow, split screen, collage, crowd"
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "eye",
+          "focus": "boots",
+          "characters": [],
+          "location": "storage",
+          "action": "Close detail of a dusty wooden storage shelf at eye level: a pair of small muddy red rain boots, a slightly broken tin toy robot and a tiny bent child's umbrella, each tied with a small blank paper tag on a string; a girl's small hand enters from the right edge, fingertips gently reaching toward the muddy boots. No faces, no full person, no people in background. One single shelf, no split screen.",
+          "background": "dusty wooden shelf, lost childhood items, blank paper tags on strings, dim warm lamp light, dark storage aisle blurred behind",
+          "emotion": "memory stirring",
+          "bubbles": [],
+          "negative": "girl, woman, face, full person, two hands, extra fingers, readable text, numbers, price tags, split screen, collage, inset, modern clean shelf"
+        },
+        {
+          "id": "p06_04",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Souta",
+          "flashback": true,
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "gate",
+          "action": "Flashback with soft white vignette: rainy school gate, exactly TWO children. Little Souta (6-year-old boy, short bowl-cut black hair, oversized mustard-yellow baseball cap, red-and-white striped T-shirt, navy shorts) stands on the LEFT, holding a tiny blue child's umbrella tilted over toward Naho on the RIGHT, his own shoulder getting soaked; Naho (12-year-old girl, short black bob, red hairpin, white blouse with red ribbon, navy skirt, school bag on her back) stands on the right under the umbrella, frowning at him with cheeks slightly puffed in a scolding pout. Wet pavement, gray rainy sky. Exactly two children, no adults, no extra people.",
+          "background": "Japanese school gate in the rain, wet reflective pavement, gray sky, soft white memory vignette around edges, green trees",
+          "emotion": "bittersweet emotional argument",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "なんで来たのよ！ 濡れるじゃん！",
+              "text_zh": "你来干什么啊！都淋湿了！",
+              "pos": [
+                0.74,
+                0.16
+              ],
+              "tail": [
+                0.68,
+                0.34
+              ],
+              "size": 0.9
+            },
+            {
+              "type": "speech",
+              "text_jp": "だって、ネエちゃん傘忘れたでしょ。",
+              "text_zh": "因为，姐姐忘带伞了嘛。",
+              "pos": [
+                0.25,
+                0.17
+              ],
+              "tail": [
+                0.36,
+                0.38
+              ],
+              "size": 0.85
+            }
+          ],
+          "negative": "adult, parent, teacher, three people, extra child, duplicate Naho, second girl, two boys, split screen, collage, sunny sky"
+        },
+        {
+          "id": "p06_05",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Tobi"
+          ],
+          "location": "storage",
+          "action": "Close-up emotional shot in the storage aisle, exactly TWO characters: Naho (12-year-old girl, short black bob, red hairpin, white blouse with red ribbon) fills the center-right, holding a tiny bent closed blue child's umbrella with a crooked yellow handle against her chest with both hands; her eyes brim with glistening tears about to spill over, eyebrows tilted upward in sorrow, lips trembling, chin tucked, deeply moved and regretful, NOT smiling; at the LEFT edge Tobi (crow-headed clerk, indigo uniform jacket, round gold spectacles, navy stationmaster cap) watches her quietly in profile with a somber, unreadable expression. Exactly one girl in the center-right and one crow-headed clerk at the left edge; no extra people, no duplicate Naho, no second crow.",
+          "background": "warm blurred storage shelves, soft golden bokeh, hanging lamps, dim aisle",
+          "emotion": "tender regret, eyes glistening with tears, lips trembling",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……まだ、違うようですね。",
+              "text_zh": "……好像，还不是这个。",
+              "pos": [
+                0.28,
+                0.14
+              ],
+              "tail": [
+                0.12,
+                0.3
+              ],
+              "size": 0.84
+            },
+            {
+              "type": "small",
+              "text_jp": "日没が近い。",
+              "text_zh": "快日落了。",
+              "pos": [
+                0.35,
+                0.35
+              ],
+              "tail": [
+                0.12,
+                0.34
+              ],
+              "size": 0.78
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "しゅん…",
+              "text_zh": "低落…",
+              "pos": [
+                0.8,
+                0.76
+              ],
+              "size": 38,
+              "angle": 0,
+              "style": "white"
+            }
+          ],
+          "negative": "smiling, happy, cheerful, beaming, calm, content, carefree, dry eyes, two girls, duplicate Naho, second crow, extra person, split screen, split panel, collage, wide shot",
+          "style_override": "full-color sleek modern anime emotional anime manga panel, tender bittersweet regret, tearful expression, warm golden storage aisle bokeh, clean graphic background with crisp ink perspective, expressive eyes, crisp ink line art, no text, no speech bubbles"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "t5_2_1_2",
+      "scene": "storage",
+      "page_turn": "仓库尽头的高架上，半透明的宗太抱着膝盖坐在小木箱里，一动不动。",
+      "panels": [
+        {
+          "id": "p07_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "clocks",
+          "characters": [
+            "Naho",
+            "Tobi"
+          ],
+          "location": "storage",
+          "action": "Wide shot at the far end of the storage aisle: a colossal wall of old clocks—clocks of every size, round wall clocks, pocket watches, alarm clocks, grandfather clocks—covers the entire towering shelf wall above them, every clock stopped at a different time; in the lower right foreground Naho and Tobi stand tiny under the looming clock wall, Tobi holding the dimming lantern, Naho looking up afraid. Exactly TWO characters: one girl and one crow-headed clerk, no extra people.",
+          "background": "endless storage aisle, towering wall of hundreds of stopped clocks of different sizes, dim dying lantern light, deep shadows, dust motes",
+          "emotion": "time running out",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "もうすぐ日没です。急がないと。",
+              "text_zh": "马上日落了。不快一点的话……",
+              "pos": [
+                0.76,
+                0.16
+              ],
+              "tail": [
+                0.86,
+                0.63
+              ],
+              "size": 0.82
+            }
+          ],
+          "negative": "all clocks same time, giant person, three people, extra person, duplicate Naho, two crows, split screen, collage, crowd"
+        },
+        {
+          "id": "p07_02",
+          "shot": "medium",
+          "angle": "high",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "storage",
+          "action": "Medium-high shot: Naho ALONE (12-year-old girl, short black bob, red hairpin, white blouse with red ribbon, navy skirt) kneels on the dusty wooden floor on the right side beside an open cardboard box of childhood things, frantically digging through it with both hands, hair slightly messy, eyes urgent; scattered around her on the floor are a tin toy robot, crayons, a small ball and a wrinkled hand-drawn paper coupon with a bear face. Only one girl, no Tobi, no other people, no duplicate Naho.",
+          "background": "dim storage aisle floor, open cardboard box overflowing with old toys and papers, towering shelves blurred behind, warm lantern glow",
+          "emotion": "hurried searching",
+          "bubbles": [],
+          "negative": "Tobi, crow, two girls, duplicate Naho, extra person, second girl, split screen, collage, crowd, modern plastic toys"
+        },
+        {
+          "id": "p07_03",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Souta",
+          "flashback": true,
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "living",
+          "action": "Flashback with soft white vignette: bright modern family living room in warm evening light, exactly TWO children. Little Souta (6-year-old boy, bowl-cut black hair, oversized mustard-yellow cap, red-and-white striped T-shirt, navy shorts) stands on the LEFT proudly holding up a small wrinkled hand-drawn paper coupon with a big wobbly bear face drawn in crayon; Naho (12-year-old girl, short black bob, red hairpin, white blouse with red ribbon) sits on the sofa on the RIGHT, reading an open book and waving him away with one hand without looking up, casual dismissive expression. Exactly two children, no parents, no extra people.",
+          "background": "bright modern living room sofa, warm lamp, low table, soft white memory vignette around edges",
+          "emotion": "casual rejection",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ネエちゃん、これあげる！ なんでも一ついうこと聞く券！",
+              "text_zh": "姐姐，这个送你！可以命令我做一件事的券！",
+              "pos": [
+                0.24,
+                0.14
+              ],
+              "tail": [
+                0.28,
+                0.36
+              ],
+              "size": 0.82
+            },
+            {
+              "type": "speech",
+              "text_jp": "あとで。",
+              "text_zh": "待会儿。",
+              "pos": [
+                0.83,
+                0.12
+              ],
+              "tail": [
+                0.78,
+                0.27
+              ],
+              "size": 0.92
+            }
+          ],
+          "negative": "adult, parent, mother, father, three people, extra child, duplicate Naho, split screen, collage, printed coupon, readable text"
+        },
+        {
+          "id": "p07_04",
+          "shot": "detail",
+          "angle": "high",
+          "focus": "coupon",
+          "characters": [],
+          "location": "storage",
+          "action": "High-angle close-up still-life insert: one wrinkled child's hand-drawn paper coupon lying on the dark wooden storage floor, filling the center of the frame; the paper bears a big wobbly bear face drawn in red and blue crayon, clearly a small child's innocent drawing; two large clear teardrops are falling onto the paper and one teardrop already glistens on the paper; warm golden lantern light pooled on the coupon, blurred shelves of old umbrellas and toys in the dark background. Only the paper coupon and falling teardrops: no people, no hands, no fingers, no arms, no faces, no girl.",
+          "background": "dark wooden storage floor, warm lantern light pooled on a crayon bear coupon, blurred shelves of lost items in deep shadow",
+          "emotion": "overwhelming regret, tears falling on a cherished childish coupon",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "ぽた…",
+              "text_zh": "滴…",
+              "pos": [
+                0.78,
+                0.76
+              ],
+              "size": 40,
+              "angle": 0,
+              "style": "white"
+            }
+          ],
+          "negative": "hands, hand, fingers, arms, person, girl, Naho, woman, face, body, two coupons, multiple papers, printed coupon, readable text, letters, split screen, split panel, collage, inset, smiling, happy"
+        },
+        {
+          "id": "p07_05",
+          "shot": "wide",
+          "angle": "low",
+          "focus": "Souta",
+          "characters": [
+            "Naho"
+          ],
+          "location": "storage",
+          "action": "Wide low-angle shot looking up at the far end of the dim storage aisle: high on top of a towering shelf sits a small old wooden box with a glass front, glowing faintly pale blue; curled up inside the box is a tiny translucent ghostly figure of little Souta (bowl-cut black hair, oversized mustard-yellow cap, striped shirt) hugging his knees, motionless, eyes hidden under the cap; far below in the lower left foreground, small Naho (short black bob, red hairpin, white blouse, seen from behind and side) stands looking up at the box in shock. Cobwebs and dusty old lamps surround the high shelf. Exactly one girl below and one tiny ghost boy inside the box; no extra people, no giant face, no duplicate Naho.",
+          "background": "towering storage shelf top, small glowing wooden box with glass front, cobwebs, old lamps, dim golden light shaft, deep blue shadows",
+          "emotion": "aching discovery",
+          "bubbles": [
+            {
+              "type": "small",
+              "text_jp": "…ソウタ？",
+              "text_zh": "……宗太？",
+              "pos": [
+                0.18,
+                0.36
+              ],
+              "tail": [
+                0.26,
+                0.58
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "two girls, extra children, extra ghost, giant face, split screen, split panel, collage, inset, crowd, bright daylight"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "t4_2_1_1",
+      "scene": "storage",
+      "page_turn": "玻璃箱里的宗太轻轻抬头：“……姐姐？”",
+      "panels": [
+        {
+          "id": "p08_01",
+          "shot": "wide",
+          "angle": "low",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Tobi"
+          ],
+          "location": "storage",
+          "action": "Wide low-angle shot inside the towering storage aisle: exactly TWO characters. On the RIGHT, Naho (12-year-old girl, short black bob, red hairpin, white blouse with red ribbon, navy skirt) climbs high up a tall wooden rolling ladder, one hand reaching up toward a small wooden box with a glass front that glows faintly on a high shelf; on the lower LEFT, Tobi (tall thin crow-headed clerk, round gold spectacles, indigo uniform, navy cap) stands far below holding up a small lantern, looking up calmly. Towering shelves rise into darkness, hanging lamps and cobwebs above. Exact count: one girl on the ladder, one crow-headed clerk on the floor below; no extra people, no duplicates.",
+          "background": "tall storage shelves rising into darkness, high shelf with a small glowing wooden box, tall rolling wooden ladder, hanging lamps, deep vertical space",
+          "emotion": "frantic hope",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ソウタ！！",
+              "text_zh": "宗太！！",
+              "pos": [
+                0.68,
+                0.12
+              ],
+              "tail": [
+                0.63,
+                0.28
+              ],
+              "size": 0.92
+            }
+          ],
+          "negative": "three people, extra person, duplicate Naho, second girl, two crows, second crow, split screen, split panel, collage, floating girl"
+        },
+        {
+          "id": "p08_02",
+          "shot": "medium",
+          "angle": "high",
+          "focus": "Tobi",
+          "characters": [
+            "Tobi"
+          ],
+          "location": "storage",
+          "action": "Medium-high angle shot of Tobi ALONE below the tall shelf: tall thin crow-headed clerk with glossy black feathers, round gold spectacles, faded indigo uniform jacket, navy stationmaster cap; he looks up toward the high shelf, a small lantern held in one wing, the other wing raised to adjust his round spectacles; his beak is closed and his expression is calm, cool and slightly pitying. Towering shelves and ladder rise into shadows behind him. Only one crow-headed character, no Naho, no girl, no second crow.",
+          "background": "storage shelves rising into darkness, tall ladder, warm lantern glow from below, deep shadows",
+          "emotion": "cold rule",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "声は届きません。ここでは、彼は『物』ですから。",
+              "text_zh": "声音传不到。在这里，他只是“物品”而已。",
+              "pos": [
+                0.62,
+                0.14
+              ],
+              "tail": [
+                0.48,
+                0.36
+              ],
+              "size": 0.84
+            }
+          ],
+          "negative": "Naho, girl, two crows, second crow, extra person, split screen, collage, crowd, human face"
+        },
+        {
+          "id": "p08_03",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "storage",
+          "action": "Close-up high on the rolling ladder: Naho (short black bob, red hairpin, white blouse with red ribbon) hugs a small old wooden box with a glass front tightly against her chest and presses her forehead against the glass, eyes squeezed shut, crying hard, tears dropping onto the box; inside the glass front a tiny crouching ghostly figure of little Souta (oversized mustard-yellow cap, striped shirt, hugging his knees) is just visible, very small. Only ONE girl (Naho) plus the tiny figure inside the box; no extra people, no duplicate Naho, no Tobi.",
+          "background": "top of tall storage shelf, warm lantern glow from above, blurred deep shelves far below, dust motes",
+          "emotion": "apology",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ごめん……ソウタ……",
+              "text_zh": "对不起……宗太……",
+              "pos": [
+                0.55,
+                0.13
+              ],
+              "tail": [
+                0.68,
+                0.28
+              ],
+              "size": 0.9
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ぽつ…",
+              "text_zh": "滴…",
+              "pos": [
+                0.16,
+                0.78
+              ],
+              "size": 38,
+              "angle": 0,
+              "style": "white"
+            }
+          ],
+          "negative": "two girls, duplicate Naho, Tobi, crow, extra person, split screen, split panel, collage, smiling, happy, giant boy"
+        },
+        {
+          "id": "p08_04",
+          "shot": "reaction",
+          "angle": "high",
+          "focus": "Souta",
+          "characters": [
+            "Souta"
+          ],
+          "location": "storage",
+          "action": "Extreme close-up INSIDE the small wooden box, just ONE ghostly little boy: Souta (6-year-old boy, bowl-cut black hair, oversized mustard-yellow baseball cap, red-and-white striped T-shirt) fills the whole frame with his face and shoulders, his skin pale translucent glowing blue-white as a spirit; he lifts his head from under the cap, eyes blinking wide open with dawning wonder and recognition, one small glowing hand pressed flat against the glass in the foreground. No wooden box frame visible around the picture, no tiny figure, no miniature person, no second Souta, no full body, no Naho.",
+          "background": "soft dark blurred storage shelves far behind, pale blue-white ghostly glow around him, tiny sparkles, glass reflections in foreground",
+          "emotion": "dawning recognition",
+          "bubbles": [
+            {
+              "type": "small",
+              "text_jp": "…ネエちゃん？",
+              "text_zh": "……姐姐？",
+              "pos": [
+                0.86,
+                0.17
+              ],
+              "tail": [
+                0.72,
+                0.27
+              ],
+              "size": 0.88
+            }
+          ],
+          "negative": "two boys, duplicate Souta, second Souta, tiny figure, miniature person, small ghost, full body, glass box frame, wooden box border, Naho, girl, extra hand, extra fingers, crowd, split screen, split panel, collage, inset, solid normal skin, adult",
+          "style_override": "full-color sleek modern anime emotional anime manga panel, single close-up portrait of one ghostly boy, soft pale blue-white supernatural glow, dark storage aisle background blurred, crisp ink line art, expressive eyes, no text, no speech bubbles"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "t4_1_1_2",
+      "scene": "storage",
+      "page_turn": "“宗太！！对不起！！姐姐没有你是不行的！！” 箱子绽放出光，宗太向她伸出手。",
+      "panels": [
+        {
+          "id": "p09_01",
+          "shot": "medium",
+          "angle": "low",
+          "focus": "Tobi",
+          "characters": [
+            "Tobi"
+          ],
+          "location": "storage",
+          "action": "Medium-low angle shot of Tobi ALONE in the foreground on the LEFT: tall thin crow-headed clerk, glossy black feathers, round gold spectacles flashing with lamplight, faded indigo uniform jacket, navy stationmaster cap; he stands stern and unimpressed below the ladder, holding up a huge open ledger with one wing and pointing at it with the other; warm lantern light from below, towering storage shelves and ladder behind him. Only one crow-headed clerk, no Naho, no girl, no second crow, no extra people.",
+          "background": "storage aisle, towering shelves, wooden ladder behind, warm lantern light from below, deep shadows",
+          "emotion": "strict",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "言葉だけでは足りません。『本心』でなければ、代金になりません。",
+              "text_zh": "光说不够。必须发自真心，才能抵账。",
+              "pos": [
+                0.56,
+                0.14
+              ],
+              "tail": [
+                0.4,
+                0.37
+              ],
+              "size": 0.84
+            }
+          ],
+          "negative": "Naho, girl, two crows, second crow, extra person, split screen, collage, crowd, human face"
+        },
+        {
+          "id": "p09_02",
+          "shot": "reaction",
+          "angle": "dutch",
+          "focus": "Naho",
+          "characters": [
+            "Naho"
+          ],
+          "location": "storage",
+          "action": "Extreme close-up of Naho's face filling almost the entire frame, head tilted back: she is SCREAMING and CRYING at the top of her lungs, eyes squeezed shut tight into hard slanted lines, mouth wide open in a huge trembling wail showing teeth and tongue, tears streaming sideways from her tightly shut eyes, cheeks flushed bright red, eyebrows sharply slanted upward in anguish, short black hair whipping around her face. Behind her only dark storage shelves and dramatic white speed lines. She is clearly crying and shouting with all her might; no box in arms, no open eyes, no calm face, no closed mouth.",
+          "background": "dark storage shelves behind her, dramatic white radiating speed lines, whirling paper tags",
+          "emotion": "raw confession, wailing and screaming through tears at full volume",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "うるさい！！ ソウタ！！ ごめん！！",
+              "text_zh": "吵死了！！宗太！！对不起！！",
+              "pos": [
+                0.74,
+                0.16
+              ],
+              "tail": [
+                0.62,
+                0.42
+              ],
+              "size": 0.92
+            },
+            {
+              "type": "speech",
+              "text_jp": "ネエちゃんは、ソウタがいないとダメなんだよ！！",
+              "text_zh": "姐姐没有你是不行的啊！！",
+              "pos": [
+                0.74,
+                0.68
+              ],
+              "tail": [
+                0.64,
+                0.6
+              ],
+              "size": 0.84
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ゴォッ",
+              "text_zh": "轰",
+              "pos": [
+                0.08,
+                0.8
+              ],
+              "size": 52,
+              "angle": -10,
+              "style": "white"
+            }
+          ],
+          "negative": "open eyes, calm face, staring eyes, wide relaxed eyes, closed mouth, small mouth, slight smile, gentle expression, soft expression, serene, wide shot, full body, medium shot, box in arms, split screen, split panel, split image, vertical divider, two panels, collage, inset, two girls, duplicate Naho, Tobi, crow, second person, crowd",
+          "style_override": "full-color sleek modern anime exaggerated comedic anime manga panel, bold clean ink outlines, intense cartoon facial expressions, wide open shouting mouth, bright red cheeks, dynamic energetic staging, saturated bright colors, white impact speed lines, no text, no speech bubbles"
+        },
+        {
+          "id": "p09_03",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Souta",
+          "characters": [
+            "Tobi",
+            "Naho",
+            "Souta"
+          ],
+          "location": "storage",
+          "action": "Wide dramatic shot, exactly THREE characters: a blinding burst of warm white-gold light explodes upward from the small wooden box in Naho's arms on the left-center; Naho (short black bob, red hairpin, white blouse with red ribbon) holds the glowing box and reaches toward the light; inside the light, a tiny glowing ghostly figure of little Souta (oversized mustard-yellow cap, striped shirt) floats up and reaches one small hand out toward Naho; on the right in the background Tobi (crow-headed clerk, indigo uniform, round gold spectacles, navy stationmaster cap firmly ON his head) braces himself as shelves shake and paper tags fly through the air like confetti. Exactly three characters: Naho, tiny glowing Souta, and ONE single Tobi; no extra crow, no second Tobi, no extra cap, no floating hat, no duplicate.",
+          "background": "storage aisle filled with blinding white-gold light, flying paper tags, trembling towering shelves, swirling dust and lamp glow",
+          "emotion": "release",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ネエちゃん！！",
+              "text_zh": "姐姐！！",
+              "pos": [
+                0.26,
+                0.13
+              ],
+              "tail": [
+                0.36,
+                0.34
+              ],
+              "size": 0.95
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "パアッ!!",
+              "text_zh": "哗——！！",
+              "pos": [
+                0.8,
+                0.72
+              ],
+              "size": 56,
+              "angle": 8,
+              "style": "white"
+            }
+          ],
+          "negative": "extra cap, floating cap, second cap, two hats, second crow, two crows, duplicate Tobi, extra Tobi, second clerk, fourth person, extra people, duplicate Naho, second girl, second Souta, two boys, split screen, split panel, collage, inset, dark dull light, crowd"
+        },
+        {
+          "id": "p09_04",
+          "shot": "close",
+          "angle": "high",
+          "focus": "stamp",
+          "characters": [],
+          "location": "storage",
+          "action": "Extreme close-up high angle of the open ledger on the wooden counter: a dark feathered wing enters from the left holding a wooden rubber stamp and presses it firmly down onto the page beside a freshly drawn straight ink line, leaving a dark ink stamp mark; a single glistening tear falls from above onto the paper near the stamp. Only the ledger page, one feathered wing holding the stamp, and one falling teardrop; no people, no faces, no full crow figure, no Naho.",
+          "background": "old ledger page with ruled columns and illegible ink script, dark wooden counter edge, warm lantern glow, single falling teardrop",
+          "emotion": "the fee is paid",
+          "bubbles": [
+            {
+              "type": "small",
+              "text_jp": "…代金、確かに。返却します。",
+              "text_zh": "……代价，确认收到。现在返还。",
+              "pos": [
+                0.42,
+                0.12
+              ],
+              "tail": [
+                0.36,
+                0.32
+              ],
+              "size": 0.88
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ドン",
+              "text_zh": "咚",
+              "pos": [
+                0.78,
+                0.72
+              ],
+              "size": 50,
+              "angle": -6,
+              "style": "white"
+            }
+          ],
+          "negative": "Naho, girl, face, full crow, two wings, two hands, readable english text, modern stamp, split screen, split panel, collage, inset, multiple stamps"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout": "t5_2_1_2",
+      "scene": "booth_evening",
+      "page_turn": "雨停了，姐弟重逢；但回头时，那间小屋已经消失不见。",
+      "panels": [
+        {
+          "id": "p10_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Souta",
+          "characters": [
+            "Souta",
+            "Naho"
+          ],
+          "location": "booth",
+          "action": "Wide shot after the rain: golden evening sunlight breaks through parting clouds over the riverside; the tiny old wooden Lost and Found booth stands at the left with its door flung open, and little Souta (6-year-old boy, bowl-cut black hair, oversized mustard-yellow cap askew, red-and-white striped T-shirt, navy shorts) tumbles out of the doorway on the LEFT, tears streaming, arms spread wide, running toward Naho; Naho (12-year-old girl, short black bob, red hairpin, white blouse with red ribbon, navy skirt) kneels on the RIGHT with open arms, tears in her eyes, smiling through them. Exactly two people: one little boy on the left, one girl on the right; no extra people, no duplicate characters, warm golden wet ground reflections.",
+          "background": "riverside path after rain, golden evening sun breaking through clouds, tiny old wooden booth with open door at left, wet ground reflecting golden light",
+          "emotion": "joyful reunion",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ネエちゃあん！！",
+              "text_zh": "姐姐——！！",
+              "pos": [
+                0.32,
+                0.12
+              ],
+              "tail": [
+                0.42,
+                0.34
+              ],
+              "size": 1.05
+            }
+          ],
+          "negative": "three people, extra person, duplicate Naho, duplicate Souta, two boys, two girls, adult, crowd, split screen, split panel, collage, night darkness"
+        },
+        {
+          "id": "p10_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "booth",
+          "action": "Medium shot on the wet riverside path in soft golden evening light, exactly TWO characters hugging: Naho (short black bob, red hairpin, white blouse with red ribbon, navy skirt) kneels on the RIGHT and wraps her arms tightly around little Souta on the LEFT; Souta (bowl-cut black hair, oversized mustard-yellow cap, red-and-white striped T-shirt) buries his face against her shoulder, crying, his small hands gripping her blouse; Naho's eyes are squeezed shut with tears streaming down her cheeks. Booth edge and warm sky behind. Exactly one girl on the right and one little boy on the left; no extra people, no duplicate characters.",
+          "background": "riverside path, soft golden evening light after rain, edge of wooden booth, glistening wet ground, blurred trees",
+          "emotion": "crying together",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "どこ行ってたの！？ ずっと探したんだよ！！",
+              "text_zh": "你去哪了！？我找了你好久！！",
+              "pos": [
+                0.66,
+                0.12
+              ],
+              "tail": [
+                0.56,
+                0.34
+              ],
+              "size": 0.86
+            }
+          ],
+          "negative": "three people, extra person, duplicate Naho, duplicate Souta, two boys, two girls, adult, crowd, split screen, collage, smiling happily"
+        },
+        {
+          "id": "p10_03",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "booth",
+          "action": "Close-up reaction shot on the wet riverside path, exactly TWO characters: Naho (short black bob, red hairpin, white blouse with red ribbon) on the RIGHT pulls back slightly and blinks down at Souta in genuine surprise, eyes wide, tear tracks on her cheeks; little Souta (bowl-cut black hair, oversized mustard-yellow cap, striped T-shirt) on the LEFT clings tightly to her blouse, eyes shut tight, face scrunched up as he sobs angrily into her shoulder. Soft golden blurred riverside behind. Exactly one girl on the right and one little boy on the left; no extra people, no duplicates, no Tobi.",
+          "background": "soft blurred golden evening riverside, warm bokeh, wet path",
+          "emotion": "surprised tenderness",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…え、ソウタが探してたの？",
+              "text_zh": "……诶，是宗太在找我？",
+              "pos": [
+                0.68,
+                0.14
+              ],
+              "tail": [
+                0.58,
+                0.36
+              ],
+              "size": 0.88
+            },
+            {
+              "type": "shout",
+              "text_jp": "あたりまえでしょ！！",
+              "text_zh": "当然啦！！",
+              "pos": [
+                0.22,
+                0.16
+              ],
+              "tail": [
+                0.32,
+                0.38
+              ],
+              "size": 0.86
+            }
+          ],
+          "negative": "Tobi, crow, three people, extra person, duplicate Naho, duplicate Souta, two boys, two girls, crowd, split screen, collage"
+        },
+        {
+          "id": "p10_04",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Tobi",
+          "characters": [
+            "Tobi",
+            "Naho",
+            "Souta"
+          ],
+          "location": "booth",
+          "action": "Medium shot at the booth door in warm evening light, exactly THREE characters: on the LEFT, Tobi (tall thin crow-headed clerk, round gold spectacles, indigo uniform jacket, navy stationmaster cap back on his head) stands at the booth doorway holding a paper and wooden rubber stamp, giving a small satisfied nod; on the RIGHT, Naho (short black bob, red hairpin, white blouse with red ribbon) blushes pink and looks away embarrassed, one hand holding the hand of little Souta (bowl-cut black hair, oversized mustard-yellow cap, striped T-shirt) who stands at the lower right beside her. One crow-headed clerk on the left, one girl on the right, one little boy at the lower right; no extra people, no duplicates.",
+          "background": "old wooden booth door, riverside path, golden evening glow after rain, wet reflections",
+          "emotion": "dry warmth",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "はい、お返しします。……次はもっと、大事に。",
+              "text_zh": "好，还给你。……下次要更珍惜一点。",
+              "pos": [
+                0.26,
+                0.12
+              ],
+              "tail": [
+                0.34,
+                0.34
+              ],
+              "size": 0.82
+            },
+            {
+              "type": "small",
+              "text_jp": "う…うるさいな。",
+              "text_zh": "要……要你管。",
+              "pos": [
+                0.76,
+                0.14
+              ],
+              "tail": [
+                0.64,
+                0.36
+              ],
+              "size": 0.86
+            }
+          ],
+          "negative": "four people, extra person, duplicate Naho, duplicate Souta, second crow, two crows, two boys, extra girl, crowd, split screen, collage"
+        },
+        {
+          "id": "p10_05",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "river",
+          "action": "Wide evening establishing shot of the riverside shopping street in golden hour: at the RIGHT, small figures of Naho (short black bob, red hairpin, white blouse, navy skirt) and little Souta (mustard-yellow cap, striped shirt, navy shorts) walk away hand in hand down the wet path, seen mostly from behind; Naho glances back over her shoulder toward the LEFT at an EMPTY grassy bank beside the river where an old booth clearly no longer stands—only grass, weeds and damp earth remain. Long warm shadows, glowing sunset clouds, string of old shop lights. Only two small figures, no other people, no booth, no building on the grassy bank, no crowd.",
+          "background": "riverside shopping street in golden hour, empty grassy bank by the river with no booth, old shop fronts, wet path reflecting warm sky, long shadows, sunset clouds",
+          "emotion": "bittersweet warmth",
+          "bubbles": [],
+          "captions": [
+            {
+              "text_jp": "小屋は、もうどこにもなかった。",
+              "text_zh": "那间小屋，已经哪里都找不到了。",
+              "pos": [
+                0.2,
+                0.12
+              ],
+              "size": 0.88
+            }
+          ],
+          "negative": "wooden booth, hut, building on grass, three people, extra people, crowd, duplicate Naho, duplicate Souta, adult, split screen, collage, night darkness, rainy sky"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout": "t5_1_2_2",
+      "scene": "living_night",
+      "page_turn": "宗太把那张“可以命令我做一件事”的券推了过来：“今天到期哦。”",
+      "panels": [
+        {
+          "id": "p11_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "living",
+          "action": "Wide cozy kitchen shot at night, exactly TWO characters: Naho (12-year-old girl, short black bob, red hairpin, white blouse with red ribbon, navy skirt) stands on the RIGHT at the open refrigerator, taking out a pudding cup, warm fridge light on her face; little Souta (6-year-old boy, bowl-cut black hair, oversized mustard-yellow cap, red-and-white striped T-shirt, navy shorts) stands beside her on the LEFT on tiptoe, hands on the counter, watching the pudding with sparkling excited eyes. The refrigerator door is covered with colorful children's crayon drawings. Warm kitchen light, cozy night. Exactly one girl on the right and one little boy on the left; no other people, no duplicates.",
+          "background": "cozy Japanese kitchen at night, open refrigerator glowing warmly, refrigerator door covered with colorful child's crayon drawings, wooden cabinets, warm lamp light",
+          "emotion": "domestic peace",
+          "bubbles": [],
+          "negative": "adult, parent, mother, father, three people, extra person, duplicate Naho, duplicate Souta, two boys, crowd, split screen, collage, daytime, third person"
+        },
+        {
+          "id": "p11_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "living",
+          "action": "Medium shot at the kitchen counter at night, exactly TWO characters: Naho (short black bob, red hairpin, white blouse with red ribbon) sits on the RIGHT with a reluctant sigh, carefully scraping exactly half of a pudding cup onto a small plate and pushing the plate toward the left; little Souta (bowl-cut black hair, oversized mustard-yellow cap, striped T-shirt) sits on the LEFT, leaning in, watching the spoon with intense concentration, mouth slightly open. One girl on the right, one little boy on the left; no extra people, no duplicates.",
+          "background": "warm kitchen counter at night, pudding cup, small white plate, spoon, wooden table, cozy lamp light",
+          "emotion": "reluctant generosity",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……半分な。",
+              "text_zh": "……只有一半。",
+              "pos": [
+                0.68,
+                0.14
+              ],
+              "tail": [
+                0.58,
+                0.36
+              ],
+              "size": 0.95
+            }
+          ],
+          "negative": "third person, extra person, duplicate Naho, duplicate Souta, two boys, adult, crowd, split screen, collage, big feast"
+        },
+        {
+          "id": "p11_03",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Souta",
+          "characters": [
+            "Souta"
+          ],
+          "location": "living",
+          "action": "Close-up reaction shot of little Souta ALONE: 6-year-old boy, bowl-cut black hair, oversized mustard-yellow cap, red-and-white striped T-shirt, positioned on the LEFT and center, staring up toward the right at Naho with narrow narrowed suspicious eyes, head tilted to one side, lips pursed in distrust, not touching the plate in front of him. Warm blurred kitchen background. Only one little boy, no Naho, no adult, no extra faces, no duplicate Souta.",
+          "background": "soft blurred warm kitchen at night, cozy bokeh, refrigerator glow",
+          "emotion": "suspicious",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ネエちゃん、頭打った？",
+              "text_zh": "姐姐，你撞到头了吗？",
+              "pos": [
+                0.3,
+                0.13
+              ],
+              "tail": [
+                0.42,
+                0.36
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "Naho, girl, adult, two boys, duplicate Souta, extra person, split screen, split panel, collage, happy smile, sparkling eyes"
+        },
+        {
+          "id": "p11_04",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "living",
+          "action": "Close-up comic reaction shot at the kitchen counter, exactly TWO characters: on the LEFT, little Souta (bowl-cut black hair, oversized mustard-yellow cap, striped T-shirt) happily stuffs a big spoonful of pudding into his mouth, cheeks puffed, eyes closed in bliss; on the RIGHT, Naho (short black bob, red hairpin, white blouse with red ribbon) leans in with a comic red anger-vein mark popping on her temple and an annoyed glare, mouth open scolding him, yet the corner of her mouth softens fondly. Exactly one little boy on the left and one girl on the right; no extra people, no duplicates.",
+          "background": "warm kitchen counter at night, pudding cup and small plate, wooden table, cozy lamp light",
+          "emotion": "annoyed but fond",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "食べるなら食え！",
+              "text_zh": "要吃就吃！",
+              "pos": [
+                0.68,
+                0.12
+              ],
+              "tail": [
+                0.58,
+                0.34
+              ],
+              "size": 0.95
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "もぐもぐ",
+              "text_zh": "吧唧吧唧",
+              "pos": [
+                0.2,
+                0.78
+              ],
+              "size": 36,
+              "angle": -6,
+              "style": "white"
+            }
+          ],
+          "negative": "third person, extra person, duplicate Naho, duplicate Souta, two boys, adult, crowd, split screen, collage, genuinely cruel anger"
+        },
+        {
+          "id": "p11_05",
+          "shot": "detail",
+          "angle": "high",
+          "focus": "coupon",
+          "characters": [],
+          "location": "living",
+          "action": "High-angle close-up detail on the warm wooden table at night: a little boy's small hand in a red-and-white striped sleeve enters from the LEFT and pushes a wrinkled child's hand-drawn paper coupon across the table toward the viewer; the coupon has a big wobbly bear face drawn in red and blue crayon, clearly a child's drawing, with a tiny pudding crumb on one corner; a pudding cup edge and spoon blurred at the top. Only the small hand, coupon and tabletop, no faces, no full people, no other characters.",
+          "background": "warm wooden table at night, hand-drawn bear coupon, tiny pudding crumb, blurred pudding cup, cozy lamp light",
+          "emotion": "innocent gift",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "はい、これ。期限今日までだから。",
+              "text_zh": "给，这个。今天到期哦。",
+              "pos": [
+                0.44,
+                0.13
+              ],
+              "tail": [
+                0.24,
+                0.32
+              ],
+              "size": 0.86
+            }
+          ],
+          "negative": "girl, woman, Naho, face, full boy, two hands, extra fingers, readable text, printed coupon, split screen, split panel, collage, inset"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout": "t5_2_2_1",
+      "scene": "river_sunny",
+      "page_turn": "（完）姐弟俩用“券”回到小屋原址；结尾回到吵吵闹闹的布丁日常。",
+      "panels": [
+        {
+          "id": "p12_01",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "river",
+          "action": "Wide sunny afternoon on the riverside shopping street, exactly TWO characters walking toward the viewer side by side: on the RIGHT, Naho (12-year-old girl, short black bob, red hairpin, white blouse with red ribbon, navy skirt) holds up a wrinkled hand-drawn paper coupon with a bear face to the sunlight, smiling softly; on the LEFT, little Souta (6-year-old boy, bowl-cut black hair, oversized mustard-yellow cap, red-and-white striped T-shirt, navy shorts) walks with both hands behind his head, grinning proudly. Old warm-colored shops, blue sky with white clouds, green grassy riverbank and sparkling river behind. Exactly one girl on the right and one little boy on the left; no extra people, no duplicates.",
+          "background": "sunny riverside shopping street, warm old shops, green grassy bank, blue river, blue sky with white clouds, bright afternoon light",
+          "emotion": "lighthearted",
+          "bubbles": [],
+          "negative": "three people, extra person, duplicate Naho, duplicate Souta, two boys, two girls, adult, crowd, split screen, collage, rainy sky"
+        },
+        {
+          "id": "p12_02",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "river",
+          "action": "Medium shot on the sunny riverside street, exactly TWO characters: Naho (short black bob, red hairpin, white blouse with red ribbon) on the RIGHT turns toward Souta, holding the wrinkled hand-drawn bear coupon carefully in both hands with a hesitant, uncertain expression, eyebrows slightly raised; little Souta (bowl-cut black hair, oversized mustard-yellow cap, striped T-shirt) on the LEFT grins proudly with both hands on his hips, chest puffed out, very pleased with himself. Old shop fronts and river behind. Exactly one girl on the right and one little boy on the left; no extra people, no duplicates.",
+          "background": "sunny riverside shopping street, warm shop fronts, blue sky, green bank, bright afternoon",
+          "emotion": "hesitant and proud",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "これ……使っていいの？",
+              "text_zh": "这个……我可以用吗？",
+              "pos": [
+                0.82,
+                0.09
+              ],
+              "tail": [
+                0.74,
+                0.22
+              ],
+              "size": 0.82
+            },
+            {
+              "type": "speech",
+              "text_jp": "いいよ！ なんでも一つ！",
+              "text_zh": "可以啊！任意一件事！",
+              "pos": [
+                0.22,
+                0.14
+              ],
+              "tail": [
+                0.32,
+                0.36
+              ],
+              "size": 0.9
+            }
+          ],
+          "negative": "three people, extra person, duplicate Naho, duplicate Souta, two boys, two girls, adult, crowd, split screen, collage"
+        },
+        {
+          "id": "p12_03",
+          "shot": "medium",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "river",
+          "action": "Medium shot on the sunny riverside street, exactly TWO characters: Naho (short black bob, red hairpin, white blouse with red ribbon) on the RIGHT points with one hand toward an EMPTY grassy patch between two old shops where a little booth clearly no longer exists—only grass, weeds and bare earth; little Souta (bowl-cut black hair, oversized mustard-yellow cap, striped T-shirt) on the LEFT tilts his head looking at the empty spot, puzzled, hands in his pockets. No booth, no hut, no building on the grassy gap. Exactly one girl on the right and one little boy on the left; no extra people, no duplicates.",
+          "background": "two old riverside shops with an empty grassy gap between them, bare earth patch, green weeds, blue sky, sunny afternoon",
+          "emotion": "gentle bittersweet warmth",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "じゃあ……ここに、また来よう。",
+              "text_zh": "那么……这里，我们再一起来吧。",
+              "pos": [
+                0.82,
+                0.09
+              ],
+              "tail": [
+                0.74,
+                0.24
+              ],
+              "size": 0.8
+            },
+            {
+              "type": "speech",
+              "text_jp": "？ なんもないけど。",
+              "text_zh": "？可是这里什么都没有啊。",
+              "pos": [
+                0.22,
+                0.15
+              ],
+              "tail": [
+                0.32,
+                0.37
+              ],
+              "size": 0.86
+            }
+          ],
+          "negative": "wooden booth, hut, building in gap, three people, extra person, duplicate Naho, duplicate Souta, adult, crowd, split screen, collage"
+        },
+        {
+          "id": "p12_04",
+          "shot": "close",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "river",
+          "action": "Close-up on the sunny riverside, exactly TWO characters: Naho (short black bob, red hairpin, white blouse with red ribbon) on the RIGHT smiles warmly down at little Souta on the LEFT, one hand gently ruffling his oversized mustard-yellow baseball cap; little Souta (bowl-cut black hair, red-and-white striped T-shirt) looks up at her surprised, cheeks slightly puffed, eyes wide and soft. Warm golden afternoon light, soft blurred river and shops behind. Exactly one girl on the right and one little boy on the left; no extra people, no duplicates.",
+          "background": "soft blurred sunny riverside, sparkling river bokeh, warm afternoon glow",
+          "emotion": "gratitude",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "いいの。",
+              "text_zh": "没关系。",
+              "pos": [
+                0.86,
+                0.1
+              ],
+              "tail": [
+                0.8,
+                0.22
+              ],
+              "size": 0.9
+            },
+            {
+              "type": "speech",
+              "text_jp": "……ソウタ、今日はありがとう。",
+              "text_zh": "……宗太，今天谢谢你。",
+              "pos": [
+                0.57,
+                0.11
+              ],
+              "tail": [
+                0.69,
+                0.24
+              ],
+              "size": 0.78
+            },
+            {
+              "type": "small",
+              "text_jp": "？ なんで？",
+              "text_zh": "？干吗谢我？",
+              "pos": [
+                0.22,
+                0.15
+              ],
+              "tail": [
+                0.32,
+                0.37
+              ],
+              "size": 0.86
+            }
+          ],
+          "negative": "three people, extra person, duplicate Naho, duplicate Souta, two boys, two girls, adult, crowd, split screen, collage, sad crying"
+        },
+        {
+          "id": "p12_05",
+          "shot": "wide",
+          "angle": "eye",
+          "focus": "Naho",
+          "characters": [
+            "Naho",
+            "Souta"
+          ],
+          "location": "living",
+          "action": "Wide comedic shot in the cozy kitchen at night, exactly TWO characters: the refrigerator door is wide open showing exactly TWO pudding cups sitting on the shelf; on the LEFT, little Souta (bowl-cut black hair, oversized mustard-yellow cap, striped T-shirt) has already grabbed one pudding and stuffs it into his mouth, cheeks puffed, eyes closed in bliss, one foot lifted to run; on the RIGHT, Naho (short black bob, red hairpin, white blouse with red ribbon) lunges toward him in explosive comic fury, eyebrows sharply angled down, mouth wide open shouting, arms outstretched to grab him, a red cartoon anger vein mark popping on her temple. One girl on the right and one little boy on the left; no extra people, no duplicates.",
+          "background": "cozy kitchen at night, open refrigerator glowing, pudding cups on fridge shelf, warm lamp light, dynamic comic motion lines",
+          "emotion": "back to normal chaos",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "あっ！！ ソウタ！！",
+              "text_zh": "啊！！宗太！！",
+              "pos": [
+                0.68,
+                0.11
+              ],
+              "tail": [
+                0.58,
+                0.3
+              ],
+              "size": 1.0
+            },
+            {
+              "type": "small",
+              "text_jp": "もぐもぐ",
+              "text_zh": "吧唧吧唧",
+              "pos": [
+                0.15,
+                0.27
+              ],
+              "tail": [
+                0.25,
+                0.39
+              ],
+              "size": 0.85
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ダッ",
+              "text_zh": "冲",
+              "pos": [
+                0.46,
+                0.78
+              ],
+              "size": 48,
+              "angle": -8,
+              "style": "white"
+            }
+          ],
+          "captions": [
+            {
+              "text_jp": "やっぱり、うるさい弟だった。",
+              "text_zh": "果然，还是个吵人的弟弟。",
+              "pos": [
+                0.2,
+                0.82
+              ],
+              "style": "black",
+              "size": 0.9
+            }
+          ],
+          "negative": "three people, extra person, duplicate Naho, duplicate Souta, two boys, adult, crowd, split screen, collage, calm Naho, smiling Naho"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "work_id": "oneshot_hell",
+  "title_jp": "地獄の面接、はじめます",
+  "title_zh": "地狱面试，现在开始",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "Style: 2025 modern top-Pixiv full-color dark-comedy anime key visual manga: crisp bold black ink lineart with lively tapered strokes, clean flat cel shading, hard-edged 2-tone shadows, vivid infernal palette of ember red, lava orange and charcoal black contrasted with sickly mint-green ghost accents and clean cream office highlights, sharp expressive anime eyes, exaggerated comedic faces, clean graphic office backgrounds with warm lava glow, no text, no speech bubbles",
+  "negative": "monochrome, greyscale, black and white, lineart only, 3d, cgi, photorealistic, blurry, lowres, text, letters, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage, inset image, duplicate person, two views, glossy digital painting, airbrushed gradients, 3D render, plastic skin sheen, generic AI anime polish, Studio Ghibli, Ghibli style, watercolor painting, gouache illustration, storybook art, children's picture book, soft pastel painterly, loose wash, muddy muted colors",
+  "visual_style": "v10 modern Pixiv full-color dark-comedy manga: crisp bold ink, flat cel shading, hard-edged 2-tone shadows, ember red/lava orange + charcoal + mint ghost accents",
+  "cast_axis": "In the interview room, Beru is usually on the LEFT behind/beside her desk and Kondo on the RIGHT. Keep Beru left, Kondo right in two-shots unless the action states otherwise. Kondo's thin silver round glasses, loosened black necktie and worn black document folder are always present; Beru's two small curved black horns, short choppy white hair, gold eyes, pointed ears, black tail with spade tip and flame-shaped lapel pin are always present.",
+  "target_panels_per_page": 5,
+  "notes": "v10 10-page full-color dark comedy oneshot: a 29-year-old salaryman who died of overwork wakes up in Hell's waiting room for a job interview. The interview is actually an afterlife counseling test for overwork victims; refusing overtime passes him to Heaven; he then negotiates a job reforming Heaven's labor conditions.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Cover illustration, 2025 modern top-Pixiv full-color dark-comedy anime key visual: crisp bold black ink lineart, flat cel shading, hard-edged 2-tone shadows, vivid infernal palette of ember red and lava orange with mint-green ghost accents. Beru, a cheerful demon HR interviewer with pale lavender-gray skin, short choppy white hair, two small curved black horns, pointed ears, sharp gold eyes, one small fang, black blazer over a crisp crimson shirt, a flame-shaped lapel pin, holding a clipboard with a flaming clip, leaning forward on the left with a big mischievous grin; Kondo, a 29-year-old dead salaryman ghost with pale mint-blue skin, messy black hair, thin silver round glasses, rumpled white dress shirt, loosened black necktie, grey slacks, clutching a worn black document folder, standing stiffly on the right sweating with a deadpan panicked face; behind them an infernal HR office with charcoal desk, stacks of documents and a tall arched window glowing with molten lava, open space across the top quarter for the title, no text, no letters, no speech bubbles",
+  "cover_negative": "3d, cgi, blurry, lowres, text, watermark, extra fingers, bad anatomy, Studio Ghibli, watercolor, painterly, storybook, soft pastel, round cheeks",
+  "max_refs": 2,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.52,
+  "panel_steps": 8,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 7,
+  "small_candidates": 2,
+  "hero_megapixels": 0.75,
+  "hero_steps": 9,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 8,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 9,
+  "afterword_jp": "地獄の面接、はじめます、最後までお付き合いいただきありがとうございます。\n残業も休日出勤も、魂が悲鳴を上げる前に“ちょっと待って”と言える世の中になりますように。\nコンドウさんの新しい定時退社ライフに、乾杯。",
+  "afterword_zh": "感谢陪《地狱面试，现在开始》走到最后。\n愿这个世界，在灵魂发出哀鸣之前，每个人都能对加班和休息日出勤说一句“等一下”。\n为近藤先生全新的准时下班生活，干杯。"
+}

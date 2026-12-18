@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.DS_Store
+Thumbs.db
+*.tmp
+works/*/panels/candidates/
+works/*/covers/candidates/
+works/*/qa/candidates/
+works/*/qa/panels_p*.jpg
+fonts/*.ttf
+fonts/*.otf
+works/*/generation_log.jsonl
+
+works/*/panels/prompts/

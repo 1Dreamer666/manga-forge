@@ -1,0 +1,44 @@
+{
+  "characters": {
+    "Mio": {
+      "name_jp": "ミオ",
+      "name_zh": "小澪",
+      "appearance": "Mio, a 17-year-old ghost girl with long wavy deep-teal hair reaching her waist, big bright turquoise eyes with sparkling highlights, pale skin, wearing a white short-sleeved summer sailor blouse with a pale-blue collar and a blue ribbon, a light-blue pleated skirt, a wide straw sunhat with a sky-blue ribbon and a small sunflower on the band, bare feet; a tiny glowing pale-blue will-o-wisp orb floats near her shoulder",
+      "personality": "cheerful, mischievous, loves summer and snacks, a little lonely; died right before summer vacation and tries to cram every summer joy into one season",
+      "sheet_prompt": "Full-color modern anime character design reference, exactly one single character only, full body standing facing viewer: Mio, a 17-year-old ghost girl with long wavy deep-teal hair reaching her waist, big bright turquoise eyes, pale skin, white short-sleeved summer sailor blouse with pale-blue collar and blue ribbon, light-blue pleated skirt, wide straw sunhat with sky-blue ribbon and a small sunflower, bare feet, a tiny glowing pale-blue will-o-wisp orb floating near her shoulder, cheerful bright smile, crisp bold black ink lineart with tapered strokes, flat cel shading, hard-edged 2-tone shadows, vivid summer colors, clean pure white background, no text, no speech bubbles, no frame, no multiple views, no other characters",
+      "anchor_prompts": [
+        "Full-color modern anime character expression shot, one single character only, half body: Mio the ghost girl with long wavy deep-teal hair, big turquoise eyes, straw sunhat with sky-blue ribbon and sunflower, white summer sailor blouse with blue ribbon, laughing joyfully with closed eyes and both hands raised, crisp bold ink lineart, flat cel shading, vivid summer colors, clean white background, no text, no speech bubbles, no frame, no other characters",
+        "Full-color modern anime character expression shot, one single character only, half body: Mio the ghost girl with long wavy deep-teal hair, straw sunhat, white summer sailor blouse, making a comical spooky face with shadowed hollow eyes and a wide mischievous grin, flickering pale-blue ghost aura, crisp bold ink lineart, flat cel shading, clean white background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    },
+    "Sota": {
+      "name_jp": "ソウタ",
+      "name_zh": "飒太",
+      "appearance": "Sota, a 17-year-old high school boy with short spiky black hair and one stubborn cowlick on top, sharp amber eyes, light tan skin, wearing an open white short-sleeved school shirt over an orange T-shirt with a small white spiral print, dark navy shorts, a red wristband on his left wrist",
+      "personality": "deadpan, practical, easily annoyed on the outside but kind underneath; the only living person who can see Mio",
+      "sheet_prompt": "Full-color modern anime character design reference, exactly one single character only, full body standing facing viewer: Sota, a 17-year-old high school boy with short spiky black hair and one stubborn cowlick on top, sharp amber eyes, light tan skin, open white short-sleeved school shirt over an orange T-shirt with a small white spiral print, dark navy shorts, red wristband on his left wrist, relaxed slouch, crisp bold black ink lineart with tapered strokes, flat cel shading, hard-edged 2-tone shadows, vivid summer colors, clean pure white background, no text, no speech bubbles, no frame, no multiple views, no other characters",
+      "anchor_prompts": [
+        "Full-color modern anime character expression shot, one single character only, half body: Sota the high school boy with short spiky black hair and cowlick, sharp amber eyes, open white shirt over orange T-shirt, deadpan unimpressed expression with half-lidded eyes, arms crossed, crisp bold ink lineart, flat cel shading, clean white background, no text, no speech bubbles, no frame, no other characters",
+        "Full-color modern anime character expression shot, one single character only, half body: Sota the high school boy with short spiky black hair and cowlick, amber eyes, open white shirt over orange T-shirt, panicking with wide eyes and cold sweat drops, hands up, crisp bold ink lineart, flat cel shading, clean white background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    }
+  },
+  "locations": {
+    "room": {
+      "description": "Sota's small Japanese bedroom on a summer afternoon: wooden floor, low table on the right with a plate of watermelon slices and a glass of iced tea, an electric fan, a study desk with an open workbook, an open window with a clear blue sky and white clouds, pale curtains, a bookshelf, warm sunlight pooling on the floor",
+      "prompt": "Full-color modern anime background illustration, Sota's small Japanese bedroom on a summer afternoon, wooden floor, low table with watermelon slices and iced tea on the right, electric fan, study desk with an open workbook, open window with clear blue sky and white clouds, pale curtains, bookshelf, warm sunlight pooling on the floor, crisp bold ink lineart, flat cel shading, vivid bright summer colors, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "school": {
+      "description": "a Japanese high school classroom in summer: rows of wooden desks, a green blackboard, open windows with white curtains and a clear blue sky, a ceiling fan, sunlight patches on the floor",
+      "prompt": "Full-color modern anime background illustration, a Japanese high school classroom in summer, rows of wooden desks, green blackboard, open windows with white curtains and clear blue sky, ceiling fan, sunlight patches on the floor, crisp bold ink lineart, flat cel shading, vivid bright summer colors, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "hallway_night": {
+      "description": "a dark Japanese high school hallway at night: cold blue moonlight through tall windows, rows of classroom doors, polished floor reflecting the moon, long deep shadows",
+      "prompt": "Full-color modern anime background illustration, a dark Japanese high school hallway at night, cold blue moonlight through tall windows, rows of classroom doors, polished floor reflecting the moonlight, long deep shadows, crisp bold ink lineart, flat cel shading with hard-edged shadows, moody blue and teal palette, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "festival": {
+      "description": "a seaside summer festival street at night: rows of food stalls with red paper lanterns, warm glowing gold lights, a shrine gate, the dark sea and distant colorful fireworks in the night sky",
+      "prompt": "Full-color modern anime background illustration, a seaside summer festival street at night, rows of food stalls with red paper lanterns, warm glowing gold lights, a shrine gate, the dark sea and distant colorful fireworks in the night sky, crisp bold ink lineart, flat cel shading, vivid warm lantern glow against deep blue night, no people, no text, no speech bubbles, wide shot, no frame"
+    }
+  }
+}

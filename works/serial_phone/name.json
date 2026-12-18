@@ -1,0 +1,2121 @@
+{
+  "work_id": "serial_phone",
+  "title_jp": "明日のわたしへ",
+  "title_zh": "给明天的我",
+  "kind": "serial",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "rui_room",
+      "page_role": "hook",
+      "page_turn": "送信者は——“明日のわたし”。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rui_room",
+          "expected_people": 1,
+          "action": "Rainy night in Rui's bedroom; Rui sits on her bed on the right hugging a pillow with her knees up, staring at a cracked smartphone in a red case glowing on the mattress beside her; rain streaks down the dark window on the left, city lights blurred beyond the glass, cool blue shadows and a warm desk lamp",
+          "background": "bedroom, bed with dark teal blanket, rain-streaked window with blurred city lights, desk lamp, cool blue night",
+          "emotion": "uneasy midnight",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "梅雨のある夜。放置していた古いスマホが、突然光った。",
+              "text_zh": "梅雨时节的一个夜晚。被我丢在一边的旧手机，突然亮了。",
+              "pos": [
+                0.5,
+                0.11
+              ],
+              "size": 0.9
+            }
+          ],
+          "quality": "hero",
+          "composition": "Rui on the right side of the bed, glowing phone on the mattress, rain window filling the left third",
+          "lighting": "cold blue night with warm lamp and cyan phone glow"
+        },
+        {
+          "id": "p01_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rui_room",
+          "expected_people": 1,
+          "action": "Close-up of Rui's face lit from below by cold blue phone light, amber eyes wide with disbelief, lips slightly parted, her short choppy black bob and red paperclip hairpin catching the glow; dark rainy window behind",
+          "background": "dark bedroom background, rain-streaked window bokeh, cold blue phone glow on her face",
+          "emotion": "disbelief",
+          "bubbles": [
+            {
+              "type": "shaky",
+              "text_jp": "……わたし、から？",
+              "text_zh": "……我自己发的？",
+              "pos": [
+                0.3,
+                0.22
+              ],
+              "size": 0.95,
+              "tail": [
+                0.48,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rui_room",
+          "expected_people": 1,
+          "action": "Close-up of the cracked smartphone in a red case resting on the dark teal blanket, its screen glowing cold white-blue in the dark, Rui's trembling fingers hovering above it; faint message glow visible only as light, no readable text",
+          "background": "dark bed sheet, cracked red-cased phone glowing, rain shadows",
+          "emotion": "ominous message",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "明日12時、屋上のフェンスに触らないで。",
+              "text_zh": "明天12点，不要碰屋顶的围栏。",
+              "pos": [
+                0.78,
+                0.2
+              ],
+              "size": 0.86,
+              "tail": [
+                0.5,
+                0.7
+              ]
+            },
+            {
+              "type": "digital",
+              "text_jp": "守って。あなたのため。",
+              "text_zh": "照做。为了你好。",
+              "pos": [
+                0.78,
+                0.47
+              ],
+              "size": 0.8,
+              "tail": [
+                0.58,
+                0.66
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p01_04",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "rui_room",
+          "expected_people": 0,
+          "action": "Close-up of the rain-streaked window glass at night with the cracked red-cased phone lying on the sill in the foreground, its cold blue glow reflecting in the wet glass; blurred magenta city lights outside, dark mood",
+          "background": "rain-streaked glass, blurred neon city lights, glowing red-cased phone on the sill",
+          "emotion": "midnight omen",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "送信者は——“明日のわたし”。",
+              "text_zh": "发信人是——“明天的我”。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.9
+            }
+          ],
+          "lighting": "cold phone glow and faint magenta neon reflection"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t5_1_2_2",
+      "scene": "classroom_rain",
+      "page_role": "establish",
+      "page_turn": "当たった。なら——次は？",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 2,
+          "action": "Rainy classroom in the afternoon; Rui sits at her desk by the window on the right holding out her red-cased phone, looking uneasy; Kaito sits sideways on the desk on the left, silver headphones around his neck, leaning in with a skeptical raised eyebrow; rain streaming down the big windows behind them, grey field outside",
+          "background": "classroom desks, green blackboard, big rain-streaked windows, grey rainy field outside",
+          "emotion": "skeptical talk",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ねえ、これ見て。昨日の夜、届いたの。",
+              "text_zh": "喂，你看这个。昨晚收到的。",
+              "pos": [
+                0.1,
+                0.19
+              ],
+              "size": 0.92,
+              "tail": [
+                0.27,
+                0.17
+              ]
+            },
+            {
+              "type": "speech",
+              "text_jp": "明日の自分から？ スパムでしょ。",
+              "text_zh": "明天的自己发来的？垃圾短信吧。",
+              "pos": [
+                0.76,
+                0.16
+              ],
+              "size": 0.92,
+              "tail": [
+                0.64,
+                0.26
+              ]
+            }
+          ],
+          "composition": "Rui right, Kaito left leaning over, rain windows behind"
+        },
+        {
+          "id": "p02_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kaito",
+            "Rui"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 2,
+          "action": "Kaito on the left scrolls the phone with an amused smirk, silver headphones around his neck; Rui on the right leans closer watching him, still uneasy",
+          "background": "classroom desks, grey rainy windows, cold light",
+          "emotion": "dry amusement",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "“フェンスに触るな”…今日、屋上掃除の当番だっけ。",
+              "text_zh": "“别碰围栏”……今天是不是轮到我们打扫屋顶了？",
+              "pos": [
+                0.53,
+                0.2
+              ],
+              "size": 0.88,
+              "tail": [
+                0.42,
+                0.32
+              ],
+              "font_size": 19
+            }
+          ]
+        },
+        {
+          "id": "p02_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 1,
+          "action": "Close-up of Rui on the right pressing her phone to her chest, glancing sideways out the rainy window with worried amber eyes, biting her lower lip; grey rain light on her face",
+          "background": "rain-streaked window bokeh, cold grey-blue light",
+          "emotion": "uneasy doubt",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "気のせいだよね…",
+              "text_zh": "应该是我想多了吧……",
+              "pos": [
+                0.24,
+                0.2
+              ],
+              "size": 0.92,
+              "tail": [
+                0.5,
+                0.42
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 2,
+          "action": "Rainy school rooftop at noon: a rusted chain-link fence panel has collapsed onto the wet concrete beside the railing, a bent mop lying right next to it, rain splashing in puddles; Rui and Kaito stand frozen near the rooftop door on the right, staring at the fallen panel in shock",
+          "background": "rainy rooftop, fallen rusted fence panel, bent mop, wet concrete puddles, grey sky, yellow doorway light",
+          "emotion": "near miss shock",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…お前、あそこ立つ予定だったよな。",
+              "text_zh": "……你原本要站在那儿的吧。",
+              "pos": [
+                0.18,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.36,
+                0.28
+              ],
+              "font_size": 21
+            },
+            {
+              "type": "shaky",
+              "text_jp": "うそ…",
+              "text_zh": "不会吧……",
+              "pos": [
+                0.76,
+                0.24
+              ],
+              "size": 0.88,
+              "tail": [
+                0.68,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p02_05",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 1,
+          "action": "Close-up of Rui in the rain staring at her cracked phone in her trembling hand, rain wetting her black bob and red hairpin, amber eyes wide; the phone glows cold blue in her palm",
+          "background": "rainy rooftop bokeh, cold blue light, rain streaks",
+          "emotion": "chilled realization",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "守ってくれて、ありがとう。",
+              "text_zh": "谢谢你照做了。",
+              "pos": [
+                0.22,
+                0.2
+              ],
+              "size": 0.88,
+              "tail": [
+                0.3,
+                0.46
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t5_classic",
+      "scene": "street_rain",
+      "page_role": "dialogue",
+      "page_turn": "次の日の、16時44分。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "street_rain",
+          "expected_people": 2,
+          "action": "Rainy shopping street at dusk; Rui on the right and Kaito on the left stand under a convenience store awning with a transparent umbrella, neon cyan and magenta reflecting on the wet asphalt; Rui holds her phone, Kaito listens seriously",
+          "background": "wet street with neon reflections, convenience store awning glow, puddles, rain",
+          "emotion": "serious talk",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あれから毎晩23時59分に、明日の予報みたいにメッセージが来る。",
+              "text_zh": "从那以后每晚23点59分，都会像明日预报一样来消息。",
+              "pos": [
+                0.77,
+                0.66
+              ],
+              "size": 0.88,
+              "tail": [
+                0.66,
+                0.42
+              ],
+              "font_size": 19
+            },
+            {
+              "type": "speech",
+              "text_jp": "“明日の自分”は、優しいのか？",
+              "text_zh": "“明天的自己”，温柔吗？",
+              "pos": [
+                0.16,
+                0.62
+              ],
+              "size": 0.9,
+              "tail": [
+                0.25,
+                0.32
+              ],
+              "font_size": 20
+            }
+          ]
+        },
+        {
+          "id": "p03_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kaito",
+            "Rui"
+          ],
+          "location": "street_rain",
+          "expected_people": 2,
+          "action": "Kaito on the left thinks with a hand on his chin, rain light reflecting on his navy track jacket, headphones around his neck; Rui on the right watches him, holding the umbrella",
+          "background": "neon-lit rainy street, convenience store glow, falling rain",
+          "emotion": "analyzing",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ルールは？ 1日何通くる？",
+              "text_zh": "规则呢？一天来几条？",
+              "pos": [
+                0.12,
+                0.25
+              ],
+              "size": 1.0,
+              "tail": [
+                0.29,
+                0.3
+              ],
+              "font_size": 20
+            },
+            {
+              "type": "speech",
+              "text_jp": "1日3通。今日の出来事を、全部知ってる。",
+              "text_zh": "一天三条。今天会发生什么，她全知道。",
+              "pos": [
+                0.8,
+                0.7
+              ],
+              "size": 0.88,
+              "tail": [
+                0.7,
+                0.38
+              ],
+              "font_size": 19
+            }
+          ]
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "street_rain",
+          "expected_people": 1,
+          "action": "Close-up of Rui on the right looking down at her phone with a conflicted face, rain droplets on her hair and eyelashes, neon light streaking across her cheek",
+          "background": "blurred neon bokeh, rain, wet hair",
+          "emotion": "uneasy relief",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "最初は怖かった。でも、守れば助かるなら…",
+              "text_zh": "一开始很害怕。但只要照做就能得救的话……",
+              "pos": [
+                0.34,
+                0.18
+              ],
+              "size": 0.9,
+              "tail": [
+                0.54,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kaito",
+            "Rui"
+          ],
+          "location": "street_rain",
+          "expected_people": 2,
+          "action": "Kaito on the left holds the transparent umbrella over both of them and leans toward Rui with a small steady reassuring smile, tapping her shoulder; Rui on the right looks up at him surprised, phone lowered",
+          "background": "rainy street, umbrella overhead with rain drops, neon reflections",
+          "emotion": "quiet care",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "明日の自分を信じるのは勝手だけど、今日の自分を売るなよ。",
+              "text_zh": "信明天的自己可以，但别把今天的自己卖了。",
+              "pos": [
+                0.17,
+                0.6
+              ],
+              "size": 0.9,
+              "tail": [
+                0.33,
+                0.32
+              ],
+              "font_size": 19
+            }
+          ]
+        },
+        {
+          "id": "p03_05",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "street_rain",
+          "expected_people": 0,
+          "action": "Close-up of the cracked red-cased smartphone held in the rain, screen glowing cold cyan, raindrops beading on the glass; a new message glows like a notification",
+          "background": "rainy neon street bokeh, glowing phone screen, raindrops",
+          "emotion": "next prediction",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "明日16時44分、教室の窓の外を見ないで。誰に呼ばれても。",
+              "text_zh": "明天16点44分，不要看教室窗外。不管谁叫你。",
+              "pos": [
+                0.5,
+                0.22
+              ],
+              "size": 0.84,
+              "tail": [
+                0.56,
+                0.64
+              ]
+            }
+          ],
+          "lighting": "cold cyan screen glow against magenta neon bokeh"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_bleed_hero",
+      "scene": "classroom_rain",
+      "page_role": "escalate",
+      "page_turn": "窓の外に立っていたのは——もう一人のわたし。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 2,
+          "action": "Rainy classroom late afternoon; Rui sits rigid at her desk on the right facing the blackboard, fists clenched on the desk, deliberately not looking toward the big rain-streaked windows on the left; Kaito sits at the desk behind her on the left, frowning and staring toward the window; cold grey-blue light, rain streaming down the glass",
+          "background": "classroom desks, green blackboard, rain-streaked windows, grey field outside, cold light",
+          "emotion": "tense restraint",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "見ない。見ない…",
+              "text_zh": "不看。不看……",
+              "pos": [
+                0.74,
+                0.18
+              ],
+              "size": 0.9,
+              "tail": [
+                0.68,
+                0.44
+              ]
+            },
+            {
+              "type": "speech",
+              "text_jp": "…おい、外、誰か立ってるぞ。",
+              "text_zh": "……喂，外面站着个人。",
+              "pos": [
+                0.27,
+                0.22
+              ],
+              "size": 0.9,
+              "tail": [
+                0.38,
+                0.48
+              ]
+            }
+          ],
+          "quality": "hero",
+          "composition": "Rui right rigidly facing away, Kaito left turned toward the windows, wide classroom space",
+          "lighting": "cold grey-blue rainy window light"
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 1,
+          "action": "Close-up of Rui turning her head toward the window despite herself, amber eyes wide, lips slightly parted, rain-streaked window light flickering across her face",
+          "background": "rain-streaked window bokeh, cold grey light",
+          "emotion": "compelled glance",
+          "bubbles": []
+        },
+        {
+          "id": "p04_03",
+          "shot": "medium",
+          "angle": "high",
+          "characters": [
+            "RuiRain"
+          ],
+          "location": "field_rain",
+          "expected_people": 1,
+          "action": "View through the classroom window: on the muddy rainy athletic field outside, a girl identical to Rui stands in the pouring rain, soaked black bob, no red hairpin, navy sailor uniform and slate-teal cardigan drenched, arms limp, head tilted up toward the window, empty dim eyes staring straight up; grey rain sheets and bleachers behind",
+          "background": "muddy rainy athletic field, grey bleachers, chain-link fence, sheets of rain, grey sky",
+          "emotion": "eerie double",
+          "bubbles": [],
+          "composition": "solitary figure in the lower center of the rain-soaked field, wet reflections around her feet",
+          "lighting": "flat cold grey rainy daylight"
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "RuiRain"
+          ],
+          "location": "field_rain",
+          "expected_people": 1,
+          "action": "Extreme close-up of the rain-soaked double's face through the wet window glass, water dripping from her black hair and chin, empty dim amber eyes, no red hairpin, water running down the glass in front of her",
+          "background": "rain-streaked window glass foreground, blurred field, cold grey light",
+          "emotion": "chilling gaze",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "見ちゃったね。",
+              "text_zh": "你看了呢。",
+              "pos": [
+                0.5,
+                0.22
+              ],
+              "size": 0.95,
+              "tail": [
+                0.36,
+                0.62
+              ]
+            }
+          ],
+          "lighting": "cold grey light, wet glass reflections"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t5_2_1_2",
+      "scene": "corridor_rain",
+      "page_role": "escalate",
+      "page_turn": "余った“昨日”は、なぜ今日を歩いている？",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "corridor_rain",
+          "expected_people": 2,
+          "action": "Dim school corridor at dusk in the rain; Rui on the right hurries forward looking back over her shoulder, wet footprints trailing on the polished floor behind her; Kaito on the left grips her wrist and pulls her along, tense; rain-light windows along the corridor",
+          "background": "dim corridor, tall rain-streaked windows, lockers, wet footprints and puddle on the floor, cold blue-green light",
+          "emotion": "hurried fear",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "足跡…ずっと、私の後ろについてくる。",
+              "text_zh": "脚印……一直跟在我后面。",
+              "pos": [
+                0.82,
+                0.19
+              ],
+              "size": 0.92,
+              "tail": [
+                0.6,
+                0.28
+              ],
+              "font_size": 19
+            }
+          ]
+        },
+        {
+          "id": "p05_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "RuiRain"
+          ],
+          "location": "corridor_rain",
+          "expected_people": 1,
+          "action": "At the far end of the dim school corridor, one single rain-soaked girl stands alone facing the viewer, small in the distance, water dripping into a dark puddle at her feet, head slightly lowered, wet black hair shading her eyes, pale arms limp, teal cardigan and navy sailor uniform drenched; long empty corridor with tall rain windows and lockers leading to her, cold blue-green backlight; exactly one person only, no foreground figure, no second figure, no speech balloons",
+          "background": "dim empty school corridor vanishing point, wet puddle, tall rain-streaked windows, lockers, cold blue-green light",
+          "emotion": "silent pursuit",
+          "bubbles": [],
+          "composition": "single distant figure centered alone in the far corridor, long corridor perspective with empty lockers and rain windows in the foreground",
+          "no_bubble_hint": true
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kaito",
+            "Rui"
+          ],
+          "location": "corridor_rain",
+          "expected_people": 2,
+          "action": "Kaito on the left steps in front of Rui and glares toward the far end of the corridor, jaw tight, one arm shielding her; Rui on the right clutches his jacket sleeve, frightened; cold corridor light",
+          "background": "dim corridor bokeh, rain window light, cold blue-green shadows",
+          "emotion": "protective standoff",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "明日の自分に聞け。あれは、何なんだ。",
+              "text_zh": "问问明天的自己。那到底是什么。",
+              "pos": [
+                0.16,
+                0.22
+              ],
+              "size": 0.92,
+              "tail": [
+                0.33,
+                0.27
+              ],
+              "font_size": 20
+            },
+            {
+              "type": "speech",
+              "text_jp": "うん…",
+              "text_zh": "嗯……",
+              "pos": [
+                0.87,
+                0.22
+              ],
+              "size": 0.82,
+              "tail": [
+                0.76,
+                0.32
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p05_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "corridor_rain",
+          "expected_people": 1,
+          "action": "Close-up of Rui on the right holding her phone up, face lit blue by the screen, eyes wide with dread as she reads; Kaito's shoulder at the left foreground",
+          "background": "dim corridor bokeh, blue phone glow",
+          "emotion": "dread",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "あれは、あなたが助かったせいで余った“昨日”。",
+              "text_zh": "那是你被救下后多出来的“昨天”。",
+              "pos": [
+                0.19,
+                0.17
+              ],
+              "size": 0.85,
+              "tail": [
+                0.36,
+                0.4
+              ],
+              "font_size": 19
+            }
+          ]
+        },
+        {
+          "id": "p05_05",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "corridor_rain",
+          "expected_people": 2,
+          "action": "Rui on the right stares at the phone in horror, Kaito on the left leans in reading over her shoulder with a shocked frown; down the corridor behind them, the distant dripping silhouette has moved slightly closer",
+          "background": "dim corridor, distant silhouette at the far end, cold rain light",
+          "emotion": "creeping dread",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "余った…って、どういうこと？",
+              "text_zh": "多出来的……是什么意思？",
+              "pos": [
+                0.81,
+                0.19
+              ],
+              "size": 0.95,
+              "tail": [
+                0.64,
+                0.3
+              ],
+              "font_size": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t5_1_2_2",
+      "scene": "corridor_rain",
+      "page_role": "dialogue",
+      "page_turn": "“消し方”——その夜、23時59分のメッセージ。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "corridor_rain",
+          "expected_people": 2,
+          "action": "Dim rainy corridor; Rui on the right and Kaito on the left stand close together in the foreground, both staring at her glowing phone held between them; a trail of wet footprints leads toward them from the dark end of the corridor; neon-dusk light through rain-streaked windows",
+          "background": "dim corridor, lockers, wet footprints, rain-streaked windows, blue-green dusk light",
+          "emotion": "reading the explanation",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "あの事故で死ぬはずだった“昨日のあなた”が、行き場をなくしてる。",
+              "text_zh": "本该在那场事故里死去的“昨天的你”，无处可去了。",
+              "pos": [
+                0.5,
+                0.18
+              ],
+              "size": 0.84,
+              "tail": [
+                0.56,
+                0.52
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p06_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kaito"
+          ],
+          "location": "corridor_rain",
+          "expected_people": 1,
+          "action": "Kaito on the left, hand on chin, eyes narrowed in thought, silver headphones around neck; cold rain light from the windows",
+          "background": "dim corridor, rain-streaked windows, cold blue-green light",
+          "emotion": "cold deduction",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "つまり、余った“昨日”が、今日をうろついてるってことか。",
+              "text_zh": "也就是说，多出来的“昨天”在今天的日子里游荡。",
+              "pos": [
+                0.78,
+                0.2
+              ],
+              "size": 0.9,
+              "tail": [
+                0.44,
+                0.26
+              ],
+              "font_size": 18
+            }
+          ]
+        },
+        {
+          "id": "p06_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "corridor_rain",
+          "expected_people": 1,
+          "action": "Rui on the right looks down at the phone with guilty eyes, hugging her own arm, rain-blue light on her black bob, red hairpin glinting",
+          "background": "dim corridor, rain window bokeh",
+          "emotion": "guilt",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "私が、助かったから…",
+              "text_zh": "因为我被救了……",
+              "pos": [
+                0.68,
+                0.22
+              ],
+              "size": 0.92,
+              "tail": [
+                0.56,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p06_04",
+          "shot": "medium",
+          "angle": "high",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "corridor_rain",
+          "expected_people": 2,
+          "action": "High angle looking down at Rui's phone held between her and Kaito; the screen glows cold cyan; both lean over it, tense; a dark wet puddle reflects the phone glow beside their shoes",
+          "background": "dim corridor floor, wet puddle reflection, phone glow, cold blue-green light",
+          "emotion": "a cold solution",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "大丈夫。消し方がある。",
+              "text_zh": "没关系。有办法让她消失。",
+              "pos": [
+                0.5,
+                0.18
+              ],
+              "size": 0.9,
+              "tail": [
+                0.56,
+                0.52
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p06_05",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kaito"
+          ],
+          "location": "corridor_rain",
+          "expected_people": 1,
+          "action": "Close-up of Kaito on the left side of the frame, eyes narrowed with deep suspicion, jaw tight, cold light cutting across his face; right side open dark corridor space",
+          "background": "dark corridor bokeh, cold blue-green light",
+          "emotion": "distrust",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "消し方、ねえ…",
+              "text_zh": "让她消失的办法，是吗……",
+              "pos": [
+                0.64,
+                0.22
+              ],
+              "size": 0.92,
+              "tail": [
+                0.48,
+                0.48
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "t5_bleed_action",
+      "scene": "rui_room",
+      "page_role": "escalate",
+      "page_turn": "何度も、繰り返してきた——？",
+      "panels": [
+        {
+          "id": "p07_01",
+          "shot": "wide",
+          "angle": "high",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rui_room",
+          "expected_people": 1,
+          "action": "Night in Rui's bedroom, heavy rain; Rui sits small on her bed hugging her knees, face lit blue by the cracked phone on the blanket; the rain-streaked window on the left shows blurred magenta city lights and a faint dark figure standing outside in the rain below",
+          "background": "bedroom, bed with dark teal blanket, rain-streaked window, blurred city lights, cool blue shadows, faint silhouette outside in the rain",
+          "emotion": "23:59 again",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "その夜、23時59分。いつものように、通知が光った。",
+              "text_zh": "那晚23点59分。通知像往常一样亮了。",
+              "pos": [
+                0.5,
+                0.11
+              ],
+              "size": 0.9
+            }
+          ],
+          "quality": "hero",
+          "composition": "Rui small on the bed lower right, window on the left showing a faint dark figure in the rain below",
+          "lighting": "cold blue night, cyan phone glow, faint magenta city light"
+        },
+        {
+          "id": "p07_02",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "rui_room",
+          "expected_people": 0,
+          "action": "Close-up of the cracked red-cased phone glowing on the dark teal blanket, screen light spilling on the folds, a new message glowing cold blue",
+          "background": "dark blanket folds, glowing phone, cold blue night",
+          "emotion": "the plan",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "今夜0時、屋上であの子に“あなたは私じゃない”と言って。",
+              "text_zh": "今晚0点，在屋顶对那个孩子说“你不是我”。",
+              "pos": [
+                0.5,
+                0.22
+              ],
+              "size": 0.84,
+              "tail": [
+                0.56,
+                0.64
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p07_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rui_room",
+          "expected_people": 1,
+          "action": "Close-up of Rui on the right holding the phone near her chest, confused and protesting, brows knitted, amber eyes searching; the dark rainy window behind her",
+          "background": "dark rainy window bokeh, cold blue light",
+          "emotion": "confused objection",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "それで、あの子は…？",
+              "text_zh": "那样的话，那个孩子会……？",
+              "pos": [
+                0.32,
+                0.22
+              ],
+              "size": 0.92,
+              "tail": [
+                0.52,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p07_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "RuiRain"
+          ],
+          "location": "rui_room",
+          "expected_people": 2,
+          "action": "Rui on the right presses one hand against the rain-streaked window glass, staring out; outside in the wet backyard under a pale streetlight, the soaked double stands motionless in the pouring rain looking up at her, no red hairpin, water dripping from her clothes; magenta neon glow beyond the fence",
+          "background": "rain-streaked window, wet backyard, streetlight, pouring rain, magenta neon glow, dark fence",
+          "emotion": "chilling encounter",
+          "bubbles": [],
+          "lighting": "cold blue interior, pale streetlight and magenta neon on the rain outside"
+        },
+        {
+          "id": "p07_05",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "rui_room",
+          "expected_people": 0,
+          "action": "Close-up of Rui's pale hand gripping the cracked phone tightly on the bed, knuckles white, screen glowing cold blue with a new message, a single raindrop reflection on the glass",
+          "background": "dark blanket, glowing phone, cold blue night",
+          "emotion": "cold inevitability",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "消える。あなたが助かる。私は何度も、そうやってきた。",
+              "text_zh": "她会消失。你会得救。我已经这样做过很多次了。",
+              "pos": [
+                0.5,
+                0.22
+              ],
+              "size": 0.84,
+              "tail": [
+                0.56,
+                0.64
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "t5_1_2_2",
+      "scene": "classroom_rain",
+      "page_role": "escalate",
+      "page_turn": "彼女は、教室の扉から“返事”をした。",
+      "panels": [
+        {
+          "id": "p08_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito",
+            "RuiRain"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 3,
+          "action": "Rainy classroom after school: Kaito, a 17-year-old boy with messy ash-brown hair, silver headphones around his neck and navy track jacket, stands at the center-left and turns to call out toward Rui; Rui, a 17-year-old girl with short black bob and red paperclip hairpin, teal cardigan and navy sailor uniform, stands ALONE on the right beside her desk holding her red phone, looking back surprised; there is only ONE Rui in the classroom and only Kaito and Rui in the room; far in the background at the open classroom door a small distant girl wrapped in rain stands motionless in the doorway; no other students, no second girl at a desk",
+          "background": "classroom desks, green blackboard, rain-streaked windows, open classroom door in the back",
+          "emotion": "wrong answer",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ルイ、教科書貸せよ。",
+              "text_zh": "瑠衣，借我下课本。",
+              "pos": [
+                0.27,
+                0.2
+              ],
+              "size": 0.9,
+              "tail": [
+                0.36,
+                0.48
+              ]
+            },
+            {
+              "type": "shaky",
+              "text_jp": "え…",
+              "text_zh": "诶……",
+              "pos": [
+                0.74,
+                0.24
+              ],
+              "size": 0.82,
+              "tail": [
+                0.68,
+                0.5
+              ]
+            }
+          ],
+          "composition": "Kaito standing center-left calling; Rui standing alone on the right beside her desk; one single Rui only; small distant soaked figure at the open back door",
+          "no_bubble_hint": true
+        },
+        {
+          "id": "p08_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 2,
+          "action": "Rui on the right and Kaito on the left both whip their heads toward the back door, eyes wide; in the open doorway the soaked double raises one hand slightly as if answering, a faint pale smile, rain water pooling around her feet",
+          "background": "classroom, open door at the back, rainy windows, cold grey light",
+          "emotion": "chilling answer",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おい…今、あいつが返事したぞ。",
+              "text_zh": "喂……刚才，她答应了。",
+              "pos": [
+                0.445,
+                0.15
+              ],
+              "size": 0.9,
+              "tail": [
+                0.3,
+                0.3
+              ],
+              "font_size": 19
+            }
+          ]
+        },
+        {
+          "id": "p08_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kaito",
+            "Rui"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 2,
+          "action": "Kaito on the left lunges toward the back door, one hand on a desk; the doorway is now empty except for a dark wet puddle on the floor and wet footprints leading into the corridor; Rui stands behind on the right, pale with fear",
+          "background": "empty classroom doorway, wet puddle and wet footprints on the floor, rainy windows, cold light",
+          "emotion": "she's gone",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "消えた…足跡だけ残ってる。",
+              "text_zh": "不见了……只留下脚印。",
+              "pos": [
+                0.24,
+                0.64
+              ],
+              "size": 0.9,
+              "tail": [
+                0.22,
+                0.37
+              ],
+              "font_size": 18
+            },
+            {
+              "type": "shaky",
+              "text_jp": "ねえ、カイト…今夜、どうするの？",
+              "text_zh": "喂，海斗……今晚怎么办？",
+              "pos": [
+                0.82,
+                0.8
+              ],
+              "size": 0.86,
+              "tail": [
+                0.58,
+                0.42
+              ],
+              "font_size": 18
+            }
+          ]
+        },
+        {
+          "id": "p08_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 1,
+          "action": "Close-up of Rui on the right holding her phone with both hands, face lit by the screen, trying to steady her breathing, amber eyes trembling but resolving; rain-streaked window behind",
+          "background": "rainy window bokeh, cold grey-blue light, blue phone glow",
+          "emotion": "fragile resolve",
+          "bubbles": []
+        },
+        {
+          "id": "p08_05",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kaito"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 1,
+          "action": "Close-up of Kaito on the left side of the frame, looking sideways with a firm serious expression, silver headphones glinting around his neck, rainy window light on his face, in an EMPTY rainy classroom with NO other students and no one standing in the background; the right side is open empty desks and rain-streaked windows only",
+          "background": "empty rainy classroom desks and windows, cold grey-blue light, no students",
+          "emotion": "decision",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "今夜、俺も行く。一人で行くなよ。",
+              "text_zh": "今晚我也去。别一个人去。",
+              "pos": [
+                0.77,
+                0.22
+              ],
+              "size": 0.95,
+              "tail": [
+                0.37,
+                0.34
+              ],
+              "font_size": 22
+            }
+          ],
+          "composition": "Kaito close-up on the left half of the frame; completely empty classroom and rainy windows on the right half, no other people",
+          "no_bubble_hint": true
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "t5_big_right_4",
+      "scene": "rui_room",
+      "page_role": "quiet",
+      "page_turn": "23時55分——雨の屋上へ。",
+      "panels": [
+        {
+          "id": "p09_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rui_room",
+          "expected_people": 1,
+          "action": "Rainy night in Rui's dim bedroom; Rui stands near the window on the right looking out at a dark window reflection that seems to show the soaked double staring back from the glass; she holds the red-cased phone tightly; desk lamp off, only cold magenta city light and rain shadows",
+          "background": "dim bedroom, rain-streaked window with a faint watery reflection of a girl with no hairpin, bed, desk, dark blue shadows with magenta neon glow",
+          "emotion": "eerie reflection",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "鏡の中の私は、少しだけびしょ濡れだった。",
+              "text_zh": "镜子里的我，好像有点湿透了。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.9
+            }
+          ],
+          "composition": "Rui standing on the right, dark window on the left showing her reflection faintly doubled and soaked",
+          "lighting": "dark room, cold magenta neon reflections, rain shadows"
+        },
+        {
+          "id": "p09_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rui_room",
+          "expected_people": 1,
+          "action": "Close-up of Rui on the right pressing the phone to her ear, listening to Kaito's call, eyes closed and jaw set, rain-blue light on her face, wet hair tips from earlier",
+          "background": "dim bedroom, rainy window bokeh, cold blue light",
+          "emotion": "listening",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…うん。行く。決めた。",
+              "text_zh": "……嗯。我去。决定了。",
+              "pos": [
+                0.34,
+                0.22
+              ],
+              "size": 0.9,
+              "tail": [
+                0.54,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p09_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rui_room",
+          "expected_people": 1,
+          "action": "Rui on the right picks up a transparent umbrella by the apartment door, the red paperclip hairpin glinting in her black bob, her expression resolute; red strap of her phone crossed over her cardigan; dim hallway light",
+          "background": "apartment entryway, umbrella stand, dim warm corridor light, door",
+          "emotion": "heading out",
+          "bubbles": []
+        },
+        {
+          "id": "p09_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "street_rain",
+          "expected_people": 2,
+          "action": "Rainy street near the school gate at night; Kaito waits on the left holding a clear umbrella and a second umbrella, silver headphones around his neck; Rui on the right walks up the wet slope with her clear umbrella, neon reflections on the asphalt; both look tense but steady",
+          "background": "wet street near school gate, neon reflections, puddles, rain, dark school building silhouette",
+          "emotion": "companions in the rain",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "来たな。",
+              "text_zh": "你来了。",
+              "pos": [
+                0.28,
+                0.22
+              ],
+              "size": 0.85,
+              "tail": [
+                0.38,
+                0.48
+              ]
+            },
+            {
+              "type": "speech",
+              "text_jp": "うん。行こう、屋上。",
+              "text_zh": "嗯。走吧，去屋顶。",
+              "pos": [
+                0.74,
+                0.22
+              ],
+              "size": 0.9,
+              "tail": [
+                0.66,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p09_05",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Rui"
+          ],
+          "location": "street_rain",
+          "expected_people": 1,
+          "action": "Close-up of Rui's hand holding the phone showing a digital clock-like glow with no readable digits, and her wet red umbrella handle; in the background blurred rain and the dark school gate",
+          "background": "rainy background bokeh, red umbrella, glowing phone in her hand",
+          "emotion": "before midnight",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "あと5分。必ず、言って。",
+              "text_zh": "还有5分钟。一定要说出口。",
+              "pos": [
+                0.52,
+                0.24
+              ],
+              "size": 0.88,
+              "tail": [
+                0.58,
+                0.64
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout": "t5_bleed_action",
+      "scene": "rooftop_rain",
+      "page_role": "action",
+      "page_turn": "0時00分——雨の屋上で、もう一人のわたしが口を開く。",
+      "panels": [
+        {
+          "id": "p10_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 2,
+          "action": "Rainy school rooftop at night; Rui and Kaito push open the rusty rooftop door on the right, wet wind whipping rain across the concrete; puddles reflect city neon; near the chain-link fence on the left the soaked double stands with her back to them, water streaming down",
+          "background": "rooftop at night in rain, wet concrete puddles reflecting neon city lights, chain-link fence, open metal door with yellow light",
+          "emotion": "arrival in the storm",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…いた。",
+              "text_zh": "……她在。",
+              "pos": [
+                0.72,
+                0.2
+              ],
+              "size": 0.88,
+              "tail": [
+                0.64,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p10_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "RuiRain",
+            "Rui"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 2,
+          "action": "The soaked double turns around slowly near the fence on the left, wet hair hanging across her face, empty eyes locking onto Rui; Rui on the right holds her phone and umbrella, rain lashing; Kaito steps slightly ahead of her",
+          "background": "rainy rooftop, chain-link fence, city neon glow beyond, rain streaks",
+          "emotion": "slow dread",
+          "bubbles": []
+        },
+        {
+          "id": "p10_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 1,
+          "action": "Close-up of Rui on the right, wet black hair, amber eyes trembling, phone held up in her hand glowing with the last message, rain running down her cheeks, mouth opening to speak",
+          "background": "rainy rooftop bokeh, cold blue neon light, rain",
+          "emotion": "forced to speak",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "今だ。言って。",
+              "text_zh": "就是现在。说。",
+              "pos": [
+                0.66,
+                0.2
+              ],
+              "size": 0.9,
+              "tail": [
+                0.54,
+                0.46
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p10_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kaito"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 1,
+          "action": "Close-up of Kaito on the left grabbing Rui's wrist and pulling her back, eyes sharp with alarm, rain on his face and hair, silver headphones glinting; right side blurred stormy rooftop",
+          "background": "rainy rooftop bokeh, dark storm clouds, neon reflections",
+          "emotion": "sudden alarm",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "待て、ルイ！",
+              "text_zh": "等等，瑠衣！",
+              "pos": [
+                0.64,
+                0.2
+              ],
+              "size": 0.95,
+              "tail": [
+                0.46,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p10_05",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "RuiRain",
+            "Kaito"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 2,
+          "action": "The soaked double on the left slowly opens her mouth, rain streaming down her chin, eyes sorrowful; Kaito on the right shields Rui behind his arm, staring intently at the double's lips, brow furrowed",
+          "background": "rainy rooftop, chain-link fence, stormy night, neon glow",
+          "emotion": "reading her lips",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あいつの口の形…「ルイ」じゃない。",
+              "text_zh": "她的口型……不是“瑠衣”。",
+              "pos": [
+                0.16,
+                0.13
+              ],
+              "size": 0.9,
+              "tail": [
+                0.5,
+                0.22
+              ],
+              "font_size": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout": "t4_bleed_hero",
+      "scene": "rooftop_rain",
+      "page_role": "climax",
+      "page_turn": "「ごめん」——消えたかったのは、どっちだったのか。",
+      "panels": [
+        {
+          "id": "p11_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "RuiRain",
+            "Rui",
+            "Kaito"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 3,
+          "action": "Rainy school rooftop at midnight, wide shot. EXACTLY THREE PEOPLE TOTAL in the whole frame: (1) ONE single soaked double of Rui standing at the far left before the chain-link fence, rain pouring, wet black bob, teal cardigan, NO hairpin; there is only ONE double, never two doubles side by side; (2) ONE Rui at center-right stepping toward the double, determined, holding her small red paperclip hairpin up in her fingers, red hairpin clipped in her own black bob, red shoulder bag; (3) ONE Kaito standing behind her at the far right, watching tensely, ash-brown hair, silver headphones around neck, navy track jacket. No other girls, no extra copies of Rui, no fourth person. City neon reflected in puddles, heavy rain",
+          "background": "rainy rooftop at night, chain-link fence, wet puddles reflecting neon, dark storm clouds",
+          "emotion": "midnight choice",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…「ごめん」って、言ったね。",
+              "text_zh": "……你刚才说的是“对不起”吧。",
+              "pos": [
+                0.72,
+                0.18
+              ],
+              "size": 0.92,
+              "tail": [
+                0.64,
+                0.48
+              ]
+            }
+          ],
+          "quality": "hero",
+          "composition": "one lone soaked double at left by the fence; Rui center-right stepping toward her pointing with red hairpin; Kaito far right behind Rui; exactly three people total, only one double on the left",
+          "lighting": "cold blue neon night with magenta reflections, rain highlights",
+          "no_bubble_hint": true
+        },
+        {
+          "id": "p11_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "RuiRain"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 1,
+          "action": "Close-up of the soaked double's face, water dripping from her lashes, empty dim amber eyes finally welling with tears, lips trembling as she whispers; wet hair across her cheek, no hairpin",
+          "background": "rainy rooftop bokeh, cold blue light, rain streaks",
+          "emotion": "silent plea",
+          "bubbles": [
+            {
+              "type": "whisper",
+              "text_jp": "…ごめん。",
+              "text_zh": "……对不起。",
+              "pos": [
+                0.62,
+                0.24
+              ],
+              "size": 0.9,
+              "tail": [
+                0.46,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p11_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 1,
+          "action": "Close-up of Rui on the left pushing her own red paperclip hairpin into the soaked double's wet black hair, her own face wet with rain and tears, a fierce gentle smile, amber eyes shining",
+          "background": "rainy rooftop bokeh, cold blue neon light with warm red highlights",
+          "emotion": "fierce kindness",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あなたは、わたしの“昨日”じゃない。——瑠衣だよ。",
+              "text_zh": "你不是我的“昨天”。——你就是瑠衣啊。",
+              "pos": [
+                0.62,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.44,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p11_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "RuiRain",
+            "Rui",
+            "Kaito"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 3,
+          "action": "The soaked double on the left, now wearing the red paperclip hairpin, breaks into a small relieved smile as her body dissolves into soft glowing white-blue light and rising droplets like rain turned to stars; Rui on the right lowers her hand, Kaito behind her; the rain begins to thin, one warm light breaking through the clouds",
+          "background": "rainy rooftop, glowing light particles rising like reversed rain, clouds parting slightly with a warm glow, neon city below",
+          "emotion": "farewell and release",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…ありがとう。",
+              "text_zh": "……谢谢你。",
+              "pos": [
+                0.3,
+                0.22
+              ],
+              "size": 0.88,
+              "tail": [
+                0.38,
+                0.48
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout": "t3_silent_bleed",
+      "scene": "rooftop_rain",
+      "page_role": "quiet",
+      "page_turn": "雨が上がった。新しい朝が来る。",
+      "panels": [
+        {
+          "id": "p12_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 2,
+          "action": "After the rain stops on the rooftop at night: storm clouds part to reveal a deep indigo sky and faint stars, distant city lights twinkle below, wet concrete glows with reflected neon; Rui and Kaito sit on the ground near the fence, soaked and exhausted, looking up at the clearing sky; the cracked phone lies dark on the wet concrete beside Rui",
+          "background": "cleared starry night sky, parting clouds, city lights below, wet rooftop glowing with reflections, chain-link fence",
+          "emotion": "exhausted relief",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "0時を過ぎ、雨は、嘘のように止んだ。",
+              "text_zh": "过了0点，雨像假的一样停了。",
+              "pos": [
+                0.5,
+                0.11
+              ],
+              "size": 0.9
+            }
+          ],
+          "quality": "hero",
+          "composition": "vast clearing night sky in the upper two-thirds, two small soaked figures sitting by the fence in the lower third",
+          "lighting": "cool indigo night, city bokeh, wet reflections"
+        },
+        {
+          "id": "p12_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 1,
+          "action": "Rui on the right sits on the wet rooftop looking down at the red paperclip hairpin in her palm and her dark cracked phone, a tired small smile, wet hair clinging to her cheeks, night breeze",
+          "background": "wet rooftop, city lights bokeh, starry night sky",
+          "emotion": "quiet aftermath",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…終わった、のかな。",
+              "text_zh": "……结束了吗。",
+              "pos": [
+                0.24,
+                0.22
+              ],
+              "size": 0.9,
+              "tail": [
+                0.52,
+                0.42
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p12_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kaito"
+          ],
+          "location": "rooftop_rain",
+          "expected_people": 1,
+          "action": "Kaito alone sits on the wet rooftop after the rain at lower left, wringing rain from his own jacket sleeve with both hands and a lopsided tired grin, looking toward the right side of the frame at an offscreen companion; messy ash-brown hair, silver headphones hanging around his neck, navy track jacket over white t-shirt, red sneakers; wet concrete reflecting city lights bokeh and starry night sky behind him; EXACTLY ONE PERSON in the frame: only Kaito, no girl beside him, no Rui, no second figure, no silver-haired girl",
+          "background": "wet rooftop, city lights bokeh, starry night",
+          "emotion": "dry relief",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "とりあえず、風邪ひく前に降りるぞ。",
+              "text_zh": "总之，感冒之前先下去吧。",
+              "pos": [
+                0.7,
+                0.22
+              ],
+              "size": 0.92,
+              "tail": [
+                0.48,
+                0.46
+              ]
+            }
+          ],
+          "composition": "single Kaito sitting at the lower left wringing his sleeve, looking right toward offscreen; empty wet rooftop and starry city bokeh filling the right side; one person only"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout": "t5_classic",
+      "scene": "rui_room",
+      "page_role": "afterglow",
+      "page_turn": "静かな朝。スマホには、何も届かない。——はずだった。",
+      "panels": [
+        {
+          "id": "p13_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rui_room",
+          "expected_people": 1,
+          "action": "Bright morning after the rain in Rui's bedroom; pale sunlight streams through the window, the room is tidy, Rui on the right clips the red paperclip hairpin back onto her black bob in front of a small mirror, wearing her uniform with the slate-teal cardigan, calm soft face; the cracked phone sits dark on the desk",
+          "background": "sunlit bedroom, curtains glowing with morning light, desk, small mirror, bed",
+          "emotion": "morning calm",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "次の朝。スマホは、何も言わなかった。",
+              "text_zh": "第二天早上。手机什么也没说。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.9
+            }
+          ],
+          "lighting": "soft warm morning sunlight through curtains, clean airy mood"
+        },
+        {
+          "id": "p13_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "rui_room",
+          "expected_people": 1,
+          "action": "Rui on the right picks up the phone and taps it; the screen stays dark with only a faint reflection of her face, no messages; she looks at it warily",
+          "background": "sunlit bedroom, window light, desk",
+          "emotion": "cautious relief",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ゼロ…ほんとに、来ない。",
+              "text_zh": "零条……真的没有来。",
+              "pos": [
+                0.68,
+                0.22
+              ],
+              "size": 0.9,
+              "tail": [
+                0.54,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p13_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "street_rain",
+          "expected_people": 2,
+          "action": "Wet morning street after rain; Rui on the right and Kaito on the left walk to school together, sun breaking through clouds, puddles reflecting blue sky; Kaito glances at her with a small smile, hands in pockets, headphones around neck",
+          "background": "wet street with blue-sky puddles, clearing clouds, morning sun, school gate ahead",
+          "emotion": "new ordinary morning",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "今日は、もう来ないのか？",
+              "text_zh": "今天没再来消息了吗？",
+              "pos": [
+                0.12,
+                0.12
+              ],
+              "size": 0.9,
+              "tail": [
+                0.3,
+                0.27
+              ],
+              "font_size": 17
+            },
+            {
+              "type": "speech",
+              "text_jp": "うん。やっと、普通の朝。",
+              "text_zh": "嗯。终于，是普通的早晨了。",
+              "pos": [
+                0.88,
+                0.12
+              ],
+              "size": 0.9,
+              "tail": [
+                0.74,
+                0.27
+              ],
+              "font_size": 17
+            }
+          ]
+        },
+        {
+          "id": "p13_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui"
+          ],
+          "location": "street_rain",
+          "expected_people": 1,
+          "action": "Close-up of Rui on the right smiling up at the clear morning sky, amber eyes warm and relieved, the red paperclip hairpin glinting in the sun, a few last raindrops falling from an awning",
+          "background": "clear blue morning sky with soft clouds, sun flare, wet street sparkle",
+          "emotion": "hopeful smile",
+          "bubbles": []
+        },
+        {
+          "id": "p13_05",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "rui_room",
+          "expected_people": 0,
+          "action": "Close-up of the cracked red-cased phone lying on the school desk in bright morning light, screen dark and quiet, a single tiny notification bar from another phone blurred at the edge; no legible text, calm but faintly ominous",
+          "background": "school desk in morning light, dark cracked phone in red case, classroom glow beyond",
+          "emotion": "calm before the next storm",
+          "bubbles": []
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "layout": "t5_2_1_2",
+      "scene": "classroom_rain",
+      "page_role": "afterglow",
+      "page_turn": "次は、カイトの番——？",
+      "panels": [
+        {
+          "id": "p14_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 2,
+          "action": "Bright afternoon classroom after the rain, sunlight through clean windows; Rui sits at her desk on the right relaxed and smiling, Kaito sits sideways on the desk on the left talking casually, headphones around neck; students' desks empty, peaceful mood",
+          "background": "classroom desks, clean windows with blue sky and sunshine, green blackboard",
+          "emotion": "ordinary afternoon",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "なあ、結局あの“明日の自分”、誰だったんだろうな。",
+              "text_zh": "喂，那个“明天的自己”到底是谁啊。",
+              "pos": [
+                0.18,
+                0.84
+              ],
+              "size": 0.9,
+              "tail": [
+                0.22,
+                0.34
+              ],
+              "font_size": 16
+            },
+            {
+              "type": "speech",
+              "text_jp": "さあ。もう、どうでもいいよ。",
+              "text_zh": "谁知道。已经无所谓了。",
+              "pos": [
+                0.83,
+                0.13
+              ],
+              "size": 0.88,
+              "tail": [
+                0.63,
+                0.36
+              ],
+              "font_size": 18
+            }
+          ]
+        },
+        {
+          "id": "p14_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Kaito",
+            "Rui"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 2,
+          "action": "Kaito on the left suddenly sits up straight as his own phone on the desk buzzes and lights up; Rui on the right glances over curiously; warm classroom light",
+          "background": "classroom desks, sunny windows, green blackboard",
+          "emotion": "sudden buzz",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…ん？ 俺の携帯、鳴った？",
+              "text_zh": "……嗯？我的手机响了？",
+              "pos": [
+                0.44,
+                0.18
+              ],
+              "size": 0.9,
+              "tail": [
+                0.26,
+                0.22
+              ],
+              "font_size": 19
+            }
+          ]
+        },
+        {
+          "id": "p14_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 2,
+          "action": "Close-up of Kaito's phone held between them, screen glowing cold blue with a notification; Rui and Kaito's shocked faces reflected faintly around it, sunlight darkened by a sudden cloud shadow",
+          "background": "close-up phone glow, blurred classroom, cold blue light, sudden shadow",
+          "emotion": "the next message",
+          "bubbles": [
+            {
+              "type": "digital",
+              "text_jp": "送信者：カイト（明日）",
+              "text_zh": "发信人：海斗（明天）",
+              "pos": [
+                0.5,
+                0.16
+              ],
+              "size": 0.86,
+              "tail": [
+                0.52,
+                0.46
+              ]
+            },
+            {
+              "type": "digital",
+              "text_jp": "今夜0時、ルイを屋上に行かせるな。来たら、お前の“今日”が終わる。",
+              "text_zh": "今晚0点，别让瑠衣去屋顶。她要是去了，你的“今天”就结束了。",
+              "pos": [
+                0.5,
+                0.56
+              ],
+              "size": 0.82,
+              "tail": [
+                0.52,
+                0.74
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p14_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kaito"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 1,
+          "action": "Close-up of Kaito on the left staring at the phone, face pale with cold sweat on his temple, sea-green eyes wide, jaw tight; darkened classroom light behind him; right side open space",
+          "background": "classroom bokeh with cloud-shadowed light, cold blue phone glow on his face",
+          "emotion": "cold dread",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…次は、俺の番、らしい。",
+              "text_zh": "……下一个，好像轮到我了。",
+              "pos": [
+                0.62,
+                0.22
+              ],
+              "size": 0.95,
+              "tail": [
+                0.46,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p14_05",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rui",
+            "Kaito"
+          ],
+          "location": "classroom_rain",
+          "expected_people": 2,
+          "action": "Rui on the right stares at Kaito in alarmed disbelief, half rising from her desk, gripping the edge of his desk; Kaito on the left holds up the glowing phone toward her with a grim helpless look; behind them the sky outside the windows darkens with returning storm clouds despite the sunny afternoon",
+          "background": "classroom, windows darkening with returning storm clouds, cold blue phone glow",
+          "emotion": "the cycle turns",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "…カイト！？",
+              "text_zh": "……海斗！？",
+              "pos": [
+                0.86,
+                0.12
+              ],
+              "size": 0.95,
+              "tail": [
+                0.64,
+                0.27
+              ],
+              "font_size": 24
+            }
+          ],
+          "composition": "Rui right rising in alarm, Kaito left holding the glowing phone, storm clouds gathering beyond windows",
+          "lighting": "warm classroom light swallowed by cold blue storm shadow"
+        }
+      ]
+    }
+  ]
+}

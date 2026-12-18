@@ -1,0 +1,60 @@
+{
+  "work_id": "serial_phone",
+  "title_jp": "明日のわたしへ",
+  "title_zh": "给明天的我",
+  "kind": "serial",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "Style: 2025 modern top-Pixiv dark seinen suspense anime key visual: razor-sharp angular black ink lineart, solid black shadows, flat cel colors with hard edges, rainy slate-blue and deep indigo palette with neon magenta and signal-red accents, glossy detailed anime eyes with sharp highlights, sleek wet hair, cinematic rainy perspective backgrounds with reflective wet surfaces, screentone shading, high-tension staging, no text, no speech bubbles",
+  "negative": "monochrome, greyscale, black and white, lineart only, 3d, cgi, photorealistic, blurry, lowres, text, letters, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage, inset image, duplicate person, two views, glossy digital painting, airbrushed gradients, 3D render, plastic skin sheen, generic AI anime polish, Studio Ghibli, Ghibli style, watercolor painting, gouache illustration, storybook art, children's picture book, soft pastel painterly, loose wash, muddy muted colors",
+  "visual_style": "v10 modern Pixiv full-color seinen suspense: razor-sharp angular ink, solid black shadows, flat cel colors, rainy slate-blue/indigo with magenta neon and signal-red accents",
+  "cast_axis": "In two-shots, Rui is usually on the RIGHT and Kaito on the LEFT. RuiRain (the soaked double) mirrors Rui's face and uniform but never wears the red paperclip hairpin. Keep the red paperclip hairpin on Rui's left hair always visible; Kaito's silver headphones stay around his neck.",
+  "target_panels_per_page": 5,
+  "notes": "v10 14-page full-color serial chapter 1: a high school girl receives warnings from 'Rui (tomorrow)' on her cracked phone; the warnings save her, but a rain-soaked double of herself starts appearing. Complete mini-arc + cliffhanger hook.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Cover illustration, 2025 modern top-Pixiv dark seinen suspense anime key visual: razor-sharp angular black ink lineart, solid black ink shadows, flat cel colors with hard edges, rainy slate-blue and deep indigo palette with neon magenta and signal-red accents. Rui, a 17-year-old high school girl with a short choppy jet-black bob and a long side lock, sharp amber eyes, navy sailor uniform with dark red ribbon tie and an oversized slate-teal cardigan, a red paperclip hairpin on the left side of her hair, holding up a cracked smartphone in a red case whose screen glows cold blue in the rain, looking back over her shoulder with a tense sharp gaze; behind her on the rainy school rooftop stands a soaked identical girl without a hairpin, rain streaming down, dark storm clouds and glowing city lights far below; sleek modern cinematic staging, Rui in the lower right, clean dark sky space across the top quarter for the title, no text, no letters, no speech bubbles",
+  "cover_negative": "3d, cgi, blurry, lowres, text, watermark, extra fingers, bad anatomy, Studio Ghibli, watercolor, painterly, storybook, soft pastel, round cheeks",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.54,
+  "panel_steps": 8,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 7,
+  "small_candidates": 2,
+  "hero_megapixels": 0.78,
+  "hero_steps": 9,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 9,
+  "afterword_jp": "明日のわたしへ、第1話を読んでいただきありがとうございます。\n雨の夜、スマホの向こうから届く“明日の自分”の忠告。ルイとカイトの夜は、まだ始まったばかりです。\n次の通知が鳴る前に、続きをお届けできるよう頑張ります。",
+  "afterword_zh": "感谢阅读《给明天的我》第1话。\n雨夜里从手机那头传来的“明天的自己”的警告。瑠衣与海斗的这个夜晚才刚刚开始。\n我会努力在下一条通知响起之前，把续篇送到你面前。"
+}

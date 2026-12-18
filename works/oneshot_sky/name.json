@@ -1,0 +1,2152 @@
+{
+  "work_id": "oneshot_sky",
+  "title_jp": "空を縫う放課後",
+  "title_zh": "放学后缝补天空",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "town",
+      "page_role": "hook",
+      "page_turn": "空に金色の糸——放課後、屋上へ続く階段を駆け上がる。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "town",
+          "expected_people": 1,
+          "action": "Wide establishing shot of a bright seaside town on a hill in early summer: blue sea and a small harbor below, tiled roofs, a long staircase street; Chiharu, a 16-year-old girl with chestnut-brown hair and a yellow-ribbon side braid, coral-red cardigan over a white sailor blouse, brown leather sketchbook satchel, stands on the right side of the hill road looking up at the vast sky with a hopeful smile, small in the frame against the huge sky",
+          "background": "blue sea, small harbor, tiled roofs, long staircase street, towering white cumulus clouds, green hillside, warm sunlight",
+          "emotion": "new beginning, expansive hope",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "春の終わり、私は海の見える町へ引っ越してきた。",
+              "text_zh": "春末，我搬到了这座能看见海的镇子。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.92
+            }
+          ],
+          "quality": "hero",
+          "camera": "wide 24mm lens, low angle",
+          "composition": "Chiharu small at lower right, huge sky filling the upper two-thirds",
+          "lighting": "bright early-summer afternoon sun, crisp white clouds"
+        },
+        {
+          "id": "p01_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "classroom",
+          "expected_people": 1,
+          "action": "Chiharu sits at a desk by the window in a bright classroom, leaning her chin on one hand and sketching clouds in an open sketchbook with a pencil, a soft absorbed smile; sunlight on her hair, the blue sea and sky visible through the window",
+          "background": "classroom desks, green blackboard softly blurred, open windows with white curtains, blue sky and sea outside",
+          "emotion": "quiet fascination",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "空が、広い。",
+              "text_zh": "天空，好宽广。",
+              "pos": [
+                0.7,
+                0.2
+              ],
+              "size": 1.0,
+              "tail": [
+                0.56,
+                0.48
+              ]
+            }
+          ],
+          "lighting": "warm window sunlight from the right, soft rim light"
+        },
+        {
+          "id": "p01_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "corridor",
+          "expected_people": 1,
+          "action": "After school on a school staircase landing; Chiharu pauses mid-step holding her satchel, eyes wide, looking up toward a tall window where a faint golden glint threads across the sky outside; golden afternoon light slants across the floor",
+          "background": "staircase landing, tall windows overlooking the sea and sky, golden afternoon light",
+          "emotion": "curious surprise",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……糸？",
+              "text_zh": "……线？",
+              "pos": [
+                0.7,
+                0.22
+              ],
+              "size": 0.9,
+              "tail": [
+                0.58,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p01_04",
+          "shot": "detail",
+          "angle": "low",
+          "characters": [],
+          "location": "rooftop",
+          "expected_people": 0,
+          "action": "Close-up looking up at the sky above an old school rooftop: a thin glowing golden thread arcs across towering clouds like a luminous seam, a tiny glint of a giant needle at its far end; rusty green rooftop railing silhouette along the bottom edge",
+          "background": "wide blue sky, towering white clouds, golden thread of light, rooftop railing silhouette",
+          "emotion": "mysterious wonder",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "その日、空に“縫い目”を見つけた。",
+              "text_zh": "那天，我在天上看到了一道“缝合线”。",
+              "pos": [
+                0.5,
+                0.13
+              ],
+              "size": 0.9
+            }
+          ],
+          "lighting": "late afternoon golden hour, glowing thread"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t5_1_2_2",
+      "scene": "rooftop",
+      "page_role": "establish",
+      "page_turn": "空縫い部——夕焼けを縫う彼女の“糸”は、何でできている？",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Chiharu",
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Rooftop door bursts open; Chiharu steps out breathless on the right holding her satchel, eyes wide; across the rooftop on the left, Sora stands on a wooden crate by the railing with a giant glowing golden needle raised toward a huge cloud, looking back over her shoulder; colorful cloth and thread spools hang on clotheslines around the club corner, vast sky above",
+          "background": "old school rooftop, rusty green railings, tiny corrugated clubhouse, clotheslines with colorful cloth, huge sky with towering clouds",
+          "emotion": "breathless discovery",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あの、その…！",
+              "text_zh": "那、那个……！",
+              "pos": [
+                0.62,
+                0.16
+              ],
+              "size": 0.92,
+              "tail": [
+                0.69,
+                0.36
+              ]
+            }
+          ],
+          "composition": "Sora elevated on the left, Chiharu entering at right, open sky in the center",
+          "lighting": "bright afternoon sun, golden needle glow"
+        },
+        {
+          "id": "p02_02",
+          "shot": "medium",
+          "angle": "over_shoulder",
+          "characters": [
+            "Chiharu",
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Over Chiharu's shoulder from the right foreground; Sora on the left turns to face her calmly, ice-blue eyes soft, giant golden needle glinting in her hand, pocket full of colorful thread spools, yellow measuring tape around her neck, silver bob glowing in the sun",
+          "background": "rooftop railings and towering clouds behind Sora, corrugated clubhouse edge",
+          "emotion": "calm curiosity",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "屋上の人は、初めて。",
+              "text_zh": "第一次有人上屋顶呢。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.86,
+              "tail": [
+                0.36,
+                0.34
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p02_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Close-up of Sora on the left with a gentle half smile, pointing the giant golden needle up toward the sky; Chiharu's profile at the right edge looking up in wonder; bright clouds and blue sky behind",
+          "background": "blue sky and white clouds, sun flare",
+          "emotion": "invitation",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "今、夕焼けを一枚縫ってるの。手伝う？",
+              "text_zh": "我正在缝一片晚霞。要帮忙吗？",
+              "pos": [
+                0.52,
+                0.14
+              ],
+              "size": 0.86,
+              "tail": [
+                0.34,
+                0.32
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "high",
+          "characters": [
+            "Chiharu",
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Chiharu on the right gazes up at the sky with sparkling emerald eyes, mouth slightly open in awe, hugging her satchel; Sora stands on the left watching her with a small amused smile; high angle looking slightly down past them onto the rooftop concrete, their shadows long",
+          "background": "rooftop concrete with long shadows, railings, huge sky beyond",
+          "emotion": "awe",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……夢？",
+              "text_zh": "……做梦？",
+              "pos": [
+                0.78,
+                0.14
+              ],
+              "size": 0.85,
+              "tail": [
+                0.72,
+                0.36
+              ]
+            },
+            {
+              "type": "speech",
+              "text_jp": "夢じゃないよ。ここは空縫い部。",
+              "text_zh": "不是梦哦。这里是天空缝补部。",
+              "pos": [
+                0.26,
+                0.62
+              ],
+              "size": 0.8,
+              "tail": [
+                0.36,
+                0.52
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p02_05",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "sky",
+          "expected_people": 0,
+          "action": "Extreme close-up of the giant golden sewing needle stitching through a glowing cloud edge, luminous golden thread looping through the needle's eye, tiny sparkles drifting across the deep blue sky",
+          "background": "cloud fabric close-up, glowing golden seam and thread, deep blue sky",
+          "emotion": "magical craftsmanship",
+          "bubbles": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t5_classic",
+      "scene": "rooftop",
+      "page_role": "dialogue",
+      "page_turn": "放課後は、空の色を直す時間。でも——",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Golden-hour rooftop; Sora on the left holds out a wooden spool of glowing crimson thread to Chiharu on the right, who receives it carefully with both hands and a nervous excited face; the giant golden needle rests over Sora's shoulder; warm sunset clouds behind",
+          "background": "rooftop railing, clotheslines, sunset-tinted clouds, clubhouse edge",
+          "emotion": "nervous excitement",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "それを、私の針に通して。",
+              "text_zh": "把那个，穿过我的针。",
+              "pos": [
+                0.42,
+                0.18
+              ],
+              "size": 1.0,
+              "tail": [
+                0.27,
+                0.3
+              ]
+            },
+            {
+              "type": "speech",
+              "text_jp": "う、うん…！",
+              "text_zh": "好、好的……！",
+              "pos": [
+                0.87,
+                0.2
+              ],
+              "size": 0.9,
+              "tail": [
+                0.75,
+                0.31
+              ]
+            }
+          ],
+          "lighting": "warm orange sunset rim light"
+        },
+        {
+          "id": "p03_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Chiharu",
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Close-up: Chiharu on the left bites her lip in concentration as she threads the glowing crimson thread through the eye of the giant golden needle; Sora's hand and sleeve steady the needle from the right, her calm smile partly visible in the foreground",
+          "background": "sunset sky bokeh, rooftop railing, needle glinting",
+          "emotion": "focused care",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "焦らなくていい。空は逃げないから。",
+              "text_zh": "不用急。天空不会逃走的。",
+              "pos": [
+                0.44,
+                0.19
+              ],
+              "size": 0.92,
+              "tail": [
+                0.6,
+                0.38
+              ],
+              "font_size": 23
+            }
+          ]
+        },
+        {
+          "id": "p03_03",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Sora on the left guides Chiharu's raised hand from behind as both hold the giant needle together; a glowing crimson-gold thread shoots from the needle up into the clouds, where a bright seam begins to stitch across the sky, clouds flushing orange and rose; Chiharu's eyes sparkle with wonder",
+          "background": "rooftop, glowing thread arcing into the sky, clouds turning orange and rose",
+          "emotion": "first stitch wonder",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "わあ…！",
+              "text_zh": "哇啊……！",
+              "pos": [
+                0.8,
+                0.17
+              ],
+              "size": 1.0,
+              "tail": [
+                0.66,
+                0.36
+              ]
+            }
+          ],
+          "composition": "diagonal thread leading from lower left to upper right sky",
+          "lighting": "brilliant sunset orange and rose glow"
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Sora on the left extends her right hand with a gentle warm smile; Chiharu on the right clasps it with both hands, eyes sparkling like stars, leaning in eagerly; glowing sunset sky behind them",
+          "background": "rooftop railing, glowing dusk clouds, warm sky",
+          "emotion": "welcome",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "空縫い部へ、ようこそ。",
+              "text_zh": "欢迎加入天空缝补部。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 1.0,
+              "tail": [
+                0.38,
+                0.3
+              ]
+            },
+            {
+              "type": "shout",
+              "text_jp": "入ります！！",
+              "text_zh": "我加入！！",
+              "pos": [
+                0.86,
+                0.18
+              ],
+              "size": 0.95,
+              "tail": [
+                0.73,
+                0.34
+              ],
+              "font_size": 23
+            }
+          ]
+        },
+        {
+          "id": "p03_05",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Breathtaking wide sunset over the rooftop: a giant golden-crimson seam has been stitched across towering clouds, and the mended cloud glows in the shape of a magnificent golden koi fish swimming through a sea of orange, rose and violet sky; Sora and Chiharu stand small at the lower right by the railing, holding hands and gazing up",
+          "background": "vast sunset sky of orange, rose and violet, towering clouds, glowing golden koi-shaped cloud, rooftop railing silhouette, sea horizon",
+          "emotion": "awe, luminous joy",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "たった一本の糸で、空がこんなに色づく。",
+              "text_zh": "只靠一根线，天空就染上了这样的色彩。",
+              "pos": [
+                0.5,
+                0.11
+              ],
+              "size": 0.92
+            }
+          ],
+          "quality": "hero",
+          "composition": "huge koi cloud sweeping across the upper two-thirds, girls tiny at lower right",
+          "lighting": "radiant sunset backlight, golden rim glow"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t5_big_right_4",
+      "scene": "rooftop",
+      "page_role": "quiet",
+      "page_turn": "彼女の糸は、なぜか少しずつ色を失っていた——",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Sunny afternoon on the rooftop club corner: clotheslines hung with small white cloud patches pinned like laundry and colorful dyed cloth, spools and crates around an old sewing table; Sora sits on the left at the table stitching a small cloud patch with her golden needle, Chiharu sits on a crate on the right sketching in her sketchbook; a tiny corrugated clubhouse and a vast blue sky above the sea",
+          "background": "rooftop club corner, clotheslines with pinned white cloud patches and colorful cloth, wooden crates, sewing table, corrugated clubhouse, huge blue sky",
+          "emotion": "peaceful club routine",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "空縫い部の仕事は、思ったより地味だった。",
+              "text_zh": "天空缝补部的工作，比想象中要朴素。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.9
+            }
+          ],
+          "composition": "Sora at sewing table left, Chiharu sketching right, cloud-patch clotheslines across the middle",
+          "lighting": "bright sunny afternoon, clear shadows"
+        },
+        {
+          "id": "p04_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Chiharu",
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Chiharu on the right leans over the sewing table, peering at tiny white cloud patches pinned in a row, eyes sparkling with curiosity; Sora on the left smiles and holds one up; thread spools and scissors on the table",
+          "background": "sewing table, pinned cloud patches, thread spools, crates, bright sky",
+          "emotion": "curious discovery",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "これ、ぜんぶ雲？",
+              "text_zh": "这些，全都是云？",
+              "pos": [
+                0.86,
+                0.16
+              ],
+              "size": 1.0,
+              "tail": [
+                0.71,
+                0.27
+              ],
+              "font_size": 21
+            },
+            {
+              "type": "speech",
+              "text_jp": "うん。破れたら、こうやって繕うの。",
+              "text_zh": "嗯。破了，就这样补。",
+              "pos": [
+                0.126,
+                0.16
+              ],
+              "size": 0.92,
+              "tail": [
+                0.28,
+                0.36
+              ],
+              "font_size": 20
+            }
+          ]
+        },
+        {
+          "id": "p04_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Sora on the left and Chiharu on the right sit side by side on wooden crates sharing canned soda with straws, both laughing softly in warm golden light; the sea and clouds stretch behind them",
+          "background": "rooftop railing, crates, soda cans, warm golden clouds, sea horizon",
+          "emotion": "easy friendship",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ソラ先輩、なんで空縫い部に入ったの？",
+              "text_zh": "空学姐，你为什么加入天空缝补部？",
+              "pos": [
+                0.88,
+                0.17
+              ],
+              "size": 1.0,
+              "tail": [
+                0.7,
+                0.28
+              ],
+              "font_size": 19
+            },
+            {
+              "type": "speech",
+              "text_jp": "…空が好きだから。",
+              "text_zh": "……因为我喜欢天空。",
+              "pos": [
+                0.1,
+                0.18
+              ],
+              "size": 0.9,
+              "tail": [
+                0.34,
+                0.28
+              ],
+              "font_size": 21
+            }
+          ],
+          "lighting": "warm late-afternoon golden light"
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Close-up of Sora on the left looking up at the sky with a soft, slightly lonely smile, wind stirring her platinum-silver bob, one hand resting over her chest where the small thread-spool charm necklace glints; a few bright clouds drift behind her",
+          "background": "soft blue sky, drifting white clouds, warm rim light",
+          "emotion": "gentle loneliness",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "その横顔を、私はまだ何も知らなかった。",
+              "text_zh": "那时的侧脸，我还一无所知。",
+              "pos": [
+                0.5,
+                0.13
+              ],
+              "size": 0.9
+            }
+          ]
+        },
+        {
+          "id": "p04_05",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Close-up of Sora looking down at a small clear glass spool of silver-blue thread held near her chest, the spool nearly empty and faintly cracked, her brow slightly furrowed with quiet worry; her pinafore pocket full of colorful thread spools",
+          "background": "rooftop background softly blurred, wooden crate, warm afternoon light",
+          "emotion": "hidden worry",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…まだ、足りるかな。",
+              "text_zh": "……还够吗。",
+              "pos": [
+                0.32,
+                0.22
+              ],
+              "size": 0.9,
+              "tail": [
+                0.44,
+                0.48
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t5_bleed_action",
+      "scene": "rooftop",
+      "page_role": "escalate",
+      "page_turn": "思い出を、使う——？",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "high",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Seen from the rooftop: the evening sky above the sea splits open in a huge jagged glowing tear, a deep violet starry void visible behind the clouds, wind whipping; Sora and Chiharu stand tiny on the rooftop below, looking up in alarm, hair and clothes blown sideways",
+          "background": "vast evening sky torn open, deep violet starry void behind clouds, darkening sea, rooftop railings silhouette",
+          "emotion": "sudden catastrophe",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "空が、裂けてる…！",
+              "text_zh": "天空，裂开了……！",
+              "pos": [
+                0.74,
+                0.18
+              ],
+              "size": 1.0,
+              "tail": [
+                0.6,
+                0.5
+              ]
+            }
+          ],
+          "quality": "hero",
+          "composition": "enormous jagged tear across the upper center sky, two tiny figures below",
+          "lighting": "sickly violet glow from the tear against dusk blue"
+        },
+        {
+          "id": "p05_02",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Sora on the left stands on a wooden crate by the railing, giant golden needle raised high with glowing silver-blue thread, silver hair and pinafore whipping in the wind, fierce resolve on her face; Chiharu on the right braces herself and holds the thread spool",
+          "background": "rooftop, wind-blown clotheslines, huge torn evening sky, violet light",
+          "emotion": "fierce resolve",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "今縫う。チハル、糸を！",
+              "text_zh": "我现在缝。千春，线！",
+              "pos": [
+                0.145,
+                0.44
+              ],
+              "size": 1.0,
+              "tail": [
+                0.31,
+                0.25
+              ],
+              "font_size": 22
+            },
+            {
+              "type": "speech",
+              "text_jp": "はいっ！",
+              "text_zh": "好！",
+              "pos": [
+                0.84,
+                0.2
+              ],
+              "size": 0.9,
+              "tail": [
+                0.72,
+                0.34
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "dutch",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Dramatic close-up of Sora's face, silver hair whipping across her cheek, intense ice-blue eyes reflecting the violet glow of the tear, golden needle light across her cheek, jaw set with determination",
+          "background": "stormy blurred sky, violet glow and golden needle light on her face",
+          "emotion": "desperate determination",
+          "bubbles": [],
+          "composition": "Dutch tilt close-up, wind-blown hair"
+        },
+        {
+          "id": "p05_04",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "sky",
+          "expected_people": 0,
+          "action": "Close-up of a glowing thread snapping in midair: two broken curling ends of luminous silver-gold thread recoiling with tiny sparks and drifting light fragments, dark violet storm sky behind",
+          "background": "dark violet storm sky, broken glowing thread ends, sparks",
+          "emotion": "snap",
+          "bubbles": [],
+          "sfx": [
+            {
+              "text_jp": "プツン",
+              "text_zh": "啪嗒",
+              "pos": [
+                0.5,
+                0.3
+              ],
+              "size": 56,
+              "style": "white"
+            }
+          ]
+        },
+        {
+          "id": "p05_05",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Sora on the left stumbles back, one hand pressing her forehead, breathing hard, a small luminous multicolored wisp of memory light drifting out from her chest into the needle; Chiharu on the right catches her arm, worried and wide-eyed",
+          "background": "rooftop, torn sky with violet glow, wind-blown hair",
+          "emotion": "shock and concern",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "先輩！？",
+              "text_zh": "学姐！？",
+              "pos": [
+                0.76,
+                0.18
+              ],
+              "size": 1.0,
+              "tail": [
+                0.68,
+                0.5
+              ]
+            },
+            {
+              "type": "speech",
+              "text_jp": "…大丈夫。ちょっと、思い出を…使っただけ。",
+              "text_zh": "……没事。只是用掉了一点回忆。",
+              "pos": [
+                0.27,
+                0.2
+              ],
+              "size": 0.9,
+              "tail": [
+                0.36,
+                0.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t5_2_1_2",
+      "scene": "rooftop",
+      "page_role": "dialogue",
+      "page_turn": "夕焼けが終わるまでに、縫わなければ——でも、糸は足りない。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Inside the doorway of the rooftop clubhouse, warm bulb light; Sora sits on a crate on the left holding her open worn sketchbook, explaining quietly; Chiharu sits opposite on the right, listening with worried eyes",
+          "background": "clubhouse interior, wooden shelves, crates, old sewing machine, warm bulb light",
+          "emotion": "grave explanation",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "この糸はね、私の思い出の色でできてる。",
+              "text_zh": "这线啊，是用我回忆的颜色做的。",
+              "pos": [
+                0.43,
+                0.17
+              ],
+              "size": 1.0,
+              "tail": [
+                0.31,
+                0.33
+              ],
+              "font_size": 17
+            }
+          ]
+        },
+        {
+          "id": "p06_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "rooftop",
+          "expected_people": 0,
+          "action": "Close-up of an open worn sketchbook lying on a wooden crate: pages filled with painted color swatches of warm orange, sky blue, coral and gold, and one page faded to pure blank white with a faint pale sparkle; a pencil lies beside it; no writing",
+          "background": "wooden crate top, open sketchbook with color swatches and one blank white page, warm bulb light",
+          "emotion": "fading memory",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "この白いページは…？",
+              "text_zh": "这页空白是……？",
+              "pos": [
+                0.7,
+                0.18
+              ],
+              "size": 0.9,
+              "tail": [
+                0.84,
+                0.44
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p06_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Close-up of Sora seated on the left side of the frame, looking down at a faded blank page in her hands with a small sad smile, soft warm bulb light on her silver bob, clubhouse wall and window behind; right side open space",
+          "background": "clubhouse interior, wooden wall, small window, warm bulb glow",
+          "emotion": "quiet sorrow",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "忘れちゃったんだ。その色を見た日のこと。",
+              "text_zh": "我已经忘了。看到那种颜色的那一天。",
+              "pos": [
+                0.66,
+                0.22
+              ],
+              "size": 1.0,
+              "tail": [
+                0.44,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p06_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Chiharu",
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Chiharu on the right stands up abruptly, both hands planted on the crate edge, upset teary eyes and open mouth shouting at Sora; Sora on the left looks up at her in mild surprise; warm bulb light",
+          "background": "clubhouse interior, crates, wooden walls, warm lamp",
+          "emotion": "upset protest",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "そんなのダメだよ！ 思い出を削って空を縫うなんて！",
+              "text_zh": "那怎么行！怎么能削掉回忆去缝天空！",
+              "pos": [
+                0.79,
+                0.62
+              ],
+              "size": 1.0,
+              "tail": [
+                0.62,
+                0.4
+              ],
+              "font_size": 19
+            }
+          ]
+        },
+        {
+          "id": "p06_05",
+          "shot": "medium",
+          "angle": "high",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Sora on the left looks up toward Chiharu with calm gentle resolve, soft eyes and a small steady smile; Chiharu's back shoulder at the right foreground edge; warm bulb light, quiet stillness",
+          "background": "clubhouse interior, wooden wall, warm lamp, soft shadows",
+          "emotion": "calm resolve",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "でも、私しか縫えない。この町の夏を、灰色にさせたくないの。",
+              "text_zh": "可是，只有我能缝。我不想让这座镇子的夏天变成灰色。",
+              "pos": [
+                0.16,
+                0.165
+              ],
+              "size": 0.9,
+              "tail": [
+                0.29,
+                0.38
+              ],
+              "font_size": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "t5_classic",
+      "scene": "chiharu_room",
+      "page_role": "quiet",
+      "page_turn": "半分こ——二人で縫えば、思い出は半分で済む？",
+      "panels": [
+        {
+          "id": "p07_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "chiharu_room",
+          "expected_people": 1,
+          "action": "Chiharu's small apartment room at dusk; Chiharu sits at her desk on the right with an open sketchbook, chin resting on one hand, looking worried and thoughtful; warm desk lamp glows, unpacked moving boxes sit around, the window shows a twilight blue-and-orange sky over the town",
+          "background": "small student apartment, desk lamp, open sketchbook, colored pencils, unpacked boxes, window with twilight sky",
+          "emotion": "restless worry",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "その夜、私は自分のスケッチブックを開いた。",
+              "text_zh": "那晚，我翻开了自己的速写本。",
+              "pos": [
+                0.5,
+                0.13
+              ],
+              "size": 0.9
+            }
+          ],
+          "lighting": "warm desk lamp against cool dusk blue window"
+        },
+        {
+          "id": "p07_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "chiharu_room",
+          "expected_people": 1,
+          "action": "Close-up of Chiharu on the left looking down at her open sketchbook filled with colorful drawings of skies—orange sunsets, summer clouds, a golden koi cloud—her face softly lit by the desk lamp, eyes beginning to shine",
+          "background": "desk, open sketchbook with colorful sky drawings, colored pencils, warm lamp light",
+          "emotion": "an idea forming",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "思い出の色…私にも、ある。",
+              "text_zh": "回忆的颜色……我也有。",
+              "pos": [
+                0.68,
+                0.2
+              ],
+              "size": 0.92,
+              "tail": [
+                0.5,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p07_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "chiharu_room",
+          "expected_people": 1,
+          "action": "Close-up of Chiharu on the left looking up with sparkling determined emerald eyes and a bright smile, one fist raised lightly near her chest; warm desk lamp glow, right side open space",
+          "background": "warm lamplit room background, soft dusk window light",
+          "emotion": "determined hope",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "そうだ！ 私の色を、半分あげる！",
+              "text_zh": "对了！把我的颜色，分她一半！",
+              "pos": [
+                0.68,
+                0.2
+              ],
+              "size": 1.0,
+              "tail": [
+                0.46,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p07_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "corridor",
+          "expected_people": 1,
+          "action": "Early morning in the school staircase landing with tall windows, soft blue-gold dawn light; Chiharu runs up the stairs on the right, hugging her sketchbook to her chest, satchel bouncing, bright urgent smile, light motion lines",
+          "background": "school staircase landing, tall windows, morning blue-gold light, long shadows",
+          "emotion": "rushing with hope",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "急がなきゃ！",
+              "text_zh": "得快点！",
+              "pos": [
+                0.72,
+                0.2
+              ],
+              "size": 0.88,
+              "tail": [
+                0.62,
+                0.48
+              ]
+            }
+          ],
+          "camera": "slight motion feel",
+          "composition": "diagonal staircase rising to the left, Chiharu running up at right"
+        },
+        {
+          "id": "p07_05",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Chiharu",
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Morning rooftop: Chiharu bursts in from the right with her sketchbook raised, calling out; Sora stands alone on the left near the railing facing away, giant needle lowered in her hand, looking toward the huge pale morning tear still hanging in the sky above the sea",
+          "background": "rooftop, rusty railings, pale morning sky with a huge faint glowing tear, sea horizon",
+          "emotion": "urgent hope meets quiet burden",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ソラ先輩！ 糸、作戦があるの！",
+              "text_zh": "空学姐！关于线，我有个办法！",
+              "pos": [
+                0.48,
+                0.19
+              ],
+              "size": 1.0,
+              "tail": [
+                0.66,
+                0.3
+              ]
+            }
+          ],
+          "lighting": "cool pale morning light, soft gold glow from the distant tear"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "t5_1_2_2",
+      "scene": "rooftop",
+      "page_role": "dialogue",
+      "page_turn": "でも、空の裂け目はもっと大きくなっていて——",
+      "panels": [
+        {
+          "id": "p08_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Morning rooftop; Sora on the left turns to Chiharu with surprised worried eyes; Chiharu on the right holds up her open sketchbook eagerly with a bright smile; threads and spools on crates behind them",
+          "background": "rooftop, crates, clotheslines, bright morning sky with a faint torn seam",
+          "emotion": "proposal",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…私の色を分ける？ そんなことしたら、チハルも…",
+              "text_zh": "……分我的颜色？那样的话，千春也会……",
+              "pos": [
+                0.15,
+                0.21
+              ],
+              "size": 1.0,
+              "tail": [
+                0.31,
+                0.3
+              ],
+              "font_size": 18
+            },
+            {
+              "type": "speech",
+              "text_jp": "半分ずつなら、痛くないよ！",
+              "text_zh": "一人一半的话，就不痛了！",
+              "pos": [
+                0.86,
+                0.22
+              ],
+              "size": 1.0,
+              "tail": [
+                0.74,
+                0.32
+              ],
+              "font_size": 21
+            }
+          ]
+        },
+        {
+          "id": "p08_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Sora on the left hugs the giant needle to her chest, hesitating, eyes lowered with worry, silver bob shadowing her face; soft morning clouds behind her",
+          "background": "rooftop railing, soft morning clouds, pale blue sky",
+          "emotion": "hesitation",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…私のせいで、チハルの空が色を失うのは嫌。",
+              "text_zh": "……我不想因为自己，让千春的天空失去颜色。",
+              "pos": [
+                0.23,
+                0.145
+              ],
+              "size": 0.93,
+              "tail": [
+                0.28,
+                0.31
+              ],
+              "font_size": 18
+            }
+          ]
+        },
+        {
+          "id": "p08_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Close-up of Chiharu on the right with a bright grin, tears at the corners of her eyes, hugging her sketchbook tightly; morning sunlight catching her chestnut hair and yellow ribbon",
+          "background": "bright morning sky, soft clouds, sunlight flare",
+          "emotion": "teary bright determination",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "私の空は、先輩と見た空だから。半分にしても余るよ！",
+              "text_zh": "我的天空，是和学姐一起看过的天空。就算分一半，也还绰绰有余！",
+              "pos": [
+                0.23,
+                0.34
+              ],
+              "size": 0.92,
+              "tail": [
+                0.56,
+                0.36
+              ],
+              "font_size": 18
+            }
+          ]
+        },
+        {
+          "id": "p08_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Close-up of Sora on the left, ice-blue eyes wide and glistening, a faint blush on her cheeks, a small warm surprised smile forming; soft morning light",
+          "background": "soft morning sky bokeh, gentle sunlight",
+          "emotion": "touched surprise",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…変わってるね、チハルは。",
+              "text_zh": "……千春，你真奇怪呢。",
+              "pos": [
+                0.74,
+                0.18
+              ],
+              "size": 0.9,
+              "tail": [
+                0.38,
+                0.3
+              ],
+              "font_size": 22
+            }
+          ]
+        },
+        {
+          "id": "p08_05",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Rooftop in bright afternoon light; Sora on the left guides the giant golden needle while Chiharu on the right holds up her open sketchbook, its pages lifting into the air and dissolving into swirling streams of coral, yellow, emerald and sky-blue glowing threads around the needle; a small glowing goldfish-shaped cloud leaps out of a fresh stitch with sparkles, both girls laughing joyfully",
+          "background": "rooftop, swirling colorful glowing threads, small glowing goldfish-shaped cloud, bright blue sky",
+          "emotion": "joyful breakthrough",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "できた！ 金魚の雲！",
+              "text_zh": "成功了！金鱼云！",
+              "pos": [
+                0.74,
+                0.16
+              ],
+              "size": 1.0,
+              "tail": [
+                0.64,
+                0.46
+              ]
+            },
+            {
+              "type": "speech",
+              "text_jp": "…きれい。",
+              "text_zh": "……真漂亮。",
+              "pos": [
+                0.27,
+                0.22
+              ],
+              "size": 0.85,
+              "tail": [
+                0.38,
+                0.5
+              ]
+            }
+          ],
+          "composition": "girls lower left/right, swirling threads and goldfish cloud filling the upper center",
+          "lighting": "bright sunlight with jewel-colored thread glow"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "t4_big_right_3",
+      "scene": "rooftop_night",
+      "page_role": "escalate",
+      "page_turn": "忘れられても、私はこの空を——",
+      "panels": [
+        {
+          "id": "p09_01",
+          "shot": "wide",
+          "angle": "high",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 1,
+          "action": "Night storm over the seaside town: an enormous tear rips across the sky like torn cloth, a blazing deep violet-black starry void pouring through it, storm clouds swirling and rain beginning; far below, tiny Chiharu runs up the outdoor stairs toward the rooftop where a warm yellow clubhouse window glows",
+          "background": "stormy night sky torn open by a huge glowing tear, violet starry void, dark town roofs and sea below, tiny warm yellow rooftop window",
+          "emotion": "apocalyptic night",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "その夜、空が限界を迎えた。",
+              "text_zh": "那晚，天空到了极限。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.9
+            }
+          ],
+          "quality": "hero",
+          "composition": "vast torn sky in the upper two-thirds, tiny rooftop and running girl at the lower right",
+          "lighting": "violet tear glow, cold blue storm, warm yellow window"
+        },
+        {
+          "id": "p09_02",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 2,
+          "action": "Night storm on the rooftop in pouring rain: Sora stands on a wooden crate on the left by the railing, silver hair whipping, her whole body glowing pale silver-white with a luminous aura, raising a giant golden sewing needle high toward the torn sky, a thin glowing silver thread running from her chest to the needle as she stitches the tear alone; Chiharu on the right bursts in soaking wet, drenched coral cardigan and dripping hair, reaching out desperately toward Sora and shouting; exactly two people only",
+          "background": "stormy rooftop, wet reflective concrete, torn violet starry sky, pouring rain streaks, glowing silver light around Sora",
+          "emotion": "desperate arrival",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "先輩！ ひとりで縫わないで！",
+              "text_zh": "学姐！不要一个人缝！",
+              "pos": [
+                0.47,
+                0.16
+              ],
+              "size": 1.0,
+              "tail": [
+                0.57,
+                0.3
+              ],
+              "font_size": 21
+            }
+          ],
+          "lighting": "pale silver glow on Sora, cold blue rain, violet sky",
+          "composition": "Sora elevated on crate at left glowing silver, giant golden needle raised high; Chiharu wet at right reaching out; stormy violet sky with torn tear above",
+          "no_bubble_hint": true
+        },
+        {
+          "id": "p09_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 1,
+          "action": "Extreme close-up of a single girl's face and shoulders only, filling the frame: Sora turns her head toward the right, her ice-blue eyes blank, faded and exhausted, her short silver bob turning pale white at the tips, a luminous silver thread sliding down her cheek like a tear, cold rain glistening on her skin; one person only, no other figure, no second body, no one else in the frame",
+          "background": "dark stormy rooftop bokeh, cold blue and silver light, rain streaks",
+          "emotion": "hollow forgetting",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…あなたは、誰？",
+              "text_zh": "……你是谁？",
+              "pos": [
+                0.3,
+                0.22
+              ],
+              "size": 0.95,
+              "tail": [
+                0.42,
+                0.5
+              ]
+            }
+          ],
+          "lighting": "pale silver glow, cold blue shadows, wet highlights",
+          "composition": "single character extreme close-up, face and shoulders only filling the frame, head turned toward the right, dark stormy rain behind",
+          "no_bubble_hint": true
+        },
+        {
+          "id": "p09_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 1,
+          "action": "Close-up of Chiharu's shocked face, rain soaking her chestnut hair and cardigan, emerald eyes wide with disbelief and welling tears, one hand raised near her mouth, yellow ribbon dripping wet",
+          "background": "dark stormy rooftop bokeh, cold blue rain, faint silver rim light",
+          "emotion": "heartbreak shock",
+          "bubbles": [
+            {
+              "type": "shaky",
+              "text_jp": "そんな…",
+              "text_zh": "怎么会……",
+              "pos": [
+                0.72,
+                0.24
+              ],
+              "size": 0.92,
+              "tail": [
+                0.6,
+                0.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout": "t5_bleed_action",
+      "scene": "rooftop_night",
+      "page_role": "action",
+      "page_turn": "二人の糸が、夜の空を貫く——",
+      "panels": [
+        {
+          "id": "p10_01",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Chiharu",
+            "Sora"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 2,
+          "action": "Stormy rooftop; Chiharu steps forward toward Sora through the rain, soaking wet, gripping her sketchbook to her chest, emerald eyes burning with determination through tears; Sora stands small on the left holding the needle, blank and still; lightning glows behind the clouds",
+          "background": "storm rooftop, rain, torn violet sky, wet concrete reflections",
+          "emotion": "fierce determination",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "先輩、思い出して！ これは、私たちの空！",
+              "text_zh": "学姐，想起来！这是我们的天空！",
+              "pos": [
+                0.7,
+                0.18
+              ],
+              "size": 1.0,
+              "tail": [
+                0.6,
+                0.52
+              ]
+            }
+          ],
+          "composition": "Chiharu advancing from right toward Sora at left, lightning behind"
+        },
+        {
+          "id": "p10_02",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 1,
+          "action": "Chiharu on the right tears pages from her sketchbook and flings them upward; the flying pages dissolve into swirling streams of coral, gold, emerald and sky-blue glowing threads spiraling around her in the rain, lighting her wet face as she shouts with all her might",
+          "background": "stormy rooftop, swirling streams of colorful glowing threads, flying sketchbook pages dissolving into light, rain",
+          "emotion": "all-out shout",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "私の色、全部あげる！ だから——一緒に縫って！",
+              "text_zh": "我的颜色全给你！所以——一起缝吧！",
+              "pos": [
+                0.7,
+                0.16
+              ],
+              "size": 1.0,
+              "tail": [
+                0.58,
+                0.5
+              ]
+            }
+          ],
+          "lighting": "colorful thread glow against dark storm blue",
+          "composition": "Chiharu lower right, spiral of colored threads rising into the sky"
+        },
+        {
+          "id": "p10_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 1,
+          "action": "Extreme close-up of a single girl's face and shoulders filling the frame: Sora's face lit by streams of coral, gold and emerald light in the rain, her ice-blue eyes widening as color returns to them, lips parting in recognition, silver bob catching warm golden reflections, rain droplets on her cheek; one person only, no full-body figure, no second figure beside her, no one else in the frame",
+          "background": "dark rainy rooftop bokeh, colorful rainbow light streaks, rain",
+          "emotion": "awakening recognition",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…チハル…？",
+              "text_zh": "……千春……？",
+              "pos": [
+                0.84,
+                0.8
+              ],
+              "size": 0.95,
+              "tail": [
+                0.61,
+                0.63
+              ],
+              "font_size": 20
+            }
+          ],
+          "composition": "single character extreme close-up, face and shoulders only filling the frame, warm rainbow light streaking across her face",
+          "no_bubble_hint": true
+        },
+        {
+          "id": "p10_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 2,
+          "action": "Sora on the left reaches out her hand; Chiharu on the right clasps it firmly with both hands, their joined hands glowing as rainbow threads wrap around their arms and spiral up the giant needle; Sora's eyes glisten with returning warmth, Chiharu smiles through tears",
+          "background": "stormy rooftop, glowing rainbow threads wrapping around clasped hands, rain sparkling in colored light, torn sky",
+          "emotion": "reunion",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…思い出した。私、あなたと空を見たかったんだ。",
+              "text_zh": "……我想起来了。我是想和你一起看天空啊。",
+              "pos": [
+                0.4,
+                0.12
+              ],
+              "size": 0.9,
+              "tail": [
+                0.27,
+                0.24
+              ],
+              "font_size": 17
+            },
+            {
+              "type": "speech",
+              "text_jp": "うん！ じゃあ、今から見よう！",
+              "text_zh": "嗯！那现在就一起看吧！",
+              "pos": [
+                0.885,
+                0.1
+              ],
+              "size": 0.9,
+              "tail": [
+                0.75,
+                0.23
+              ],
+              "font_size": 18
+            }
+          ]
+        },
+        {
+          "id": "p10_05",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 2,
+          "action": "Epic low-angle shot: Sora on the left and Chiharu on the right stand together on the rooftop, raising the blazing giant golden needle high toward the enormous tear in the stormy sky; rainbow-colored threads stream from the sketchbook pages swirling all around them into the tear, lightning illuminating the storm clouds, rain sparkling like stars",
+          "background": "torn stormy night sky, huge violet tear, blazing golden needle, swirling rainbow threads, lightning-lit clouds, wet rooftop",
+          "emotion": "climax charge",
+          "bubbles": [],
+          "quality": "hero",
+          "composition": "two girls at the bottom center raising the needle together, needle and thread leading up to the huge tear",
+          "lighting": "blazing gold and rainbow thread light against dark violet storm"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout": "t4_bleed_hero",
+      "scene": "rooftop_night",
+      "page_role": "climax",
+      "page_turn": "最後の一針が、夜を縫い閉じる。",
+      "panels": [
+        {
+          "id": "p11_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 2,
+          "action": "Low-angle shot from behind the two girls on the rooftop at night: Sora (short silver-white bob, white blouse, navy pinafore dress, yellow measuring tape) on the left and Chiharu (chestnut-brown side braid, coral-red cardigan, navy sailor uniform) on the right stand side by side small at the lower center, seen from behind at three-quarter back view, raising a giant blazing golden sewing needle high overhead together with both hands; from the needle tip a colossal glowing rainbow thread shoots up into the huge torn starry storm sky, where glowing rainbow sutures weave the tear closed; storm clouds part around a burst of golden light, rain sparkling; the image contains exactly two people total: Sora and Chiharu only, no other figures, no foreground portraits, no close-up faces, no tiny people or extra silhouettes in the sky or background, no duplicates",
+          "background": "huge torn night sky being stitched by arcs of glowing rainbow sutures, storm clouds parting around a burst of golden light, wet rooftop",
+          "emotion": "climax",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "それっ！",
+              "text_zh": "去吧！",
+              "pos": [
+                0.74,
+                0.18
+              ],
+              "size": 1.0,
+              "tail": [
+                0.64,
+                0.48
+              ]
+            }
+          ],
+          "sfx": [
+            {
+              "text_jp": "ゴォォッ",
+              "text_zh": "轰——",
+              "pos": [
+                0.5,
+                0.72
+              ],
+              "size": 64,
+              "style": "white"
+            }
+          ],
+          "quality": "hero",
+          "composition": "two girls seen from behind at the lower center raising the giant golden needle; colossal rainbow thread and glowing sutures arc to the huge torn tear filling the upper sky; exactly two figures only",
+          "lighting": "radiant gold and rainbow light piercing the dark violet storm",
+          "no_bubble_hint": true
+        },
+        {
+          "id": "p11_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 1,
+          "action": "Close-up of Sora's face lit by rainbow light and rain, tears flying from her eyes, a brilliant joyful smile, her silver bob now with a vivid coral-red streak at the front, golden needle glow across her cheek",
+          "background": "rainy night bokeh streaked with rainbow light, sparkling drops",
+          "emotion": "joyful tears",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "…縫えてる。チハル！",
+              "text_zh": "……缝上了。千春！",
+              "pos": [
+                0.68,
+                0.2
+              ],
+              "size": 0.95,
+              "tail": [
+                0.44,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p11_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 1,
+          "action": "Close-up of Chiharu laughing through tears, wet chestnut hair and yellow ribbon, emerald eyes shining with rainbow reflections, gripping the glowing needle shaft beside Sora's hand, pure triumphant joy",
+          "background": "rainy night bokeh streaked with rainbow light, golden glow, sparkling drops",
+          "emotion": "triumphant joy",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "最後のひと針！",
+              "text_zh": "最后一针！",
+              "pos": [
+                0.32,
+                0.2
+              ],
+              "size": 0.95,
+              "tail": [
+                0.46,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p11_04",
+          "shot": "detail",
+          "angle": "low",
+          "characters": [],
+          "location": "sky",
+          "expected_people": 0,
+          "action": "Extreme close-up of the giant golden needle piercing through the last edge of torn cloud fabric, glowing rainbow sutures looping around the seam and pulling it shut, a burst of golden sparks and starlight along the closing tear",
+          "background": "torn cloud fabric, glowing rainbow sutures, golden needle, starburst light",
+          "emotion": "the final stitch",
+          "bubbles": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout": "t3_silent_bleed",
+      "scene": "rooftop_night",
+      "page_role": "quiet",
+      "page_turn": "夜明け——新しい放課後が始まる。",
+      "panels": [
+        {
+          "id": "p12_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 2,
+          "action": "After-storm luminous night sky: two girls stand side by side in the lower center, seen from behind at three-quarter back view, small in the lower third of the frame, holding hands and gazing up: Sora on the left with short silver-white bob, white blouse and navy pinafore dress, Chiharu on the right with chestnut side braid, coral-red cardigan and navy sailor skirt; above them fills the huge repaired night sky, towering clouds parted and glowing gold, coral and rainbow rim light, the stitched seam shining like a delicate aurora across the sky above the calm dark sea, stars fading softly; the image contains ONLY these two girls, no silhouettes, no other people, no duplicate figures, no third person",
+          "background": "vast luminous repaired sky, towering clouds glowing gold and coral, delicate rainbow aurora seam, calm dark sea, stars, rooftop silhouette",
+          "emotion": "sublime relief",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "空は、縫い閉じられた。",
+              "text_zh": "天空，被缝合了。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.9
+            }
+          ],
+          "quality": "hero",
+          "composition": "enormous glowing night sky filling the upper two-thirds; the two girls seen from behind as small figures at the lower center holding hands, looking up; only two people total",
+          "lighting": "radiant gold, coral and rainbow rim light against deep calm blue",
+          "no_bubble_hint": true
+        },
+        {
+          "id": "p12_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 1,
+          "action": "Sora on the left looks up at the repaired sky, tears falling freely, a gentle smile on her face, her silver bob now with a single coral-red streak at the front, the tiny spool charm glinting; the glowing calm sky behind her",
+          "background": "repaired starry night sky with gold-edged clouds, soft rainbow light, rooftop railing",
+          "emotion": "tearful relief",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…きれい。",
+              "text_zh": "……真美。",
+              "pos": [
+                0.66,
+                0.24
+              ],
+              "size": 0.92,
+              "tail": [
+                0.44,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p12_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Chiharu"
+          ],
+          "location": "rooftop_night",
+          "expected_people": 1,
+          "action": "Chiharu on the right wipes her tears with her cardigan sleeve, grinning wide with wet eyes and a bright face, sketchbook tucked under one arm; the glowing sky behind her",
+          "background": "repaired starry night sky with gold-edged clouds, soft rainbow light, rooftop railing",
+          "emotion": "relieved joy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "でしょ？ 私たちが縫ったんだよ！",
+              "text_zh": "对吧？是我们缝的哦！",
+              "pos": [
+                0.32,
+                0.22
+              ],
+              "size": 0.95,
+              "tail": [
+                0.56,
+                0.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout": "t5_2_1_2",
+      "scene": "rooftop",
+      "page_role": "afterglow",
+      "page_turn": "白い糸のツバメが運んできたのは——失くした色の、最初のひとひら。",
+      "panels": [
+        {
+          "id": "p13_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Bright morning rooftop after the rain: puddles on the concrete reflect the blue sky; Chiharu on the right and Sora on the left sit side by side on wooden crates near the railing, soda cans and an open sketchbook beside them, calm warm light, the huge blue summer sky and sea behind",
+          "background": "rooftop after rain, puddles reflecting blue sky, crates, soda cans, open sketchbook, corrugated clubhouse, vast blue sky and sea",
+          "emotion": "calm new morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "翌朝、町にはいつもの青い空が戻っていた。",
+              "text_zh": "第二天早上，镇子恢复了往常的蓝天。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.88
+            }
+          ]
+        },
+        {
+          "id": "p13_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Sora on the left sits holding her open sketchbook, several pages blank white, looking down at them with a small wistful smile; Chiharu's shoulder at right foreground edge; bright morning sky behind",
+          "background": "rooftop, crates, open sketchbook with some blank white pages, bright morning sky",
+          "emotion": "wistful calm",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "思い出せたのは、チハルのことだけ。他の色は、まだ白いまま。",
+              "text_zh": "我想起来的只有千春的事。其他的颜色，还是空白。",
+              "pos": [
+                0.68,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.42,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p13_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Chiharu",
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Close-up: Chiharu on the right leans in warmly and takes Sora's hand (Sora's hand and sleeve at the left), smiling with sparkling eyes and a soft blush; Sora on the left looks up at her with quiet surprise; warm morning sunlight",
+          "background": "bright morning rooftop bokeh, warm sunlight, soft clouds",
+          "emotion": "warm promise",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "じゃあ、これから作ろう。先輩の新しい色。",
+              "text_zh": "那就从现在开始创造吧。学姐的新颜色。",
+              "pos": [
+                0.68,
+                0.16
+              ],
+              "size": 0.92,
+              "tail": [
+                0.56,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p13_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Close-up of Sora on the left smiling softly with a faint blush, eyes glistening warmly, one hand touching the small thread-spool charm at her chest; bright morning light",
+          "background": "soft bright morning sky bokeh, gentle sunlight",
+          "emotion": "quiet gratitude",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…うん。",
+              "text_zh": "……嗯。",
+              "pos": [
+                0.68,
+                0.22
+              ],
+              "size": 0.88,
+              "tail": [
+                0.44,
+                0.48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p13_05",
+          "shot": "wide",
+          "angle": "high",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Both girls look up in surprise: high in the clear morning sky a tiny glowing golden seam opens, and from it a small luminous white-and-blue swallow made of thread glides down toward them trailing sparkles; Chiharu on the right points up excitedly, Sora on the left freezes with wide eyes",
+          "background": "clear morning sky with a tiny glowing seam and a luminous white-blue thread swallow descending, trailing sparkles, rooftop railings",
+          "emotion": "mysterious wonder",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あれ、ツバメ…？",
+              "text_zh": "咦，那是燕子……？",
+              "pos": [
+                0.74,
+                0.18
+              ],
+              "size": 1.0,
+              "tail": [
+                0.64,
+                0.5
+              ]
+            },
+            {
+              "type": "speech",
+              "text_jp": "…ヌイ。",
+              "text_zh": "……努伊。",
+              "pos": [
+                0.27,
+                0.22
+              ],
+              "size": 0.88,
+              "tail": [
+                0.38,
+                0.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "layout": "t4_big_left_3",
+      "scene": "rooftop",
+      "page_role": "afterglow",
+      "page_turn": "放課後、私たちは空を縫う。——了",
+      "panels": [
+        {
+          "id": "p14_01",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Close-up of Sora on the left as the luminous white-and-blue thread swallow lands on her outstretched finger; a warm coral-gold glow spreads from the swallow into her silver hair and eyes, her coral streak glowing; tears at the corners of her eyes as a memory returns",
+          "background": "bright morning rooftop bokeh, warm coral-gold glow, sparkling thread swallow",
+          "emotion": "memory returning",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "…思い出した。“夕焼けのオレンジ”…私の、好きな色。",
+              "text_zh": "……想起来了。“晚霞的橙色”……是我最喜欢的颜色。",
+              "pos": [
+                0.44,
+                0.84
+              ],
+              "size": 0.9,
+              "tail": [
+                0.28,
+                0.38
+              ],
+              "font_size": 18
+            }
+          ],
+          "lighting": "warm gold-orange glow from the swallow against fresh morning blue"
+        },
+        {
+          "id": "p14_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Chiharu",
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Chiharu on the right beams with happy tears, hugging her sketchbook, the tiny thread swallow fluttering above between her and Sora; Sora on the left watches with a soft smile; bright morning rooftop",
+          "background": "rooftop, bright morning sky, crates, sparkling thread swallow",
+          "emotion": "shared happiness",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "やった…！ 少しずつ、思い出そう！",
+              "text_zh": "太好了……！一点一点想起来吧！",
+              "pos": [
+                0.81,
+                0.82
+              ],
+              "size": 1.0,
+              "tail": [
+                0.63,
+                0.44
+              ],
+              "font_size": 20
+            }
+          ]
+        },
+        {
+          "id": "p14_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sora"
+          ],
+          "location": "rooftop",
+          "expected_people": 1,
+          "action": "Close-up of Sora on the left holding a new wooden spool of glowing warm orange-gold thread near her chest, smiling softly with sparkling eyes; the tiny thread swallow perches on the spool, colorful spools in her pinafore pocket",
+          "background": "bright morning rooftop bokeh, warm orange-gold glow, sparkling swallow",
+          "emotion": "new color, new resolve",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "今日は、この色で縫おう。",
+              "text_zh": "今天，就用这个颜色来缝吧。",
+              "pos": [
+                0.68,
+                0.18
+              ],
+              "size": 0.92,
+              "tail": [
+                0.42,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p14_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Sora",
+            "Chiharu"
+          ],
+          "location": "rooftop",
+          "expected_people": 2,
+          "action": "Final key visual in a vast vertical composition: a luminous blue summer sky with towering white clouds edged in warm gold fills the upper two-thirds, a huge faint rainbow stitched seam curving across the high sky with a small goldfish-shaped cloud swimming beside it; in the lower third, Sora on the left holds her giant golden needle and Chiharu on the right raises her own smaller glowing coral-thread needle, both standing side by side on the rooftop by the railing, smiling up at the sky, sketchbook pages and colorful threads swirling around them",
+          "background": "vast luminous blue summer sky, towering white clouds with gold edges, faint rainbow seam and goldfish cloud high above, rooftop railing and two girls below, swirling colorful threads and sketchbook pages",
+          "emotion": "hopeful new beginning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "放課後、私たちは空を縫う。",
+              "text_zh": "放学后，我们缝补天空。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.92
+            }
+          ],
+          "quality": "hero",
+          "composition": "vertical poster composition, huge sky in upper two-thirds, girls and rooftop in lower third",
+          "lighting": "radiant summer sunlight, jewel-blue sky, warm gold rim light"
+        }
+      ]
+    }
+  ]
+}

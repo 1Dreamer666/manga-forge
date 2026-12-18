@@ -1,0 +1,61 @@
+{
+  "characters": {
+    "Naho": {
+      "name_jp": "ナホ",
+      "name_zh": "奈穗",
+      "appearance": "Naho, stylish 12-year-old anime heroine, sleek short black bob with pointed tips, red hairpin on left, sharp warm-brown anime eyes with sparkling highlights, white sailor blouse with red ribbon tie, navy pleated skirt",
+      "personality": "stubborn, sharp-tongued older sister who secretly loves her little brother",
+      "sheet_prompt": "full-color anime character reference sheet, one single character only, Naho a 12-year-old Japanese girl, short black bob haircut, small bright-red hairpin, big warm brown eyes, white short-sleeve blouse with a red ribbon tie at the collar, dark navy pleated skirt, standing facing viewer, clean rounded anime line art, flat bright colors with soft cel shading, white background, full body, no text, no speech bubbles, no frame, no multiple views",
+      "anchor_prompts": [
+        "full-color anime character expression sheet, one single character only, Naho a 12-year-old Japanese girl with a short black bob haircut and a small bright-red hairpin, white blouse with red ribbon tie, angry pouting expression, half body, clean rounded anime line art, flat bright colors with soft cel shading, white background, no text, no frame, no multiple views",
+        "full-color anime character expression sheet, one single character only, Naho a 12-year-old Japanese girl with a short black bob haircut and a small bright-red hairpin, white blouse with red ribbon tie, crying sad expression with big tears, half body, clean rounded anime line art, flat bright colors with soft cel shading, white background, no text, no frame, no multiple views"
+      ]
+    },
+    "Souta": {
+      "name_jp": "ソウタ",
+      "name_zh": "宗太",
+      "appearance": "Souta, lively 6-year-old anime boy, short black hair with straight bangs and spiky side tufts, oversized mustard cap, red-and-white striped T-shirt, navy shorts, bandage on knee, big sparkling brown anime eyes",
+      "personality": "clingy, cheerful little brother who follows his sister everywhere",
+      "sheet_prompt": "full-color anime character reference sheet, one single character only, Souta a 6-year-old Japanese boy, short bowl-cut black hair, an oversized mustard-yellow baseball cap with a wide brim, red-and-white striped short-sleeve T-shirt, navy shorts, small bandage on one knee, rosy round cheeks, cheerful grin, standing facing viewer, clean rounded anime line art, flat bright colors with soft cel shading, white background, full body, no text, no speech bubbles, no frame, no multiple views",
+      "anchor_prompts": [
+        "full-color anime character expression sheet, one single character only, Souta a 6-year-old Japanese boy with short bowl-cut black hair, oversized mustard-yellow cap, red-and-white striped T-shirt, crying with big tears and open mouth, half body, clean rounded anime line art, flat bright colors with soft cel shading, white background, no text, no frame, no multiple views"
+      ]
+    },
+    "Tobi": {
+      "name_jp": "トビ",
+      "name_zh": "托比",
+      "appearance": "Tobi, tall thin crow-headed clerk, sleek black feathers, long black beak, round gold spectacles, faded indigo uniform jacket with brass buttons, navy stationmaster cap, wooden rubber stamp, deadpan polite",
+      "personality": "bureaucratic, deadpan, not cruel but follows the rules of the Lost & Found office",
+      "sheet_prompt": "full-color anime character reference sheet, one single character only, Tobi a tall thin crow-headed spirit clerk, glossy black feathers, long black beak, round gold spectacles, faded indigo uniform jacket with brass buttons, navy stationmaster cap with a gold badge, holding a wooden rubber stamp, human-like body with a crow head, deadpan polite expression, standing facing viewer, clean rounded anime line art, flat colors with soft cel shading, white background, full body, no text, no speech bubbles, no frame, no multiple views",
+      "anchor_prompts": []
+    },
+    "Mom": {
+      "name_jp": "ママ",
+      "name_zh": "妈妈",
+      "appearance": "Mom, Japanese mother in her late thirties, shoulder-length dark brown hair tied back, warm brown eyes, cream knit cardigan and beige apron"
+    },
+    "Dad": {
+      "name_jp": "パパ",
+      "name_zh": "爸爸",
+      "appearance": "Dad, Japanese father in his early forties, short black hair, thin rectangular glasses, light blue shirt, gray sweater vest"
+    }
+  },
+  "locations": {
+    "living": {
+      "description": "bright modern Japanese family dining room, low wooden table, white kitchen counter, mint-green fridge with child's crayon drawings, sliding glass door to rainy garden",
+      "prompt": "full-color anime background illustration, cozy Japanese family living and dining room, low wooden table, kitchen counter, pale green refrigerator covered with colorful child's crayon drawings, sliding glass door with gray rain outside, warm lamp light, cream walls, honey wooden floor, clean rounded anime line art, soft painted colors, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "booth": {
+      "description": "tiny old wooden Lost & Found booth in the rain, warm orange lantern glow, wooden counter, shelves of colorful umbrellas and lost items, wet stone path, riverbank behind",
+      "prompt": "full-color anime background illustration, a tiny old wooden Lost and Found booth beside a riverbank in the rain, warm orange lantern glow inside, wooden counter, shelves full of colorful umbrellas and lost items behind the counter, blank wooden sign on top, wet stone path, blue-gray river and green grassy bank, rain puddles with reflections, gray-blue rainy sky, clean rounded anime line art, soft painted colors, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "storage": {
+      "description": "endless dim Lost & Found storage aisle, tall shelves piled with colorful umbrellas, hats, boots, toys and paper tags, hanging lamps, cool blue shadows",
+      "prompt": "full-color anime background illustration, an endless dim storage aisle of a magical Lost and Found office, tall wooden shelves piled high with colorful umbrellas, caps, boots, toys, lunchboxes, clocks and paper tags, warm golden hanging lamps, deep teal shadows between shelves, clean rounded anime line art, soft painted colors, no people, no text, no speech bubbles, wide depth perspective, no frame"
+    },
+    "river": {
+      "description": "small Japanese shopping street beside a blue river, colorful old shops, grassy stone embankment, sunny afternoon, white clouds",
+      "prompt": "full-color anime background illustration, a small Japanese shopping street beside a river, warm-colored old shops, green grassy stone embankment, blue river, sunny afternoon, white clouds in a bright blue sky, clean rounded anime line art, soft painted colors, no people, no text, no speech bubbles, wide shot, no frame"
+    }
+  }
+}
