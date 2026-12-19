@@ -1,0 +1,73 @@
+{
+  "work_id": "himari_sketchbook",
+  "title_jp": "ひまわりの余白",
+  "title_zh": "向日葵的留白",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: expressive bold digital painting, thick visible brushstrokes, confident flat color shapes, bright high-key morning light, luminous cool blue shadows, limited palette of sky blue, butter yellow, cream, peach and coral red, dynamic poster-like framing, natural-language scene prose.",
+  "negative": "monochrome, greyscale, black and white, lineart only, thin clean uniform lineart, flat cel shading, anime screencap, glossy airbrushed gradients, plastic skin, 3d, cgi, photorealistic, blurry, lowres, text, letters, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage, inset image, duplicate person, two views, muddy muted colors, desaturated",
+  "visual_style": "v11 natural-language prompt compilation: expressive digital painting / poster-like picture-book look, bold thick brushstrokes and flat color shapes, limited palette of sky blue, butter yellow, cream, peach and coral red, bright high-key morning light and luminous cool blue shadows",
+  "cast_axis": "Himari is the taller teenager and Koharu is a tiny six-year-old; in two-shots Himari is usually on the left and Koharu on the right unless the panel says otherwise. Keep Himari's cream-yellow beret, sunflower hairpin, sky-blue ribbon and butter-yellow cardigan visible, and Koharu's wide straw hat with coral-red ribbon and stubby yellow crayon visible.",
+  "target_panels_per_page": 4,
+  "notes": "v11 8-page full-color expressive-digital-painting one-shot: seaside manga artist Himari must finish a poster for the summer festival by tomorrow, but her page is blank. A gust carries her sketchbook page to a sunflower field, where six-year-old Koharu is holding it, sad that her own drawing has only one lonely sun and a round blank corner. They paint a huge poster together, chase it along the sea wall, pin it at the harbor board, and the townspeople fill the blank corner with painted petals and handprints. At the festival Koharu says they will draw together next year too, and Himari realizes the blank space is a seat left for the next person. A week later they pin a fresh blank page on the harbor board for anyone to add a stroke.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Expressive digital painting key visual, bold thick visible brushstrokes and confident flat color shapes, bright high-key morning sunlight, luminous shadows with cool blue undertones, limited palette of sky blue, butter yellow, cream, peach and coral red. On the left stands Himari, a cheerful 17-year-old manga artist with short windblown honey-peach hair, a small side braid tied with a sky-blue ribbon, large bright honey-amber eyes, a cream-yellow beret with a sunflower hairpin, a butter-yellow knit cardigan over a white blouse with a sky-blue ribbon bow, holding a big cream poster sheet painted with a bold butter-yellow sunflower and one open sky-blue sea corner. On the right, tiny six-year-old Koharu, round sun-kissed cheeks, bright dark-brown eyes, wide cream straw hat with a coral-red ribbon, peach dungarees over a sky-blue T-shirt, reaches up on tiptoe pressing a big butter-yellow handprint onto the poster with a stubby yellow crayon. Behind them a solid vibrant sky-blue sea and a row of giant simplified butter-yellow sunflowers, a few blank cream sketchbook pages and coral-red petals swirling in the wind; open sky-blue space across the top quarter for the title. Dynamic tilted poster composition, no text, no letters, no speech bubbles, no watermark.",
+  "cover_negative": "3d, cgi, photorealistic, blurry, lowres, text, watermark, extra fingers, bad anatomy, thin clean lineart, flat cel shading, anime screencap, glossy airbrushed gradients, muddy muted colors, monochrome, greyscale, gouache, oil paint",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 9,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 7,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 10,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 12,
+  "seed_base": 5000,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "Expressive digital painting close-up portrait of {who}",
+    "medium": "Expressive digital painting of {who}",
+    "wide": "Dynamic expressive digital painting of {who}",
+    "reaction": "Expressive digital painting extreme close-up expression portrait of {who}",
+    "detail": "Expressive digital painting close-up detail of {who}",
+    "insert": "Expressive digital painting close-up detail of {who}",
+    "splash": "Dynamic expressive digital painting of {who}"
+  },
+  "v11_style_prompt": "The whole image is an expressive digital painting with bold thick visible brushstrokes and confident flat color shapes, high-key luminous light, shadows that keep cool blue undertones, and a limited palette of sky blue, butter yellow, cream, peach and coral red.",
+  "v11_default_lighting": "Bright high-key sunlight, luminous shadows with cool blue undertones, and warm butter-yellow highlights.",
+  "afterword_jp": "『ひまわりの余白』を読んでいただきありがとうございます。\n夏の色は、ひとりで考えこむより、だれかと一緒に塗ったほうが早く見つかるみたいです。\nヒマリとコハルが残した余白は、きっと来年のだれかの席。あなたも一筆、どうぞ。",
+  "afterword_zh": "感谢阅读《向日葵的留白》。\n夏天的颜色，好像比起一个人苦想，和大家一起涂会更快找到。\n向日葵和小春留下的那块空白，大概就是明年某个人的座位。你也来添一笔吧。"
+}

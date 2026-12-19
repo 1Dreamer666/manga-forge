@@ -1,0 +1,42 @@
+{
+  "characters": {
+    "Soubei": {
+      "name_jp": "宗兵衛",
+      "name_zh": "宗兵卫",
+      "appearance": "Soubei, a weathered lighthouse keeper in his seventies with a deeply lined strong face, thick grey brows, a short grey beard, kind tired eyes, a dark wool fisherman's sweater under a faded brown canvas jacket, and a faded ochre scarf",
+      "personality": "quiet, proud of his post, tender under a gruff manner; talks to his lamp like an old partner",
+      "sheet_prompt": "Oil painting character study in the chiaroscuro tradition, one single character only, half body: Soubei, a weathered lighthouse keeper in his seventies, deeply lined strong face, thick grey brows, short grey beard, kind tired eyes, dark wool fisherman's sweater, faded brown canvas jacket, faded ochre scarf, single warm light from the upper left, background falling to near black, visible brushwork in the flesh tones, glazed shadows, muted earth palette of ochre, umber and lead white, not photorealistic, paint visible, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Aki": {
+      "name_jp": "アキ",
+      "name_zh": "阿希",
+      "appearance": "Aki, a young traveling painter in her early twenties with a calm oval face, dark bright eyes, dark hair tied back low with a plain ochre ribbon, a dark slate wool coat with a cream collar, and a brown leather sketch satchel",
+      "personality": "observant, gentle, persistent; believes a face is worth painting before it becomes history",
+      "sheet_prompt": "Oil painting character study in the chiaroscuro tradition, one single character only, half body: Aki, a young traveling painter in her early twenties, calm oval face, dark bright eyes, dark hair tied back low with a plain ochre ribbon, dark slate wool coat with a cream collar, brown leather sketch satchel, single warm light from the upper left, background falling to near black, visible brushwork in the flesh tones, glazed shadows, muted earth palette of ochre, umber and lead white, not photorealistic, paint visible, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Hana": {
+      "name_jp": "ハナ",
+      "name_zh": "小花",
+      "appearance": "Hana, a small seven-year-old girl with a round face, rosy cheeks, bright dark eyes, a dark wool coat with a moss-green scarf, and a little knitted slate-blue cap",
+      "personality": "wide-eyed, careful, proud to be trusted with a flame",
+      "sheet_prompt": "Oil painting character study in the chiaroscuro tradition, one single character only, half body: Hana, a small seven-year-old girl, round face, rosy cheeks, bright dark eyes, dark wool coat, moss-green scarf, little knitted slate-blue cap, single warm light from below and upper left, background falling to near black, visible brushwork in the flesh tones, glazed shadows, muted earth palette of ochre, umber and lead white, not photorealistic, paint visible, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "lamp_room": {
+      "description": "The lamp room of an old stone lighthouse at night: a great brass-and-glass Fresnel lens rising in the center, an iron gallery rail, curved slate walls melting into near-black shadow, a small oil lamp with one warm amber flame, and the dark sea glimpsed through the glass",
+      "prompt": ""
+    },
+    "harbor_dawn": {
+      "description": "The harbor road below the lighthouse at grey dawn: wet cobblestones, dark slate rooftops, moored fishing boats, a pale slate-blue sky with a thin band of warm ochre on the horizon",
+      "prompt": ""
+    },
+    "new_lamp_room": {
+      "description": "The lamp room of the rebuilt lighthouse in spring: clean pale walls, a modern electric beacon glowing cool white behind glass, a framed oil portrait hanging on the wall, and one small brass oil lamp on a wooden shelf",
+      "prompt": ""
+    }
+  }
+}

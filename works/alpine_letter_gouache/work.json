@@ -1,0 +1,73 @@
+{
+  "work_id": "alpine_letter_gouache",
+  "title_jp": "雪の峠の郵便屋さん",
+  "title_zh": "雪岭上的邮差",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: gouache painting, visible brush texture and slightly chalky opacity, simplified shapes with no outlines, hard edges where the paint has dried in layers, cool blue snow shadows against a warm ochre sky, muted earth palette of ochre, slate, cool blue, cream and a small coral-red accent, natural-language scene prose.",
+  "negative": "black outlines, ink lineart, crisp cel shading, anime screencap, thin clean uniform lineart, glossy digital painting, airbrushed gradients, plastic skin, watercolor wash, 3d, cgi, photorealistic, blurry, lowres, text, letters, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage, inset image, duplicate person, two views, neon colors, oversaturated, high gloss",
+  "visual_style": "v11 natural-language prompt compilation: alpine gouache picture-story look, visible brush texture and slightly chalky opacity, simplified shapes with no outlines, hard dry edges, cool blue snow shadows against warm ochre skies, muted palette with one coral-red accent",
+  "cast_axis": "Yuki is the young postwoman in the ochre coat, coral-red scarf and brown mail satchel; Goro is the old hut keeper in the moss-green cardigan with a white beard. Yuki is usually on the right when she arrives at the doorway and Goro on the left inside the hut; keep the red scarf and the cream envelope visible whenever possible.",
+  "target_panels_per_page": 4,
+  "notes": "v11 8-page full-color alpine gouache one-shot: in December, postwoman Yuki climbs the snow ridge at dusk to deliver one cream envelope to the little stone hut at the top. Old keeper Goro has watched the pass every evening, certain his granddaughter Mina will not come again this year. The letter says she will come home when the spring snow melts. Goro writes back 'I'll be waiting' and Yuki promises to deliver that reply in spring. She leaves at night with her lantern and the reply warm in her satchel, the hut window glowing behind her. In the spring thaw she climbs the ridge again with the reply as snowdrops and crocus break through the melting snow and Goro waits with open arms.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Gouache painting with visible brush texture and slightly chalky opacity, simplified shapes with no outlines, hard edges where the paint dried in layers, cool blue snow shadows against a warm ochre sky. A small stone hut with a snow-laden slate roof sits on an alpine ridge at dusk, a thin curl of smoke from its chimney and a small warm amber window. On the right, Yuki, a young mountain postwoman with rosy cheeks, dark eyes, a slate-blue knitted cap, a long ochre-mustard wool coat, thick coral-red knit scarf, cream mittens and a brown leather mail satchel, climbs the last blue-shadowed snow slope holding up a single cream envelope and a small glowing lantern. At the hut's open door on the left stands Goro, a weathered old keeper with a short white beard and bushy white eyebrows in a faded moss-green cardigan, holding a lantern and lifting one hand in welcome. Dark slate rocks break through the snow, wooden snow poles line the ridge, and vast warm ochre-orange sky with a few soft bands of cloud fills the top quarter for the title. Muted palette of ochre, slate, cool snow blue, cream and a coral-red accent, no text, no letters, no speech bubbles, no watermark.",
+  "cover_negative": "black outlines, ink lineart, crisp cel shading, anime screencap, glossy digital painting, watercolor wash, 3d, cgi, photorealistic, blurry, lowres, text, watermark, extra fingers, bad anatomy, neon colors, oversaturated, dark night scene without ochre sky",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 9,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 7,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 10,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 12,
+  "seed_base": 5600,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A gouache close-up portrait of {who}",
+    "medium": "A gouache painting of {who}",
+    "wide": "A gouache alpine landscape painting of {who}",
+    "reaction": "A gouache close-up expression portrait of {who}",
+    "detail": "A gouache close-up detail of {who}",
+    "insert": "A gouache close-up detail of {who}",
+    "splash": "A gouache painting of {who}"
+  },
+  "v11_style_prompt": "The whole image is a gouache painting with visible brush texture and slightly chalky opaque color: simplified shapes with no outlines, hard edges where the paint has dried in layers, cool blue snow shadows against warm ochre light, and a muted palette of ochre, slate, cool snow blue, cream and a small coral-red accent.",
+  "v11_default_lighting": "Warm ochre dusk light low from the horizon, cool blue snow shadows, and small pools of amber lantern or stove glow.",
+  "afterword_jp": "『雪の峠の郵便屋さん』を読んでいただきありがとうございます。\n雪の峠をこえるのは、手紙を届けるため。でもほんとうは、あの小さな灯りに会うためかもしれません。\nユキのポストに、あなたの春も届きますように。",
+  "afterword_zh": "感谢阅读《雪岭上的邮差》。\n翻过雪岭，是为了送信。但也许，更是为了去见那盏小小的灯。\n愿小雪的邮包里，也能送到属于你的春天。"
+}

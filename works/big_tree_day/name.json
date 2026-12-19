@@ -1,0 +1,1007 @@
+{
+  "work_id": "big_tree_day",
+  "title_jp": "おおきな木のした",
+  "title_zh": "大树下面",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "big_tree",
+      "page_role": "hook",
+      "page_turn": "ちいさな こえが、きこえた。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Tiny Toto in a wide straw hat and small fluffy white dog Shiro sit side by side in the deep green shadow of a massive tree on a sloping grassy hill; the enormous trunk rises behind them and the vast canopy dominates the upper composition, textured with thousands of stippled light-blue and yellow dabs; a sharp diagonal line divides the vibrant sunlit yellow-green grass in the foreground from the dark cool shade sheltering the two tiny figures.",
+          "background": "Deep green shade under a massive tree on a sloping grassy hill: an enormous dark trunk and a vast canopy built from thousands of stippled light-blue and yellow dabs filling the upper frame, mossy roots, and a sharp diagonal line dividing vibrant sunlit yellow-green grass from the cool dark shade.",
+          "emotion": "lazy summer afternoon",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "なつやすみの、いちばん あつい ごご。",
+              "text_zh": "暑假里，最热的一个下午。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Deep green shade over the pair, a blazing diagonal of yellow-green sunlit grass, stippled golden light dabs in the canopy.",
+          "composition": "The huge canopy and trunk fill the upper two-thirds, the two tiny figures side by side at the lower left-center along the diagonal shade edge."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Toto"
+          ],
+          "location": "big_tree",
+          "action": "Close-up of Toto sitting in the deep green tree shade, wide straw hat pushed back, round sun-tanned cheeks squished against one knee, bright dark eyes droopy and bored, cream linen smock; a sliver of blazing yellow-green field and stippled light-blue leaf dabs behind.",
+          "background": "Stippled light-blue and yellow leaf dabs overhead, deep green shade, a strip of blazing yellow-green field.",
+          "emotion": "bored",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あついなあ……なにも ないなあ。",
+              "text_zh": "好热啊……什么都没发生啊。",
+              "pos": [
+                0.34,
+                0.16
+              ],
+              "size": 0.84,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft cool green shade on Toto's face, one warm yellow rim of sunlight on the hat brim."
+        },
+        {
+          "id": "p01_03",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Close-up of Shiro lying flat on the cool grass in the deep green shade, one floppy white ear over an eye, chin on his paws, pink tongue out, sky-blue collar bright, short tail giving one lazy thump; stippled light-blue and yellow leaf dabs glowing overhead.",
+          "background": "Deep green grass, stippled light-blue and yellow leaf dabs overhead, one dot of golden sunlight.",
+          "emotion": "sleepy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "わん。",
+              "text_zh": "汪。",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "size": 0.94,
+              "tail": [
+                0.55,
+                0.52
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool green shade with scattered yellow light dabs."
+        },
+        {
+          "id": "p01_04",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "big_tree",
+          "action": "Close-up at the mossy roots of the giant tree: a tiny round blue baby bird sits fallen in the deep green grass, one wing tilted, feathers ruffled, a few stippled dots of golden sunlight on its head; dark bark roots, tiny cream wildflowers and moss around it.",
+          "background": "Mossy tree roots, deep green grass, a tiny round blue baby bird with ruffled feathers, tiny cream wildflowers, stippled light dots.",
+          "emotion": "tiny distress",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ぴ、ぴい……",
+              "text_zh": "啾、啾……",
+              "pos": [
+                0.34,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.55,
+                0.55
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Deep green shade with two or three warm golden dabs of light around the small bird."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "big_tree",
+      "page_role": "escalate",
+      "page_turn": "とどかないなら、つくればいい。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Toto kneels in the deep green shade at the mossy roots of the giant tree, wide straw hat tilting forward, small hands cupped gently around the tiny round blue baby bird, Shiro sniffing beside him with nose close; the massive trunk towers behind and the stippled light-blue and yellow canopy fills the upper frame, with the sharp diagonal of blazing sunlit yellow-green grass beyond the shadow edge.",
+          "background": "Mossy roots of the giant tree, enormous trunk rising into a stippled light-blue and yellow canopy, deep green shade, diagonal strip of sunlit yellow-green grass.",
+          "emotion": "tender concern",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ママ、いないの？ けが、してる……",
+              "text_zh": "妈妈不在吗？你受伤了……",
+              "pos": [
+                0.32,
+                0.15
+              ],
+              "size": 0.82,
+              "tail": [
+                0.52,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool deep green shade around the two, warm golden dabs of stippled sunlight far up in the canopy.",
+          "composition": "Toto small at the lower center-left kneeling with cupped hands, Shiro at the right, the huge trunk and canopy filling the tall frame above."
+        },
+        {
+          "id": "p02_02",
+          "shot": "insert",
+          "angle": "high",
+          "characters": [],
+          "location": "big_tree",
+          "action": "Looking straight up along one tall dark trunk toward a single small branch high in the canopy: exactly one tiny empty twig nest sits there, the only nest in the whole tree, with a single small blue feather caught on its rim; thousands of stippled light-blue and yellow leaf dabs fill the canopy around it against a turquoise sky, no other nests anywhere.",
+          "background": "Enormous dark trunk seen from below, stippled light-blue and yellow canopy, one single small empty twig nest with one blue feather, turquoise sky gaps, no other nest.",
+          "emotion": "the faraway nest",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いちばん上の こえだに、からっぽの す。",
+              "text_zh": "最高的枝头上，有一个空空的巢。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright stippled yellow and light-blue dabs glowing against turquoise sky, cool green shadow on the trunk."
+        },
+        {
+          "id": "p02_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Toto"
+          ],
+          "location": "big_tree",
+          "action": "Close-up of Toto looking up, straw hat tipped back, round sun-tanned face determined, brows down and lips pressed in a brave line, bright dark eyes shining; deep green shade with a bright yellow-green sunlit edge behind.",
+          "background": "Deep green shade, stippled light-blue and yellow leaf dabs, a sliver of vibrant yellow-green field.",
+          "emotion": "small resolve",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "とどかないなら……つくれば いい！",
+              "text_zh": "够不着的话……就做一个！",
+              "pos": [
+                0.34,
+                0.16
+              ],
+              "size": 0.84,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool green shade on Toto's face, warm golden light catching the eyes."
+        },
+        {
+          "id": "p02_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Close-up of Shiro standing up on the grass, ears perked, fluffy white chest puffed out, tongue out in a happy determined grin, sky-blue collar bright; deep green shadow and stippled leaf dabs behind.",
+          "background": "Deep green shade, stippled light-blue and yellow leaf dabs, a bright diagonal of sunlit yellow-green grass.",
+          "emotion": "eager partner",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "わんっ！",
+              "text_zh": "汪！",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "size": 0.94,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool green shade with warm golden dabs of sunlight around Shiro's white fur."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "big_tree",
+      "page_role": "dialogue",
+      "page_turn": "やわらかい おうちが、できた。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "sunny_slope",
+          "action": "Toto and Shiro bound across the sunlit yellow-green grass at the edge of the giant tree's deep green shadow, Toto's straw hat bouncing on its coral-red ribbon, arms full of soft dry grass, Shiro leaping beside with ears flying; stippled light-blue and yellow canopy overhead and rounded stippled clouds in a butter-yellow sky.",
+          "background": "Vibrant sunlit yellow-green grass, wildflowers, the edge of the deep green tree shadow, stippled canopy overhead, butter-yellow sky with rounded clouds.",
+          "emotion": "busy gathering",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ふわふわの くさ、あつめて！",
+              "text_zh": "去收集软软的干草！",
+              "pos": [
+                0.34,
+                0.15
+              ],
+              "size": 0.82,
+              "tail": [
+                0.55,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Blazing yellow-green sunlight, deep green shadow edge, stippled golden dabs."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "big_tree",
+          "action": "Close-up of two small hands packing soft green moss and dry grass into a round little nest woven from blades of grass, set on a flat mossy root, a coral-red ribbon woven around its rim; Toto's cream smock sleeves and Shiro's white paws beside it, deep green shade and tiny stippled sun dots.",
+          "background": "Flat mossy root, round handmade grass-and-moss nest with a coral-red ribbon, deep green shade, tiny golden light dots, cream sleeves and white paws.",
+          "emotion": "careful handiwork",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こけと くさで、まるい ベッド。",
+              "text_zh": "用青苔和干草，做一张圆圆的床。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool green shade with warm golden dots falling on the little nest."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Toto"
+          ],
+          "location": "big_tree",
+          "action": "Close-up of Toto leaning down with a gentle careful smile, both hands cupped around the tiny round blue baby bird as it settles into the soft grass nest; a bit of the wide straw hat brim frames one corner; deep green shade and stippled dabs behind.",
+          "background": "Deep green shade, stippled light-blue and yellow leaf dabs, soft grass nest, the tiny blue baby bird, straw hat brim edge.",
+          "emotion": "gentle hush",
+          "bubbles": [
+            {
+              "type": "whisper",
+              "text_jp": "あったかい？ ちょっと ここで まっててね。",
+              "text_zh": "暖和吗？在这里等一下哦。",
+              "pos": [
+                0.34,
+                0.15
+              ],
+              "size": 0.8,
+              "tail": [
+                0.55,
+                0.55
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft cool green shade on Toto's rounded cheeks, one warm golden dab on the baby bird's head."
+        },
+        {
+          "id": "p03_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Toto and Shiro sit side by side on the grass in front of the mossy root, watching the little grass nest with the round blue baby bird; a huge diagonal shaft of stippled golden light falls from the canopy onto the nest, while the giant tree's deep green shade wraps around them and the rolling sunlit yellow-green hill opens on the right.",
+          "background": "Mossy root with the little grass nest and blue baby bird, giant trunk and stippled light-blue and yellow canopy, deep green shade, diagonal shaft of golden light dabs, sunlit rolling yellow-green hill.",
+          "emotion": "quiet watch",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おひさまの すきまを、みつけて おいた。",
+              "text_zh": "我找到了阳光落下的缝隙。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Deep cool green shade pierced by one broad diagonal shaft of stippled golden light resting on the nest.",
+          "composition": "The little nest at the lower center-right in the shaft of light, Toto and Shiro sitting small at the lower left, the enormous trunk and canopy filling the tall upper frame."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_bleed_hero",
+      "scene": "big_tree",
+      "page_role": "climax",
+      "page_turn": "ありがとう、ちいさな ともだち。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Wide view of the sloping grassy hill: the huge tree casts its deep green shadow across the left; a mother bluebird swoops in a bright blue arc across the sunlit yellow-green grass toward the mossy roots where tiny Toto in the straw hat and Shiro stand beside the little grass nest; flattened perspective, visible brushstrokes, stippled light-blue and yellow canopy filling the upper frame.",
+          "background": "Sloping grassy hill, giant tree with deep green shadow and stippled light-blue and yellow canopy, sunlit yellow-green grass, a mother bluebird swooping in a bright blue arc toward the roots.",
+          "emotion": "the mother returns",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "そのとき、あおい かげが すうっと おりてきた。",
+              "text_zh": "这时，一道蓝色的身影轻轻落了下来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Deep green tree shade on the left, blazing yellow-green sunlit slope on the right, bright blue bird streaking across.",
+          "composition": "The giant tree fills the left half, the mother bird's blue arc crosses the middle, Toto and Shiro tiny at the roots on the lower left."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [],
+          "location": "big_tree",
+          "action": "Close-up of the mother bluebird perched on the rim of the little grass nest under the roots, touching beaks with the tiny round baby bird, her wings still half-spread, bright blue feathers against deep green moss and a coral-red ribbon; stippled golden sun dots around.",
+          "background": "Little grass nest with coral-red ribbon on mossy root, mother bluebird and baby bluebird touching beaks, deep green shade, stippled light dots.",
+          "emotion": "reunion",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ありがとう、ちいさな ともだち。",
+              "text_zh": "谢谢你们，小小的朋友。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82,
+              "tail": [
+                0.48,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Soft deep green shade, warm golden stippled dots glinting on blue feathers."
+        },
+        {
+          "id": "p04_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Toto"
+          ],
+          "location": "big_tree",
+          "action": "Close-up of Toto beaming with wobbly relieved tears at the corners of the eyes, round sun-tanned cheeks glowing, straw hat shading the brow, small hands clasped together; deep green shade with a bright yellow-green sunlit edge behind.",
+          "background": "Deep green shade, stippled light-blue and yellow leaf dabs, bright yellow-green sunlit edge.",
+          "emotion": "wobbly relief",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "よかった……！ よかったねえ！",
+              "text_zh": "太好了……！真是太好了！",
+              "pos": [
+                0.34,
+                0.16
+              ],
+              "size": 0.84,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool green shade on Toto's face, warm golden highlights sparkling in the wet eyes."
+        },
+        {
+          "id": "p04_04",
+          "shot": "reaction",
+          "angle": "eye",
+          "characters": [
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Close-up of Shiro jumping with joy, both ears flapping up, short tail a happy blur, pink tongue out, sky-blue collar bright; deep green shade and stippled light-blue and yellow dabs behind.",
+          "background": "Deep green shade, stippled light-blue and yellow leaf dabs, a sliver of blazing yellow-green grass.",
+          "emotion": "bouncing joy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "わんわんっ！",
+              "text_zh": "汪汪！",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "size": 0.92,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool green shade with warm golden dabs of sunlight dancing on white fur."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_big_right_3",
+      "scene": "big_tree",
+      "page_role": "afterglow",
+      "page_turn": "ちいさな手でも、まもれる。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "high",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Wide view of the giant tree from a little distance: the entire enormous canopy is alive with little blue and yellow birds perched and fluttering among the stippled light-blue and yellow leaf dabs, dozens of tiny wings, while tiny Toto in the straw hat and Shiro stand at the roots looking up; the deep green shade pools around them and vibrant sunlit yellow-green grass rolls beyond.",
+          "background": "Giant tree in full song, enormous canopy of stippled light-blue and yellow dabs alive with fluttering little blue and yellow birds, deep green shade at the roots, bright yellow-green sunlit slope.",
+          "emotion": "the tree sings",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "そのひから、おおきな木は うたいはじめた。",
+              "text_zh": "从那天起，大树开始唱歌了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Radiant golden-green sunlight, stippled light-blue and yellow canopy sparkling, cool deep green shade below.",
+          "composition": "The huge canopy fills the tall upper frame with tiny birds, Toto and Shiro tiny at the bottom center between the roots and the sunlit slope."
+        },
+        {
+          "id": "p05_02",
+          "shot": "insert",
+          "angle": "high",
+          "characters": [],
+          "location": "big_tree",
+          "action": "Close-up of a single small blue feather drifting down through a stippled shaft of golden light, just above Toto's open small palms; deep green shade around with light-blue and yellow dabs.",
+          "background": "Small blue feather falling through stippled golden light, Toto's small open palms, deep green shade, light-blue and yellow dabs.",
+          "emotion": "a small gift",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ちいさな はねが、ひとつ おちてきた。",
+              "text_zh": "一根小小的羽毛，飘落下来。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm golden stippled shaft of light on the blue feather, cool green shade around the hands."
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Toto"
+          ],
+          "location": "big_tree",
+          "action": "Close-up of Toto holding the small blue feather carefully in both hands at the chest, looking up with a soft wondering smile, straw hat brim, cream smock, round cheeks; deep green shade and stippled light-blue and yellow dabs behind.",
+          "background": "Deep green shade, stippled light-blue and yellow leaf dabs, a few golden dots of light.",
+          "emotion": "wonder",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ちいさくても、いいんだね。",
+              "text_zh": "就算小小的，也没关系呢。",
+              "pos": [
+                0.34,
+                0.16
+              ],
+              "size": 0.84,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft cool green shade on Toto's face, warm golden glow on the little blue feather."
+        },
+        {
+          "id": "p05_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Toto sits cross-legged under the giant tree tucking the small blue feather into the coral-red ribbon of the straw hat, Shiro resting his chin on Toto's knee watching; the little grass nest with the round blue baby bird sits beside them, deep green shade and stippled light-blue and yellow leaf dabs overhead.",
+          "background": "Mossy root, little grass nest with baby bluebird, deep green shade, stippled light-blue and yellow canopy, Toto and Shiro sitting close.",
+          "emotion": "shared tenderness",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "いっしょに、おうちに もってかえろう。",
+              "text_zh": "一起带回家吧。",
+              "pos": [
+                0.36,
+                0.15
+              ],
+              "size": 0.82,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool green shade, warm golden dabs falling on the straw hat ribbon and the little nest."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "big_tree",
+      "page_role": "quiet",
+      "page_turn": "おひるごはんは、木かげで。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Toto and Shiro sit on a small cream picnic cloth spread on the grass in the deep green shade, Toto opening a cloth-wrapped bento box with three round rice balls, Shiro watching intently with ears up and tail wagging; stippled light-blue and yellow leaf dabs overhead, a bright yellow-green sunlit edge beyond.",
+          "background": "Cream picnic cloth on deep green grass, cloth-wrapped bento box with round rice balls, stippled light-blue and yellow leaf dabs, bright sunlit edge.",
+          "emotion": "picnic time",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おひるごはんに しよう。",
+              "text_zh": "吃午饭吧。",
+              "pos": [
+                0.36,
+                0.15
+              ],
+              "size": 0.86,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool green shade over the picnic cloth, golden stippled dabs of light overhead."
+        },
+        {
+          "id": "p06_02",
+          "shot": "insert",
+          "angle": "high",
+          "characters": [],
+          "location": "big_tree",
+          "action": "Close-up of the picnic cloth: three round rice balls on a broad green leaf, a tiny red tomato, a little boiled egg, a blue enamel mug, and a small cream dish of water beside Shiro's white paws; deep green shade and stippled light dots.",
+          "background": "Cream picnic cloth, three round rice balls on a green leaf, red tomato, blue enamel mug, small dish of water, Shiro's white paws, deep green shade.",
+          "emotion": "simple feast",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おにぎり、みっつ。みずも ひとつ。",
+              "text_zh": "三个饭团，还有一碗水。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool green shade with warm golden stippled dots on the rice balls."
+        },
+        {
+          "id": "p06_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Close-up of Shiro munching a rice ball held between his front paws, fluffy cheeks comically puffed, a few grains of rice on his white nose, one floppy ear lifting, sky-blue collar bright; deep green shade, stippled dabs and bright field bokeh behind.",
+          "background": "Deep green shade, stippled light-blue and yellow dabs, a bright yellow-green field blur.",
+          "emotion": "happy munching",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "もぐもぐ。",
+              "text_zh": "吧唧吧唧。",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.55,
+                0.52
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool green shade with warm golden highlights on the white fur."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "big_tree",
+          "action": "Wide view of the tiny pair fast asleep on the cream picnic cloth in the deep green shade of the giant tree: Toto lies flat on the back with eyes closed, the wide straw hat tipped down over the face and a small blue feather tucked in its coral-red ribbon; Shiro is curled up asleep with closed eyes, chin on paws, pressed against Toto's side; the empty bento leaf and blue mug lie beside them; one enormous dark trunk and one vast unified stippled light-blue and yellow canopy fill the tall frame, a diagonal of blazing sunlit yellow-green grass crossing the lower corner.",
+          "background": "Giant tree with one massive trunk and one vast unified stippled light-blue and yellow canopy, deep green shade, cream picnic cloth with two tiny sleeping figures, empty leaf and blue mug, diagonal of bright yellow-green sunlit grass.",
+          "emotion": "summer nap",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おなかいっぱい。ひるねも、木かげで。",
+              "text_zh": "吃饱了。午睡，也在树荫下。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Deep green shade with a few warm golden stippled dots drifting down, blazing yellow-green diagonal at the lower corner.",
+          "composition": "The enormous trunk and canopy fill the tall upper frame, the tiny napping pair on the picnic cloth at the lower center-left, sunlit grass lower right."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "t4_bleed_hero",
+      "scene": "sunny_slope",
+      "page_role": "action",
+      "page_turn": "いちばん たかい ところまで。",
+      "panels": [
+        {
+          "id": "p07_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "sunny_slope",
+          "action": "Low dynamic view across the sunlit yellow-green grassy hill: Toto is bareheaded with short dark hair tousled by the wind, no hat on his head, and he lunges forward with one arm reaching after his one single wide straw hat that the breeze has just whisked off and is tumbling end over end in the air ahead of him, its coral-red ribbon streaming and the little blue feather spinning above it; Shiro bounds downhill beside him with ears flying; the giant tree's deep green shadow behind them, stippled canopy overhead, butter-yellow sky with rounded clouds.",
+          "background": "Rolling sunlit yellow-green grass, cream and coral-red wildflowers, deep green shadow edge of the giant tree, stippled canopy, butter-yellow sky with rounded clouds; only one straw hat in the scene, flying away from bareheaded Toto.",
+          "emotion": "sudden gust",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "あっ！ ぼうし——！",
+              "text_zh": "啊！帽子——！",
+              "pos": [
+                0.3,
+                0.15
+              ],
+              "size": 0.88,
+              "tail": [
+                0.275,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Blazing yellow-green afternoon sun, warm wind-swept highlights, cool green shadow edge behind.",
+          "composition": "Toto and Shiro running at the left, the tumbling straw hat in the center-right with its ribbon flying, the slope sweeping down to the right."
+        },
+        {
+          "id": "p07_02",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "sunny_slope",
+          "action": "Toto, bareheaded with tousled dark hair and no hat on his head, races laughing down the length of the sunlit slope with arms spread wide, chasing the one single tumbling straw hat with its coral-red ribbon bouncing ahead of him; Shiro leaps alongside with ears up; flattened perspective, visible brushwork, stippled golden light dots, wildflowers streaking by, only one straw hat in the scene.",
+          "background": "Vibrant yellow-green grass slope, wildflowers, one single tumbling straw hat with coral-red ribbon ahead of bareheaded Toto, butter-yellow sky with rounded stippled clouds.",
+          "emotion": "wild chase",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "わんっ！",
+              "text_zh": "汪！",
+              "pos": [
+                0.72,
+                0.12
+              ],
+              "size": 0.9,
+              "tail": [
+                0.67,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright golden-green sunlight, cool blue-green shadows streaking under the runners."
+        },
+        {
+          "id": "p07_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Toto"
+          ],
+          "location": "sunny_slope",
+          "action": "Close-up of Toto flopping down on the sunlit grass at the bottom of the slope, out of breath and laughing, cheeks pink, dark hair tousled under the missing hat, clutching the runaway straw hat to the chest; deep green grass and yellow-green blades around, stippled leaf shadows near.",
+          "background": "Sunlit yellow-green grass, cream and coral-red wildflowers, deep green grass shadows, the rescued straw hat with a coral-red ribbon.",
+          "emotion": "breathless laugh",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ふう……つかまえた。",
+              "text_zh": "呼……抓到了。",
+              "pos": [
+                0.34,
+                0.16
+              ],
+              "size": 0.86,
+              "tail": [
+                0.55,
+                0.52
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm golden sunlight on Toto's cheeks, cool green grass shadows."
+        },
+        {
+          "id": "p07_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Shiro"
+          ],
+          "location": "sunny_slope",
+          "action": "Close-up of Shiro standing proudly over the loose coral-red ribbon held gently in his mouth, tail wagging in a happy blur, one floppy ear up, bright button eyes; sunlit yellow-green grass behind.",
+          "background": "Sunlit yellow-green grass, wildflowers, coral-red ribbon in Shiro's mouth, stippled light dabs.",
+          "emotion": "proud helper",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "わん！",
+              "text_zh": "汪！",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "size": 0.92,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm golden sunlight on white fur, cool green shadow under Shiro."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "t4_big_left_3",
+      "scene": "hilltop",
+      "page_role": "afterglow",
+      "page_turn": "あしたも、ここで。",
+      "panels": [
+        {
+          "id": "p08_01",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Toto"
+          ],
+          "location": "hilltop",
+          "action": "Golden hour on the hilltop: close-up of Toto in profile looking out at the sunset, warm peach-orange light on round sun-tanned cheeks and bright dark eyes, wide straw hat with the small blue feather tucked in its coral-red ribbon, one small hand resting on Shiro's head; deep green shade with warm gold rim light.",
+          "background": "Deep green grass and shade, warm golden rim light, a glowing peach-orange horizon sky.",
+          "emotion": "soft promise",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あしたも、くるね。",
+              "text_zh": "明天，我们还来。",
+              "pos": [
+                0.34,
+                0.16
+              ],
+              "size": 0.86,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm peach-gold sunset rim light on Toto's cheek, cool deep green shade.",
+          "establishing": true
+        },
+        {
+          "id": "p08_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Shiro"
+          ],
+          "location": "hilltop",
+          "action": "Close-up of Shiro leaning happily into Toto's small hand, eyes closed in a contented smile, tongue just peeking out, one floppy ear glowing warm at the edge, sky-blue collar bright; deep green shade and golden rim light.",
+          "background": "Deep green grass, warm golden rim light, glowing peach-orange evening sky bokeh.",
+          "emotion": "contented lean",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "わん。",
+              "text_zh": "汪。",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.51,
+                0.47
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm golden rim light on white fur, cool deep green shade."
+        },
+        {
+          "id": "p08_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "hilltop",
+          "action": "Close-up of the wide straw hat resting on the grass beside them, its coral-red ribbon holding the small blue feather, a tiny blue bird perched on the brim singing; warm golden light in the stippled canopy behind, deep green shade at the edges.",
+          "background": "Straw hat with coral-red ribbon and small blue feather, tiny blue bird perched on the brim, deep green grass, stippled light-blue and yellow canopy, golden evening light.",
+          "emotion": "the day's small song",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ぴい。",
+              "text_zh": "啾。",
+              "pos": [
+                0.42,
+                0.14
+              ],
+              "size": 0.9,
+              "tail": [
+                0.7,
+                0.62
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm golden hour light through stippled leaves, deep green shade below."
+        },
+        {
+          "id": "p08_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Toto",
+            "Shiro"
+          ],
+          "location": "hilltop",
+          "action": "Big golden-hour final panel, seen from behind and slightly above: tiny bareheaded Toto, short dark hair and no hat on his head, and fluffy white Shiro sit side by side on the sunlit grassy crest looking away toward the horizon; the single wide straw hat, its coral-red ribbon holding the little blue feather, rests on the grass beside them, the only hat in the scene; the gigantic tree's dark trunk and vast canopy of stippled light-blue and yellow dabs dominate the left and upper frame, little birds settling in the leaves for the night; far below, rolling sunlit yellow-green hills roll away into a glowing peach-orange evening sky with bold round clouds.",
+          "background": "The crest of the grassy hill beside the giant tree: rolling yellow-green hills and distant stippled fields below, a huge warm peach-orange evening sky with bold round clouds, the tree's canopy of light-blue and yellow dabs framing one side. The deep green shadow of the giant tree falls across the grass at the left, lit by warm peach-gold evening light. Only one straw hat, resting on the grass beside bareheaded Toto; the tiny pair seen from behind.",
+          "emotion": "the big tree's song",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ちいさな やさしさが、おおきな 木の うたになる。",
+              "text_zh": "小小的温柔，长成了大树的歌。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm peach-orange golden hour sky, golden rim light on the tree and the tiny pair, cool deep green shade in the grass.",
+          "composition": "Seen from behind and slightly above: the tiny pair at the lower right, the towering tree filling the left and upper frame, the glowing sky and rolling hills opening to the right."
+        }
+      ]
+    }
+  ]
+}

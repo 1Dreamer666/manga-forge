@@ -1,0 +1,73 @@
+{
+  "work_id": "oil_lamp_keeper",
+  "title_jp": "最後の灯",
+  "title_zh": "最后一盏灯",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: an oil painting in the chiaroscuro tradition, single warm light source from the upper left, background falling to near black, visible brushwork in the flesh tones, glazed shadows, muted earth palette of ochre, umber and lead white, not photorealistic — the paint is visible; natural-language scene prose.",
+  "negative": "black outlines, ink lineart, crisp cel shading, anime screencap, flat color, cartoon, watercolor, gouache, pastel, glossy digital painting, airbrushed gradients, plastic skin, 3d, cgi, photorealistic photograph, blurry, lowres, text, letters, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage, inset image, duplicate person, two views, bright saturated colors, neon, modern flat design, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: classical chiaroscuro oil painting look, single warm light from upper left, near-black glazed backgrounds, visible brushwork in flesh tones, muted earth palette of ochre, umber and lead white, painterly and never photorealistic",
+  "cast_axis": "Soubei is the old keeper in the brown canvas jacket and ochre scarf; Aki is the young painter in the slate coat with a brown satchel; Hana is the small girl in the moss-green scarf in the final page only. Keep the single warm lamp flame as the key light in the lamp room and keep faces turned toward it.",
+  "target_panels_per_page": 4,
+  "notes": "v11 6-page full-color chiaroscuro-oil one-shot: on the last night of the old oil lighthouse lamp, young traveling painter Aki climbs to the lamp room and asks old keeper Soubei to let her paint his face. He sits beside the great brass lens and talks of his wife calling the lamp 'the town's heart'. By dawn the electric beacon is switched on; Soubei hesitates to lower the old flame, then townsfolk gather on the harbor road holding dozens of small lanterns in thanks. He turns down his lamp, calling it 'old partner', and in spring new lighthouse keeper Aki gives a small brass oil lamp into the hands of Soubei's granddaughter Hana: 'this flame is yours now.' In the final night view the new white beacon sweeps the sea while one small warm flame burns in a cottage window below.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Oil painting in the chiaroscuro tradition, single warm light source from the upper left, background falling to near black, visible brushwork in the flesh tones, glazed deep shadows, muted earth palette of ochre, umber and lead white, not photorealistic — the paint is visible. In an old lighthouse lamp room, a great brass-and-glass Fresnel lens rises on the right, lit from within by one warm amber oil flame. On the left sits Soubei, a weathered lighthouse keeper in his seventies with a deeply lined strong face, thick grey brows, short grey beard, dark wool fisherman's sweater, faded brown canvas jacket and ochre scarf, half his face glowing warm ochre and half sinking into umber shadow, eyes steady and kind. Behind him stands Aki, a young painter in her early twenties with a calm oval face, dark hair tied back with an ochre ribbon, dark slate coat and brown leather satchel, holding a paintbrush and looking toward the flame. A faint sweep of warm light crosses the dark sea beyond the glass. Deep near-black negative space across the top for the title, no text, no letters, no speech bubbles, no watermark.",
+  "cover_negative": "black outlines, ink lineart, crisp cel shading, anime screencap, glossy digital painting, watercolor, gouache, 3d, cgi, photorealistic photograph, blurry, lowres, text, watermark, extra fingers, bad anatomy, bright saturated colors, neon, clean white background",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 5900,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "An oil painting close-up portrait in the chiaroscuro tradition of {who}",
+    "medium": "An oil painting in the chiaroscuro tradition of {who}",
+    "wide": "A wide oil painting in the chiaroscuro tradition of {who}",
+    "reaction": "An oil painting expression portrait in the chiaroscuro tradition of {who}",
+    "detail": "An oil painting close-up in the chiaroscuro tradition of {who}",
+    "insert": "An oil painting close-up in the chiaroscuro tradition of {who}",
+    "splash": "An oil painting in the chiaroscuro tradition of {who}"
+  },
+  "v11_style_prompt": "The whole image is an oil painting in the chiaroscuro tradition: one warm light source from the upper left, glazed background falling to near black, visible brushwork in the flesh tones, deep translucent shadows, and a muted earth palette of ochre, umber and lead white; the paint is always visible and never photorealistic.",
+  "v11_default_lighting": "A single warm amber light source from the upper left, glazed umber shadows falling to near black, soft ochre and lead-white highlights on faces.",
+  "afterword_jp": "『最後の灯』を読んでいただきありがとうございます。\n大きな灯りに代わっても、手のひらの小さな火は残る。灯りを守るというより、灯りに寄り添う人たちの話を、油の媒材で描いてみました。\nあなたの町にも、ひとつくらい小さな火がありますように。",
+  "afterword_zh": "感谢阅读《最后一盏灯》。\n就算换成了大大的电灯，掌心那一点小小的火也会留下。与其说是在守护灯，不如说是画了那些陪在灯旁的人。\n愿你的小镇上，也总有一两点小小的火光。"
+}

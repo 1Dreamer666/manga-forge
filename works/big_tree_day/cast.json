@@ -1,0 +1,40 @@
+{
+  "characters": {
+    "Toto": {
+      "name_jp": "トト",
+      "name_zh": "托托",
+      "appearance": "Toto, a tiny five-year-old child with a round sun-tanned face, rosy cheeks, bright dark eyes, a wide cream straw hat tied under the chin with a coral-red ribbon, a loose cream linen smock, grass-green shorts and small mustard-yellow boots",
+      "personality": "curious, tender, a little dreamy; small enough to notice tiny things",
+      "sheet_prompt": "Warm painterly storybook character design, one single character only, full body: Toto, a tiny five-year-old child with a round sun-tanned face, rosy cheeks, bright dark eyes, wide cream straw hat tied with a coral-red ribbon, loose cream linen smock, grass-green shorts, small mustard-yellow boots, simplified rounded shapes with no outlines, visible brushstrokes, flattened perspective, stippled light-blue and yellow dabs around, deep green shade against vibrant sunlit yellow-green grass, intense color contrast, clean cream background, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": [
+        "Warm painterly storybook portrait, one single character only: Toto, a tiny five-year-old child with a round sun-tanned face, rosy cheeks, bright dark eyes, wide cream straw hat tied with a coral-red ribbon, loose cream linen smock, gentle shy smile, simplified rounded shapes with no outlines, visible brushstrokes, stippled light-blue and yellow dabs, deep green shade, intense color contrast, clean cream background, no text, no speech bubbles, no frame, no other characters",
+        "Warm painterly storybook portrait, one single character only: Toto, a tiny five-year-old child with a round sun-tanned face, rosy cheeks, bright dark eyes, wide cream straw hat tied with a coral-red ribbon, loose cream linen smock, big bright delighted smile, simplified rounded shapes with no outlines, visible brushstrokes, stippled light-blue and yellow dabs, deep green shade, intense color contrast, clean cream background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    },
+    "Shiro": {
+      "name": "Shiro",
+      "species": "dog",
+      "species_label": "small fluffy white dog",
+      "name_jp": "シロ",
+      "name_zh": "小白",
+      "appearance": "Shiro, a small fluffy white dog with one floppy ear and one ear perked up, round dark button eyes, a sky-blue collar, short wagging tail and a happy pink tongue",
+      "personality": "loyal, bouncy, greedy for rice balls, always exactly where Toto is",
+      "sheet_prompt": "Warm painterly storybook character design, one single animal only, full body: Shiro, a small fluffy white dog with one floppy ear and one ear perked up, round dark button eyes, a sky-blue collar, happy pink tongue, simplified rounded shapes with no outlines, visible brushstrokes, stippled light-blue and yellow dabs around, deep green shade against vibrant sunlit yellow-green grass, intense color contrast, clean cream background, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "big_tree": {
+      "description": "The deep green shade under a massive tree on a sloping grassy hill: an enormous trunk and a vast canopy of thousands of stippled light-blue and yellow leaf dabs filling the upper frame, roots wrapped in moss, a sharp diagonal line dividing vibrant sunlit yellow-green grass from the dark cool shade",
+      "prompt": ""
+    },
+    "sunny_slope": {
+      "description": "The open sunlit slope of a grassy hill below the giant tree: rolling vibrant yellow-green grass dotted with tiny cream and coral-red wildflowers, a huge butter-yellow sky with rounded stippled clouds, the giant tree's deep green shadow edge crossing one corner",
+      "prompt": ""
+    },
+    "hilltop": {
+      "description": "The crest of the grassy hill beside the giant tree: rolling yellow-green hills and distant stippled fields below, a huge warm peach-orange evening sky with bold round clouds, the tree's canopy of light-blue and yellow dabs framing one side",
+      "prompt": ""
+    }
+  }
+}

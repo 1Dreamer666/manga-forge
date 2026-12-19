@@ -1,0 +1,30 @@
+{
+  "characters": {
+    "Yuki": {
+      "name_jp": "ユキ",
+      "name_zh": "小雪",
+      "appearance": "Yuki, a young mountain postwoman in her early twenties with rosy cold-flushed cheeks, dark eyes, a short black bob tucked under a slate-blue knitted wool cap, a long ochre-mustard wool coat with a thick coral-red knit scarf, cream mittens, sturdy brown boots, and a brown leather mail satchel across her body",
+      "personality": "steady, warm, quietly stubborn; believes every letter is somebody's spring",
+      "sheet_prompt": "Gouache character design painting, one single character only, full body standing: Yuki, a young mountain postwoman in her early twenties, rosy cold-flushed cheeks, dark eyes, short black bob under a slate-blue knitted wool cap, long ochre-mustard wool coat, thick coral-red knit scarf, cream mittens, sturdy brown boots, brown leather mail satchel across her body, visible brush texture and slightly chalky opacity, simplified shapes with no outlines, hard dry edges, muted palette of ochre, slate, cool blue, cream and a coral-red accent, plain cool blue-grey background, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Goro": {
+      "name_jp": "ゴロー",
+      "name_zh": "五郎",
+      "appearance": "Goro, a weathered old mountain hut keeper in his seventies with a lined kindly face, a short white beard, bushy white eyebrows, deep smile lines, a faded moss-green wool cardigan over a cream shirt, dark trousers and soft brown slippers",
+      "personality": "gruff, patient, lonely without admitting it; keeps two cups ready for a guest",
+      "sheet_prompt": "Gouache character design painting, one single character only, full body standing: Goro, a weathered old mountain hut keeper in his seventies, lined kindly face, short white beard, bushy white eyebrows, deep smile lines, faded moss-green wool cardigan over a cream shirt, dark trousers, soft brown slippers, visible brush texture and slightly chalky opacity, simplified shapes with no outlines, hard dry edges, muted palette of ochre, slate, cool blue, cream and a small amber accent, plain warm ochre-grey background, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "ridge": {
+      "description": "A high alpine snow ridge at dusk: a long wind-sculpted snow slope in cool blue shadows, dark slate rock outcrops breaking through, a line of wooden snow poles, a small stone hut with a snow-laden slate roof on the ridge ahead, and a vast warm ochre-orange sky behind the peaks",
+      "prompt": ""
+    },
+    "hut": {
+      "description": "Inside a small stone alpine hut: rough slate walls, a tiny iron stove glowing warm amber, a wooden table with a cream enamel kettle and two cups, a small dark window framing the cool blue snow ridge, a wooden stool, hanging mittens and a lantern",
+      "prompt": ""
+    }
+  }
+}

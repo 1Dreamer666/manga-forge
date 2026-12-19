@@ -1,0 +1,1049 @@
+{
+  "work_id": "himari_sketchbook",
+  "title_jp": "ひまわりの余白",
+  "title_zh": "向日葵的留白",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "atelier",
+      "page_role": "hook",
+      "page_turn": "夏の色を、まだ知らない。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Himari"
+          ],
+          "location": "atelier",
+          "action": "Himari sits at her wooden drawing desk by the wide-open window, chin propped on one hand, staring at a big blank cream poster board on the easel, her cream sketchbook open beside jars of brushes; a few blank sketchbook pages swirl in the morning breeze, her honey-peach hair and sky-blue ribbon lifting; she looks stuck and a little bored.",
+          "background": "Sunlit seaside atelier interior: wide-open window framing a solid vibrant sky-blue sea, a row of simplified butter-yellow sunflowers on the sill, a wooden easel with a blank cream poster board, scattered cream sketchbooks and jars of brushes, butter-yellow window light falling in bold flat shapes across the wooden floor, cool blue shadows under the desk.",
+          "emotion": "stuck, restless",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "夏祭りのポスター、締切は明日。",
+              "text_zh": "夏日祭的海报，截止就是明天。",
+              "pos": [
+                0.5,
+                0.09
+              ],
+              "size": 0.86
+            },
+            {
+              "type": "thought",
+              "text_jp": "……夏の色って、なんだろう。",
+              "text_zh": "……夏天的颜色，到底是什么呢。",
+              "pos": [
+                0.2,
+                0.8
+              ],
+              "size": 0.86,
+              "tail": [
+                0.2,
+                0.8
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright butter-yellow window light across the desk and floor, solid sky-blue sea beyond the window, cool luminous blue shadows.",
+          "composition": "Himari on the right at the desk, the blank easel poster left of center, the open window and sunflowers on the left."
+        },
+        {
+          "id": "p01_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "atelier",
+          "action": "Close-up of the blank cream sketchbook page on the wooden desk beside a coral-red pencil and a glass jar of sunflowers; a sudden bright gust lifts the corner of the top page, blank pages fanning open like wings, no lettering on the paper.",
+          "background": "Warm wooden desk top, cream sketchbook pages, coral-red pencil, glass jar with butter-yellow sunflowers, cool blue window shadow.",
+          "emotion": "the wind turns the page",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "白いページのまま、風がめくれた。",
+              "text_zh": "空白的画纸，被风翻开了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "High-key butter-yellow window light, bold cool blue shadows between the pages."
+        },
+        {
+          "id": "p01_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Himari"
+          ],
+          "location": "atelier",
+          "action": "Close-up of Himari turning sharply toward the window, honey-amber eyes wide with surprise, hair and sky-blue ribbon lifting in the gust, cream-yellow beret and sunflower hairpin bright, butter-yellow cardigan collar, lips parted; bold sky-blue window and sunflowers behind her.",
+          "background": "Solid sky-blue open window, simplified butter-yellow sunflowers, cream wall, bold flat morning light.",
+          "emotion": "startled",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あっ——まって、ページ！？",
+              "text_zh": "啊——等等，画纸！？",
+              "pos": [
+                0.5,
+                0.135
+              ],
+              "size": 0.86,
+              "tail": [
+                0.43,
+                0.43
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "High-key morning window light on her face, luminous cool blue shadow side."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Himari"
+          ],
+          "location": "atelier",
+          "action": "Himari lunges up from the desk with one hand reaching out as a loose cream sketchbook page sails out through the open window into the brilliant sky-blue morning; curtains, ribbon and papers fly, sunflowers on the sill tilt in the draft, her face determined and alarmed.",
+          "background": "Open sky-blue window, cream curtain snapping in the wind, butter-yellow sunflowers on the sill, solid sky-blue sky outside, bold flat shapes.",
+          "emotion": "determined alarm",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "いま行くから——！",
+              "text_zh": "我这就来——！",
+              "pos": [
+                0.34,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.55,
+                0.42
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Blazing high-key morning sunlight, luminous cool blue shadows."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "town_street",
+      "page_role": "escalate",
+      "page_turn": "風の向こうに、ちいさな手。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Himari"
+          ],
+          "location": "town_street",
+          "action": "Low-angle wide shot of the sunny seaside town street: Himari runs downhill after the runaway cream page fluttering just ahead of her raised hand, butter-yellow cardigan flying, side braid and sky-blue ribbon streaming, one hand holding her beret; coral-red awnings, white stucco walls, potted sunflowers and a butter-yellow tram, gulls wheeling in the solid sky-blue sky.",
+          "background": "Sunny seaside town street sloping down to a solid sky-blue harbor: coral-red and cream awnings, white stucco walls, a butter-yellow tram, potted butter-yellow sunflowers on the steps, gulls and laundry lines, simplified flat shapes and bold blue shadows.",
+          "emotion": "full-speed chase",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "まってまって、そっちは海だよ！",
+              "text_zh": "等等等等，那边是海啊！",
+              "pos": [
+                0.3,
+                0.14
+              ],
+              "size": 0.86,
+              "tail": [
+                0.52,
+                0.38
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright high-key morning sun, hard white highlights, luminous blue shadows on the hill.",
+          "composition": "Himari running at the left-center, the cream page dancing ahead on the right, street sloping toward the harbor."
+        },
+        {
+          "id": "p02_02",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "town_street",
+          "action": "Close-up of the loose blank cream sketchbook page tumbling in the foreground just above the whitewashed sea wall, large and clearly visible, curling in the wind like a white bird, with a coral-red pencil line across one corner; butter-yellow sunflowers and a coral-red mailbox behind it, a white seagull banking beside it, solid sky-blue sea and a red-and-cream striped lighthouse beyond; paint-fresh thick brushstrokes, no lettering on the page.",
+          "background": "Flying blank cream page large in the foreground, whitewashed sea wall, butter-yellow sunflowers, coral-red mailbox, solid sky-blue sea, striped lighthouse, a white gull.",
+          "emotion": "runaway page",
+          "bubbles": [],
+          "expected_people": 0,
+          "lighting": "High-key sunlight, crisp cream highlights, cool blue shadow under the wall."
+        },
+        {
+          "id": "p02_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Himari"
+          ],
+          "location": "town_street",
+          "action": "Himari skids to a stop at the top of the sea-wall steps, breathless and pink-cheeked, leaning forward with one hand on her knee and her cream sketchbook clutched under one arm, honey-amber eyes tracking the page, beret askew; whitewashed sea wall and striped lighthouse behind her.",
+          "background": "Whitewashed sea-wall steps, striped lighthouse, solid sky-blue sea, a few coral-red flowers, bold flat sunlight.",
+          "emotion": "breathless",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "はあ、はあ……どこまで飛ぶの、あのページ……",
+              "text_zh": "呼、呼……那张纸到底要飞到哪……",
+              "pos": [
+                0.8,
+                0.25
+              ],
+              "size": 0.68,
+              "tail": [
+                0.42,
+                0.35
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright morning sunlight, luminous cool blue shadow under the brim of her beret."
+        },
+        {
+          "id": "p02_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Himari",
+            "Koharu"
+          ],
+          "location": "sunflower_field",
+          "action": "Over Himari's shoulder at the sunflower field: tiny Koharu stands on the cream path holding the runaway cream page in both hands and looking up, her wide straw hat with coral-red ribbon and peach dungarees bright among sunflowers taller than she is; Himari's beret and shoulder at the left foreground, surprised.",
+          "background": "Giant butter-yellow sunflowers with bold dark centers, cream path, coral-red poppies, solid sky-blue sky, bold flat shapes.",
+          "emotion": "unexpected meeting",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おねえちゃん、これ、さみしそう。",
+              "text_zh": "大姐姐，这个，看起来好孤单。",
+              "pos": [
+                0.62,
+                0.16
+              ],
+              "size": 0.8,
+              "tail": [
+                0.765,
+                0.53
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Bright high-key noon sun, butter-yellow petals glowing, cool blue shadows.",
+          "composition": "Himari's back and beret at the left edge, Koharu small on the right holding the page up among giant sunflowers."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "sunflower_field",
+      "page_role": "quiet",
+      "page_turn": "描けないんじゃない。まだ、知らなかっただけ。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Koharu"
+          ],
+          "location": "sunflower_field",
+          "action": "Close-up of Koharu looking down at the blank cream page held in her small hands, wide straw hat with coral-red ribbon tilting, round sun-kissed cheeks and bright dark-brown eyes, a stubby yellow crayon in one hand; giant butter-yellow sunflowers blur behind in bold flat shapes.",
+          "background": "Giant butter-yellow sunflowers, bold dark centers, coral-red poppies, solid sky-blue sky.",
+          "emotion": "shy confession",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "わたしも かいたの。でも、おひさま ひとつだけ。",
+              "text_zh": "我也画了。可是，只画得出一个太阳。",
+              "pos": [
+                0.5,
+                0.15
+              ],
+              "size": 0.78,
+              "tail": [
+                0.48,
+                0.54
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "High-key sunlight through the petals, warm butter-yellow rim, cool blue shadows.",
+          "establishing": true
+        },
+        {
+          "id": "p03_02",
+          "shot": "insert",
+          "angle": "high",
+          "characters": [],
+          "location": "sunflower_field",
+          "action": "Top-down close-up of the cream page lying on the grass between two pairs of small shoes: on the page a single bold lonely sunflower drawn in thick yellow crayon above a thick sky-blue crayon sea scribble, with one big round empty cream corner; butter-yellow petals frame the edges, no lettering.",
+          "background": "Cream paper, thick yellow and sky-blue crayon strokes, vibrant yellow-green grass blades, coral-red poppy petals at the edges.",
+          "emotion": "the round blank corner",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ページのすみに、まるい余白。",
+              "text_zh": "纸的角落里，留着一块圆圆的空白。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright flat overhead sunlight, soft cool shadow under the paper edge."
+        },
+        {
+          "id": "p03_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Himari",
+            "Koharu"
+          ],
+          "location": "sunflower_field",
+          "action": "Himari kneels on one knee in the sunflower field so her eyes are level with Koharu, pointing at the round blank corner of the page with a coral-red pencil, her face bright with an inviting grin; Koharu looks up at her with widening eyes, straw hat brim lifting, the page between them; tall sunflowers and solid sky-blue sky behind.",
+          "background": "Huge butter-yellow sunflowers, cream path, solid sky-blue sky, coral-red poppies, bold flat shapes.",
+          "emotion": "an idea kindles",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ここ、みんなが入る場所にしない？",
+              "text_zh": "这里，留给大家一起进来，好不好？",
+              "pos": [
+                0.64,
+                0.16
+              ],
+              "size": 0.8,
+              "tail": [
+                0.455,
+                0.345
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Bright morning sun, butter-yellow highlights, cool blue luminous shadows.",
+          "composition": "Himari kneeling left of center, Koharu standing on the right, both looking at the page between them."
+        },
+        {
+          "id": "p03_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Himari",
+            "Koharu"
+          ],
+          "location": "sunflower_field",
+          "action": "Big sunny hero panel on the sunflower slope: Himari and tiny Koharu lie on their stomachs on a huge cream poster sheet spread over the grass, painting with broad bold strokes, Himari with a big brush loaded with sky blue and Koharu with her yellow crayon, feet kicked up; a ring of giant sunflowers, chunky paint pots, a solid sky-blue bay far below, gulls and drifting petals; the poster shows a bold sunflower sun and a wide open sky-blue sea corner.",
+          "background": "Vast butter-yellow sunflower field, huge cream poster sheet with bold sunflower and sky-blue paint shapes, paint pots, solid sky-blue bay, coral-red petals drifting.",
+          "emotion": "joyful making",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "大きな紙に、ふたりで夏をぬる。",
+              "text_zh": "在大大的纸上，两个人一起涂夏天。",
+              "pos": [
+                0.5,
+                0.09
+              ],
+              "size": 0.84
+            },
+            {
+              "type": "speech",
+              "text_jp": "もっと きいろ！",
+              "text_zh": "再多点黄色！",
+              "pos": [
+                0.24,
+                0.82
+              ],
+              "size": 0.86,
+              "tail": [
+                0.535,
+                0.505
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant high-key morning sun, luminous cool blue shadows under the poster edge, butter-yellow glow everywhere.",
+          "composition": "The huge poster spread across the lower middle, Himari painting on the left, Koharu on the right, giant sunflowers framing both sides."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_bleed_hero",
+      "scene": "sunflower_field",
+      "page_role": "action",
+      "page_turn": "余白は、みんなの場所。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "high",
+          "characters": [
+            "Himari",
+            "Koharu"
+          ],
+          "location": "sunflower_field",
+          "action": "High-angle wide shot of the sunflower slope, caught in mid-air: a sudden sea gust has hoisted the huge painted poster off the grass so it billows up like a giant sail, its bold butter-yellow sunflowers and sky-blue sea shapes glowing, one big round blank cream corner fluttering; Himari and tiny Koharu are both lifted off the ground, feet clearly in the air above the grass, each gripping one corner of the soaring poster with arms stretched up, hair and ribbons flying, petals whirling, the solid sky-blue bay and white lighthouse far below.",
+          "background": "Vast butter-yellow sunflower field, huge cream poster sheet with bold sunflower and sky-blue paint shapes, swirling coral-red petals, solid sky-blue bay, distant lighthouse.",
+          "emotion": "sudden lift-off",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ところが——風が、また来た。",
+              "text_zh": "可是——风又来了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.86
+            },
+            {
+              "type": "shout",
+              "text_jp": "うわああ、飛ぶ——！",
+              "text_zh": "哇啊啊，要飞了——！",
+              "pos": [
+                0.22,
+                0.78
+              ],
+              "size": 0.88,
+              "tail": [
+                0.285,
+                0.47
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Bright high-key sun with brilliant white cloud edges, luminous blue shadows sweeping across the grass.",
+          "composition": "The poster billowing across the middle like a sail, Himari clinging on the left, Koharu on the right, the slope and bay spread below."
+        },
+        {
+          "id": "p04_02",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Himari",
+            "Koharu"
+          ],
+          "location": "sea_wall",
+          "action": "Himari and Koharu run along the whitewashed sea-wall promenade holding the huge poster above them like a sail, Himari gripping one side and little Koharu holding her hand and the other corner, both laughing; the poster billows in butter-yellow and sky-blue, gulls scatter, the striped lighthouse and solid sea behind.",
+          "background": "Whitewashed sea-wall promenade, billowing painted poster, red-and-cream striped lighthouse, solid sky-blue sea with cream highlights, gulls.",
+          "emotion": "wild laughter",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おねえちゃん、およぐみたい！",
+              "text_zh": "大姐姐，像在游泳一样！",
+              "pos": [
+                0.74,
+                0.15
+              ],
+              "size": 0.84,
+              "tail": [
+                0.73,
+                0.62
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Bright high-key sun, cool blue shadow bands on the promenade, cream sea sparkle."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "sea_wall",
+          "action": "Close-up of the poster's big round blank cream corner curling up in the sea wind above the whitewashed wall, sparkling drops of sea spray in the air, bold sky-blue and butter-yellow paint edges, no lettering.",
+          "background": "Cream poster corner with bold paint edges, whitewashed wall, solid sky-blue sea, cream spray droplets, bright sky.",
+          "emotion": "the blank corner flutters",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "白い隅っこだけ、ひらり。",
+              "text_zh": "只有那块白色角落，轻轻翻飞。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Glittering high-key sunlight, cool blue shadows on the paper curl."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Koharu"
+          ],
+          "location": "sea_wall",
+          "action": "Close-up of Koharu looking up with sparkling eyes, her wide straw hat blown back onto her shoulders, chestnut bob flying, one small finger raised in a sudden idea; the solid sky-blue sky and a corner of the billowing poster behind her.",
+          "background": "Solid sky-blue sky, cream poster corner, white sea-wall edge, coral-red ribbon flying.",
+          "emotion": "bright idea",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "この まるい ところ、みんなの おへやに しよう！",
+              "text_zh": "这个圆圆的地方，就当作大家的房间吧！",
+              "pos": [
+                0.5,
+                0.145
+              ],
+              "size": 0.74,
+              "tail": [
+                0.49,
+                0.385
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "High-key sparkling sun on her cheeks, cool blue sky light in her eyes."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_big_right_3",
+      "scene": "market_board",
+      "page_role": "escalate",
+      "page_turn": "みんなの手で、夏ができていく。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Himari",
+            "Koharu"
+          ],
+          "location": "market_board",
+          "action": "Wide shot of the harbor market square: the huge poster hangs on the sky-blue wooden notice board beside a cream awning, its center full of bold butter-yellow sunflowers under a sky-blue sky and its big round corner still blank cream; Himari stands at the left holding a brush, tiny Koharu at the right with a paper bag of paint jars, both looking up at it; crates of sunflowers and peaches, coral-red lanterns, the solid sea behind.",
+          "background": "Harbor market square: a big blank sky-blue wooden notice board beside a cream awning, crates of butter-yellow sunflowers and peaches, coral-red paper lanterns, the solid sky-blue sea and a small pier behind, bright flat morning sun.",
+          "emotion": "proud anticipation",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "港の掲示板に、ふたりで貼った。",
+              "text_zh": "两人一起，贴在了海港的告示板上。",
+              "pos": [
+                0.5,
+                0.09
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Bright flat morning sun flooding the square, crisp high-key cream highlights, cool blue shadows under the awning.",
+          "composition": "The poster on the board at the center-right, Himari on the left, Koharu tiny on the right, market crates framing the bottom."
+        },
+        {
+          "id": "p05_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "market_board",
+          "action": "Close-up of several hands and forearms reaching up from the lower edge to paint on the poster's blank cream corner: a child's small hand, a flour-dusted baker's hand and an old wrinkled hand, adding bold coral-red and peach petals with brushes and a fingertip; paint cups on the board ledge, only hands and no faces, no lettering.",
+          "background": "Cream poster corner with bold coral-red and peach petals, sky-blue board, paint cups, cream awning light, market crates blurred below.",
+          "emotion": "the town joins in",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おばちゃんも、ひと花させて！",
+              "text_zh": "阿姨也来添一朵花！",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.84,
+              "tail": [
+                0.82,
+                0.78
+              ]
+            }
+          ],
+          "lighting": "Warm bright morning sun on busy hands, cool blue shadows in the paint cups."
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Koharu"
+          ],
+          "location": "market_board",
+          "action": "Koharu stands on a wooden crate to reach the poster, tongue poking out in concentration, straw hat back on, pressing a big bold coral-red handprint into the center of the blank corner with her small palm, the stubby yellow crayon tucked behind her ear; awnings and lanterns blurred behind.",
+          "background": "Sky-blue notice board edge, cream poster with coral-red handprint, wooden crate, coral-red lanterns, cream awning, solid sky-blue sea.",
+          "emotion": "focused delight",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ぺたっ！",
+              "text_zh": "啪叽！",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "size": 0.92,
+              "tail": [
+                0.55,
+                0.55
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright morning sun on her cheeks and hand, luminous cool blue shadow under the hat brim."
+        },
+        {
+          "id": "p05_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Himari",
+            "Koharu"
+          ],
+          "location": "market_board",
+          "action": "The finished poster on the sky-blue notice board is now covered with dozens of bold painted butter-yellow and coral-red sunflowers and small colorful handprints filling the corner; Himari lifts tiny Koharu up in her arms so Koharu can press one last butter-yellow paper petal at the top, both laughing; the sea and pier sparkle behind, cream bunting fluttering overhead.",
+          "background": "Finished painted poster full of butter-yellow sunflowers and colored handprints, sky-blue board, cream bunting, harbor market crates, solid sky-blue sea and pier.",
+          "emotion": "shared triumph",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "——これで、みんなのポスターだね。",
+              "text_zh": "——这样，就是大家的海报了。",
+              "pos": [
+                0.28,
+                0.16
+              ],
+              "size": 0.74,
+              "tail": [
+                0.41,
+                0.425
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant high-key morning sun, cool blue shadows under the board, warm butter-yellow highlights.",
+          "composition": "Himari lifting Koharu at the left-center toward the poster on the right, harbor and sea behind."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_bleed_hero",
+      "scene": "market_board",
+      "page_role": "climax",
+      "page_turn": "夏は、だれかの余白から始まる。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Koharu"
+          ],
+          "location": "market_board",
+          "action": "Festival morning: close-up of Koharu in her peach dungarees and a fresh coral-red ribbon on her straw hat, holding a tall butter-yellow sunflower almost as big as she is, bright eyes wide with delight, round cheeks glowing; cream and coral-red festival bunting and awnings blur behind her.",
+          "background": "Cream and coral-red festival bunting, striped awnings, a tall butter-yellow sunflower, solid sky-blue sky.",
+          "emotion": "festival sparkle",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おねえちゃん、みて！ いっぱい ひらいた！",
+              "text_zh": "大姐姐快看！开了好多好多！",
+              "pos": [
+                0.36,
+                0.15
+              ],
+              "size": 0.8,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright golden morning sun, butter-yellow highlights, cool blue sky shadows."
+        },
+        {
+          "id": "p06_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Himari"
+          ],
+          "location": "market_board",
+          "action": "Himari leans on the table of her festival stall under a coral-red awning, chin in one hand, honey-amber eyes soft with happy relief, sunlight catching her sunflower hairpin and sky-blue ribbon; stacks of blank cream postcards painted with simple sunflowers and jars of brushes on the table, the harbor and festival stalls behind.",
+          "background": "Coral-red awning, cream postcard stacks with simple sunflower paintings, jars of brushes, harbor stalls with coral-red lanterns, solid sky-blue sea.",
+          "emotion": "warm relief",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……ほんとうに、みんなが描いてくれた。",
+              "text_zh": "……真的，大家都来画了。",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "size": 0.8,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright morning sun through the awning, butter-yellow and coral-red glow, cool blue harbor shadows."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "market_board",
+          "action": "Close-up of the festival poster displayed at the stall: a huge sunflower field under a solid sky-blue sky, every petal painted in a different bold brushy color, the once-blank corner now full of colorful handprints around one tiny empty cream star-shaped gap; poster paints and brushes in a jar beside it, no lettering.",
+          "background": "Painted poster with multicolored brushy petals and handprints around a tiny cream star-shaped gap, glass jar with brushes, coral-red awning, sky-blue board.",
+          "emotion": "one star left open",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひとつだけ、あいた星のかたち。",
+              "text_zh": "只剩一颗星星形状的小小空白。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright even morning sun, crisp cream highlights, cool blue shadows in the paint jar."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Himari",
+            "Koharu"
+          ],
+          "location": "sea_wall",
+          "action": "Warm evening hero: the seaside sea-wall promenade at festival night, coral-red and butter-yellow lanterns twinkling along the harbor, the giant painted poster glowing on its board; Himari and tiny Koharu sit side by side on the butter-yellow bench sharing a big paper cup of lemonade with two straws, the striped lighthouse and a huge peach-coral sunset sky behind, sunflowers nodding along the wall, the solid sea catching bold cream and gold highlights.",
+          "background": "Festival lanterns in coral-red and butter-yellow, huge peach-coral sunset sky, striped lighthouse, butter-yellow bench, sunflowers, solid sky-blue sea with gold reflections.",
+          "emotion": "festival closeness",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "夏祭りの夜。",
+              "text_zh": "夏日祭的夜晚。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.88
+            },
+            {
+              "type": "speech",
+              "text_jp": "来年も、いっしょに かこうね。",
+              "text_zh": "明年，也要一起画哦。",
+              "pos": [
+                0.26,
+                0.18
+              ],
+              "size": 0.82,
+              "tail": [
+                0.265,
+                0.675
+              ]
+            },
+            {
+              "type": "speech",
+              "text_jp": "うん。余白は、次の人の席。",
+              "text_zh": "嗯。留白，是下一个人的位置。",
+              "pos": [
+                0.71,
+                0.2
+              ],
+              "size": 0.82,
+              "tail": [
+                0.57,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Glowing peach-coral sunset, warm amber lantern glow on their faces, luminous cool blue sea shadows.",
+          "composition": "Himari and Koharu seated at the lower center-left on the bench, the sunset and glowing harbor filling the right and upper panel."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "t4_big_left_3",
+      "scene": "atelier",
+      "page_role": "afterglow",
+      "page_turn": "つぎのページへ。",
+      "panels": [
+        {
+          "id": "p07_01",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "atelier",
+          "action": "Close-up of Himari's open cream sketchbook on the wooden desk by the atelier window at dusk: on one page a loose bold sketch of the festival poster with a tiny star-shaped blank corner, on the other a quick sketch of Himari and Koharu on the bench under the lighthouse; a coral-red pencil lies across the spine, a pressed sunflower petal marks the page, the window glows peach-coral over the sea.",
+          "background": "Open cream sketchbook with loose bold sketches, coral-red pencil, pressed butter-yellow petal, wooden desk, dusk window glowing peach-coral over a solid sky-blue sea.",
+          "emotion": "warm memory",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "その夜、スケッチブックにしるした。",
+              "text_zh": "那晚，她在速写本上记下。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Soft peach-coral dusk light from the window, warm desk-lamp glow, cool blue shadows.",
+          "establishing": true
+        },
+        {
+          "id": "p07_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Himari"
+          ],
+          "location": "atelier",
+          "action": "Close-up of Himari at the desk, cheek resting on one hand, smiling softly down at her sketchbook, honey-amber eyes warm, dusk peach light on her honey-peach hair, cream-yellow beret and sunflower hairpin, sky-blue ribbon; the solid deep sky-blue evening sea behind her.",
+          "background": "Deep sky-blue dusk window, peach-coral horizon glow, cream wall, soft lamp light.",
+          "emotion": "tender thought",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "来年は、どんな色にしよう。",
+              "text_zh": "明年，要用什么颜色呢。",
+              "pos": [
+                0.32,
+                0.16
+              ],
+              "size": 0.84,
+              "tail": [
+                0.32,
+                0.16
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Peach dusk rim light on her cheek, warm honey-amber eye glow, luminous cool blue shadows."
+        },
+        {
+          "id": "p07_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Koharu"
+          ],
+          "location": "atelier",
+          "action": "Close-up of Koharu alone at the sunlit atelier doorway, one small girl only, beaming at the viewer while holding up a fresh cream page beside her face with both hands, the page painted with a big bold sky-blue sea and one butter-yellow sunflower; her straw hat with coral-red ribbon and a sky-blue backpack strap on her shoulder, bright atelier window and open blue sea behind her, no other child.",
+          "background": "Sunlit atelier doorway, cream wall, open window with solid sky-blue sea, fresh cream page with bold sky-blue and butter-yellow crayon shapes.",
+          "emotion": "eager arrival",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おねえちゃん！ あたらしいページ、もってきた！",
+              "text_zh": "大姐姐！我带了新的画纸来！",
+              "pos": [
+                0.79,
+                0.19
+              ],
+              "size": 0.78,
+              "tail": [
+                0.59,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright high-key morning light pouring through the doorway, luminous cool blue shadows."
+        },
+        {
+          "id": "p07_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Himari",
+            "Koharu"
+          ],
+          "location": "atelier",
+          "action": "Big final hero panel: the sunlit atelier with its wide-open window framing a solid vibrant sky-blue sea; Himari and Koharu sit side by side on the wooden floor with a fresh huge cream sheet spread before them, sketching and laughing, brushes and crayons scattered, sunflowers on the sill, blank sketchbook pages swirling around them like birds; bright butter-yellow window light in bold flat shapes, cool luminous blue shadows.",
+          "background": "Sunlit atelier interior, wide-open sky-blue sea window, butter-yellow sunflowers on the sill, huge fresh cream sheet on the wooden floor, scattered brushes and crayons, swirling blank pages.",
+          "emotion": "bright beginning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "余白は、まだだれも知らない夏。",
+              "text_zh": "留白，是还没人知道的夏天。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.86
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant butter-yellow morning window light, cool blue luminous shadows, cream and peach highlights.",
+          "composition": "Himari and Koharu seated in the lower center facing the big sheet, the open window and sunflowers filling the upper left, swirling pages overhead."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "t4_bleed_hero",
+      "scene": "market_board",
+      "page_role": "hook",
+      "page_turn": "また、風が吹く。",
+      "panels": [
+        {
+          "id": "p08_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Himari",
+            "Koharu"
+          ],
+          "location": "market_board",
+          "action": "Wide shot of the harbor market square one week later: on the sky-blue notice board hangs a fresh huge cream poster showing a bold butter-yellow sunflower sun over a solid sky-blue sea, and beside it a new blank cream page pinned with a little blank wooden sign, a basket of chunky crayons hanging beneath; Himari and tiny Koharu stand before it hand in hand, small among the bold summer colors; crates of sunflowers, coral-red lanterns, sparkling sea.",
+          "background": "Harbor market square: a big blank sky-blue wooden notice board beside a cream awning, crates of butter-yellow sunflowers and peaches, coral-red paper lanterns, the solid sky-blue sea and a small pier behind, bright flat morning sun.",
+          "emotion": "a new invitation",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "一週間後。港の掲示板に、新しい白いページ。",
+              "text_zh": "一周后。海港的告示板上，多了一张新的白纸。",
+              "pos": [
+                0.5,
+                0.09
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Bright flat morning sun, high-key cream and butter-yellow shapes, cool blue shadows.",
+          "composition": "The bright poster and the new blank page side by side on the board in the center, Himari and Koharu small at the lower left looking up."
+        },
+        {
+          "id": "p08_02",
+          "shot": "insert",
+          "angle": "high",
+          "characters": [],
+          "location": "market_board",
+          "action": "Close-up of the pinned blank cream page stirring in the sea breeze, a chunky butter-yellow crayon and a small coral-red paint pot hanging beneath it on a string, a few small colorful handprints already dotting one corner like petals, bright sea light on the sky-blue board, no lettering.",
+          "background": "Blank cream page on a sky-blue board, chunky butter-yellow crayon, coral-red paint pot, small colorful handprints, sea light.",
+          "emotion": "an open invitation",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "だれでも、ひと筆どうぞ。",
+              "text_zh": "谁都可以，来添一笔。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright high-key morning sun, crisp cream highlights, cool blue shadow under the page."
+        },
+        {
+          "id": "p08_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Koharu"
+          ],
+          "location": "market_board",
+          "action": "Koharu on tiptoe pins a fresh butter-yellow crayon flower onto the corner of the blank page, tongue poking out, straw hat with coral-red ribbon, bright eyes shining; Himari's hand steadies the paper from the edge; sunlit sky-blue board behind.",
+          "background": "Sky-blue notice board, cream blank page with a bold butter-yellow crayon flower, coral-red paint pot, solid sky-blue sea light.",
+          "emotion": "proud claim",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "わたしは、ここに かく！",
+              "text_zh": "我要画在这里！",
+              "pos": [
+                0.5,
+                0.145
+              ],
+              "size": 0.86,
+              "tail": [
+                0.59,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright morning sun on her cheeks, luminous cool blue shadows, butter-yellow highlights."
+        },
+        {
+          "id": "p08_04",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Himari"
+          ],
+          "location": "market_board",
+          "action": "Himari looks over her shoulder toward the viewer with a bright playful smile, cream-yellow beret and sunflower hairpin, sky-blue ribbon lifting, butter-yellow cardigan, a fresh blank cream page flipping open in her hands in the sea breeze; solid vibrant sky-blue harbor light behind her.",
+          "background": "Solid vibrant sky-blue harbor, cream awnings, coral-red lanterns, butter-yellow sunflowers, fluttering blank page.",
+          "emotion": "playful invitation",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あなたも、余白にどうぞ。",
+              "text_zh": "你也来这片留白里画一笔吧。",
+              "pos": [
+                0.17,
+                0.14
+              ],
+              "size": 0.72,
+              "tail": [
+                0.3,
+                0.365
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright high-key sky-blue light wrapping her face, warm butter-yellow rim, luminous cool shadows."
+        }
+      ]
+    }
+  ]
+}

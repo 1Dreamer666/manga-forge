@@ -1,0 +1,1000 @@
+{
+  "work_id": "alpine_letter_gouache",
+  "title_jp": "雪の峠の郵便屋さん",
+  "title_zh": "雪岭上的邮差",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "ridge",
+      "page_role": "hook",
+      "page_turn": "届け先は、峠のいちばん上。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Yuki"
+          ],
+          "location": "ridge",
+          "action": "Wide alpine snow ridge at dusk: the small determined figure of Yuki in her long ochre coat and coral-red scarf climbs the long blue-shadowed snow slope toward a small stone hut on the ridge, brown mail satchel at her hip, one cream envelope held up against the wind; slate rocks, wooden snow poles, a vast warm ochre-orange sky behind jagged peaks, simplified shapes with hard gouache edges and visible chalky brush texture.",
+          "background": "High alpine snow ridge at dusk: long wind-sculpted snow slopes in cool blue shadows, dark slate rock outcrops breaking through, a line of wooden snow poles, a small stone hut with a snow-laden slate roof on the ridge, and a vast warm ochre-orange sky behind jagged peaks.",
+          "emotion": "quiet determination",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "十二月。雪の峠に、一通の手紙。",
+              "text_zh": "十二月。雪岭上，有一封信。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm ochre dusk glow low behind the peaks, cool blue snow shadows filling the slope.",
+          "composition": "Yuki small on the left climbing up the diagonal slope, the little stone hut waiting on the upper right ridge, the ochre sky across the top."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Yuki"
+          ],
+          "location": "ridge",
+          "action": "Close-up of Yuki's face wrapped in her thick coral-red knit scarf, breath fogging in the cold, rosy cheeks, dark eyes warm and steady, snowflakes caught on the slate-blue knitted cap and red wool; cool blue snow and a band of warm ochre sky behind.",
+          "background": "Thick coral-red knit scarf, slate-blue knitted cap with snowflakes, cool blue snow, warm ochre dusk sky.",
+          "emotion": "cheerful grit",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "この冬、いちばんの雪だ。",
+              "text_zh": "这是今年冬天最大的一场雪。",
+              "pos": [
+                0.32,
+                0.15
+              ],
+              "size": 0.84,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool blue dusk shadow on the snow side of her face, warm ochre light on the scarf edge."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "ridge",
+          "action": "Close-up of Yuki's cream-mittened hand pressing a cream envelope against the coral-red scarf to shield it from the wind, the envelope blank with no readable lettering, snow dusting the wool mitten; cool blue snow and an ochre horizon glow behind.",
+          "background": "Cream envelope with no lettering, coral-red knit scarf, cream wool mitten, cool blue snow, warm ochre horizon.",
+          "emotion": "precious cargo",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あて先は、峠のてっぺんの ちいさな小屋。",
+              "text_zh": "收件地址，是山脊顶端的小屋。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm ochre rim light on the envelope, cooling blue shadows across the snow."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Yuki"
+          ],
+          "location": "ridge",
+          "action": "Yuki leaning into the wind as she climbs the last snow slope, ochre coat and coral-red scarf streaming sideways, one mittened hand holding her slate cap, the small stone hut just ahead with a thin thread of smoke from its chimney and a faint amber window; simplified gouache shapes with hard dry edges and chalky texture.",
+          "background": "Wind-swept blue snow slope, dark slate rocks, wooden snow poles, the small stone hut with chimney smoke and a faint amber window, deepening ochre sky.",
+          "emotion": "pushing forward",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "もう少し……！",
+              "text_zh": "再坚持一下……！",
+              "pos": [
+                0.32,
+                0.15
+              ],
+              "size": 0.86,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm ochre sky glow on her streaming scarf, deep cool blue snow shadows."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "hut",
+      "page_role": "establish",
+      "page_turn": "ことしも、来ないのかね。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Goro"
+          ],
+          "location": "hut",
+          "action": "Interior of the small stone hut: Goro sits on a wooden stool by the little dark window, chin in one hand, looking out at the blue snow ridge and ochre dusk; the iron stove glows amber on the left, a cream enamel kettle sits on the wooden table, mittens hang by the door and a dark lantern rests beside them; simplified gouache shapes with hard dry edges and chalky texture.",
+          "background": "Inside the small stone alpine hut: rough slate walls, a tiny iron stove glowing warm amber, a wooden table with a cream enamel kettle and two cups, a small dark window framing the cool blue snow ridge, a wooden stool, hanging mittens and a lantern.",
+          "emotion": "quiet loneliness",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ことしも、来ないのかね。",
+              "text_zh": "今年，也不回来吗。",
+              "pos": [
+                0.32,
+                0.14
+              ],
+              "size": 0.84,
+              "tail": [
+                0.52,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber stove glow on Goro's left side and the table, cool slate-blue window light and snow dusk on the right.",
+          "composition": "Goro small on the left by the little dark window, the glowing stove at the far left edge, the table and kettle lower right, the snowy ridge visible through the window glass."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Goro"
+          ],
+          "location": "hut",
+          "action": "Close-up of Goro's weathered face lit warm by the stove, short white beard and bushy brows, eyes tired and wistful turned toward the little dark window; cool blue window light on his cheek, amber stove light on the other side.",
+          "background": "Rough slate wall, warm stove glow, cool blue window glass, cream shirt collar, faded moss-green cardigan.",
+          "emotion": "wistful",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おじいさんは、まいばん 窓の外を 見ていた。",
+              "text_zh": "老爷爷每晚都望着窗外。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber stove light on one cheek, cool blue window light on the other."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "hut",
+          "action": "Close-up of the wooden table by the little window: a cream enamel kettle with a thin curl of steam, two empty cream cups set out side by side, and a small faded photograph in a wooden frame; cool blue window light and warm amber stove glow, chalky gouache strokes and hard dry edges, no lettering.",
+          "background": "Wooden table, cream enamel kettle with steam, two empty cream cups, small faded photograph frame, slate wall, blue window light and amber stove glow.",
+          "emotion": "two cups waiting",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "お客さんの カップも、ふたつ ならべて。",
+              "text_zh": "客人的杯子，也摆了两只。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool blue window light across the cups, warm amber stove glow from the left."
+        },
+        {
+          "id": "p02_04",
+          "shot": "wide",
+          "angle": "high",
+          "characters": [
+            "Goro"
+          ],
+          "location": "hut",
+          "action": "Wide exterior of the small stone hut on the blue-shadowed ridge at deep dusk: snow piled on the slate roof, chimney smoke rising, warm amber light in the tiny window where Goro's small silhouette watches the darkening ridge; far below on the long snow slope a lone figure with a coral-red scarf and a tiny warm lantern climbs toward the hut under a fading ochre sky.",
+          "background": "Small stone hut with snow-laden slate roof on a blue-shadowed alpine ridge, chimney smoke, warm amber window, dark slate rocks, long snow slope, fading ochre sky and first stars.",
+          "emotion": "a light approaches",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "そこへ、あかい マフラーの 影が のぼってきた。",
+              "text_zh": "这时，一条红围巾的身影爬了上来。",
+              "pos": [
+                0.5,
+                0.09
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber window glow and tiny lantern point against deep cool blue dusk snow, fading ochre horizon.",
+          "composition": "The stone hut on the upper right ridge, the long blue snow slope sweeping down to the lower left where the small red-scarfed figure climbs."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "hut",
+      "page_role": "dialogue",
+      "page_turn": "お手紙です！",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Yuki"
+          ],
+          "location": "ridge",
+          "action": "Yuki stands at the stone hut's wooden door on the snowy ridge, knocking with one cream-mittened fist, snow on her ochre coat shoulders and slate cap, coral-red scarf bright against the slate wall, the cream envelope held up in her other hand; warm lamp light leaks from the door crack and the last ochre glow sits on the horizon.",
+          "background": "Stone hut wall and wooden door on the snow ridge, warm light leaking from the door crack, cool blue snow, ochre dusk horizon.",
+          "emotion": "cheerful knock",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "こんばんは！ 郵便屋です！",
+              "text_zh": "晚上好！我是邮差！",
+              "pos": [
+                0.35,
+                0.15
+              ],
+              "size": 0.84,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool blue dusk snow and slate wall, warm amber line of light at the door crack."
+        },
+        {
+          "id": "p03_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Goro"
+          ],
+          "location": "hut",
+          "action": "The wooden door swings open: Goro's surprised face framed in warm amber doorway light, white beard and bushy brows lifted, one hand on the door edge; a corner of Yuki's coral-red scarf at the right edge, cool blue snow behind.",
+          "background": "Warm amber doorway light, rough stone doorframe, slate wall, cool blue snow night.",
+          "emotion": "surprised welcome",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おお……こんな 夜に、郵便屋さん？",
+              "text_zh": "哦哦……这么晚，邮差先生？",
+              "pos": [
+                0.42,
+                0.14
+              ],
+              "size": 0.82,
+              "tail": [
+                0.56,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber doorway light spilling across Goro's face, cool blue night rim behind him."
+        },
+        {
+          "id": "p03_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "hut",
+          "action": "Close-up of the cream envelope passing from Yuki's cream mitten into Goro's weathered hand in the warm doorway light, a few snowflakes melting on the paper, the envelope blank with no readable lettering; cool blue snow night bokeh behind.",
+          "background": "Cream envelope with no lettering, cream mitten, weathered old hand, warm amber doorway light, cool blue snow bokeh.",
+          "emotion": "hand to hand",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "雪の峠をこえて、届きましたよ。",
+              "text_zh": "翻过雪岭，给您送来了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82,
+              "tail": [
+                0.44,
+                0.56
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm amber glow on the envelope and hands, cool blue shadow behind."
+        },
+        {
+          "id": "p03_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Yuki",
+            "Goro"
+          ],
+          "location": "hut",
+          "action": "Inside the cozy stone hut, seen from within: rough slate walls and dark low ceiling beams frame a small deep-blue window showing blue snow, a little lantern glows amber on the wall, an iron stove glows at the far left, and the wooden table holds a cream enamel kettle and two cups; Goro sits at the table holding the opened cream letter in both hands, eyes wide and eyebrows lifted, lips parted in disbelief as he stares at the page; Yuki stands beside the table with a soft smile, mittens at her coral-red scarf; the letter shows only a few abstract lines of ink with no readable lettering, no snow inside the room.",
+          "background": "Warm interior of the small stone hut: rough slate walls and dark beamed ceiling, glowing iron stove, wooden table with cream kettle and two cups, small deep-blue window, glowing lantern, hanging mittens; snow only outside the window.",
+          "emotion": "read disbelief",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "手紙には、たった いちぎょう。",
+              "text_zh": "信里，只写了一行。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm amber stove glow across the table and letter, cool blue window light behind Yuki, soft lantern warmth on the slate walls.",
+          "composition": "Goro seated at the table on the lower left, Yuki standing by the door on the right, the small blue window between them, tall slate walls above."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_bleed_hero",
+      "scene": "hut",
+      "page_role": "escalate",
+      "page_turn": "春の雪どけに、帰ります。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "hut",
+          "action": "Close-up hero of the opened cream letter held in Goro's weathered hands above the wooden table: on the paper a few abstract lines of dark ink and a small pressed yellow flower, no readable lettering; warm amber stove light across the paper, a cream cup and the blue window glow blurred behind.",
+          "background": "Opened cream letter with abstract dark ink lines and a small pressed yellow flower, weathered hands, wooden table, cream enamel cup, warm amber stove glow and cool blue window light.",
+          "emotion": "the one line",
+          "bubbles": [
+            {
+              "type": "box",
+              "text_jp": "おじいちゃんへ　雪どけに、家へ帰ります。——ミナ",
+              "text_zh": "给爷爷：雪化的时候，我就回家。——美奈",
+              "pos": [
+                0.5,
+                0.16
+              ],
+              "size": 0.78,
+              "tail": [
+                0.5,
+                0.5
+              ]
+            },
+            {
+              "type": "narration",
+              "text_jp": "ミナから、三年ぶりの 便り。",
+              "text_zh": "美奈寄来的，隔了三年的消息。",
+              "pos": [
+                0.5,
+                0.88
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm amber stove glow across the cream paper, cool blue window light in the background, chalky highlights on the ink."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Goro"
+          ],
+          "location": "hut",
+          "action": "Close-up of Goro's face crumpling with emotion, eyes brimming with tears, smiling through them, warm stove light on his white beard and bushy brows, the cream letter held at the bottom edge; slate wall and cool blue window behind.",
+          "background": "Rough slate wall, cool blue window, warm amber stove glow, cream shirt collar, top edge of the cream letter.",
+          "emotion": "tears of joy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "帰ってくる……ミナが、帰ってくるよ！",
+              "text_zh": "回来……美奈要回来了！",
+              "pos": [
+                0.36,
+                0.14
+              ],
+              "size": 0.82,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber stove light glowing on his wet eyes, soft cool blue shadow behind."
+        },
+        {
+          "id": "p04_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Yuki"
+          ],
+          "location": "hut",
+          "action": "Close-up of Yuki smiling warmly, slate-blue knitted cap dusted with melting snow, coral-red scarf loose around her neck, dark eyes soft, a little snow melting on her cheek; amber stove light mixing with cool blue window light behind.",
+          "background": "Amber stove glow, cool blue window light, slate wall, coral-red knit scarf, snowflakes melting on slate-blue cap.",
+          "emotion": "quiet warmth",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "春の雪どけに、って書いてありました。",
+              "text_zh": "信上写着，春天雪化的时候。",
+              "pos": [
+                0.36,
+                0.15
+              ],
+              "size": 0.8,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber interior light on her face, cool blue window rim light on her cap."
+        },
+        {
+          "id": "p04_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Yuki",
+            "Goro"
+          ],
+          "location": "hut",
+          "action": "Warm interior two-shot: Goro hurries to the stove to set the cream kettle on it and pulls out a wooden chair for Yuki, beaming with tears still in his eyes; Yuki laughs softly, snow melting on her ochre coat, mail satchel set by the door; amber stove glow and cool blue window, two cream cups on the wooden table.",
+          "background": "Small stone hut interior, iron stove with amber glow, wooden table with cream cups, wooden chair, blue window, hanging mittens and lantern by the door.",
+          "emotion": "flustered hospitality",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あがって、あがって！ お茶でも のんでいって！",
+              "text_zh": "快进来，快进来！喝杯热茶再走！",
+              "pos": [
+                0.76,
+                0.095
+              ],
+              "size": 0.78,
+              "tail": [
+                0.38,
+                0.285
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm amber stove glow, cool blue snow window light, soft lantern warmth on the slate walls."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_big_right_3",
+      "scene": "hut",
+      "page_role": "quiet",
+      "page_turn": "この灯りを、見に来るんだ。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Yuki",
+            "Goro"
+          ],
+          "location": "hut",
+          "action": "Inside the hut at the wooden table: Goro and Yuki sit facing each other over steaming cream cups of tea, the opened cream letter and a plate of roasted chestnuts between them; Goro gestures happily telling a story, Yuki laughing with her coral-red scarf loose around her shoulders; amber stove glow, cool blue window behind them.",
+          "background": "Small stone hut interior, wooden table with steaming cream enamel cups, opened cream letter, plate of roasted chestnuts, iron stove amber glow, blue snow window, slate walls.",
+          "emotion": "warm company",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ミナはね、山をおりた 町で 絵を かいてるんだ。",
+              "text_zh": "美奈啊，在山下的城里画画呢。",
+              "pos": [
+                0.32,
+                0.14
+              ],
+              "size": 0.8,
+              "tail": [
+                0.19,
+                0.385
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm amber stove glow across the table, cool blue window light behind, steam catching golden highlights.",
+          "composition": "Goro on the left, Yuki on the right, the little table and steaming cups between them, the blue window and warm stove framing the tall panel."
+        },
+        {
+          "id": "p05_02",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "hut",
+          "action": "Close-up of the wooden table: two steaming cream enamel cups with soft curls of steam, the opened cream letter with a small pressed yellow flower and only abstract ink lines, a small plate of roasted chestnuts; warm amber light, chalky gouache strokes, no readable lettering.",
+          "background": "Two steaming cream cups, opened cream letter with pressed yellow flower and abstract ink lines, roasted chestnuts on a small plate, wooden table, amber glow.",
+          "emotion": "slow warm minutes",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "お茶が、ふたつ。湯気が、ゆっくり。",
+              "text_zh": "两杯茶，热气慢慢升起。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm amber stove glow on the cups and paper, cool blue reflection in the corner of the table."
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Goro"
+          ],
+          "location": "hut",
+          "action": "Close-up of Goro laughing with his eyes crinkled into happy lines, holding a roasted chestnut in one hand while warming the other on his cream cup, white beard glowing in the stove light; slate wall and blue window behind.",
+          "background": "Amber stove glow, slate wall, cool blue window light, cream enamel cup, faded moss-green cardigan.",
+          "emotion": "cheerful hope",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "春が、まちどおしいねえ。",
+              "text_zh": "真盼着春天快点来啊。",
+              "pos": [
+                0.36,
+                0.14
+              ],
+              "size": 0.84,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber stove glow on his face and cup, cool blue shadow at the edges."
+        },
+        {
+          "id": "p05_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Yuki"
+          ],
+          "location": "hut",
+          "action": "Close-up of Yuki smiling softly with both cream-mittened hands wrapped around the warm cream cup, coral-red scarf pooled at her neck, dark eyes soft with lamplight, a curl of steam rising past her chin; warm amber glow against cool slate-blue shadows.",
+          "background": "Cream enamel cup with steam, cream mittens, coral-red knit scarf, warm amber stove glow, slate wall and cool blue window behind.",
+          "emotion": "quiet resolve",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "雪の峠をこえるのは、この灯りが 見たいから。",
+              "text_zh": "翻过雪岭，就是想看见这盏灯。",
+              "pos": [
+                0.36,
+                0.14
+              ],
+              "size": 0.8,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber glow from the cup lighting her chin, cool blue window light on her cap and shoulders."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "hut",
+      "page_role": "action",
+      "page_turn": "春の返事、届けに来ます。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "hut",
+          "action": "Close-up of the wooden table: Goro's weathered hand writing a reply with a stub of pencil on a small cream card beside the opened letter and its pressed yellow flower; the card shows only abstract soft pencil lines with no readable lettering; warm amber stove light.",
+          "background": "Weathered hand with pencil stub, small cream reply card with abstract lines, opened letter, pressed yellow flower, wooden table, amber stove glow.",
+          "emotion": "writing back",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おじいさんは、えんぴつを とった。",
+              "text_zh": "老爷爷拿起了铅笔。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm amber stove light pooling on the card, cool blue shadows at the table edge."
+        },
+        {
+          "id": "p06_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Goro"
+          ],
+          "location": "hut",
+          "action": "Goro carefully folds the small reply card and tucks it into a fresh cream envelope, tongue between his teeth in concentration like a child, warm stove light on his white beard; blue window and slate wall behind.",
+          "background": "Fresh cream envelope and small reply card, wooden table, stove amber glow, blue snow window, slate wall.",
+          "emotion": "careful hope",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "『まってるよ』って、書こう。",
+              "text_zh": "就写『我等着你』吧。",
+              "pos": [
+                0.36,
+                0.15
+              ],
+              "size": 0.84,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber stove glow on his hands and face, cool blue window light behind."
+        },
+        {
+          "id": "p06_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Yuki"
+          ],
+          "location": "hut",
+          "action": "Close-up of Yuki pulling her cream mittens back on and smiling, coral-red scarf rewrapped, slate-blue cap on, brown satchel strap across her ochre coat, leaning slightly toward the door; warm amber interior behind her.",
+          "background": "Warm amber stove glow, slate wall, blue window, ochre coat, coral-red scarf, cream mittens, brown leather satchel strap.",
+          "emotion": "ready to go",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "その返事、春に 届けますね。",
+              "text_zh": "这封回信，我春天给您送来。",
+              "pos": [
+                0.36,
+                0.15
+              ],
+              "size": 0.84,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber interior light on her face, cool blue night hint at the edge of the frame."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Yuki",
+            "Goro"
+          ],
+          "location": "ridge",
+          "action": "Big hero panel at the open doorway of the stone hut at night: Goro stands at the door holding a small lantern high to light the way, while Yuki steps out onto the blue snow, coral-red scarf bright, her long cool shadow stretching down the slope; the hut window glows amber; deep blue night snow and a few first stars in a dark ochre fading sky, visible chalky gouache texture and hard dry edges.",
+          "background": "Open wooden doorway of the stone hut, snow-laden roof edge, deep blue night snow, long cool shadow, warm amber lantern and window glow, dark ochre horizon with first stars.",
+          "emotion": "farewell",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "気をつけてな。春を、待ってる。",
+              "text_zh": "路上小心。我等着春天。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84,
+              "tail": [
+                0.27,
+                0.41
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm amber lantern light flaring over the door and Yuki's red scarf, deep cool blue night snow, faint ochre horizon.",
+          "composition": "Goro small in the doorway at the upper center-left holding the lantern high, Yuki stepping down into the lower right along the blue snow, the glowing window beside the door."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "t4_bleed_hero",
+      "scene": "ridge",
+      "page_role": "afterglow",
+      "page_turn": "春は、きっと来る。",
+      "panels": [
+        {
+          "id": "p07_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Yuki",
+            "Goro"
+          ],
+          "location": "ridge",
+          "action": "Wide night alpine ridge: only two people exist in the whole scene. Yuki walks all alone down the blue-shadowed snow slope carrying a small lantern glowing warm amber and leaving a trail of footprints; far away up the slope, the small stone hut window glows gold and one tiny old man, Goro, stands inside the open doorway holding up his lantern — he is small in the distance at the doorway only, nobody walks beside Yuki. Deep blue night sky dotted with stars and a faint warm ochre remnant on the horizon; simplified shapes, chalky gouache.",
+          "background": "Long blue-shadowed night snow slope, footprints, tiny glowing stone hut far up the ridge with lit window and one tiny old man with a lantern in the doorway only, deep blue starry sky with faint ochre horizon; no second man beside Yuki.",
+          "emotion": "carrying spring home",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "夜の峠に、丸い あかりが ひとつ。",
+              "text_zh": "夜色里的雪岭上，有一盏圆圆的灯。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm amber lantern point glowing against deep blue night snow, gold hut window far behind, cool starlight.",
+          "composition": "Yuki alone with her lantern at the center of the wide snow slope, the tiny lit hut and its single old man in the doorway far up on the upper left ridge, stars filling the upper right."
+        },
+        {
+          "id": "p07_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Yuki"
+          ],
+          "location": "ridge",
+          "action": "Close-up of Yuki glancing back over her shoulder, snowflakes on her lashes, a soft smile, coral-red scarf and the warm lantern glow on her cheek; deep blue snow night and the tiny amber hut window bokeh behind her.",
+          "background": "Deep blue snow night, tiny amber window bokeh, coral-red knit scarf, slate-blue cap dusted with snow, warm lantern light.",
+          "emotion": "gentle hope",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "春が、まちどおしい。",
+              "text_zh": "真盼着春天啊。",
+              "pos": [
+                0.32,
+                0.15
+              ],
+              "size": 0.86,
+              "tail": [
+                0.32,
+                0.15
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber lantern glow on her cheek and scarf, cool deep blue night behind."
+        },
+        {
+          "id": "p07_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "ridge",
+          "action": "Close-up of Yuki's brown leather mail satchel at her hip as her cream-mittened hand tucks the fresh cream reply envelope safely inside beside the lantern glow, light snow falling; cool blue and amber gouache shapes, no lettering.",
+          "background": "Brown leather mail satchel, fresh cream envelope with no lettering, cream mitten, warm lantern glow, light snow, deep blue night snow.",
+          "emotion": "a reply kept warm",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "返事は、あたたかく しまって。",
+              "text_zh": "回信，被暖暖地收好。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm amber lantern light on the envelope, cool blue snow shadows around the satchel."
+        },
+        {
+          "id": "p07_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Yuki"
+          ],
+          "location": "ridge",
+          "action": "Low wide shot at the foot of the slope: Yuki walks toward the viewer down the snowy track holding the warm lantern, the small hut a tiny gold point high on the ridge behind her, the ochre horizon warming faintly in the east like the first hint of spring; simplified chalky gouache shapes with hard dry edges.",
+          "background": "Snowy track between low blue snow banks, wooden snow poles, tiny gold hut window high on the ridge, deepening blue night sky warming to faint ochre in the east.",
+          "emotion": "onward",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "次は、春を 運ぶ番。",
+              "text_zh": "接下来，轮到送春天了。",
+              "pos": [
+                0.35,
+                0.14
+              ],
+              "size": 0.86,
+              "tail": [
+                0.51,
+                0.42
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern glow lighting Yuki's red scarf and ochre coat, cool blue snow, pale ochre hint of dawn on the horizon."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "t4_big_left_3",
+      "scene": "ridge",
+      "page_role": "afterglow",
+      "page_turn": "春の 雪どけに。",
+      "panels": [
+        {
+          "id": "p08_01",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Yuki"
+          ],
+          "location": "ridge",
+          "action": "Early spring thaw: close-up of Yuki in her ochre coat now unbuttoned, coral-red scarf loose, slate-blue cap pushed back, face lifted to warm golden sun with eyes closed in a happy smile, a few white snowdrops peeking through melting snow beside her; soft ochre-green early spring light on the ridge.",
+          "background": "Melting snow with white snowdrops, warm golden spring sun, ochre-green alpine grass showing through, soft blue sky.",
+          "emotion": "spring arrives",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "春、きた。",
+              "text_zh": "春天，来了。",
+              "pos": [
+                0.35,
+                0.15
+              ],
+              "size": 0.9,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm golden spring sunlight on her lifted face, cool blue melting snow shadows, fresh ochre-green highlights."
+        },
+        {
+          "id": "p08_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Goro"
+          ],
+          "location": "ridge",
+          "action": "Goro at the hut doorway with one hand shading his eyes, leaning out to look down the ridge, white beard and bushy eyebrows, faded moss-green cardigan, the air warm and golden; melting snow dripping from the slate roof edge, spring light on the stone wall.",
+          "background": "Stone hut doorway, snow-laden slate roof edge with dripping meltwater, warm golden spring sunlight, blue-white melting snow, clearing sky.",
+          "emotion": "expectant joy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おお……！",
+              "text_zh": "哦哦……！",
+              "pos": [
+                0.35,
+                0.15
+              ],
+              "size": 0.9,
+              "tail": [
+                0.52,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm golden spring light on Goro's face, cool blue snow reflections from below."
+        },
+        {
+          "id": "p08_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "ridge",
+          "action": "Close-up of a cream envelope peeking out of Yuki's brown leather mail satchel held by a cream mitten, beside a small sprig of yellow spring flowers, warm ochre-green light, melting snow bokeh; no lettering on the envelope.",
+          "background": "Cream envelope with no lettering, brown leather satchel, cream mitten, small sprig of yellow spring flowers, melting snow, warm ochre-green light.",
+          "emotion": "the reply arrives",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "春の返事、とどけにきました。",
+              "text_zh": "春天的回信，送到了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm golden spring light on the cream envelope, cool blue melting snow bokeh."
+        },
+        {
+          "id": "p08_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Yuki",
+            "Goro"
+          ],
+          "location": "ridge",
+          "action": "Big warm final panel in early spring thaw: wide view of the small stone hut on the alpine ridge, patches of fresh green and purple crocus breaking through blue-white melting snow, warm golden ochre sunrise filling the sky with soft clouds; at the hut's open door Goro laughs with both arms open as Yuki, ochre coat unbuttoned and coral-red scarf bright, walks up the path holding up the cream reply envelope; a few tiny blue birds in the warm air; simplified shapes with hard gouache edges and chalky texture.",
+          "background": "Stone hut on the alpine ridge in spring thaw, patches of fresh green grass and purple crocus through blue-white snow, warm golden ochre sunrise sky, open doorway, tiny blue birds.",
+          "emotion": "spring reunion",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "雪の峠をこえるたび、春がひとつ 増えていく。",
+              "text_zh": "每翻过一次雪岭，春天就多了一点。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm golden ochre sunrise flooding the ridge, cool blue snow shadows, fresh spring green highlights.",
+          "composition": "The stone hut and open-armed Goro in the middle of the tall panel, Yuki climbing the path toward him from the lower right, the sunrise sky glowing across the upper frame."
+        }
+      ]
+    }
+  ]
+}

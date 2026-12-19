@@ -1,0 +1,48 @@
+{
+  "characters": {
+    "Himari": {
+      "name_jp": "ヒマリ",
+      "name_zh": "向日葵",
+      "appearance": "Himari, a cheerful 17-year-old manga artist with short windblown honey-peach hair, a small side braid tied with a sky-blue ribbon, large bright honey-amber eyes with sparkling highlights, rosy cheeks, a cream-yellow beret with a sunflower hairpin, a butter-yellow knit cardigan over a white blouse with a sky-blue ribbon bow, and a cream sketchbook",
+      "personality": "bright, energetic, generous, a little dramatic; draws her feelings before she can say them",
+      "sheet_prompt": "Expressive digital painting character design, exactly one single character only, full body standing: Himari, a cheerful 17-year-old manga artist, short windblown honey-peach hair with a small side braid tied in a sky-blue ribbon, bright honey-amber eyes, cream-yellow beret with a sunflower hairpin, butter-yellow knit cardigan over a white blouse with a sky-blue ribbon bow, holding a cream sketchbook, bold thick brushstrokes and confident flat color shapes, bright high-key morning light, luminous cool blue shadows, limited palette of sky blue, butter yellow, cream, peach and coral red, clean pure cream background, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": [
+        "Expressive digital painting portrait of Himari, a cheerful 17-year-old manga artist, short windblown honey-peach hair with a small side braid tied in a sky-blue ribbon, bright honey-amber eyes, cream-yellow beret with a sunflower hairpin, butter-yellow knit cardigan over a white blouse with a sky-blue ribbon bow, bright playful laugh, bold thick brushstrokes, confident flat color shapes, high-key morning light, luminous cool blue shadows, limited palette of sky blue, butter yellow, cream, peach and coral red, clean pure cream background, no text, no speech bubbles, no frame, no other characters",
+        "Expressive digital painting portrait of Himari, a cheerful 17-year-old manga artist, short windblown honey-peach hair with a small side braid tied in a sky-blue ribbon, bright honey-amber eyes, cream-yellow beret with a sunflower hairpin, butter-yellow knit cardigan over a white blouse with a sky-blue ribbon bow, soft warm thoughtful smile, bold thick brushstrokes, confident flat color shapes, high-key morning light, luminous cool blue shadows, limited palette of sky blue, butter yellow, cream, peach and coral red, clean pure cream background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    },
+    "Koharu": {
+      "name_jp": "コハル",
+      "name_zh": "小春",
+      "appearance": "Koharu, a small six-year-old girl with a round sun-kissed face, bright dark-brown eyes, a short chestnut bob tucked behind one ear, a wide cream straw hat tied with a coral-red ribbon, peach-colored dungarees over a sky-blue T-shirt, small white sneakers, holding a stubby yellow crayon",
+      "personality": "shy but direct, observant, stubborn about colors; says the truest thing in the room",
+      "sheet_prompt": "Expressive digital painting character design, exactly one single character only, full body standing: Koharu, a small six-year-old girl with a round sun-kissed face, bright dark-brown eyes, short chestnut bob, wide cream straw hat tied with a coral-red ribbon, peach-colored dungarees over a sky-blue T-shirt, small white sneakers, holding a stubby yellow crayon, bold thick brushstrokes and confident flat color shapes, bright high-key morning light, luminous cool blue shadows, limited palette of sky blue, butter yellow, cream, peach and coral red, clean pure cream background, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": [
+        "Expressive digital painting portrait of Koharu, a small six-year-old girl, round sun-kissed face, bright dark-brown eyes, short chestnut bob, wide cream straw hat tied with a coral-red ribbon, peach dungarees over a sky-blue T-shirt, holding up a stubby yellow crayon, bold thick brushstrokes, confident flat color shapes, high-key morning light, luminous cool blue shadows, limited palette of sky blue, butter yellow, cream, peach and coral red, clean pure cream background, no text, no speech bubbles, no frame, no other characters",
+        "Expressive digital painting portrait of Koharu, a small six-year-old girl, round sun-kissed face, bright dark-brown eyes, short chestnut bob, wide cream straw hat tied with a coral-red ribbon, peach dungarees over a sky-blue T-shirt, shy soft smile, bold thick brushstrokes, confident flat color shapes, high-key morning light, luminous cool blue shadows, limited palette of sky blue, butter yellow, cream, peach and coral red, clean pure cream background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    }
+  },
+  "locations": {
+    "atelier": {
+      "description": "Himari's tiny seaside atelier room: a wide-open window framing a solid vibrant sky-blue sea and a row of sunflowers on the sill, a wooden easel with a blank cream poster board, scattered sketchbooks and jars of brushes, butter-yellow morning sunlight pouring in flat bright shapes, cool blue shadows under the desk",
+      "prompt": ""
+    },
+    "town_street": {
+      "description": "A sunny seaside town street sloping down to a solid sky-blue harbor: coral-red and cream awnings, white stucco walls, a butter-yellow tram, potted sunflowers on the doorsteps, gulls and laundry lines, simplified flat shapes and bold blue shadows",
+      "prompt": ""
+    },
+    "sunflower_field": {
+      "description": "A seaside sunflower field on a gentle slope above a solid sky-blue bay: rows of huge butter-yellow sunflowers with bold dark centers, a cream dirt path, a crooked little blank wooden signboard, coral-red poppies at the edges, bright high-key sky",
+      "prompt": ""
+    },
+    "sea_wall": {
+      "description": "A whitewashed seaside sea-wall promenade with a long butter-yellow bench, a red-and-cream striped lighthouse in the distance, the solid sky-blue sea with thick cream highlights, seagulls, and a few sunflowers growing through cracks in the stone",
+      "prompt": ""
+    },
+    "market_board": {
+      "description": "The harbor market square: a big blank sky-blue wooden notice board beside a cream awning, crates of sunflowers and peaches, coral-red lanterns, the sea and a small pier behind, morning sun flooding the square in bold flat shapes",
+      "prompt": ""
+    }
+  }
+}

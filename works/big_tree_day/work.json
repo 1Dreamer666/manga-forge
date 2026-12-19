@@ -1,0 +1,73 @@
+{
+  "work_id": "big_tree_day",
+  "title_jp": "おおきな木のした",
+  "title_zh": "大树下面",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: stylized painterly storybook illustration, flattened perspective, visible brushstrokes, foliage built from thousands of stippled light-blue and yellow dabs, deep green shade against vibrant sunlit yellow-green grass, simplified rounded shapes with no outlines, intense color contrast, natural-language scene prose.",
+  "negative": "black outlines, ink lineart, crisp cel shading, anime screencap, thin clean uniform lineart, glossy airbrushed gradients, plastic skin, 3d, cgi, photorealistic, blurry, lowres, text, letters, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage, inset image, duplicate person, two views, monochrome, greyscale, muddy colors, dull desaturated palette, oil impasto, watercolor wash",
+  "visual_style": "v11 natural-language prompt compilation: stylized painterly storybook look, flattened perspective, visible brushstrokes, stippled light-blue and yellow leaf dabs, deep green tree shade against vibrant yellow-green sunlit grass, intense color contrast, rounded shapes with no outlines",
+  "cast_axis": "Toto is a tiny child in a wide cream straw hat with a coral-red ribbon; Shiro is a small fluffy white dog with a sky-blue collar and one floppy ear. When they sit together Shiro is usually on the right of Toto unless the panel says otherwise; the giant tree and its deep green shade stay on the same hillside throughout.",
+  "target_panels_per_page": 4,
+  "notes": "v11 8-page full-color painterly storybook one-shot: on the hottest afternoon of summer vacation, tiny Toto and Shiro sit bored in the deep green shade of a giant tree until they hear a tiny chirp: a blue baby bird has fallen from its high nest. They gather grass and moss, weave a little round nest with a coral-red ribbon, settle the baby in a safe sunlit spot and keep watch; the mother bird returns and thanks them, and the whole canopy starts to sing. A small blue feather drifts into Toto's hands. They share rice balls in the shade, Shiro munches his, and the pair nap under the tree. A gust steals Toto's straw hat; they chase it laughing down the sunlit slope. At golden hour on the hilltop they promise the tree and the birds they will come back tomorrow, and the small kindness has become the song of the big tree.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Warm painterly storybook illustration with flattened perspective, visible brushstrokes, simplified rounded shapes with no outlines, and intense color contrast. A gigantic tree on a sloping grassy hill, its enormous canopy dominating the upper frame, textured with thousands of stippled light-blue and yellow dabs representing leaves; a sharp diagonal line divides the vibrant sunlit yellow-green grass from the deep green shade. In the cool shade at the foot of the trunk sit tiny five-year-old Toto, round sun-tanned face, bright dark eyes, wide cream straw hat tied with a coral-red ribbon, loose cream linen smock, grass-green shorts and small mustard-yellow boots, holding a single small blue feather; beside Toto on the right sits Shiro, a small fluffy white dog with one floppy ear, a sky-blue collar and a happy pink tongue. A few tiny blue birds perch among the stippled leaves above, warm golden dabs of light fall through the canopy, clear cream-yellow sky space across the top for the title. No text, no letters, no speech bubbles, no watermark.",
+  "cover_negative": "black outlines, ink lineart, crisp cel shading, anime screencap, 3d, cgi, photorealistic, blurry, lowres, text, watermark, extra fingers, bad anatomy, magenta neon, dark gloomy palette, monochrome, greyscale, oil impasto, watercolor wash, realistic photo textures",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 9,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 7,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 10,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 12,
+  "seed_base": 5300,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A warm painterly storybook close-up of {who}",
+    "medium": "A warm painterly storybook painting of {who}",
+    "wide": "A stylized painterly storybook landscape with {who}",
+    "reaction": "A warm painterly storybook close-up expression portrait of {who}",
+    "detail": "A painterly storybook close-up detail of {who}",
+    "insert": "A painterly storybook close-up detail of {who}",
+    "splash": "A dynamic painterly storybook painting of {who}"
+  },
+  "v11_style_prompt": "The whole image is a stylized painterly storybook illustration: flattened perspective, visible brushstrokes, foliage built from thousands of stippled light-blue and yellow dabs, deep green shade against vibrant sunlit yellow-green grass, simplified rounded shapes with no outlines, and intense color contrast.",
+  "v11_default_lighting": "Deep cool green shade under the giant tree, with one sharp diagonal of vibrant sunlit yellow-green grass and stippled golden light dabs.",
+  "afterword_jp": "『おおきな木のした』を読んでいただきありがとうございます。\nちいさな手でも、ちいさなこえでも、だれかを守ることができる。そんな夏の午後を、木かげの色で描きました。\nトトとシロの「あしたも、くるね」が、あの大きな木のうたになりますように。",
+  "afterword_zh": "感谢阅读《大树下面》。\n小小的一双手、小小的一个声音，也能守护别人。这个夏日的午后，是用树荫的颜色画下来的。\n愿托托和小白那句“明天我们还来”，永远是大树的一首歌。"
+}

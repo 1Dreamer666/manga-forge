@@ -1,0 +1,744 @@
+{
+  "work_id": "oil_lamp_keeper",
+  "title_jp": "最後の灯",
+  "title_zh": "最后一盏灯",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "lamp_room",
+      "page_role": "hook",
+      "page_turn": "四十年、この火を絶やしたことはない。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Soubei"
+          ],
+          "location": "lamp_room",
+          "action": "Wide oil painting of the old lighthouse lamp room at night: the great brass-and-glass Fresnel lens rises in the center glowing warm amber, old keeper Soubei stands beside it trimming the wick of a small oil lamp, his lined face and ochre scarf catching the single flame, curved slate walls melting into near-black glazed shadow, dark sea beyond the glass.",
+          "background": "Brass-and-glass Fresnel lens glowing warm amber, small oil lamp flame, curved slate walls in glazed umber shadow, dark sea beyond the glass.",
+          "emotion": "solemn nightly ritual",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "最後の夜。灯台の炎は、まだ消えない。",
+              "text_zh": "最后一夜。灯塔的火焰，还没有熄灭。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "One warm amber light from the oil lamp in the upper center-left, deep glazed umber shadows falling to near black around the lens.",
+          "composition": "The tall lens glowing at the center-right, Soubei small at the left turning the wick, darkness pressing in around the single flame."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Soubei"
+          ],
+          "location": "lamp_room",
+          "action": "Close-up in oil of Soubei's weathered hands turning the small brass wick knob, warm flame light gleaming on his knuckles, one flame reflected in his tired kind eyes above, thick grey brows and short grey beard merging into umber shadow; visible brushwork, glazed shadows.",
+          "background": "Brass wick knob, warm amber flame, dark wool sweater, faded ochre scarf, near-black glazed background.",
+          "emotion": "forty years of habit",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "四十年、この火を絶やしたことはない。",
+              "text_zh": "四十年，我没让这盏火熄过。",
+              "pos": [
+                0.34,
+                0.15
+              ],
+              "size": 0.82,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Single warm lamp light from below-left on his hands and eyes, lead-white highlights, deep umber shadows."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "lamp_room",
+          "action": "Close-up oil detail of a small brass oil lamp: the single steady amber flame burns inside the glass chimney, glowing warmly through the clear tall chimney glass above the burner, brass oil reservoir with a small round wick knob below, brass fittings and glass rim catching lead-white highlights against a near-black glazed background, thick visible brushstrokes, only one flame, no second wick or side flame, no lettering.",
+          "background": "Small brass oil reservoir, one tall glass chimney with the only flame burning inside it, glowing through the glass, single round wick knob, dark green-black glazed surroundings, lead-white oil highlights.",
+          "emotion": "the old flame",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "明日、電灯の灯が入る。",
+              "text_zh": "明天，电灯就要启用了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "One warm amber flame lighting the brass and glass from within, near-black umber background."
+        },
+        {
+          "id": "p01_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Aki"
+          ],
+          "location": "lamp_room",
+          "action": "Close-up oil portrait of Aki at the foot of the iron stair, looking up toward the lamp room, warm light from above spilling over her calm oval face and cream collar, dark eyes bright, dark hair tied back with an ochre ribbon, slate coat merging into umber shadow; visible brushwork in the flesh tones.",
+          "background": "Iron stair rail, dark slate coat, cream collar, ochre hair ribbon, near-black glazed wall behind.",
+          "emotion": "quiet resolve",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "最後の灯守さんの顔、一枚だけ描かせてください。",
+              "text_zh": "请让我画一张，最后一位守灯人的脸。",
+              "pos": [
+                0.36,
+                0.15
+              ],
+              "size": 0.78,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Single warm light from above-left on her forehead and cheek, deep umber shadow below, lead-white collar highlight."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "lamp_room",
+      "page_role": "dialogue",
+      "page_turn": "町の心臓。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Soubei",
+            "Aki"
+          ],
+          "location": "lamp_room",
+          "action": "Oil painting of the lamp room: Aki sits on a wooden stool at the left before a small canvas on a wooden easel, brush raised, while Soubei sits beside the great brass Fresnel lens on the right, the single warm lamp between them; both faces glowing ochre and sinking into umber shadow, the lens a towering warm shape behind them, background near black.",
+          "background": "Lamp room at night, great brass-and-glass Fresnel lens glowing behind them, small canvas on a wooden easel, single oil lamp on a stool, near-black glazed slate walls.",
+          "emotion": "the sitting begins",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "こんな年寄りを描いて、誰が見るんだ？",
+              "text_zh": "画我这样的老头子，谁会看啊？",
+              "pos": [
+                0.32,
+                0.14
+              ],
+              "size": 0.82,
+              "tail": [
+                0.5,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "One warm amber lamp between the two figures from the left-center, glazed umber shadows, lead-white highlights on the lens edges.",
+          "composition": "Aki at the left before her easel, Soubei seated at the right beside the glowing lens, the warm flame between them in the tall panel."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Soubei"
+          ],
+          "location": "lamp_room",
+          "action": "Close-up oil portrait of Soubei in three-quarter view, single warm light from the upper left, half his lined face in ochre and lead-white, the other half sunk in translucent umber shadow, thick grey brows, short grey beard, eyes looking toward the lamp with a faint smile; visible brushwork in the flesh tones, glazed shadows, background near black.",
+          "background": "Dark wool fisherman's sweater, faded ochre scarf, near-black glazed background.",
+          "emotion": "tender memory",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "妻はな、この灯りを“町の心臓”と呼んだ。",
+              "text_zh": "我妻子啊，管这盏灯叫“小镇的心脏”。",
+              "pos": [
+                0.38,
+                0.14
+              ],
+              "size": 0.8,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Single warm light from upper left on his brow, nose and beard, deep glazed umber shadow on the far side."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "lamp_room",
+          "action": "Close-up oil detail of Aki's hand holding a palette and brush, thick dabs of ochre, raw umber, burnt sienna and lead white on the palette, warm lamp light glinting on the bristles; dark slate sleeve and near-black glazed background, visible impasto brush marks, no lettering.",
+          "background": "Wooden palette with ochre, umber and lead-white paint dabs, brush bristles, dark sleeve, near-black background.",
+          "emotion": "mixing the room",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "オレンジ、茶、白。それだけで、この部屋が描ける。",
+              "text_zh": "橙、棕、白。只靠这些，就能画出整个房间。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm amber light from the upper left catching the wet paint dabs, deep umber shadow around the palette."
+        },
+        {
+          "id": "p02_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Aki"
+          ],
+          "location": "lamp_room",
+          "action": "Close-up oil portrait of Aki looking up toward the lamp, warm spark reflected in her dark eyes, a small ochre paint smudge on her cheek, dark hair with the ochre ribbon, cream collar, slate coat fading into near-black; visible brushwork in the flesh tones, glazed shadows.",
+          "background": "Dark slate coat, cream collar, ochre hair ribbon, near-black glazed background.",
+          "emotion": "quiet vow",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "この灯りのそばにいる人を、ちゃんと残したい。",
+              "text_zh": "想把坐在灯旁的人，好好地留下来。",
+              "pos": [
+                0.34,
+                0.15
+              ],
+              "size": 0.8,
+              "tail": [
+                0.34,
+                0.15
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Single warm lamp light on the left side of her face, lead-white eye catchlight, deep umber shadow on the right."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "lamp_room",
+      "page_role": "quiet",
+      "page_turn": "あかりが、ついてる。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Soubei"
+          ],
+          "location": "lamp_room",
+          "action": "Oil painting, side profile view of old Soubei sitting quietly in a wooden chair at deep night, alone in the frame: he rests deep in the chair, head turned toward the dim brass Fresnel lens at the far left edge, tired kind eyes open and thoughtful, mouth softly closed, weathered profile lit warm from the low flame of a small oil lamp on the side table in front of him; deep glazed umber-black shadows fill the quiet lamp room, slate wall behind him; only one old man in the frame, no one else, no duplicate figure.",
+          "background": "Great brass-and-glass Fresnel lens glowing dim at the left, tiny oil lamp flame on the side table, deep auburn and black glazed shadows, slate wall.",
+          "emotion": "slow deep night",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "夜が、ゆっくり更けていく。",
+              "text_zh": "夜，慢慢深了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.86
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "One low warm lamp flame on the side table, most of the room in deep glazed umber shadow, soft ochre highlights on his quiet profile.",
+          "composition": "Soubei alone in the chair in side profile, head turned toward the dim lens, the tiny lamp on the table at the left edge."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "lamp_room",
+          "action": "Close-up oil detail of the half-finished canvas on the easel: an old man's strong lined face painted in ochre and umber, a single bright amber lamp reflected in the painted eyes, thick visible brushstrokes and glazed shadows, the wooden easel frame catching warm light, background near black, no lettering.",
+          "background": "Wooden easel, half-finished oil portrait of an old man with amber lamp light in the painted eyes, thick brushwork, near-black background.",
+          "emotion": "the painting wakes",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "絵の中の目が、だんだん灯りに似てきた。",
+              "text_zh": "画里的眼睛，渐渐像上了那盏灯。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm amber light from the left raking across the wet paint, deep umber canvas shadows."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Soubei"
+          ],
+          "location": "lamp_room",
+          "action": "Close-up oil portrait of Soubei looking up toward the canvas, eyes shining with reflected flame and feeling, lips slightly parted, single warm light from the left, thick grey brows and weathered skin painted with visible brushwork, glazed umber shadows, near-black background.",
+          "background": "Faded brown canvas jacket collar, ochre scarf, near-black glazed background.",
+          "emotion": "quiet awe",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……あかりが、ついてる。",
+              "text_zh": "……灯，是亮着的。",
+              "pos": [
+                0.38,
+                0.15
+              ],
+              "size": 0.86,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Single warm light from the left catching the wet eye highlights, lead-white and ochre on the skin, deep umber shadow behind."
+        },
+        {
+          "id": "p03_04",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "lamp_room",
+          "action": "Oil painting detail looking out from inside the lamp room at night: at the left edge the great brass-and-glass Fresnel lens throws one broad fan-shaped beam of warm gold light that cuts diagonally across the tall curved glass panes and streams far out over the dark rolling sea; the wide glowing golden beam is the brightest shape in the picture, and at its far end a small cluster of tiny warm harbor lights and dark roofs marks the sleeping coastal town at the water's edge; glazed near-black window frames, deep umber-black night sky, thick visible brushstrokes, no lettering.",
+          "background": "Great Fresnel lens prisms in brass and glass at the left edge, one broad warm gold cone of light fanning out across dark rolling sea toward tiny warm harbor lights and dark town roofs on the far shore, tall window mullions in glazed shadow, night sky in umber-black.",
+          "emotion": "the beam goes out",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "この光を、あの町が待っている。",
+              "text_zh": "那片小镇，在等着这束光。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm amber beam from the lens sweeping over cool glazed umber-black water, lead-white glints on the glass prisms, tiny ochre harbor lights in the distance.",
+          "composition": "Lens at the left edge, the broad diagonal golden beam spanning the center toward the tiny harbor town at the lower right, dark sea and sky around it."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_bleed_hero",
+      "scene": "lamp_room",
+      "page_role": "escalate",
+      "page_turn": "消しても、火は残る。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Soubei",
+            "Aki"
+          ],
+          "location": "lamp_room",
+          "action": "Wide oil painting of the lamp room at grey dawn: cold slate-blue daylight seeping through the tall glass panes, the old oil lamp still burning warm amber on its stool at the left-center, Soubei standing beside it in his brown canvas jacket and ochre scarf, Aki near her easel with the finished canvas at the right, the new electric beacon standing cold and dark beside the great old lens.",
+          "background": "Lamp room at grey dawn, tall glass panes with cold slate-blue light, warm oil lamp burning, the new cold electric beacon beside the great brass lens, glazed shadows.",
+          "emotion": "the last watch ends",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "夜明け。電灯のスイッチが入る、その時。",
+              "text_zh": "黎明。电灯的开关，就要合上了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold slate-blue dawn from the tall window panes mixing with the one warm amber oil lamp, deep glazed shadows.",
+          "composition": "The old lamp and Soubei at the left-center, the dark new electric beacon and great lens at the right, Aki holding the finished canvas near the right edge."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Soubei"
+          ],
+          "location": "lamp_room",
+          "action": "Close-up oil of Soubei's weathered hand hovering over the small brass wick knob, fingers trembling slightly, warm flame light on the knuckles and a thin band of cold dawn light across the wrist, dark wool sleeve, near-black background, visible brushwork.",
+          "background": "Brass wick knob on the small oil lamp, weathered hand, dark wool sweater cuff, near-black glazed background with a cold dawn edge.",
+          "emotion": "the hardest turn",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……四十年、毎晩、この手で。",
+              "text_zh": "……四十年，每晚，都是这只手。",
+              "pos": [
+                0.36,
+                0.15
+              ],
+              "size": 0.84,
+              "tail": [
+                0.14,
+                0.72
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber flame from below on the hand, one cool slate-blue dawn highlight along the upper wrist, deep umber shadows."
+        },
+        {
+          "id": "p04_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Aki"
+          ],
+          "location": "lamp_room",
+          "action": "Close-up oil portrait of Aki holding the finished canvas against her chest, looking at Soubei with gentle wet eyes and a soft smile, warm lamp light on one side of her face and cool dawn light on the other, dark hair with the ochre ribbon, slate coat, cream collar, near-black background, visible brushwork.",
+          "background": "Finished oil canvas edge against her chest, dark slate coat, cream collar, ochre ribbon, near-black glazed background with cold dawn light.",
+          "emotion": "gentle reassurance",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "消しても、あなたの火はここに残ります。",
+              "text_zh": "就算熄灭，您的火也留在这里。",
+              "pos": [
+                0.38,
+                0.15
+              ],
+              "size": 0.8,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber lamp light on the left of her face, cool slate-blue dawn light on the right, glazed umber shadows."
+        },
+        {
+          "id": "p04_04",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "lamp_room",
+          "action": "Oil detail of the new electric arc beacon flickering to life behind its glass panes with a cold pale white-slate glow, right beside the small old oil lamp whose warm flame is dying low; cool new light against warm ochre, visible brushwork, glazed shadows, no lettering.",
+          "background": "New electric beacon behind glass glowing cold pale slate-white, the small old oil lamp with a tiny warm amber flame beside it, brass fittings, dark room.",
+          "emotion": "a new light rises",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "新しい灯りが、ともった。",
+              "text_zh": "新的灯，亮了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cold pale slate-white electric glow from the right colliding with the small warm amber flame on the left, deep glazed shadows."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_big_right_3",
+      "scene": "lamp_room",
+      "page_role": "climax",
+      "page_turn": "ありがとうな、相棒。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "high",
+          "characters": [
+            "Soubei",
+            "Aki"
+          ],
+          "location": "lamp_room",
+          "action": "Oil painting looking down from the lighthouse gallery at grey dawn: along the wet harbor road below, a winding crowd of townsfolk in dark coats and hats each carries a small warm lantern, dozens of tiny ochre flames gathering toward the foot of the lighthouse; Soubei and Aki stand at the iron gallery rail in the foreground looking down, their backs and shoulders rim-lit warm, the slate-blue harbor and moored boats in glazed shadow below.",
+          "background": "Iron gallery rail, harbor road with wet cobblestones, dark slate roofs and moored boats, a winding crowd of townsfolk carrying dozens of small warm lantern flames, pale slate-blue dawn sky with a thin ochre band.",
+          "emotion": "the town answers",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "その時、港の人たちが灯りを持って集まってきた。",
+              "text_zh": "这时，港口的人们举着灯，聚了过来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Dozens of small warm ochre lantern flames glowing below against the cool slate-blue dawn harbor, warm rim light on the rail and shoulders.",
+          "composition": "Soubei and Aki small at the upper left foreground behind the iron rail, the harbor road and winding river of tiny lantern flames filling the right and lower panel."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Soubei"
+          ],
+          "location": "lamp_room",
+          "action": "Close-up oil portrait of Soubei at the gallery rail looking down, his weathered face lit from below by dozens of tiny warm lantern lights, eyes wide and wet, lips trembling in a smile, beard catching ochre highlights, cold slate dawn sky and dark iron rail behind, visible brushwork, glazed shadows.",
+          "background": "Iron gallery rail, cold slate-blue dawn sky, dark sea, warm ochre lantern light reflected on his face.",
+          "emotion": "overwhelmed gratitude",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……みんな、まだ、火を持ってる。",
+              "text_zh": "……大家，还留着火啊。",
+              "pos": [
+                0.36,
+                0.15
+              ],
+              "size": 0.84,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Many small warm lantern lights from below and left on his face, cool slate-blue dawn rim on his hair and shoulders, deep glazed shadows."
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Aki"
+          ],
+          "location": "lamp_room",
+          "action": "Close-up oil portrait of Aki beside him, smiling through wet eyes, the finished canvas tucked in one arm, a thin paintbrush like a small wand in her hand, warm lantern glow on her cheeks and cool dawn light at her back, ochre ribbon and cream collar, near-black glazed background with tiny warm light dots.",
+          "background": "Ochre hair ribbon, cream collar, dark slate coat, finished canvas edge, tiny warm lantern light dots in the near-black background.",
+          "emotion": "quiet certainty",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "だから、あなたの火は、あの灯りの中に。",
+              "text_zh": "所以，您的火，就在那些灯里。",
+              "pos": [
+                0.38,
+                0.15
+              ],
+              "size": 0.8,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm ochre lantern glow from below-left on her face, cool slate-blue dawn rim behind, glazed umber-black background."
+        },
+        {
+          "id": "p05_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Soubei"
+          ],
+          "location": "lamp_room",
+          "action": "Oil painting of Soubei in the lamp room, both hands cupped carefully around the small brass wick knob turning it all the way down, eyes gently closed in serene thanksgiving, head bowed slightly toward the lamp with a peaceful grateful smile, the old flame now reduced to one tiny low glowing ember that still warms his face from below; the dark room around him glazed umber-black, a faint cold slate-blue dawn glow on the glass panes.",
+          "background": "Small brass oil lamp with only a tiny low ember flame, dark lamp room, faint slate-blue dawn at the glass panes, deep glazed umber shadows.",
+          "emotion": "goodbye to an old partner",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……ありがとうな、相棒。",
+              "text_zh": "……谢谢你啊，老伙计。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.86,
+              "tail": [
+                0.5,
+                0.42
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "One tiny warm amber ember from below on his face and hands, cold slate-blue dawn edge from the right, near-black glazed background.",
+          "composition": "Soubei centered with head gently bowed and eyes closed, both hands on the small lamp at the lower right, its one tiny ember glowing just below his smiling face."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "new_lamp_room",
+      "page_role": "afterglow",
+      "page_turn": "大きな灯りと、ちいさな灯り。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Aki",
+            "Hana"
+          ],
+          "location": "new_lamp_room",
+          "action": "Oil painting in the rebuilt lighthouse lamp room in spring: grey-blue walls falling into deep shadow away from a great modern electric beacon that glows cold white behind glass, and on the wall hangs the framed ochre-and-umber oil portrait of old Soubei with warm lamp light in its painted eyes; Aki stands at the left taking a small brass oil lamp from a wooden shelf while little Hana waits beside her at the right looking up, the small lamp's warm ochre pool mixing with the cool beacon glow, visible brushwork.",
+          "background": "Dim lamp room of grey-blue walls in deep glazed shadow, modern electric beacon glowing cold white behind glass, framed oil portrait of the old keeper on the wall, wooden shelf with a small brass oil lamp, deep slate-blue sea beyond the windows.",
+          "emotion": "a flame passed on",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "春。新しい灯台の部屋に、一枚の油絵が掛かった。",
+              "text_zh": "春天。新灯塔的房间里，挂上了一幅油画。",
+              "pos": [
+                0.5,
+                0.09
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cool white electric beacon glow filling the pale room mixed with one warm ochre glow around the small brass oil lamp and the faces.",
+          "composition": "The framed portrait and pale wall above, Aki at the left lifting the small oil lamp from the shelf, Hana small at the right reaching up, the white beacon glass at the right edge.",
+          "establishing": true
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Aki",
+            "Hana"
+          ],
+          "location": "new_lamp_room",
+          "action": "Close-up oil painting of Aki kneeling to Hana's height and gently placing a small lit brass oil lamp into the child's hands, Aki's calm face warm in its glow, Hana's small hands cupped carefully around the brass base, warm ochre light on both faces against a cool slate-blue lamp-room wall sinking into glazed shadow, visible brushwork.",
+          "background": "Small lit brass oil lamp with one warm flame, Aki's hands and Hana's small hands, cool slate-blue wall in soft glazed shadow, dark slate coat and moss-green scarf.",
+          "emotion": "gentle handover",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "この火は、もうあなたの番だよ。",
+              "text_zh": "这盏火，现在轮到你啦。",
+              "pos": [
+                0.32,
+                0.15
+              ],
+              "size": 0.84,
+              "tail": [
+                0.5,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm amber oil-lamp flame lighting both faces from below, cool pale-white beacon rim light from the side, soft glazed shadows."
+        },
+        {
+          "id": "p06_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hana"
+          ],
+          "location": "new_lamp_room",
+          "action": "Close-up oil portrait of Hana, a seven-year-old schoolgirl with dark brown hair tucked under a small knitted slate-blue cap (a few dark strands at her temples), a round seven-year-old face, rosy cheeks, bright dark eyes full of reflected flame, holding the small brass oil lamp carefully up with both hands, warm amber light from the flame below on her face, moss-green scarf, dark wool coat, cool grey-blue wall sinking into soft glazed shadow behind, visible brushwork.",
+          "background": "Small brass oil lamp with one warm flame held in a seven-year-old girl's hands, moss-green scarf, slate-blue knitted cap over dark hair, dark wool coat, cool slate-blue wall in glazed shadow behind.",
+          "emotion": "proud wonder",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おじいちゃんの、あかり。",
+              "text_zh": "爷爷的灯。",
+              "pos": [
+                0.36,
+                0.15
+              ],
+              "size": 0.9,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "One warm amber flame lighting her round child's face from below, cool pale-white rim from behind, glazed soft shadows."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Aki",
+            "Hana"
+          ],
+          "location": "lamp_room",
+          "action": "Big final oil painting: night view of the lighthouse on its dark headland, the new electric beacon casting a broad cool white beam across the dark sea; below on the slope, one small warm amber flame burns in the window of the old stone cottage; inside the lit window, tiny warm silhouettes of Aki and Hana sit together beside the little lamp, the framed portrait hinted on the cottage wall; deep umber-black glazed night, visible brushwork, the two lights answering each other.",
+          "background": "Dark headland lighthouse with a huge cool white electric beam sweeping the night sea, spring night, dark cottages below, one small warm ochre flame glowing in a cottage window with two tiny warm silhouettes inside.",
+          "emotion": "two lights, one town",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "大きな灯りと、ちいさな灯り。どちらも、町を照らしている。",
+              "text_zh": "大大的灯，小小的灯。都在照着小城。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "A broad cold white beacon beam sweeping from the upper left lighthouse across the sea, one small warm amber window flame at the lower right, deep glazed umber-black night.",
+          "composition": "The tall lighthouse and its white beam in the upper left of the tall panel, the small cottage with its one glowing amber window at the lower right, dark sea between them."
+        }
+      ]
+    }
+  ]
+}
