@@ -1,0 +1,80 @@
+{
+  "characters": {
+    "Rui": {
+      "name_jp": "ルイ",
+      "name_zh": "瑠衣",
+      "appearance": "Rui, a 17-year-old high school girl with a short choppy jet-black bob and a long side lock framing her cheek, sharp amber eyes with long lashes, pale skin, wearing a navy sailor school uniform with crisp white collar lines and a dark red ribbon tie, an oversized slate-teal cardigan, a red paperclip hairpin clipped on the left side of her hair, carrying a cracked smartphone in a red case with a red strap",
+      "personality": "sharp, skeptical, stubbornly kind, hates being told what to do; devoted to her own today",
+      "sheet_prompt": "Full-color modern anime character design reference, exactly one single character only, full body standing facing viewer: Rui, a 17-year-old high school girl with a short choppy jet-black bob and a long side lock framing her cheek, sharp amber eyes, pale skin, navy sailor school uniform with white collar lines and dark red ribbon tie, oversized slate-teal cardigan, red paperclip hairpin clipped on the left side of her hair, holding a cracked smartphone in a red case, cool guarded expression, crisp bold angular black ink lineart, flat cel shading with hard-edged shadows, moody slate-blue palette with red accents, clean pure white background, no text, no speech bubbles, no frame, no multiple views, no other characters",
+      "anchor_prompts": [
+        "Full-color modern anime character expression shot, one single character only, half body: Rui the high school girl with short choppy jet-black bob and long side lock, amber eyes, navy sailor uniform and slate-teal cardigan, red paperclip hairpin on the left, eyes wide with shock and fear, cold phone glow on her face, crisp bold angular ink lineart, flat cel shading, moody cool colors, clean white background, no text, no speech bubbles, no frame, no other characters",
+        "Full-color modern anime character expression shot, one single character only, half body: Rui the high school girl with short choppy jet-black bob and long side lock, amber eyes, navy sailor uniform and slate-teal cardigan, red paperclip hairpin, warm determined smile with tears at the corners of her eyes, crisp bold angular ink lineart, flat cel shading, moody cool colors with warm rim light, clean white background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    },
+    "Kaito": {
+      "name_jp": "カイト",
+      "name_zh": "海斗",
+      "appearance": "Kaito, a 17-year-old high school boy with messy ash-brown hair tied in a small low ponytail at the nape, calm sea-green eyes, light skin, wearing a dark navy track jacket with a white zip and white sleeve stripes over a white T-shirt, dark pants, large silver headphones resting around his neck, red sneakers",
+      "personality": "calm, observant, dry humor, protective; questions everything, including helpful miracles",
+      "sheet_prompt": "Full-color modern anime character design reference, exactly one single character only, full body standing facing viewer: Kaito, a 17-year-old high school boy with messy ash-brown hair tied in a small low ponytail at the nape, calm sea-green eyes, light skin, dark navy track jacket with white zip and white sleeve stripes over white T-shirt, dark pants, large silver headphones resting around his neck, red sneakers, relaxed guarded stance, crisp bold angular black ink lineart, flat cel shading with hard-edged shadows, moody slate-blue palette, clean pure white background, no text, no speech bubbles, no frame, no multiple views, no other characters",
+      "anchor_prompts": [
+        "Full-color modern anime character expression shot, one single character only, half body: Kaito the high school boy with messy ash-brown hair in a small low ponytail, sea-green eyes, dark navy track jacket with white stripes, silver headphones around neck, serious narrowed eyes, hand on chin thinking, crisp bold angular ink lineart, flat cel shading, moody cool colors, clean white background, no text, no speech bubbles, no frame, no other characters",
+        "Full-color modern anime character expression shot, one single character only, half body: Kaito the high school boy with messy ash-brown hair in a small low ponytail, sea-green eyes, dark navy track jacket with white stripes, silver headphones around neck, panicked wide eyes with cold sweat, crisp bold angular ink lineart, flat cel shading, moody cool colors, clean white background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    },
+    "RuiRain": {
+      "name_jp": "雨のルイ",
+      "name_zh": "雨中的瑠衣",
+      "appearance": "RuiRain, an identical double of Rui with the same short choppy jet-black bob and long side lock and the same sharp amber eyes, pale bluish skin, wearing the same navy sailor school uniform with dark red ribbon tie and oversized slate-teal cardigan but NO red paperclip hairpin, completely drenched in rain with wet hair plastered to her cheeks and water dripping from her clothes, empty dim lifeless eyes",
+      "personality": "silent, sorrowful, unable to speak; the discarded yesterday who only wants to be acknowledged",
+      "sheet_prompt": "Full-color modern anime character design reference, exactly one single character only, full body standing facing viewer: RuiRain, a 17-year-old high school girl identical in face and hairstyle to Rui, short choppy jet-black bob with a long side lock, sharp amber eyes but empty dim lifeless gaze, pale bluish skin, navy sailor school uniform with dark red ribbon tie and oversized slate-teal cardigan, NO hairpin, completely soaked by heavy rain with wet hair stuck to her cheeks and water dripping from her sleeves and skirt, standing still with arms limp, crisp bold angular black ink lineart, flat cel shading with hard-edged shadows, cold blue rainy palette, clean pure white background, no text, no speech bubbles, no frame, no multiple views, no other characters",
+      "anchor_prompts": [
+        "Full-color modern anime character expression shot, one single character only, half body: RuiRain the rain-soaked double of Rui, short choppy jet-black bob with long side lock, empty dim amber eyes, no hairpin, navy sailor uniform and slate-teal cardigan drenched in rain, water dripping from chin, faint sad ghost of a smile, crisp bold angular ink lineart, flat cel shading, cold blue rainy lighting, clean white background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    },
+    "KaitoRain": {
+      "name_jp": "雨のカイト",
+      "name_zh": "雨中的海斗",
+      "appearance": "KaitoRain, an identical double of Kaito with the same messy ash-brown hair tied in a small low ponytail at the nape, the same calm sea-green eyes but dim and empty, pale bluish skin, wearing the same dark navy track jacket with a white zip and white sleeve stripes over a white T-shirt, dark pants and red sneakers, but NO silver headphones anywhere on him, completely drenched in heavy rain with wet hair plastered to his forehead and water dripping from his sleeves, chin and clothes, standing still with arms limp",
+      "personality": "silent, sorrowful, unable to speak; the discarded yesterday of Kaito who was supposed to be crushed under the rooftop fence while protecting Rui",
+      "sheet_prompt": "Full-color modern anime character design reference, exactly one single character only, full body standing facing viewer: KaitoRain, an identical double of Kaito with messy ash-brown hair in a small low ponytail at the nape, calm sea-green eyes but dim and empty gaze, pale bluish skin, dark navy track jacket with a white zip and white sleeve stripes over a white T-shirt, dark pants, red sneakers, NO silver headphones, completely soaked by heavy rain with wet hair stuck to his forehead and water dripping from his sleeves and chin, standing still with arms limp, crisp clean linework, flat cel shading with hard-edged shadows, cold blue rainy palette, clean pure white background, no text, no speech bubbles, no frame, no multiple views, no other characters",
+      "anchor_prompts": [
+        "Full-color modern anime character expression shot, one single character only, half body: KaitoRain the rain-soaked double of Kaito, messy ash-brown hair in a small low ponytail, empty dim sea-green eyes, no headphones, dark navy track jacket with white sleeve stripes drenched in rain, water dripping from chin, faint sad ghost of a smile, crisp clean linework, flat cel shading, cold blue rainy lighting, clean white background, no text, no speech bubbles, no frame, no other characters"
+      ]
+    }
+  },
+  "locations": {
+    "rui_room": {
+      "description": "Rui's small bedroom on a rainy night: bed with dark teal blanket, desk with a lamp and charging cables, a rain-streaked window showing blurred city lights, cool dark blue shadows with a warm desk lamp glow, simple modern Japanese student room",
+      "prompt": "Full-color modern anime background illustration, Rui's small bedroom on a rainy night, bed with dark teal blanket, desk with lamp and charging cables, rain-streaked window showing blurred city lights, cool dark blue shadows with warm desk lamp glow, simple modern Japanese student room, crisp bold angular ink lineart, flat cel shading with hard-edged shadows, moody blue palette with neon magenta and warm lamp accents, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "classroom_rain": {
+      "description": "a Japanese high school classroom on a rainy afternoon: rows of wooden desks, green blackboard, large windows streaming with rain, a grey muddy athletic field and bleachers visible outside, cold fluorescent light mixed with grey daylight",
+      "prompt": "Full-color modern anime background illustration, a Japanese high school classroom on a rainy afternoon, rows of wooden desks, green blackboard, large windows streaming with rain, grey muddy athletic field and bleachers visible outside, cold fluorescent light mixed with grey daylight, crisp bold angular ink lineart, flat cel shading with hard-edged shadows, moody slate-blue palette, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "corridor_rain": {
+      "description": "a dim high school corridor at dusk in the rain: tall windows with rain streaks and grey-blue light, a row of lockers, wet footprints and a small puddle on the polished floor, cold blue-green light, long shadows",
+      "prompt": "Full-color modern anime background illustration, a dim high school corridor at dusk in the rain, tall windows with rain streaks and grey-blue light, row of lockers, wet footprints and puddle on the polished floor, cold blue-green light, long shadows, crisp bold angular ink lineart, flat cel shading with hard-edged shadows, moody suspense atmosphere, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "street_rain": {
+      "description": "a wet Japanese shopping street at dusk in rain: convenience store awning with white glow, unsigned neon light panels reflecting cyan and magenta on wet asphalt, transparent umbrellas, power lines, puddles, moody rainy city atmosphere, no readable signs",
+      "prompt": "Full-color modern anime background illustration, a wet Japanese shopping street at dusk in rain, convenience store awning with white glow, blank unsigned neon light panels reflecting cyan and magenta on wet asphalt, transparent umbrellas, power lines, puddles, moody rainy city atmosphere, crisp bold angular ink lineart, flat cel shading with hard-edged shadows, moody slate-blue palette with neon accents, no people, no text, no legible signs, no speech bubbles, wide shot, no frame"
+    },
+    "field_rain": {
+      "description": "a school athletic field in heavy rain seen from the ground: muddy track, grey bleachers, chain-link fence, sheets of rain falling from a flat grey sky, cold desaturated blue-grey tones",
+      "prompt": "Full-color modern anime background illustration, a school athletic field in heavy rain seen from the ground, muddy track, grey bleachers, chain-link fence, sheets of rain falling from a flat grey sky, cold desaturated blue-grey tones, crisp bold angular ink lineart, flat cel shading, moody melancholy atmosphere, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "rooftop_rain": {
+      "description": "a school rooftop at night in rain: wet concrete with puddles reflecting city glow, chain-link fence, a rusty metal door with a yellow light, dark storm clouds above, cold blue night air",
+      "prompt": "Full-color modern anime background illustration, a school rooftop at night in rain, wet concrete with puddles reflecting distant city lights, chain-link fence, rusted metal door with a warm yellow light, dark storm clouds above, cold blue night air, crisp bold angular ink lineart, flat cel shading with hard-edged shadows, moody suspense atmosphere, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "kaito_room": {
+      "description": "Kaito's small student bedroom on a rainy night: a simple bed with a navy blanket, a wooden desk with a lamp, a music player and coiled charging cable, a silver headphone stand, shelves with a few model kits and spare books, a rain-streaked window showing blurred city lights, cool slate-blue shadows with a warm desk lamp glow",
+      "prompt": "Full-color modern anime background illustration, Kaito's small student bedroom on a rainy night, simple bed with a navy blanket, wooden desk with a warm lamp, music player and charging cable, silver headphone stand, shelves with model kits, rain-streaked window showing blurred city lights, cool slate-blue shadows, clean expressive linework, flat cel shading with hard-edged shadows, moody blue palette with warm lamp accent, no people, no text, no speech bubbles, wide shot, no frame"
+    },
+    "rooftop_stars": {
+      "description": "A school rooftop at night just after the rain has stopped: wet concrete shining with puddles that mirror a vast clearing star-filled sky, a chain-link fence along the edge, a rusty metal door with a yellow light, the distant city glowing far below, cool indigo and silver starlight with soft magenta horizon glow, fresh rain-washed air",
+      "prompt": "Full-color modern anime background illustration, a school rooftop at night after rain has stopped, wet concrete with mirror-like puddles reflecting a vast brilliant star-filled sky, chain-link fence along the edge, a rusty metal door with warm yellow light, distant city lights below, deep indigo and silver starlight with soft magenta horizon glow, no people, no rain, no text, no speech bubbles, wide shot, no frame"
+    }
+  }
+}

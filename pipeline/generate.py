@@ -13,6 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from pipeline.comfy import Comfy, ComfyError, even_aspect_pick, krea_ref, krea_t2i, krea_t2i_batch  # noqa: E402
 from pipeline.layout import compute_layout  # noqa: E402
+from pipeline.prompt_v11 import build_v11_panel_prompt  # noqa: E402
 
 SHOT_PHRASES = {
     "wide": "wide establishing shot",
@@ -253,6 +254,8 @@ class Generator:
         return "Leave clean negative space around the main figures, especially upper corners, for later speech balloons; keep faces fully visible."
 
     def build_panel_prompt(self, panel: dict, refs: list[Path], ref_labels: list[str]) -> str:
+        if str(self.work.get("prompt_version", "")).lower() == "v11":
+            return build_v11_panel_prompt(panel, self.cast, self.work)
         chars = panel.get("characters", [])
         cast = self.cast.get("characters", {})
         locs = self.cast.get("locations", {})
@@ -424,7 +427,7 @@ class Generator:
             tier, mp, steps, ncand = self.panel_profile(panel, box, candidates)
             w, h = even_aspect_pick(box.w, box.h, megapixels=mp)
             (self.work_dir / "panels" / "prompts" / f"{pid}.txt").write_text(
-                f"PROFILE: tier={tier} mp={mp} steps={steps} candidates={ncand} size={w}x{h}\n\nPROMPT:\n{prompt}\n\nNEGATIVE:\n{neg}\n\nREFS:\n" + "\n".join(f"- {l}: {r.name}" for l, r in zip(labels, refs)),
+                f"PROFILE: tier={tier} mp={mp} steps={steps} candidates={ncand} size={w}x{h} prompt_version={self.work.get('prompt_version', 'v10')}\n\nPROMPT:\n{prompt}\n\nNEGATIVE:\n{neg}\n\nREFS:\n" + "\n".join(f"- {l}: {r.name}" for l, r in zip(labels, refs)),
                 encoding="utf-8")
             if dry_run:
                 print(f"[dry] {pid} {tier:6s} {w}x{h} steps={steps} cands={ncand} refs={labels or '-'}")
