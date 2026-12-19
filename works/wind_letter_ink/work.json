@@ -1,0 +1,73 @@
+{
+  "work_id": "wind_letter_ink",
+  "title_jp": "風おくり",
+  "title_zh": "送风的人",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: an energetic ink-and-watercolor picture-book illustration, loose confident black brush-pen outlines, transparent watercolor washes blooming inside the shapes, visible white paper and dry-brush streaks, a limited palette of deep indigo blue, vermilion red, warm cream and pale ochre, lively hand-painted motion; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, watercolor paper mockup border, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: ink-and-watercolor picture-book look, loose black brush-pen linework, transparent indigo/vermilion/cream/ochre washes, visible white paper, lively hand-painted motion with explicit direction of bodies, cloth, hair, wind and props",
+  "cast_axis": "Fumi is the twelve-year-old courier in the yellow raincoat and coral-red scarf with the old blue bicycle and brass bell; Tae is the silver-bunned kite maker in the indigo quilted vest and cream apron. The red scarf always shows the wind direction; the cream envelope (blank, vermilion seal) is the relay object from page 1 to page 5 and the child's swallow-kite drawing returns on page 4 and page 6. Motion continuity: every panel carries one clear physical action and its direction; keep the same left-to-right wind and the same uphill direction within each sequence.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color ink-and-watercolor one-shot designed around motion and shot continuity (rubric dimension 8). Fumi pedals up the seaside slope with one envelope for famous kite maker Tae; a gust lifts the envelope from her basket, she catches it mid-air, races down through the market lane, skids at the stone steps, runs up two steps at a time and delivers it to Tae's hilltop cottage of wind chimes. The letter holds a child's drawing inviting Tae to the wind festival; Tae says she can no longer fly kites. Fumi seats her on the bicycle rack and pedals her up the windy hill carrying the big swallow kite; they tie a glass chime to its tail and launch it. At sunset Tae laughs through tears listening to the chime, and the final wide panel shows the huge swallow kite soaring over the hill with the two tiny figures below: the wind carries letter into song.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Energetic ink-and-watercolor picture-book cover illustration: on a windy grassy hilltop above a deep indigo sea, Fumi, a lively twelve-year-old girl with a short black bob, small vermilion-red hair clip, bright yellow raincoat, coral-red scarf streaming to the right, navy shorts and brown boots, runs forward to the left pulling the string of a huge red-and-indigo swallow kite that lifts and fills the upper right sky; beside her Tae, a gentle seventy-eight-year-old kite maker with silver-grey hair in a low bun, round brass glasses, indigo quilted vest, cream blouse and cream apron, laughs and holds up a small glass wind chime; loose confident black brush-pen outlines, transparent watercolor washes blooming inside the shapes, visible white paper and dry-brush wind streaks, limited palette of indigo blue, vermilion red, warm cream and pale ochre, windblown grass, tiny festival kites and gulls far in the cream sky, clear open cream-paper sky across the top third for the title lettering, no text, no letters, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 6200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "An energetic ink-and-watercolor picture-book close-up of {who}",
+    "medium": "An energetic ink-and-watercolor picture-book illustration of {who}",
+    "wide": "A wide energetic ink-and-watercolor picture-book illustration of {who}",
+    "reaction": "An energetic ink-and-watercolor picture-book expression portrait of {who}",
+    "detail": "An energetic ink-and-watercolor picture-book detail illustration of {who}",
+    "insert": "An energetic ink-and-watercolor picture-book detail illustration of {who}",
+    "splash": "An energetic ink-and-watercolor picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is an energetic ink-and-watercolor picture-book illustration: loose confident black brush-pen outlines, transparent watercolor washes blooming inside the shapes, visible white paper and dry-brush streaks, and a limited palette of deep indigo blue, vermilion red, warm cream and pale ochre; hand-painted and lively, never digital-glossy or photorealistic.",
+  "v11_default_lighting": "Clear coastal daylight with crisp indigo shadows, warm cream paper highlights and bright white paper breathing through the washes.",
+  "afterword_jp": "『風おくり』を読んでいただきありがとうございます。\n坂をのぼる風も、石段をおりる風も、だれかのもとへ手紙を運ぶために吹いている—そんな気持ちで、線と水彩を重ねました。\nあなたの町にも、今日、ひとつくらい追い風がありますように。",
+  "afterword_zh": "感谢阅读《送风的人》。\n上坡的风、下石阶的风，都像是为了把一封信送到某个人手里才吹起来的——抱着这样的心情，一笔一笔叠上了墨线与水彩。\n愿你所在的小镇，今天也有一阵顺风。"
+}

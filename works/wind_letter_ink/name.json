@@ -1,0 +1,757 @@
+{
+  "work_id": "wind_letter_ink",
+  "title_jp": "風おくり",
+  "title_zh": "送风的人",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "seaside_slope",
+      "page_role": "hook",
+      "page_turn": "潮風の町、朝いちばんの坂。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "seaside_slope",
+          "action": "Wide low-angle view of the steep seaside slope: Fumi pedals her old blue bicycle hard up the uphill road toward the upper right, standing on the pedals and leaning far forward over the handlebars, yellow raincoat billowing back and coral-red scarf streaming to the right; a cream envelope with a vermilion seal sits in the wicker front basket, one white seagull swoops low across the road ahead, her black bob and the laundry on the lines all whip to the right in the same strong sea wind.",
+          "background": "A steep seaside town slope road in fresh morning light: a low stone sea wall with deep indigo waves beyond, white seagulls wheeling, cream and ochre houses with tiled roofs, utility poles and laundry snapping in the wind, a narrow road of pale stone climbing diagonally toward the upper right. Morning sun glints off the sea, wind blowing steadily from left to right.",
+          "emotion": "bright determination",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "潮風の町、朝いちばんの坂。",
+              "text_zh": "海风小镇，清晨第一道坡。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Clear warm morning sun from the upper right, crisp indigo shadows of the bicycle and Fumi stretching left.",
+          "composition": "The road climbs diagonally from the lower left to the upper right, Fumi and the blue bicycle large in the lower left third leaning into the slope, the indigo sea and stone wall along the left edge, the cream sky opening at the top."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "seaside_slope",
+          "action": "Close-up of Fumi standing on the pedals, teeth gritted in a bright grin, black bob blown sideways across one cheek, one hand tight on the handlebar, her coral-red scarf snapping out to the right, the brass bell and handlebar grip in the lower corner, the envelope tip glimpsed in the basket below.",
+          "background": "Stone sea wall and indigo waves streaking past, cream sky, wind streaks in loose dry-brush ink.",
+          "emotion": "gritty smile",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "風よ、今日は負けない！",
+              "text_zh": "风啊，今天我可不会输！",
+              "pos": [
+                0.14,
+                0.6
+              ],
+              "size": 0.84,
+              "tail": [
+                0.28,
+                0.3
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright morning sun on her right cheek, cool indigo shadow on the left side of her face.",
+          "composition": "Fumi's face at the upper left-center leaning right, the streaming scarf and wind streaks pointing right, handlebar sweeping in from the lower right."
+        },
+        {
+          "id": "p01_03",
+          "shot": "insert",
+          "angle": "high",
+          "characters": [],
+          "location": "seaside_slope",
+          "action": "Close-up insert looking down into the wicker front basket of the blue bicycle: the one blank cream envelope with its round vermilion wax seal lifts off a bundle of plain folded cream letters and flutters upward toward the upper right, one corner caught by a sudden gust, a swirl of ink wind lines and a few yellow leaves whipping past it; every other letter left in the basket stays a plain folded sheet with no wax seal of any kind, the wicker rim and brass bell below.",
+          "background": "Wicker bike basket, blank cream envelope with vermilion seal lifting away on the wind, ink swirls and yellow leaves, blurred indigo sea below.",
+          "emotion": "the gust takes it",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "手紙が、風にさらわれた。",
+              "text_zh": "信，被风卷走了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright cream sunlight on the flying envelope, cool indigo shadows inside the basket.",
+          "composition": "Basket at the lower left, the envelope in the center fluttering up and to the right, wind swirls leading from the lower left to the upper right corner."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "seaside_slope",
+          "action": "Dynamic side view: Fumi throws her body sideways off the saddle and lunges one arm high to the right to snatch the envelope mid-air over the handlebar, fingers closing on its corner, the blue bicycle wobbling off balance beneath her with the front wheel lifted slightly off the ground, the other hand gripping the handlebar, yellow raincoat flaring out, red scarf whipping left, the envelope streaming in her raised hand toward the right.",
+          "background": "Slope road slanting across the frame, stone sea wall and indigo waves behind, a few startled gulls scattering upward.",
+          "emotion": "split-second catch",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "まって、手紙——！",
+              "text_zh": "等等，信——！",
+              "pos": [
+                0.54,
+                0.3
+              ],
+              "size": 0.88,
+              "tail": [
+                0.28,
+                0.3
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm sun rim-lighting Fumi's outstretched arm and the envelope, crisp indigo shadows beneath the wobbling wheel.",
+          "composition": "Fumi and the blue bicycle tilted in a strong diagonal from lower left to upper right, her reaching arm and the envelope at the upper right, the lifted front wheel at the lower center."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "market_street",
+      "page_role": "action",
+      "page_turn": "石段の町を、風といっしょに。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "high",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "market_street",
+          "action": "Big wide view looking down the steep market lane toward the twinkling harbor: Fumi on the blue bicycle races downhill toward the viewer from the upper left, leaning low over the handlebars with both hands on the grips, the cream envelope with its vermilion seal already tucked safely away in the wicker basket below the handlebar, red scarf streaming out behind her to the upper right, her yellow raincoat flapping; she threads between stacked wooden crates of oranges on the left and fish baskets on the right, striped awnings and hanging laundry snapping across the lane above her, puddles and flung orange leaves flying under her wheels.",
+          "background": "A winding stone market lane stepping down toward the harbor: wooden crates of oranges and fish baskets, indigo-and-cream striped awnings, laundry lines strung across the lane with shirts and towels snapping in the wind, shallow puddles reflecting the cream sky, gulls perched on roof beams. Strong wind blows from the upper left toward the lower right, laundry and scarf streaming the same way.",
+          "emotion": "thrilling descent",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "市場を抜けて、港の石段へ。",
+              "text_zh": "穿过集市，冲向港口石阶。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright cream sky over the lane, deep indigo shadows under awnings, splashes of vermilion and orange.",
+          "composition": "The lane drops diagonally from the upper left to the lower right, Fumi and the bicycle lean into the slope at the center, crates left, fish baskets right, the harbor opening at the lower right."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "market_street",
+          "action": "Close-up of Fumi leaning hard into a left turn on the bicycle, her right hand gripping the handlebar right beside the round brass bell, her left hand steadying the far grip, mouth wide open in a cheerful shout, both eyes bright and open, her black bob flying sideways, red scarf streaming right; no envelope in the air and no floating objects; the blurred striped awning and flying laundry snap behind her.",
+          "background": "Blurred indigo-and-cream striped awning, laundry snapping in the wind, ink speed lines.",
+          "emotion": "focused rush",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ごめん、通ります！",
+              "text_zh": "抱歉，借过！",
+              "pos": [
+                0.74,
+                0.18
+              ],
+              "size": 0.88,
+              "tail": [
+                0.4,
+                0.37
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm cream highlight across her face, cool indigo motion streaks behind.",
+          "composition": "Fumi's head and shoulders tilted diagonally at the left, the ring of the bell and handlebar curving through the lower right, laundry snapping toward the right edge."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "market_street",
+          "action": "Close-up detail of the blue bicycle's front wheel skidding through a shallow puddle as it banks into the turn, water and ink spray fanning up to the left, the coral-red scarf tail whipping through the upper left corner, a crate of oranges tipping with three oranges bouncing into the air at the right, the wicker basket rim and brass bell above.",
+          "background": "Blue bike front wheel banking through a puddle, spray fanning left, bouncing oranges, striped awning shadow, indigo puddle reflection.",
+          "emotion": "skid and spray",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "チリン、とベルが鳴る。",
+              "text_zh": "叮铃，车铃一响。",
+              "pos": [
+                0.22,
+                0.14
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright splash highlights on the spray, cool indigo water shadow.",
+          "composition": "Front wheel and spray filling the center-left, bouncing oranges arcing at the right, scarf tail cutting across the upper left."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "market_street",
+          "action": "Low medium view from ahead: Fumi ducks low under snapping hanging laundry in the market lane, both hands gripping the handlebar, the cream envelope with its vermilion seal stowed in the wicker basket below frame, yellow raincoat hood flapping, the blue bicycle tilted in mid-turn with the harbor steps and indigo sea visible at the end of the lane behind her; a striped towel sweeps across just above her head.",
+          "background": "Narrow market lane opening to indigo harbor and stone steps, snapping laundry overhead, awnings and baskets on both sides.",
+          "emotion": "duck and go",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "まだ風に負けない！",
+              "text_zh": "还没输给风呢！",
+              "pos": [
+                0.34,
+                0.16
+              ],
+              "size": 0.86,
+              "tail": [
+                0.53,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cream daylight ahead at the lane's end, indigo shadow sweeping across the foreground.",
+          "composition": "Fumi and bicycle low and diagonal in the lower center, laundry snapping across the upper third, the lane's bright exit at the right edge."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "chime_house",
+      "page_role": "escalate",
+      "page_turn": "坂の上、風見鶏の家まで。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [],
+          "location": "chime_house",
+          "action": "Wide low view at the foot of the rough stone steps: Fumi's blue bicycle skids sideways to a stop across the foreground, back wheel sliding out in a spray of dust and yellow leaves, front wheel thumping against the lowest step; the steep stone steps climb toward the upper right to a small cream-and-indigo hilltop cottage with a crooked swallow weathervane, glass wind chimes and paper kites hanging from its eaves; tiny Fumi already springs off the saddle, yellow raincoat flying, one hand reaching up toward the steps.",
+          "background": "A small hilltop cottage of a kite maker: weathered cream plaster and indigo-painted wooden beams, a crooked weathervane swallow on the roof, bunches of glass wind chimes and paper kites hanging from the eaves, rough stone steps climbing to the wooden door. Windblown yellow leaves and dust streak from left to right across the bottom.",
+          "emotion": "sudden stop",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "坂の上、風見鶏の小さな家。",
+              "text_zh": "坡顶，立着风见鸡的小屋。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Late-morning cream sunlight on the cottage roof, cool indigo shadows in the stairwell.",
+          "composition": "The stone steps rise diagonally from lower left to upper right, the skidding bicycle in the lower left foreground, the cottage with its weathervane and wind chimes at the upper right, Fumi springing up from the bike at the lower center."
+        },
+        {
+          "id": "p03_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "chime_house",
+          "action": "Close-up of Fumi leaping off the saddle, one hand snatching the blank cream envelope out of the wicker basket while her boots kick off the pedals, her black bob flying up, red scarf whipping behind her to the right, yellow raincoat flaring open; the blue bicycle frame and brass bell tilt out of frame below her.",
+          "background": "Tilted blue bicycle handlebar and basket, stone steps behind, yellow leaves swirling.",
+          "emotion": "leap into action",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "ここからは、走る！",
+              "text_zh": "接下来，用跑的！",
+              "pos": [
+                0.13,
+                0.12
+              ],
+              "size": 0.8,
+              "tail": [
+                0.3,
+                0.27
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm cream sun on the envelope and fingers, indigo motion lines behind.",
+          "composition": "Fumi rising diagonally from lower left to upper right, the envelope in her raised hand at the upper right, the tilting bicycle falling away at the lower left."
+        },
+        {
+          "id": "p03_03",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "chime_house",
+          "action": "Dynamic low view of Fumi bounding up the rough stone steps two at a time, body stretched forward uphill toward the upper right, one boot pushing off the lower step and the other knee driving up, the cream envelope clutched against her chest with the vermilion seal showing, red scarf and yellow raincoat streaming straight back to the lower left, windblown leaves swirling around her boots; the cottage door with glass wind chimes hangs at the upper right.",
+          "background": "Rough stone steps running diagonally uphill, wind chimes and paper kites hanging at the upper right, swirling yellow leaves, indigo shadows.",
+          "emotion": "all-out sprint",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "石段を、二段ずつ。",
+              "text_zh": "石阶，一步跨两级。",
+              "pos": [
+                0.24,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright cream sun from the upper right flashing on the envelope and her determined face, deep indigo shadows cast to the lower left.",
+          "composition": "Fumi mid-step on the diagonal stairs at the center, scarf and coat streaming down-left, the cottage door and chimes at the upper right corner."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Fumi",
+            "Tae"
+          ],
+          "location": "chime_house",
+          "action": "At the top of the steps before the cottage door: Fumi bends forward with both hands on her knees, chest heaving, face flushed and grinning, the delivery done; Tae has just opened the wooden door and leans forward in gentle surprise, one hand raised in welcome and the other holding the cream envelope with its vermilion seal between them; glass wind chimes and a paper kite sway in the breeze above the doorway, Fumi's red scarf settling to the right.",
+          "background": "Cream plaster cottage wall and indigo wooden door frame, glass wind chimes and a paper kite hanging above the door, weathervane swallow on the roof edge.",
+          "emotion": "breathless delivery",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おばあちゃん、手紙です！",
+              "text_zh": "奶奶，您的信！",
+              "pos": [
+                0.31,
+                0.16
+              ],
+              "size": 0.86,
+              "tail": [
+                0.3,
+                0.52
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm cream doorway light on Tae, bright sun on Fumi's back and indigo shadow under the eaves.",
+          "composition": "Tae at the right in the open doorway leaning out, Fumi at the left half-bent with the envelope held out between them at the center."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "chime_house",
+      "page_role": "quiet",
+      "page_turn": "手紙の中には、一羽のツバメの凧。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Tae",
+            "Fumi"
+          ],
+          "location": "chime_house",
+          "action": "Big warm interior view of the kite maker's cottage: dozens of glass wind chimes and paper kites hang motionless from the wooden beams; at the low wooden table by the open window Tae sits with her round brass glasses pushed up, both hands unfolding a blank cream letter beside the torn envelope with its vermilion seal, while Fumi kneels opposite her with a cup of tea, leaning forward to look; outside the window the indigo sea and cream clouds glow.",
+          "background": "Inside the kite maker's hilltop cottage: warm wooden beams and cream plaster walls hung with dozens of glass wind chimes, paper kites and small weathervanes, a low wooden table with two cream tea cups and a child's crayon drawing, an open window framing the indigo sea. Two cream tea cups, the opened cream envelope with vermilion seal, and a folded child's crayon drawing on the table.",
+          "emotion": "quiet arrival",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "風おくりのおばあちゃん、タエさん。",
+              "text_zh": "送风的老奶奶，多惠婆婆。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm cream window light from the right falling across the table, indigo shadows in the corners, glass chimes catching bright highlights.",
+          "composition": "Tae seated at the right side of the low table, Fumi kneeling at the left, the open window and indigo sea behind Tae, chimes filling the upper frame."
+        },
+        {
+          "id": "p04_02",
+          "shot": "insert",
+          "angle": "high",
+          "characters": [],
+          "location": "chime_house",
+          "action": "Close-up insert of Tae's weathered hands holding open the cream letter on the low table: inside, the folded sheet shows a child's crayon drawing of one big swallow kite with a long ribbon tail and wind lines, drawn in vermilion and indigo, with no readable lettering; the torn envelope with its vermilion seal lies beside a cream tea cup, warm window light raking across the paper.",
+          "background": "Cream letter with a child's crayon drawing of a red-and-indigo swallow kite, no readable lettering, torn envelope with vermilion seal, cream tea cup, low wooden table.",
+          "emotion": "a child's invitation",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "手紙には、子どもの字で ツバメの凧。",
+              "text_zh": "信里，是孩子笔迹画的一只燕子风筝。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm cream window light across the drawing, soft indigo shadow under the hands.",
+          "composition": "Hands and the open drawing filling the center, envelope and cup along the lower edge, drawing's ribbon tail sweeping toward the upper right."
+        },
+        {
+          "id": "p04_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Tae"
+          ],
+          "location": "chime_house",
+          "action": "Close-up of Tae looking down at the cream letter held low in both hands, her round brass glasses catching the light, eyes crinkled and glistening with tears behind them, a soft trembling smile on her lined face, silver bun slightly loose; the letter shows one child's crayon drawing of a red-and-indigo swallow kite with a long ribbon tail, no diamond kite and no rainbow colors; blurred glass wind chimes and a paper kite hang behind her against the indigo-shadowed wall.",
+          "background": "Cream plaster wall, blurred glass wind chimes and paper kites hanging behind her, warm window light.",
+          "emotion": "tender ache",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……もう、凧は あげられないと思ってた。",
+              "text_zh": "……我以为，自己再也放不动风筝了。",
+              "pos": [
+                0.74,
+                0.16
+              ],
+              "size": 0.8,
+              "tail": [
+                0.64,
+                0.56
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft warm cream window light on the right side of her face, cool indigo shadow on the left.",
+          "composition": "Tae's face and glasses at the center, the letter with the red-and-indigo swallow drawing along the lower left edge, chimes hanging in the upper right."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "chime_house",
+          "action": "Close-up of Fumi leaning across the low table with both hands planted on it, chin lifted and eyes bright with determination, black bob swinging forward, red scarf slipping loose around her neck, a cream tea cup beside her hands; the open window and indigo sea glow behind her.",
+          "background": "Low wooden table edge, cream tea cup, open window with indigo sea and cream clouds behind her, a glass wind chime at the upper left.",
+          "emotion": "eager resolve",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "風おくり、また やろう！ わたしが 坂を のぼるから！",
+              "text_zh": "「送风」，再来一次吧！坡我来蹬！",
+              "pos": [
+                0.46,
+                0.13
+              ],
+              "size": 0.78,
+              "tail": [
+                0.25,
+                0.35
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright cream window light behind her rimming her black hair, warm fill on her cheeks.",
+          "composition": "Fumi leaning forward at the lower left-center, the window and sea light filling the upper right, her scarf trailing toward the right."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "chime_hill",
+      "page_role": "climax",
+      "page_turn": "午後、風の丘へ。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Fumi",
+            "Tae"
+          ],
+          "location": "chime_hill",
+          "action": "Wide low view of a grassy hill road rising toward the open hilltop: Fumi stands on the pedals of the blue bicycle pumping uphill toward the upper right, teeth gritted in a huge grin, red scarf streaming to the right; Tae sits side-saddle on the wooden rear rack behind her, silver bun windblown, indigo vest flapping, both arms hugging a huge folded red-and-indigo swallow kite and a small basket of glass wind chimes; white gulls race alongside, wind-combed grass bending right; the sea and tiny town roofs spread below to the left.",
+          "background": "A grassy hilltop above the town and the sea: a broad open lawn with wind-combed grass, a wooden kite-flying post with tattered ribbons, strings of small glass wind chimes on a line, tiny tiled roofs and the harbor far below, a wide indigo sea and large cream clouds, festival kites tiny in the distance. The grassy road climbs diagonally left to right, wind blowing strongly left to right.",
+          "emotion": "two against the wind",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "午後、ふたりは 風の丘へ。",
+              "text_zh": "午后，两个人往风之丘去。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Bright afternoon cream sunlight, long indigo shadows streaming left, white gulls flashing.",
+          "composition": "The hill road rises from lower left to upper right, Fumi pedaling at the lower left-center with Tae on the rack behind her, the huge kite between them, the summit and sea horizon opening at the upper right."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "chime_hill",
+          "action": "Close-up of Fumi pedaling hard, turned half back over her shoulder to grin at Tae behind her, black bob flying, one hand on the handlebar and one arm reaching back to steady her, teeth flashing, red scarf snapping across the foreground; the blue handlebar and brass bell in the lower corner, wind streaks and bent grass behind.",
+          "background": "Bent grass and cream sky streaking past, ink wind lines, a gull skimming the upper corner.",
+          "emotion": "over her shoulder",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "つかまって、おばあちゃん！",
+              "text_zh": "抓稳了，奶奶！",
+              "pos": [
+                0.32,
+                0.15
+              ],
+              "size": 0.88,
+              "tail": [
+                0.6,
+                0.335
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm afternoon sun on her cheek, crisp indigo wind streaks behind.",
+          "composition": "Fumi's face in the upper right turning back toward the right, her arm reaching back across the lower right, scarf whipping left to right."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [
+            "Tae"
+          ],
+          "location": "chime_hill",
+          "action": "Close-up detail of Tae's wrinkled hands tying a small glass wind chime with a clapper and a paper strip to the long ribbon tail of the big swallow kite, her cream apron and indigo vest edge visible, the red-and-indigo kite paper above, Fumi's yellow sleeve and the cream envelope tucked in the chime's cord beside it; loose brushwork and bright paper white.",
+          "background": "Glass wind chime tied to the swallow kite's ribbon tail, red-and-indigo kite paper, cream apron, indigo vest, yellow sleeve edge, cream envelope corner.",
+          "emotion": "a wish tied on",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ひもの先に、風鈴を ひとつ。",
+              "text_zh": "把一只风铃，系在绳梢上。",
+              "pos": [
+                0.82,
+                0.14
+              ],
+              "size": 0.8,
+              "tail": [
+                0.73,
+                0.32
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm afternoon sun glinting through the glass chime, cream paper highlights.",
+          "composition": "Hands and chime at the center, kite ribbon leading up to the red-and-indigo kite at the upper left, Fumi's yellow sleeve at the right edge."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Fumi",
+            "Tae"
+          ],
+          "location": "chime_hill",
+          "action": "Wide dynamic low angle on the hilltop: Fumi and Tae stand side by side at the crest, both leaning back and pulling the kite string taut as the huge red-and-indigo swallow kite catches the wind and surges up from their lifted hands toward the upper right, its long ribbon tail with the glass chime streaming out; wind-combed grass bends hard to the right, Fumi's red scarf and Tae's apron strings flying, gulls wheeling against the cream clouds.",
+          "background": "Grassy hilltop crest, huge red-and-indigo swallow kite lifting into the cream sky, glass chime on its ribbon tail, windblown grass, gulls, indigo sea far below.",
+          "emotion": "the kite rises",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "あがれ——！",
+              "text_zh": "飞起来——！",
+              "pos": [
+                0.28,
+                0.13
+              ],
+              "size": 0.9,
+              "tail": [
+                0.24,
+                0.49
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Brilliant cream sky light behind the soaring kite, warm sun rimming both figures, indigo shadows on the grass.",
+          "composition": "Fumi and Tae small at the lower left holding the taut string, the huge swallow kite soaring across the upper right diagonal, the ribbon tail and chime streaming back toward them."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "chime_hill",
+      "page_role": "afterglow",
+      "page_turn": "風は、だれかの元へ。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Tae"
+          ],
+          "location": "chime_hill",
+          "action": "Close-up of Tae on the hilltop looking up toward the upper right, her face turned up into the sunset light, eyes glistening with unshed tears behind round brass glasses and a soft trembling smile on her lined face, silver bun loosened by the wind, indigo quilted vest and cream blouse collar, the kite string taut in both hands at the lower edge; warm golden light and peach clouds behind her, tiny festival kites far away.",
+          "background": "Warm sunset sky with cream and peach clouds, blurred festival kites far behind, bent grass.",
+          "emotion": "moved, eyes glistening",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……聞こえる。風の音が。",
+              "text_zh": "……听见了。风的声音。",
+              "pos": [
+                0.17,
+                0.12
+              ],
+              "size": 0.82,
+              "tail": [
+                0.45,
+                0.27
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm golden hour sunlight from the right on her uplifted face, soft indigo shadows on the left.",
+          "composition": "Tae's face turned up toward the upper right, tear highlights catching the light, the kite string leading out of the lower right."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Fumi"
+          ],
+          "location": "chime_hill",
+          "action": "Close-up of Fumi beside Tae on the hilltop turning toward the upper right and grinning brightly, black bob windswept, vermilion hair clip catching light, red scarf flying across the foreground, one hand holding the kite string and the other raised in a small fist of triumph; the sunset sky and the huge swallow kite's edge glowing at the upper right.",
+          "background": "Warm sunset sky, the red-and-indigo edge of the swallow kite and its ribbon tail at the upper right, bent grass.",
+          "emotion": "radiant promise",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "来年も、いっしょに あげようね。",
+              "text_zh": "明年，我们还要一起放哦。",
+              "pos": [
+                0.4,
+                0.15
+              ],
+              "size": 0.86,
+              "tail": [
+                0.53,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm golden sunset rim light on her hair and cheek, soft indigo shadow behind.",
+          "composition": "Fumi at the left-center facing upper right, kite string rising diagonally toward the kite edge at the upper right corner."
+        },
+        {
+          "id": "p06_03",
+          "shot": "insert",
+          "angle": "high",
+          "characters": [],
+          "location": "chime_hill",
+          "action": "Close-up insert of the child's crayon drawing of the swallow kite held in Tae's hand against her cream apron, the paper corners fluttering in the evening wind, the torn cream envelope with the vermilion seal tucked under her thumb; the sunset sky and the far-off glass chime on the kite ribbon glow softly out of focus behind.",
+          "background": "Child's crayon drawing of a red-and-indigo swallow kite, blank cream envelope with vermilion seal, cream apron, warm sunset bokeh, tiny chime on a ribbon far behind.",
+          "emotion": "the letter answers",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "手紙は、風にのって 返っていく。",
+              "text_zh": "信，乘着风，回信去了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm golden hour light across the paper, soft peach and cream highlights.",
+          "composition": "Hand and drawing at the center-left, the ribbon and chime trailing off toward the upper right."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Fumi",
+            "Tae"
+          ],
+          "location": "chime_hill",
+          "action": "Big golden-hour final panel: on the grassy hilltop crest, tiny Fumi with her red scarf streaming and Tae with her silver bun stand side by side seen from behind and slightly below, holding the kite string, looking up at the huge red-and-indigo swallow kite soaring high across the upper right sky, its long ribbon tail with the tiny glass wind chime curving down in the wind; the wide indigo sea and the small tiled roofs of the town spread out far below, cream and peach sunset clouds glowing across the sky, a few tiny festival kites dancing in the distance.",
+          "background": "Grassy hilltop crest at sunset, huge red-and-indigo swallow kite with long ribbon tail and tiny glass chime high in the peach-and-cream sky, indigo sea and tiny town roofs far below, wind-combed grass bending right, distant festival kites.",
+          "emotion": "wind carries the song",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "風は、だれかの元へ 届けにいく。",
+              "text_zh": "风，会去往某个人的身边。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Golden-hour sun low at the right, warm cream and peach sky, crisp indigo shadows on the grass, bright vermilion kite silhouette.",
+          "composition": "Fumi and Tae tiny at the lower left crest with the kite string arcing up to the huge swallow kite filling the upper right sky, the town and indigo sea opening at the lower right."
+        }
+      ]
+    }
+  ]
+}

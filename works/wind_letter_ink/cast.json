@@ -1,0 +1,38 @@
+{
+  "characters": {
+    "Fumi": {
+      "name_jp": "フミ",
+      "name_zh": "小风",
+      "appearance": "Fumi, a twelve-year-old bicycle courier girl with a short black bob haircut, a small vermilion-red hair clip, round bright dark eyes, rosy cheeks, a bright yellow raincoat worn open with the hood down, a coral-red knit scarf, navy shorts, brown lace-up boots, and a canvas mail pouch across her chest",
+      "personality": "quick, warm-hearted, never gives up against the wind; rides her old blue bicycle with a brass bell",
+      "sheet_prompt": "Energetic ink-and-watercolor picture-book character study, one single character only, half body: Fumi, a lively twelve-year-old bicycle courier girl with a short black bob haircut, a small vermilion-red hair clip, round bright dark eyes, rosy cheeks, a bright yellow raincoat with the hood down, a coral-red knit scarf fluttering to the right, navy shorts, a canvas mail pouch across her chest, loose confident black brush-pen outlines, transparent watercolor washes blooming inside the shapes, visible white paper, limited palette of indigo blue, vermilion red, warm cream and pale ochre, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Tae": {
+      "name_jp": "タエ",
+      "name_zh": "多惠",
+      "appearance": "Tae, a gentle seventy-eight-year-old kite maker with a small rounded frame, silver-grey hair in a low bun, round brass-rimmed glasses, a soft wrinkled smile, an indigo quilted vest over a cream blouse, a plum-grey long skirt and a cream apron",
+      "personality": "quiet, modest, once famous in town for her swallow kites; believes her kite-flying days are over",
+      "sheet_prompt": "Energetic ink-and-watercolor picture-book character study, one single character only, half body: Tae, a gentle seventy-eight-year-old kite maker with a small rounded frame, silver-grey hair in a low bun, round brass-rimmed glasses, a soft wrinkled smile, an indigo quilted vest over a cream blouse, a cream apron, loose confident black brush-pen outlines, transparent watercolor washes blooming inside the shapes, visible white paper, limited palette of indigo blue, vermilion red, warm cream and pale ochre, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "seaside_slope": {
+      "description": "A steep seaside town slope road in fresh morning light: a low stone sea wall with deep indigo waves beyond, white seagulls wheeling, cream and ochre houses with tiled roofs, utility poles and laundry lines, a narrow road of pale stone climbing diagonally toward the upper right",
+      "prompt": ""
+    },
+    "market_street": {
+      "description": "A winding stone market lane stepping down toward the harbor: wooden crates of oranges and fish baskets, indigo-and-cream striped awnings, laundry lines strung across the lane with shirts and towels snapping in the wind, shallow puddles reflecting the cream sky, gulls perched on roof beams",
+      "prompt": ""
+    },
+    "chime_house": {
+      "description": "A small hilltop cottage of a kite maker: weathered cream plaster and indigo-painted wooden beams, a crooked weathervane swallow on the roof, bunches of glass wind chimes and paper kites hanging from the eaves, rough stone steps climbing to the wooden door, and inside a warm room of wood and cream plaster hung with dozens of glass wind chimes, paper kites and weathervanes, a low wooden table with two cream tea cups and an open window framing the indigo sea",
+      "prompt": ""
+    },
+    "chime_hill": {
+      "description": "A grassy hilltop above the town and the sea: a broad open lawn with wind-combed grass, a wooden kite-flying post with tattered ribbons, strings of small glass wind chimes on a line, tiny tiled roofs and the harbor far below, a wide indigo sea and large cream clouds, festival kites tiny in the distance",
+      "prompt": ""
+    }
+  }
+}
