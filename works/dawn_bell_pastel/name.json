@@ -1,0 +1,754 @@
+{
+  "work_id": "dawn_bell_pastel",
+  "title_jp": "夜明けの鐘",
+  "title_zh": "黎明的钟",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "tower_yard",
+      "page_role": "hook",
+      "page_turn": "夜あけの鐘は、だれが鳴らす？",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Gen",
+            "Hina"
+          ],
+          "location": "tower_yard",
+          "action": "Wide low-angle view of the hilltop yard beside the old wooden bell tower at dusk: the tall dark timber tower rises at the right into a plum-purple sky with the first stars, its narrow windows dark and its great bronze bell hidden at the top; at the left Gen, the stocky old bell-ringer with a white beard, grey flat cap and indigo padded work jacket, sits on the wooden veranda step of the low house with his right ankle wrapped in a thick white bandage and propped on a cushion, gazing up at the tower with worried brows; Hina, the eleven-year-old girl in her red pom-pom bobble hat and moss-green duffle coat, stands in the leaf-strewn yard with both cream-mittened fists clenched, also looking up at the tower top, red and amber zelkova leaves swirling around her brown boots in the evening wind.",
+          "background": "A hilltop yard beside an old wooden bell tower in a small mountain town on a late-autumn evening: the tall weathered dark-timber tower rises from a stone base with tall narrow windows, a big old zelkova tree with red and amber leaves spreads beside it, a low wooden house with warm glowing paper windows sits next to it, fallen red leaves are scattered over the stone-paved yard, and below lie the tiled roofs of the town and layered indigo mountains under a huge plum-purple dusk sky with the first stars. Scattered red leaves blowing across the yard, long indigo shadows.",
+          "emotion": "evening worry, quiet resolve",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "山あいの町の、秋の夕暮れ。",
+              "text_zh": "山间小镇，秋日傍晚。",
+              "pos": [
+                0.78,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Deep plum-purple dusk sky with the first pale stars, warm amber glow from the paper windows of the house on the left, cool indigo shadows across the yard.",
+          "composition": "The bell tower rises tall along the right third from stone base to upper edge, Gen seated at the lower left on the veranda, Hina standing small at the lower center looking up toward the tower top, the red-leaved zelkova tree spreading across the upper left."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Gen"
+          ],
+          "location": "tower_yard",
+          "action": "Close-up of Gen sitting on the veranda step, turned toward the tower at the right with heavy brows and a worried frown, short white beard and moustache, grey flat cap pushed back, one weathered hand resting on his knee, his right ankle in its thick white bandage propped up on a faded cushion in the lower corner of the frame, indigo padded jacket creased at the shoulders; a few red leaves drift past the glowing paper window behind him.",
+          "background": "Warm paper-window glow and wooden house wall behind Gen, red zelkova leaves drifting past, deep dusk-blue yard.",
+          "emotion": "worried, rueful",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あしたの 夜あけの鐘、だれが 鳴らすんじゃろう……",
+              "text_zh": "明天的晨钟，谁来敲呢……",
+              "pos": [
+                0.36,
+                0.16
+              ],
+              "size": 0.76,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber window light on the left side of his face, cool indigo dusk on the right.",
+          "composition": "Gen's face and shoulders at the right-center turned toward the upper right, the bandaged ankle low at the left, the glowing window behind at the left edge."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "tower_yard",
+          "action": "Close-up detail of Gen's right ankle wrapped in a thick white bandage, propped on a faded red cushion on the worn wooden veranda boards, his grey flat cap resting beside it with a few red zelkova leaves fallen onto it, a smooth wooden walking stick lying along the edge of the frame, warm amber paper-window light spilling across the wood grain.",
+          "background": "Weathered veranda boards, white bandage, grey flat cap, red fallen leaves, warm window light.",
+          "emotion": "the sprained ankle",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "鐘つきの おじいちゃんは、足を いためた。",
+              "text_zh": "敲钟的爷爷，把脚崴了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.76
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm amber light from the paper window sliding across the wooden boards, soft indigo dusk shadow at the edges.",
+          "composition": "The bandaged ankle lying diagonally across the center, the flat cap and red leaves at the upper right, the walking stick along the lower left edge."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Hina"
+          ],
+          "location": "tower_yard",
+          "action": "Low-angle view of Hina planting her brown boots wide in the leaf-strewn yard and thrusting one cream-mittened fist straight up toward the top of the bell tower, her other fist clenched at her chest, chin lifted and round eyes shining with determination, chestnut braids swinging out from under her red pom-pom bobble hat, moss-green duffle coat flaring open at the hem; the dark timber tower rises behind her into the plum dusk sky.",
+          "background": "Old wooden bell tower rising behind her, red-leaved zelkova branches, tiled roofs and indigo mountains below the dusk sky, red leaves swirling at her boots.",
+          "emotion": "bold promise",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "だいじょうぶ！ あたしが 鳴らしてくる！",
+              "text_zh": "没关系！我去把钟敲响！",
+              "pos": [
+                0.14,
+                0.42
+              ],
+              "size": 0.84,
+              "tail": [
+                0.46,
+                0.42
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber light from the house window catching her cheek and raised mitten, cool indigo tower shadows behind.",
+          "composition": "Hina small and sturdy at the lower left-center, her raised fist and pointing arm leading up toward the tower top at the upper right, leaves whirling around her feet."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "tower_stairs",
+      "page_role": "action",
+      "page_turn": "ひとりで、のぼる。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Hina"
+          ],
+          "location": "tower_stairs",
+          "action": "Wide low-angle view up the hollow shaft of the old bell tower: Hina climbs the steep spiral of worn wooden stairs that winds up the shadowed wall from the lower left toward the upper right, one cream-mittened hand gripping the wooden rail and the other arm braced ahead, her red pom-pom hat and two braids small against the towering darkness, her moss-green coat hem swinging with each step; a thick braided rope with a red-and-cream tassel hangs down the center of the shaft, and cold pale moonlight falls in slanting shafts through the narrow slit windows onto drifting dust and old cobwebs.",
+          "background": "Inside the old wooden bell tower: a steep narrow spiral of worn wooden stairs climbing between massive dark timber beams and cross-braces, shafts of pale-amber moonlight falling through narrow slit windows onto floating dust and old cobwebs, a thick braided bell rope with a red-and-cream tassel hanging down through the center opening, faded cedar planks and iron nail heads.",
+          "emotion": "climbing into the dark",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "月あかりだけが、たより。",
+              "text_zh": "只有月光陪着她。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold pale-amber moonlight cutting through the slit windows in sharp diagonal shafts, deep indigo-black shadow filling the shaft, a tiny warm red accent on her hat and the rope tassel.",
+          "composition": "The spiral stairs climbing steeply from the lower left to the upper right, Hina small on the steps at the center, the hanging rope and tassel dropping vertically through the middle, tall timber beams framing the dark."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hina"
+          ],
+          "location": "tower_stairs",
+          "action": "Close-up of Hina pressed back against the rough timber wall on the dark stairs, peeking fearfully up toward the upper right corner, eyes wide and brows drawn, teeth biting her lower lip, one cream mitten clutching the wooden rail at the lower left, red pom-pom hat slightly askew, braids hanging still; a thin band of moonlight crosses her cheek while the rest of the stairwell sinks into indigo shadow.",
+          "background": "Dark timber tower wall and beams, cobwebs catching moonlight, dust motes, deep indigo shadow.",
+          "emotion": "scared but pressing on",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "こわくない、こわくない……",
+              "text_zh": "不害怕，不害怕……",
+              "pos": [
+                0.36,
+                0.16
+              ],
+              "size": 0.84,
+              "tail": [
+                0.5,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "A slanting shaft of pale moonlight across her eyes and hat, deep plum-indigo shadow around her.",
+          "composition": "Hina's face and hat at the right-center looking up-right, the wooden rail and mitten at the lower left, dark beams rising behind."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "tower_stairs",
+          "action": "Close-up detail of the worn wooden stair treads in the moonlight: Hina's brown lace-up boot steps onto a cracked, sagging old board, a puff of pale wood dust sifting down through the gap and a bent iron nail glinting beside her toe, the hem of her moss-green coat and one cream mitten on the rail just visible at the upper left, while the red-and-cream rope tassel swings past at the right edge.",
+          "background": "Worn cedar stair treads, cracked board, drifting wood dust, iron nail, dark shaft below, pale moonlight.",
+          "emotion": "creak and dust",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "古い板が、みしりと鳴る。",
+              "text_zh": "旧木板吱呀一响。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Hard pale moonlight on the dusty stair treads, deep indigo shadow in the gaps.",
+          "composition": "The boot on the cracked step at the center-left, wood dust sifting down-right, the rope tassel swinging along the right edge."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Hina"
+          ],
+          "location": "tower_stairs",
+          "action": "Dynamic low view on the stairs: a barn owl bursts out of a slit window in a flurry of pale wings and floating feathers, and Hina recoils sideways with a startled jump, one cream mitten pressed to her red pom-pom hat and the other flung out to grab the hanging rope tassel, one boot lifting off the step, braids flying, moss-green coat billowing; loose feathers and dust swirl around her in the moonlight.",
+          "background": "Slit window with an owl bursting through, pale feathers drifting, dark timber beams, hanging rope with red-and-cream tassel, dusty moonlight.",
+          "emotion": "startled",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "わあっ……！",
+              "text_zh": "哇啊……！",
+              "pos": [
+                0.36,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.54,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Pale amber moonlight catching the owl's wings and floating feathers, indigo shadow on the stairs.",
+          "composition": "The owl and its spread wings at the upper left, Hina leaning back at the center-right with one boot lifted, the rope tassel swinging at the right edge."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "tower_stairs",
+      "page_role": "escalate",
+      "page_turn": "ロープが、切れた。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Hina"
+          ],
+          "location": "tower_stairs",
+          "action": "Medium view at the top landing of the stairwell: Hina stands before the thick braided bell rope with its red-and-cream tassel, both cream mittens closing around the rope, chin lifted and eyes bright with hope, red pom-pom hat tilted up, moss-green coat hanging straight; the last narrow wooden ladder to the belfry hatch rises in the shadows behind her, and high above the rope the worn strands near the ceiling are visibly frayed and thinning.",
+          "background": "Top stair landing of the old bell tower, thick braided rope and red-and-cream tassel, frayed strands high above, wooden ladder and hatch in indigo shadow, moonlight from a slit window.",
+          "emotion": "hopeful grab",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "このロープを 引けば……！",
+              "text_zh": "只要拉这根绳子……！",
+              "pos": [
+                0.36,
+                0.16
+              ],
+              "size": 0.84,
+              "tail": [
+                0.52,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Pale moonlight from the upper left rimming her hat and the rope, warm amber glow on her hopeful face.",
+          "composition": "Hina standing at the left-center gripping the rope, the rope rising vertically through the right-center up toward the dark ceiling, the ladder and hatch behind at the lower right."
+        },
+        {
+          "id": "p03_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Hina"
+          ],
+          "location": "tower_stairs",
+          "action": "Close-up of Hina gripping the thick braided bell rope with both cream mittens, leaning back a little with her boots braced against the landing boards, a determined little smile on her face as she looks up along the taut rope toward the upper right corner; red pom-pom hat bobbing, chestnut braids swinging, moss-green duffle coat bunched at the shoulders, and a few loose frayed red-and-cream fibers drifting down from above.",
+          "background": "Taut braided rope, dark timber beams, drifting fibers, narrow slit window with moonlight, dust.",
+          "emotion": "heave",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "うんしょっ！",
+              "text_zh": "嘿——咻！",
+              "pos": [
+                0.36,
+                0.16
+              ],
+              "size": 0.9,
+              "tail": [
+                0.54,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright moonlight along the taut rope, warm flush on her cheeks, indigo beams behind.",
+          "composition": "Hina leaning back at the lower left, the taut rope cutting diagonally up to the upper right corner, her boots braced at the bottom edge."
+        },
+        {
+          "id": "p03_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "tower_stairs",
+          "action": "Close-up detail of the old braided bell rope snapping apart in mid-air: frayed cream and red strands whipping outward in a burst of rope fibers, the long lower half with its red-and-cream tassel spinning away toward the lower left, the short upper end swinging wildly from the ceiling at the upper right, dust and fibers exploding out in the moonlight.",
+          "background": "Dark timber ceiling beams, snapping braided rope with whipping strands and tassel, floating fibers, cold moonlight.",
+          "emotion": "snap",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ロープが、切れた。",
+              "text_zh": "绳子，断了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Hard pale moonlight freezing the flying strands, deep indigo shadow behind.",
+          "composition": "The break at the upper center-right, whipping strands radiating outward, the tassel end dropping toward the lower left, dark beams framing the top."
+        },
+        {
+          "id": "p03_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hina"
+          ],
+          "location": "tower_stairs",
+          "action": "Dramatic close view on the landing: Hina has slipped backward down two steps and catches herself with one cream mitten flat on the edge of a step, body sprawled and twisting, the other mitten still clutching the broken lower half of the rope with its red-and-cream tassel draped across her chest, one boot kicked up, red pom-pom hat askew, braids thrown across her face, eyes wide then narrowing with grit, dust and splinters falling around her; the wooden ladder to the hatch looms behind her at the right.",
+          "background": "Wooden stairs and landing boards, dust and splinters falling, broken rope with tassel, wooden ladder climbing to the hatch at the right, cold moonlight.",
+          "emotion": "scrape and catch",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "……まだ 上がある！",
+              "text_zh": "……还没到顶呢！",
+              "pos": [
+                0.16,
+                0.5
+              ],
+              "size": 0.86,
+              "tail": [
+                0.6,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold moonlight from the slit above catching her face and the clutched rope, indigo shadow in the stairwell.",
+          "composition": "Hina sprawled diagonally at the lower center-left catching the step edge, her face tilted up toward the ladder at the right, the broken rope and tassel across her chest."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "bell_chamber",
+      "page_role": "quiet",
+      "page_turn": "鐘のそばへ。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Hina"
+          ],
+          "location": "bell_chamber",
+          "action": "Wide eye-level view of the open belfry before dawn: the huge antique bronze bell with green verdigris hangs from the massive crossbeam at the right, its round shoulder catching cold moonlight, the long heavy wooden striker log hanging on ropes before it and the frayed red-and-cream rope end dangling still; Hina has just clambered up through the square floor hatch at the lower left, one boot still on the last rung, braids swinging, her small figure dwarfed by the bell; beyond the open pillars the misty valley and the tiled roofs of the town lie far below under a deep plum sky still dotted with a few last stars.",
+          "background": "The open top belfry of the old wooden bell tower: four weathered timber pillars and a heavy crossbeam frame the open sky, a huge antique bronze bell with green verdigris patina hangs from the beam, a long heavy wooden striker log hangs on ropes beside it, the misty valley and tiled roofs of the mountain town lie far below, and distant indigo mountains line the horizon. Predawn: a few last stars overhead, valley mist lying like a pale sea below.",
+          "emotion": "small before the great bell",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "てっぺんに、大きな鐘。",
+              "text_zh": "顶端，是一口大钟。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold pale moonlight silvering the bronze bell's shoulder, deep indigo and plum before dawn, tiny warm amber glints of town windows far below.",
+          "composition": "The great bell filling the right half under the crossbeam, Hina small at the lower left climbing through the hatch, the open sky and distant mountains across the left and upper background."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hina"
+          ],
+          "location": "bell_chamber",
+          "action": "Close-up of Hina standing before the great bell, her face turned toward the upper right, eyes wide and soft with awe, lips slightly parted, reaching out one cream-mittened hand to touch the cold green-patinated bronze; her red pom-pom hat and two braids are rimmed by pale pink light, the moss-green coat collar turned up against the cold; the dark bronze surface curves away behind her like a wall with a few tiny worn carved marks that are not readable.",
+          "background": "Curved surface of the great verdigris bronze bell behind her, one small mitten touching the bronze, open sky and dark timber pillars behind.",
+          "emotion": "gentle awe",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おじいちゃんが、毎日 鳴らしてた 鐘。",
+              "text_zh": "爷爷每天，都在敲的钟。",
+              "pos": [
+                0.16,
+                0.58
+              ],
+              "size": 0.74,
+              "tail": [
+                0.48,
+                0.56
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool predawn blue and the faintest rosy rim light beginning to edge her cheek and hat, soft amber reflection on the bronze.",
+          "composition": "Hina's face and reaching mitten at the left-center, the bell's green bronze wall filling the right half, open belfry sky at the upper left."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "bell_chamber",
+          "action": "Close-up detail of Hina's small cream-mittened hand resting flat on the cold bronze of the great bell, green verdigris sparkling with tiny beads of frost around her fingers, the heavy wooden striker log wrapped in old rope hanging diagonally beside it, thin pink-gold dawn light just beginning to creep along the bell's rim while the bronze still holds the blue of night.",
+          "background": "Green-patinated bronze bell surface, small cream mitten resting on it, frost beads, wooden striker log on rope, dawn light creeping along the rim.",
+          "emotion": "cold bronze, warming dawn",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "つめたい 鐘に、手を そえる。",
+              "text_zh": "把手，轻轻贴在钟上。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Soft predawn blue on the bronze with a thin warm peach-gold edge of sunrise along the rim.",
+          "composition": "The mitten and bronze surface filling the center-left, the striker log rising diagonally at the right, the glowing rim along the top."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hina"
+          ],
+          "location": "bell_chamber",
+          "action": "Close-up of Hina's face as the first ray of dawn reaches the belfry: she looks up toward the upper right with steady, shining eyes and a small determined smile, a single glint of tear at the corner of one eye catching the light, red pom-pom hat and brown braids brightened by peach-gold sun, the dark timber pillar and the bronze edge of the bell glowing behind her.",
+          "background": "Dark timber belfry pillar, edge of the bronze bell, wide sky turning from plum to peach-gold behind her, a couple of distant white birds.",
+          "emotion": "quiet resolve",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おじいちゃんの かわりに—— あたしが 鳴らす。",
+              "text_zh": "替爷爷——由我来敲响。",
+              "pos": [
+                0.38,
+                0.14
+              ],
+              "size": 0.76,
+              "tail": [
+                0.37,
+                0.53
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm peach-gold sunrise light from the upper right on her face, cool indigo shadow on the left side, a bright catchlight in her eye.",
+          "composition": "Hina's face at the center-left turned up-right toward the sunrise light, the dark pillar at the left edge, dawn sky opening at the upper right."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "bell_chamber",
+      "page_role": "climax",
+      "page_turn": "いま、朝がくる。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Hina"
+          ],
+          "location": "bell_chamber",
+          "action": "Wide low-angle hero view of the belfry at sunrise: the first blaze of gold breaks over the indigo mountains and floods across the sea of clouds, striking the great bronze bell so that its verdigris side burns gold; Hina stands braced on the plank floor beside the hanging wooden striker log, both cream-mittened hands already gripping the ropes that hold it, red pom-pom hat and braids whipped to the right by the dawn wind, moss-green duffle coat flaring out behind her as she looks up at the bell with fierce joy; far below, the valley mist and town roofs glow pale cream.",
+          "background": "The open top belfry of the old wooden bell tower: four weathered timber pillars and a heavy crossbeam frame the open sky, a huge antique bronze bell with green verdigris patina hangs from the beam, a long heavy wooden striker log hangs on ropes beside it, the misty valley and tiled roofs of the mountain town lie far below, and distant indigo mountains line the horizon. Sunrise breaking over the distant mountains, sea of clouds, morning wind sweeping left to right.",
+          "emotion": "first light, fierce joy",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "夜明けの いちばんの光が、鐘を 照らす。",
+              "text_zh": "黎明的第一缕光，照在钟上。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Brilliant peach-gold sunrise from the right horizon gilding the bronze bell and rim-lighting Hina, deep cool indigo shadow remaining on the left.",
+          "composition": "Hina small but sturdy at the lower left-center reaching toward the hanging striker log, the huge bell glowing gold at the right, sunrise bursting from the horizon line across the upper right, clouds and valley below."
+        },
+        {
+          "id": "p05_02",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Hina"
+          ],
+          "location": "bell_chamber",
+          "action": "Dynamic low view: Hina hauls the heavy wooden striker log back with both hands wrapped in its hanging ropes, braced on her heels with her coat swinging open over her dark leggings, a small determined smile on her face, braids swinging, red pom-pom hat tipped back; the long log swings back behind her toward the left like a battering ram, and beyond the pillars the sunrise sky blazes peach and gold.",
+          "background": "Open belfry pillars, sunrise sky in peach and gold, the heavy wooden striker log swinging back on its ropes, the bronze bell edge at the right.",
+          "emotion": "winding up",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "いっくよ——！",
+              "text_zh": "来啦——！",
+              "pos": [
+                0.34,
+                0.15
+              ],
+              "size": 0.92,
+              "tail": [
+                0.52,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm golden sunrise lighting her from the right, long indigo shadows of the log and ropes stretching left.",
+          "composition": "Hina straining at the center-right with the log angled back across the left half, the ropes taut from her hands, the glowing bell edge at the right border."
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hina"
+          ],
+          "location": "bell_chamber",
+          "action": "Close-up of Hina driving the wooden striker log forward with both mittened hands as it swings into the great bronze bell at the right edge, shoulders hunched, a bright determined smile on her face, eyes fixed on the bell, braids and hat pom-pom whipping forward, moss-green sleeve and cream mitten blurred with motion; a fan of dust and a ringing burst of pale-gold sound arcs radiate from the impact point.",
+          "background": "Swinging wooden striker log meeting the great bronze bell, motion arcs and dust at the impact, sunrise sky and belfry pillars behind.",
+          "emotion": "impact",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "鳴れ——っ！！",
+              "text_zh": "响——吧！！",
+              "pos": [
+                0.16,
+                0.52
+              ],
+              "size": 0.94,
+              "tail": [
+                0.46,
+                0.44
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Golden sunrise flares at the impact point, warm bright light across her face, cool indigo motion arcs in the shadows.",
+          "composition": "Hina's face and driving shoulders at the left-center, the log leading right into the bell at the right edge, impact burst at the center-right."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Hina"
+          ],
+          "location": "bell_chamber",
+          "action": "Wide low-angle hero view: the great bronze bell swings hard beneath the crossbeam, its mouth tilted toward the town, and visible rings of golden dawn light ripple outward from it across the sky and down the valley; a flock of white doves bursts from the rafters into the sunrise in a storm of wings and drifting feathers; Hina hangs on to the swinging ropes of the striker log at the lower left, laughing with her face turned up, red pom-pom hat and braids flying, moss-green coat snapping in the wind; far below, the town's tiled roofs and terraced fields glow gold in the morning light.",
+          "background": "Open belfry with the great bronze bell swinging, golden sound rings spreading across the sunrise sky, white doves bursting out, town roofs and misty valley far below.",
+          "emotion": "the bell rings out",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ごぉん—— 鐘の音が、谷に ひびいた。",
+              "text_zh": "咚——钟声在山谷间回荡。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Radiant peach-gold sunrise flooding the belfry, bright white doves, warm gold highlights on the swinging bronze, long cool indigo shadows below.",
+          "composition": "The swinging bell and expanding golden rings at the upper center-right, doves exploding across the upper left toward the sky, Hina small at the lower left clinging to the ropes, the town and misty valley spreading across the bottom."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "tower_yard",
+      "page_role": "afterglow",
+      "page_turn": "おはよう、の 声。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [],
+          "location": "tower_yard",
+          "action": "Wide low view of the old wooden bell tower in the hilltop yard at sunrise, no people anywhere: the weathered dark-timber tower rises into a peach-gold morning sky, its open belfry showing the great bronze bell still swinging, white doves wheeling around the roof, the big zelkova tree glowing red and amber, the low wooden house with warm paper windows, fallen leaves across the stone yard, and the tiled roofs of the town below fading into golden mist; the yard is completely empty of people.",
+          "background": "A hilltop yard beside an old wooden bell tower in a small mountain town on a late-autumn evening: the tall weathered dark-timber tower rises from a stone base with tall narrow windows, a big old zelkova tree with red and amber leaves spreads beside it, a low wooden house with warm glowing paper windows sits next to it, fallen red leaves are scattered over the stone-paved yard, and below lie the tiled roofs of the town and layered indigo mountains under a huge plum-purple dusk sky with the first stars. Sunrise: warm gold light flooding the yard, frost and red leaves glowing, white doves wheeling around the tower top, mist turning gold in the valley.",
+          "emotion": "morning hush",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ごぉん、ごぉん。谷に、町に、ひびいていく。",
+              "text_zh": "咚——咚——钟声在山谷和小镇间回荡。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm golden sunrise from the right rim-lighting the tower, long indigo shadows across the empty yard, bright cream-gold sky.",
+          "composition": "The tower rising along the right third, the red-leafed zelkova spreading upper left, the empty leaf-strewn yard opening across the lower left, doves circling the belfry."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hina"
+          ],
+          "location": "tower_yard",
+          "action": "Close-up of Hina leaning over the belfry rail high above the valley, laughing brightly with her mouth wide open and her eyes squeezed into happy crescents, red pom-pom bobble hat pushed askew and braids streaming sideways in the morning wind, cream mittens gripping the wooden rail, moss-green coat sleeves bright with sun; behind her the sunrise sky glows peach-gold with wheeling white doves and the distant indigo mountains.",
+          "background": "Belfry railing and timber pillar, sunrise sky in peach and gold, white doves wheeling behind her, distant blue mountains.",
+          "emotion": "laughing with delight",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "おはよ——！ おじいちゃん、聞こえた？！",
+              "text_zh": "早上好——！爷爷，听见了吗？！",
+              "pos": [
+                0.14,
+                0.58
+              ],
+              "size": 0.86,
+              "tail": [
+                0.52,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm golden sunrise on her face and hat, soft indigo shadow under her chin, bright catchlights in her eyes.",
+          "composition": "Hina at the center-right leaning on the rail in the foreground, the sunrise and doves filling the open sky at the upper left."
+        },
+        {
+          "id": "p06_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Gen"
+          ],
+          "location": "tower_yard",
+          "action": "Close-up of Gen in the sunlit yard looking up toward the upper left, eyes glistening with happy tears behind his bushy white brows, a warm trembling smile in his white beard, cheeks flushed by the morning cold, grey flat cap held in one hand pressed to his chest, indigo padded jacket collar turned up; golden sunrise light wraps his face and a single red zelkova leaf drifts past his shoulder, the wooden house and tower base softly behind him.",
+          "background": "Sunlit yard, wooden house wall and tower base blurred behind him, red leaves drifting in the golden morning light.",
+          "emotion": "moved, smiling through tears",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ああ、聞こえたよ。……町いちばんの いい音だ。",
+              "text_zh": "听见了。……是全镇最好听的声音。",
+              "pos": [
+                0.38,
+                0.14
+              ],
+              "size": 0.74,
+              "tail": [
+                0.52,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm golden sunrise from the right across his face, soft indigo shadows on the left, tear glints catching the light.",
+          "composition": "Gen's face at the right-center tilted up toward the upper left, his cap hand at the lower left, the warm sky and tower base behind at the upper left."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Hina",
+            "Gen"
+          ],
+          "location": "tower_yard",
+          "action": "Big golden-hour final panel: the old wooden bell tower on the hilltop bathed in warm morning sun, the great bronze bell with its red-and-cream rope tassel visibly swinging in the open belfry where tiny Hina leans on the rail waving, a flock of white doves spiraling up into the peach-and-cream sky; down in the leaf-strewn yard Gen stands with his walking stick, cap raised high in his free hand toward the tower; beyond, the town's tiled roofs, persimmon trees and terraced fields spread down the valley under a sea of golden mist, the distant indigo mountains sharp in the clear morning air.",
+          "background": "Hilltop bell tower at sunrise, swinging bell and tiny waving girl in the belfry, white doves spiraling into the peach-cream sky, Gen in the leaf-strewn yard raising his cap, town roofs, persimmon trees and terraced fields in golden mist, indigo mountains beyond.",
+          "emotion": "good morning, world",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おはよう。今日も、いい朝。",
+              "text_zh": "早安。今天，也是好天气。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Golden sunrise from the right, warm gold and peach sky, crisp indigo shadows on the tower and leaves, bright white doves.",
+          "composition": "The bell tower rising at the right-center with the swinging bell in the belfry and doves above, Gen small at the lower left raising his cap, the town and valley spreading wide to the left and below."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "characters": {
+    "Hina": {
+      "name_jp": "ヒナ",
+      "name_zh": "小雏",
+      "appearance": "Hina, an eleven-year-old girl with chestnut-brown hair in two short braids tied with red wool ties, round dark eyes, rosy cheeks, a red knitted bobble hat with a big pom-pom, a moss-green wool duffle coat with wooden toggles, cream knitted mittens, dark leggings and brown lace-up boots",
+      "personality": "brave but afraid of the dark and of heights; loves her grandfather and is determined to ring the dawn bell for him",
+      "sheet_prompt": "Soft chalk pastel and colored-pencil picture-book character study on textured toned paper, one single character only, half body: Hina, an eleven-year-old girl with chestnut-brown hair in two short braids tied with red wool ties, round dark eyes, rosy cheeks, a red knitted bobble hat with a big pom-pom, a moss-green wool duffle coat with wooden toggles, cream knitted mittens; velvety blended pastel strokes with crisp colored-pencil contours and hatching, visible paper grain and chalk dust, deep indigo and plum night tones with warm amber highlights, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Gen": {
+      "name_jp": "ゲン",
+      "name_zh": "源爷爷",
+      "appearance": "Gen, Hina's grandfather, the town's retired bell-ringer: a stocky gentle seventy-five-year-old man with a short white beard and moustache, bushy white eyebrows, a grey flat cap, an indigo padded work jacket and grey trousers",
+      "personality": "quiet, warm and a little stubborn; rang the town's dawn bell for fifty years and hates to miss a morning",
+      "sheet_prompt": "Soft chalk pastel and colored-pencil picture-book character study on textured toned paper, one single character only, half body: Gen, a stocky gentle seventy-five-year-old man with a short white beard and moustache, bushy white eyebrows, kind crinkled eyes, a grey flat cap, an indigo padded work jacket, a cream towel around his neck; velvety blended pastel strokes with crisp colored-pencil contours and hatching, visible paper grain and chalk dust, warm amber highlights against deep indigo and plum, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "tower_yard": {
+      "description": "A hilltop yard beside an old wooden bell tower in a small mountain town on a late-autumn evening: the tall weathered dark-timber tower rises from a stone base with tall narrow windows, a big old zelkova tree with red and amber leaves spreads beside it, a low wooden house with warm glowing paper windows sits next to it, fallen red leaves are scattered over the stone-paved yard, and below lie the tiled roofs of the town and layered indigo mountains under a huge plum-purple dusk sky with the first stars",
+      "prompt": ""
+    },
+    "tower_stairs": {
+      "description": "Inside the old wooden bell tower: a steep narrow spiral of worn wooden stairs climbing between massive dark timber beams and cross-braces, shafts of pale-amber moonlight falling through narrow slit windows onto floating dust and old cobwebs, a thick braided bell rope with a red-and-cream tassel hanging down through the center opening, faded cedar planks and iron nail heads",
+      "prompt": ""
+    },
+    "bell_chamber": {
+      "description": "The open top belfry of the old wooden bell tower: four weathered timber pillars and a heavy crossbeam frame the open sky, a huge antique bronze bell with green verdigris patina hangs from the beam, a long heavy wooden striker log hangs on ropes beside it, the misty valley and tiled roofs of the mountain town lie far below, and distant indigo mountains line the horizon",
+      "prompt": ""
+    }
+  }
+}

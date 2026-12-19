@@ -1,0 +1,73 @@
+{
+  "work_id": "dawn_bell_pastel",
+  "title_jp": "夜明けの鐘",
+  "title_zh": "黎明的钟",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a soft chalk pastel and colored-pencil picture-book illustration on heavy toned paper, velvety blended pastel strokes with crisp colored-pencil contours and hatching, visible paper grain and chalk dust, deep midnight indigo, plum and slate blue for the night warming to amber-gold, peach and cream dawn light, small accents of vermilion red and moss green; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, oil painting impasto, watercolor, clean digital lineart, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: soft chalk pastel and colored-pencil picture-book look on textured toned paper, velvety blended strokes, crisp pencil contours and hatching, visible paper grain and chalk dust, deep indigo/plum night warming to peach-gold dawn, vermilion and moss accents, lively hand-drawn motion with explicit direction of bodies, cloth, hair, rope, bell and light",
+  "cast_axis": "Hina is the eleven-year-old girl in the red pom-pom bobble hat and moss-green duffle coat who climbs the old bell tower alone in the night; Gen is her grandfather, the retired bell-ringer in the grey flat cap and indigo padded jacket, with a bandaged right ankle on page 1 and again on page 6. The red pom-pom hat and the red-and-cream rope tassel are the recurring color accents; the great green-patinated bronze bell and its hanging wooden striker log are the relay props from page 2 to page 6. Motion continuity: every panel carries one clear physical action and its direction; the spiral stairs always climb clockwise upward, and the night palette warms to sunrise gold from the right as page 4 turns to page 5.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color chalk-pastel & colored-pencil one-shot designed around motion and shot continuity (rubric dimension 8). In a small mountain town, the old bell-ringer Gen sprains his ankle the evening before he is to ring the dawn bell, and his granddaughter Hina promises to climb the dark bell tower and ring it herself. She climbs the moonlit spiral stairs, heaves on the frayed bell rope until it snaps, catches herself on the steps and climbs on to the open belfry. There she touches the cold bronze bell, whispers that she will ring it for her grandfather, and as the first sunrise ray strikes the bell she swings the heavy wooden striker log with her whole body: the bell booms across the valley, white doves burst into the morning, Gen hears it from the yard in tears, and the final wide shows the golden tower with tiny Hina waving in the belfry and Gen raising his cap below. The night gives way to dawn: fear becomes courage.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Energetic soft chalk pastel and colored-pencil picture-book cover illustration: on a golden sunrise morning in the open belfry of an old wooden bell tower, Hina, a lively eleven-year-old girl with chestnut-brown hair in two short braids, a red knitted bobble hat with a big pom-pom, a moss-green duffle coat with wooden toggles and cream knitted mittens, leans on the wooden rail in the left foreground and laughs with her mouth wide open, waving one mitten toward the viewer; behind her the great antique bronze bell with green verdigris and a red-and-cream braided rope tassel glows gold in the sunrise light, white doves spiral up into the peach-and-cream sky, and far below Gen, a gentle stocky old man with a white beard and grey flat cap, stands in the red-leaf-strewn yard raising his cap toward her; velvety blended chalk pastel strokes with crisp colored-pencil contours and hatching, visible toned-paper grain and chalk dust, palette of deep indigo, plum, warm gold, cream, vermilion red and moss green, clear open warm-golden sky across the top third for the title lettering, no text, no letters, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 7200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A velvety chalk-pastel and colored-pencil picture-book close-up of {who}",
+    "medium": "A velvety chalk-pastel and colored-pencil picture-book illustration of {who}",
+    "wide": "A wide velvety chalk-pastel and colored-pencil picture-book illustration of {who}",
+    "reaction": "A velvety chalk-pastel and colored-pencil picture-book expression portrait of {who}",
+    "detail": "A velvety chalk-pastel and colored-pencil picture-book detail illustration of {who}",
+    "insert": "A velvety chalk-pastel and colored-pencil picture-book detail illustration of {who}",
+    "splash": "A velvety chalk-pastel and colored-pencil picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a soft chalk pastel and colored-pencil picture-book illustration on heavy toned paper: velvety blended pastel strokes with crisp colored-pencil contours and hatching, visible paper grain and chalk dust, deep midnight indigo, plum and slate blue for the night warming to amber-gold, peach and cream dawn light, with small accents of vermilion red and moss green; hand-drawn and luminous, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Late-autumn night-to-dawn light: deep indigo and plum moonlight with crisp pale-amber highlights, warming to peach-gold sunrise.",
+  "afterword_jp": "『夜明けの鐘』を読んでいただきありがとうございます。\nまっくらな階段をのぼるのは、こわかったでしょう。でも、だれかに「おはよう」を届けたいという気持ちが、いちばんの明かりになったのだと思います。\nあなたの今日にも、やさしい朝の音がありますように。",
+  "afterword_zh": "感谢阅读《黎明的钟》。\n摸黑爬那段楼梯，一定很害怕吧。可是，想让某个人听见一声「早安」的心意，变成了最亮的光。\n愿你今天，也有一声温柔的晨音。"
+}
