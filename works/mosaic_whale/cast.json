@@ -1,0 +1,38 @@
+{
+  "characters": {
+    "Mina": {
+      "name_jp": "ミナ",
+      "name_zh": "米娜",
+      "appearance": "Mina, a girl apprentice mosaicist with short dark hair, a canvas apron with tile-filled pockets, and a small mesh bag at her belt",
+      "personality": "quick and practical; she thinks with her hands and never minds a mess",
+      "sheet_prompt": "Mosaic tesserae picture-book character study, one single character only: a girl apprentice with short dark hair and a canvas apron with tile-filled pockets; the figure is built from small flat square tesserae of stone and smalti glass with visible grout lines, matte stone and glinting glass squares, warm earthy palette with deep blues, flat mosaic plan, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Gen": {
+      "name_jp": "ゲン",
+      "name_zh": "根叔",
+      "appearance": "Gen, an old mosaicist with white brows, a jeweler's loupe on a cord around his neck, grey stubble and strong square hands",
+      "personality": "slow and exact; his eyes are failing, but his fingers still know every tile",
+      "sheet_prompt": "Mosaic tesserae picture-book character study, one single character only: an old mosaicist with white brows, a loupe on a cord around his neck, grey stubble and strong hands; the figure is built from small flat square tesserae of stone and smalti glass with visible grout lines, matte stone and glinting glass squares, warm earthy palette with deep blues, flat mosaic plan, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "mosaic_workshop": {
+      "description": "A mosaicist's workshop: shelves of sorted tesserae by color, a wooden tray table, a cast-iron mortar, buckets of grout, a half-finished wall mosaic panel, a hanging lantern",
+      "prompt": ""
+    },
+    "harbor_market": {
+      "description": "A harbor market: striped awnings, fish crates, pottery stalls, hanging glass floats, blue-painted boat hulls, gulls overhead",
+      "prompt": ""
+    },
+    "beach_stones": {
+      "description": "A pebble beach under a low cliff: wet blue-grey shards of glass and pottery smoothed by the sea, tide pools, a wrecked rowboat, reeds",
+      "prompt": ""
+    },
+    "fountain_square": {
+      "description": "A town square with a stone fountain: the fountain's back wall covered in a great mosaic of a whale, tiled paving, a low bench, houses around",
+      "prompt": ""
+    }
+  }
+}

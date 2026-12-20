@@ -1,0 +1,73 @@
+{
+  "work_id": "mosaic_whale",
+  "title_jp": "くじらの しっぽ",
+  "title_zh": "鲸的尾巴",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a mosaic tesserae picture-book illustration, figures and scenes built from small flat square tiles of stone and smalti glass, visible grout lines, matte stone squares and glinting glass squares, flat mosaic plan with clean stepped edges; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, oil painting impasto, watercolor wash, linocut, batik, quilling, paper collage, embroidery, needle-felted wool, stained glass, illuminated manuscript, terracotta relief, shadow puppet, chalk pastel, clean digital lineart, smooth gradient shading, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: mosaic tesserae picture-book look, figures and scenes built from small flat square tiles of stone and smalti glass, visible grout lines, matte stone and glinting glass squares, warm Mediterranean palette of ochre, terracotta, cream and deep ultramarine, flat hand-made shapes with small tile details, lively hand-made motion with explicit direction of arms, bags, water and gulls",
+  "cast_axis": "Mina is the girl apprentice with short dark hair and the tile-pocketed apron; Gen is the old mosaicist with white brows and the loupe on a cord. The wind blows from right to left outdoors. Mina always runs, reaches and sets tiles in the direction she moves; Gen stays by the fountain. Recurring props: the blue tiles, the mesh bag, the whale mosaic, the fountain water. The palette moves from lantern amber to harbor morning to sunset gold.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color mosaic one-shot designed around motion and shot continuity (rubric dimension 8). In a harbor town an old mosaicist's great whale mosaic on the fountain is unfinished: the tail is missing and no blue tiles remain. His apprentice Mina runs through the market and the beach to gather different blue scraps - a plate shard, a glass float, tide-worn glass - and at dusk sets them into the tail. When the water is turned on, the whale seems to swim in the shimmering tiles. A story about making do with different blues; lantern-to-sunset color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Mosaic tesserae picture-book cover illustration: a great blue whale mosaic leaps across a curved stone wall in a fountain square, its tail made of many different shades of blue tiles, water spray rendered in white and pale blue tesserae, Mina the girl apprentice standing small at the lower left holding up one bright blue tile; small flat square tesserae of stone and smalti glass with visible grout lines, matte stone and glinting glass squares, warm ochre and cream palette, completely blank cream plaster wall across the top third for the title lettering, no text, no letters, no tiled words, no monogram, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, tiled letters, mosaic words, monogram, signature, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 18200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A mosaic tesserae picture-book close-up of {who}",
+    "medium": "A mosaic tesserae picture-book illustration of {who}",
+    "wide": "A wide mosaic tesserae picture-book illustration of {who}",
+    "reaction": "A mosaic tesserae picture-book expression portrait of {who}",
+    "detail": "A mosaic tesserae picture-book detail illustration of {who}",
+    "insert": "A mosaic tesserae picture-book detail illustration of {who}",
+    "splash": "A mosaic tesserae picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a mosaic tesserae picture-book illustration: figures and scenes built from small flat square tiles of stone and smalti glass with visible grout lines, matte stone squares and glinting glass squares, flat mosaic plan with stepped edges, warm Mediterranean palette of ochre, terracotta, cream and deep ultramarine; hand-made and tactile, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Harbor-to-sunset light: warm lantern amber indoors, bright morning sun at the harbor, then deep gold sunset on the fountain.",
+  "afterword_jp": "『くじらの しっぽ』を よんでいただき、ありがとうございます。\nちがう いろの かけらも、ならべれば ひとつの うみになります。\nあなたの あつめた いろで、なにが うまれますように。",
+  "afterword_zh": "感谢阅读《鲸的尾巴》。\n不一样颜色的碎片，排在一起也会变成同一片海。\n愿你收集的颜色，也能拼出什么。"
+}

@@ -1,0 +1,728 @@
+{
+  "work_id": "mosaic_whale",
+  "title_jp": "くじらの しっぽ",
+  "title_zh": "鲸的尾巴",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "mosaic_workshop",
+      "page_role": "hook",
+      "page_turn": "あおい タイルが、ない。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Mina",
+            "Gen"
+          ],
+          "location": "mosaic_workshop",
+          "action": "Wide low-angle view inside a mosaicist's workshop at night: the old mosaicist Gen stands before a great half-finished wall mosaic of a whale, his loupe hanging at his chest, one hand touching the blank patch where the tail should be; Mina the girl apprentice stands behind him holding a lantern; shelves of sorted tesserae glow around them; exactly two people.",
+          "background": "A mosaicist's workshop: shelves of sorted tesserae by color, a wooden tray table, a cast-iron mortar, buckets of grout, a half-finished wall mosaic panel, a hanging lantern.",
+          "emotion": "the unfinished whale",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "よるの こうぼう。くじらの モザイクは、しっぽが まだ ない。",
+              "text_zh": "夜晚的工坊。鲸鱼马赛克，还没有尾巴。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm lantern amber on the mosaic wall, deep shadows in the workshop, the blue tiles glowing.",
+          "composition": "The whale mosaic large at the left-center, Gen at the right touching the gap, Mina small behind him with the lantern."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Gen"
+          ],
+          "location": "mosaic_workshop",
+          "action": "Close-up of Gen's face: white brows drawn, one eye squinting through the loupe held up in his fingers, grey stubble, the blue mosaic reflected on his cheek.",
+          "background": "The old mosaicist's squinting face, loupe, white brows, blue reflection.",
+          "emotion": "straining",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゲンの めは、もう タイルの いろが みえにくい。",
+              "text_zh": "根叔的眼睛，已经不太分得清颜色了。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern from the left, blue mosaic glow from the right.",
+          "composition": "The face at the center in three-quarter view, the loupe at one eye, the mosaic edge at the right."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "mosaic_workshop",
+          "action": "Detail of the mosaic wall where the whale's tail should be: bare grey mortar with only a few stray blue tiles scattered at the edge, the whale's body ending abruptly in stepped tesserae.",
+          "background": "Bare mortar patch, a few stray blue tiles, the stepped edge of the whale body.",
+          "emotion": "the gap",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あおい タイルは、のこり わずか。",
+              "text_zh": "蓝色的瓷砖，只剩一点点。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm lantern light raking across the mosaic, the mortar grey.",
+          "composition": "The empty mortar at the center, the whale body ending at the left, a handful of blue tiles at the lower right."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Mina"
+          ],
+          "location": "mosaic_workshop",
+          "action": "Medium low view: Mina takes the mesh bag from her belt and turns toward the door, lantern in one hand, the tray of remaining blue tiles behind her; Gen's hand lifted half-way as if to stop her.",
+          "background": "Mina turning to the door with her bag, the tray of tiles, Gen's raised hand.",
+          "emotion": "deciding",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "さがしてくる！",
+              "text_zh": "我去找！",
+              "pos": [
+                0.62,
+                0.1
+              ],
+              "size": 0.84,
+              "tail": [
+                0.56,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern from the left, cool night blue through the door at the right.",
+          "composition": "Mina at the center moving right toward the door, the tray at the left, the door frame at the right."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "harbor_market",
+      "page_role": "action",
+      "page_turn": "これも、あおい？",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Mina"
+          ],
+          "location": "harbor_market",
+          "action": "Wide eye-level view of a harbor market in the morning: Mina runs between striped awnings and fish crates toward the left, her mesh bag swinging, holding up a chipped blue plate to the light; gulls wheel overhead; exactly one girl.",
+          "background": "A harbor market: striped awnings, fish crates, pottery stalls, hanging glass floats, blue-painted boat hulls, gulls overhead.",
+          "emotion": "hunting blue",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさの いちば。あおいものを さがして、ミナは はしった。",
+              "text_zh": "早晨的集市。米娜跑着找蓝色的东西。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright morning sun, warm awnings, the plate's blue catching the light.",
+          "composition": "Mina small at the center-right running left, the plate held up, awnings and crates flanking, gulls above."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Mina"
+          ],
+          "location": "harbor_market",
+          "action": "Close-up of Mina's face at a pottery stall: one eye squinting at a shard held close, tongue between her teeth, a smudge of blue dust on her cheek.",
+          "background": "Mina's squinting face, the blue shard held up, blue dust on her cheek.",
+          "emotion": "judging",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "これ、ちょっと みずいろ。",
+              "text_zh": "这块，有点水蓝。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8,
+              "tail": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm market light, the shard glowing blue near her eye.",
+          "composition": "The face at the center, the shard at the left edge, stall pottery blurred behind."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Mina"
+          ],
+          "location": "harbor_market",
+          "action": "Detail of Mina's hand dropping a shard of blue pottery into her mesh bag already full of mismatched blue pieces: a glass float, a chipped saucer, a bit of painted tile; the bag bulges.",
+          "background": "The hand, the mesh bag, blue shards, the glass float, the bulging bag.",
+          "emotion": "the bag fills",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "みずいろ、あお、こんいろ。すこしずつ ちがう あお。",
+              "text_zh": "水蓝、天蓝、深蓝。一点点不一样。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.76
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Morning sun through the mesh, blue pieces glinting.",
+          "composition": "The hand and bag at the center, the glass float at the upper left."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Mina"
+          ],
+          "location": "harbor_market",
+          "action": "Medium low view: Mina runs left along an empty quay past moored boats, the mesh bag bouncing at her hip, a blue glass float tucked under one arm, gulls scattering ahead of her; exactly one girl in the whole picture, no other people anywhere, no walkers and no boatsmen in the background, the quay empty of people.",
+          "background": "Mina running along the quay, bouncing bag, glass float, scattering gulls.",
+          "emotion": "running",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "みなとを ぬけて、はまへ。",
+              "text_zh": "穿过港口，去海边。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Sun from the right, long shadows on the quay, blue water glinting.",
+          "composition": "Mina at the lower right running left, boats at the left, gulls at the upper left."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "beach_stones",
+      "page_role": "escalate",
+      "page_turn": "まだ ある。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Mina"
+          ],
+          "location": "beach_stones",
+          "action": "Wide eye-level view of a pebble beach under a low cliff: Mina picks her way across wet stones toward the left, bending to gather sea-smoothed blue glass, the tide coming in behind her, a wrecked rowboat at the right; exactly one girl.",
+          "background": "A pebble beach under a low cliff: wet blue-grey shards of glass and pottery smoothed by the sea, tide pools, a wrecked rowboat, reeds.",
+          "emotion": "the beach",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "はまには、うみに みがかれた あおが おちていた。",
+              "text_zh": "海边有被海水磨圆的蓝色。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright sea light, wet stones shining, the tide foam white.",
+          "composition": "Mina small at the center bending left, the rowboat at the right, cliff line above."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Mina"
+          ],
+          "location": "beach_stones",
+          "action": "Detail of Mina's fingers plucking a frosty blue glass shard from a tide pool: water dripping, the shard glowing like a drop of sea, tiny pebbles around.",
+          "background": "Fingers, the blue glass shard, dripping water, the tide pool.",
+          "emotion": "a sea-blue shard",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "うみの いろの かけら。",
+              "text_zh": "海的颜色碎片。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Sea light refracting through the blue shard, bright highlights.",
+          "composition": "The fingers and shard at the center, the tide pool around, pebbles at the edges."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Mina"
+          ],
+          "location": "beach_stones",
+          "action": "Close-up of Mina looking up at the sky: the tide has come in around her boots, clouds sliding across the sun, the mesh bag clutched to her chest.",
+          "background": "Mina looking up, tide around her boots, clouds over the sun, the bag clutched.",
+          "emotion": "alarm",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "しおが くる！ いそがないと！",
+              "text_zh": "涨潮了！得快！",
+              "pos": [
+                0.36,
+                0.12
+              ],
+              "size": 0.66,
+              "tail": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cloud shadow over her face, sun rim at one edge.",
+          "composition": "The face at the center tilted up, water glinting at the bottom edge."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Mina"
+          ],
+          "location": "beach_stones",
+          "action": "Medium low view: Mina scrambles up the stones to the left, the mesh bag held high, water foaming behind her heels, the rowboat tilting; exactly one girl.",
+          "background": "Mina scrambling up, bag held high, foam behind, the tilting boat.",
+          "emotion": "climbing out",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ぬれた あしで、いわを のぼった。",
+              "text_zh": "湿着脚，翻上了岩石。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright sea glare, the blue bag sparkling.",
+          "composition": "Mina at the lower right climbing left-up, the tide at the lower left, the cliff at the upper left."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "fountain_square",
+      "page_role": "quiet",
+      "page_turn": "いろが、ちがう。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Mina",
+            "Gen"
+          ],
+          "location": "fountain_square",
+          "action": "Wide eye-level view of a town square at sunset: the whale mosaic on the fountain's back wall glows in low gold light, Mina kneels on the fountain rim sorting blue pieces from her bag, Gen stands beside her holding the design drawing; exactly two people.",
+          "background": "A town square with a stone fountain: the fountain's back wall covered in a great mosaic of a whale, tiled paving, a low bench, houses around.",
+          "emotion": "sunset",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゆうぐれ。いずみの まえで、ミナは あおを ならべた。",
+              "text_zh": "傍晚。喷泉前，米娜把蓝色排开。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Low gold sunset raking across the mosaic, long shadows, blue tiles glowing.",
+          "composition": "The whale wall at the left, Mina kneeling at the center, Gen standing at the right with the drawing."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Mina"
+          ],
+          "location": "fountain_square",
+          "action": "Close-up from above of Mina's hands spreading the gathered blue pieces on the stone rim: a pottery shard, a sea-glass chip, a glass bead, a painted tile — all slightly different blues.",
+          "background": "Hands, mismatched blue pieces on the stone rim, different shades.",
+          "emotion": "mixing blues",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "みんな、すこしずつ ちがう あお。",
+              "text_zh": "每一块，都是不一样的蓝。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm sunset light, the blues bright against pale stone.",
+          "composition": "The pieces spread across the center, the hands at the upper edge."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Mina"
+          ],
+          "location": "fountain_square",
+          "action": "Detail of a small trowel pressing one bright sea-blue shard into the mortar at the edge of the whale's tail, the neighboring tiles already set in a stepped curve.",
+          "background": "The trowel, the blue shard pressed into mortar, set tiles in a curve.",
+          "emotion": "setting a tile",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ちいさな タイルを、ひとつずつ。",
+              "text_zh": "小块瓷砖，一块一块嵌进去。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm low light, wet mortar glistening.",
+          "composition": "The trowel and shard at the center, the stepped tile curve at the right."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Gen"
+          ],
+          "location": "fountain_square",
+          "action": "Close-up eye-level of Gen's face bent toward the tail, his loupe hanging loose, a slow proud smile, the sunset light in his white brows.",
+          "background": "Gen's smiling face, hanging loupe, sunset light on white brows.",
+          "emotion": "proud",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "いろが ちがうから、うみに なる。",
+              "text_zh": "颜色不一样，才像海。",
+              "pos": [
+                0.6,
+                0.1
+              ],
+              "size": 0.82,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold sunset on the face, soft shadow behind.",
+          "composition": "The face at the center in profile turned left, the mosaic edge at the left."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "fountain_square",
+      "page_role": "climax",
+      "page_turn": "およいだ。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Mina",
+            "Gen"
+          ],
+          "location": "fountain_square",
+          "action": "Wide low-angle hero view of the fountain square at dusk: Mina reaches up to press the last blue tile into the tail as Gen turns the bronze tap, a first thin arc of water rising; exactly two people.",
+          "background": "A town square with a stone fountain: the fountain's back wall covered in a great mosaic of a whale, tiled paving, a low bench, houses around. The first arc of water rising.",
+          "emotion": "the last tile",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "さいごの いちまいが、おさまった。",
+              "text_zh": "最后一块，嵌好了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Deep gold dusk, the fountain rim glowing, a silver thread of water.",
+          "composition": "Mina at the center reaching up to the tail, Gen at the right at the tap, the whale wall above."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Mina"
+          ],
+          "location": "fountain_square",
+          "action": "Close-up of Mina's face turned toward the mosaic: eyes wide, mouth open in delight, water droplets reflected in her eyes, blue light on her cheek.",
+          "background": "Mina's delighted face, water droplets in the eyes, blue light on the cheek.",
+          "emotion": "delight",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "みずが でた。",
+              "text_zh": "水，喷出来了。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.86
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Blue shimmer from the tiles, gold dusk behind.",
+          "composition": "The face at the center, the sparkle of water at the right edge."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "fountain_square",
+          "action": "Detail of the finished whale tail in mosaic: a hundred different blues flowing into a fin shape, water spray tesserae of white and pale blue, light glinting on the glass squares.",
+          "background": "The mosaic tail in many blues, white spray tesserae, glinting glass squares.",
+          "emotion": "the tail",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "しっぽが、うごいて みえる。",
+              "text_zh": "尾巴，好像动了起来。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Sunset light on wet mosaic, glass squares glinting.",
+          "composition": "The tail sweeping from the lower left to the upper right, spray tiles at the top."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Mina",
+            "Gen"
+          ],
+          "location": "fountain_square",
+          "action": "Wide eye-level view of the fountain in full flow at dusk: the whale mosaic glows blue behind the falling water, Mina and Gen stand small at the rim looking up, townspeople's lanterns gathering at the square edges; exactly two main people.",
+          "background": "A town square with a stone fountain: the fountain's back wall covered in a great mosaic of a whale, tiled paving, a low bench, houses around. The fountain in full flow, town lanterns gathering.",
+          "emotion": "it swims",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "くじらが、みずの なかで およいだ。",
+              "text_zh": "鲸鱼，在水里游了起来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Blue mosaic glow behind the silver water, warm town lanterns at the edges.",
+          "composition": "The fountain and whale large at the center, the two small at the lower left, lanterns at the right."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "fountain_square",
+      "page_role": "afterglow",
+      "page_turn": "また、あした。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Mina",
+            "Gen"
+          ],
+          "location": "fountain_square",
+          "action": "Wide eye-level evening view of the fountain square: lanterns strung overhead, adults and children gathered at the rim looking up at the glowing whale mosaic, Mina and Gen seated on the low bench beside it; exactly two main people.",
+          "background": "A town square with a stone fountain: the fountain's back wall covered in a great mosaic of a whale, tiled paving, a low bench, houses around. Evening lanterns strung overhead, a crowd at the rim.",
+          "emotion": "the unveiling",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "よる。まちの ひとが、くじらを みに きた。",
+              "text_zh": "晚上。镇上的人都来看鲸鱼。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm lantern strings, cool blue mosaic glow, silver water.",
+          "composition": "The fountain at the center, the bench with the two at the right, the crowd small at the left."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Gen"
+          ],
+          "location": "fountain_square",
+          "action": "Close-up from above of Gen's hands resting on his knees, a single blue tile turning between his thumb and forefinger, his loupe lying in his lap.",
+          "background": "Gen's hands, the blue tile, the loupe in his lap.",
+          "emotion": "resting",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゲンは、もう めを つむっても わかる。",
+              "text_zh": "根叔闭着眼也知道了。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern light on the hands, soft shadow.",
+          "composition": "The hands and tile at the center, the lap below, the bench edge at the top."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Mina"
+          ],
+          "location": "fountain_square",
+          "action": "Detail of a small section of the whale mosaic: a single bright sea-blue tile from the beach set among the others, catching the lantern light differently from its neighbors.",
+          "background": "The mosaic section, one bright sea-blue tile, lantern glint.",
+          "emotion": "one bright tile",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "うみの いろだけ、ひときわ ひかる。",
+              "text_zh": "只有海的颜色，格外亮。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Lantern light catching the one bright tile, the rest in soft shadow.",
+          "composition": "The bright tile at the center, the grid of tesserae around it."
+        },
+        {
+          "id": "p06_04",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Mina",
+            "Gen"
+          ],
+          "location": "fountain_square",
+          "action": "One single scene only, close two-person view: Mina the girl apprentice and Gen the old mosaicist sit side by side on the stone bench seen from the knees up, both faces tilted up in wonder toward a soft blue glow from above, his white beard and loupe catching the light, her short dark hair and blue dust smudge, warm lantern light from below, dark starry night behind them; exactly two people, no collage, no stacked scenes, no split view, no inset picture.",
+          "background": "The stone bench in the fountain square at night, dark starry sky and a soft blue mosaic glow from above.",
+          "emotion": "good night",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ちがう あおが、ひとつの うみに なった。",
+              "text_zh": "不同的蓝，拼成了一片海。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant blue mosaic glow from above, warm lantern light from below.",
+          "composition": "The two seated side by side at the center, Gen at the right, Mina at the left, the blue glow from the top edge."
+        }
+      ]
+    }
+  ]
+}

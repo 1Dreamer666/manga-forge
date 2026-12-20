@@ -1,0 +1,723 @@
+{
+  "work_id": "shadow_crane",
+  "title_jp": "かげの つる",
+  "title_zh": "影鹤",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "stage",
+      "page_role": "hook",
+      "page_turn": "かげが、ぬけた。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Tsuru",
+            "Ji"
+          ],
+          "location": "stage",
+          "action": "Wide low-angle view of a small shadow-puppet stage: on the glowing cloth screen the amber crane puppet dances with wings spread, its jointed neck arched; behind the screen the old player Ji sits in silhouette holding the bamboo rods, the oil lamp guttering low; rows of children's heads in silhouette at the bottom edge.",
+          "background": "A small shadow-puppet stage in a village hall: a taut cloth screen lit from behind by an oil lamp, bamboo rods, a stool, carved wooden top edge of the stage, rows of small seated children in silhouette.",
+          "emotion": "the show",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "まよなか。ジイの あかりが、いまにも きえそう。",
+              "text_zh": "深夜。老爷爷的灯，眼看就要熄了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm amber lamp light through the cloth, deep indigo shadows, the lamp flame small and low.",
+          "composition": "The crane large on the screen at the center, the old man's silhouette behind at the right, the lamp glow at the lower right, children's heads along the bottom."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Tsuru"
+          ],
+          "location": "stage",
+          "action": "Close-up of the crane's shadow on the cloth: translucent amber neck and head, the red crown deep vermilion, the eye a cut jewel hole, the screen weave visible through it.",
+          "background": "The amber crane head and neck, red crown, cut eye, cloth weave.",
+          "emotion": "proud",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ツルは、まいばん おどる かげ。",
+              "text_zh": "小鹤，是每晚起舞的影子。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber glow from behind, fine cloth texture, soft darkening at the edges.",
+          "composition": "The head and neck filling the frame, the crown at the upper center."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "stage",
+          "action": "Detail of the oil lamp behind the screen: the wick nearly dry, the flame shrinking to a blue bead, a thin thread of smoke rising, the bamboo rods resting across a small pot.",
+          "background": "The dying oil lamp, blue bead of flame, smoke thread, bamboo rods.",
+          "emotion": "the lamp",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あぶらが、のこり わずか。",
+              "text_zh": "灯油，只剩一点点。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "A small blue-orange flame, deep amber shadow around.",
+          "composition": "The lamp at the center, the smoke rising to the upper left, rods diagonal at the lower right."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Tsuru"
+          ],
+          "location": "stage",
+          "action": "Medium low view: the crane's shadow peels off the cloth screen and steps out into the dark hall, one long wing stretched, the bamboo rods dropping slack behind it; the screen dimming as the lamp sputters.",
+          "background": "The crane shadow stepping off the screen, slack rods, the dimming screen.",
+          "emotion": "escaping",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふらり。かげが、スクリーンから おりてきた。",
+              "text_zh": "飘忽一下。影子，从幕布上走了下来。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "The screen glow behind, deep blue dark in the hall ahead, the crane rimmed in amber.",
+          "composition": "The crane at the upper right stepping off, the dark hall opening to the left, the screen at the right edge."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "snow_lane",
+      "page_role": "action",
+      "page_turn": "まって。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Tsuru",
+            "Rin"
+          ],
+          "location": "snow_lane",
+          "action": "Wide eye-level view of a snowy village lane at night: the crane's shadow glides low across the snow from the right toward the roofs, and Rin the little girl in the padded indigo coat runs after it from the left swinging her round paper lantern, snow falling; exactly two figures.",
+          "background": "A snowy village lane at night: low tiled roofs, a wooden fence, snow falling, warm window squares, a well and a pine.",
+          "emotion": "the chase begins",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゆきの みちを、かげが とんでいく。",
+              "text_zh": "影在雪路上飞。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold indigo snow night, warm amber glow of the lantern, the shadow a dark amber-edged silhouette.",
+          "composition": "The crane shadow at the upper center gliding left, the girl small at the lower left running right, tiled roofs behind."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rin"
+          ],
+          "location": "snow_lane",
+          "action": "Close-up of Rin's face under her fur-trimmed hood: eyes wide and bright, cheeks red with cold, the lantern's warm light on her chin, snowflakes on her lashes.",
+          "background": "The girl's bright face, fur hood, lantern glow, snowflakes.",
+          "emotion": "wonder",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "かげだ！まって！",
+              "text_zh": "是影子！等等！",
+              "pos": [
+                0.6,
+                0.12
+              ],
+              "size": 0.82,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern glow from below, cold blue snow light above.",
+          "composition": "The face at the center, the lantern glow at the lower right, falling snowflakes."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [
+            "Rin"
+          ],
+          "location": "snow_lane",
+          "action": "Detail of Rin's mittened hand holding up the round paper lantern, its ribs visible, a moth-like pattern of warm light on the snow beneath, small footprints behind.",
+          "background": "The mitten, the round paper lantern, its ribs, footprints.",
+          "emotion": "the lantern",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ちいさな てのひらの ひかり。",
+              "text_zh": "小小手心里的一点光。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber lantern light on white snow, cool blue at the edges.",
+          "composition": "The lantern at the center, the mitten below, footprints trailing to the lower left."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Tsuru",
+            "Rin"
+          ],
+          "location": "snow_lane",
+          "action": "Medium low view: the crane's shadow sweeps up over a tiled roof edge, wings wide, while Rin runs below with the lantern raised high, her coat flapping, snow swirling left; exactly two figures.",
+          "background": "The crane shadow over the roof, the running girl, raised lantern, swirling snow.",
+          "emotion": "running",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "リンは、あとを おった。",
+              "text_zh": "小凛追了上去。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold indigo with warm lantern streak, shadow edges glowing amber.",
+          "composition": "The crane at the upper left over the roof, the girl at the lower right running left, snow sweeping."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "pine_wall",
+      "page_role": "escalate",
+      "page_turn": "ちぎれそう。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Tsuru",
+            "Rin"
+          ],
+          "location": "pine_wall",
+          "action": "Wide eye-level view of a snowy wall by a pine tree: a gust bends the pine and drives snow sideways to the left; the crane's shadow stretches thin at the edges as it struggles against the wind, Rin braced against the gust with her lantern, exactly two figures.",
+          "background": "A snowy wall by a pine tree: heavy snow on the branches, a paper banner caught in the tree, long wall shadows, wind-blown snow.",
+          "emotion": "the wind",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かぜが、ふきだした。",
+              "text_zh": "起风了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold blue wind-torn night, the lantern's amber flickering, long shadows on the wall.",
+          "composition": "The pine at the right bending left, the crane shadow at the center thinning, the girl small at the lower left."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "pine_wall",
+          "action": "Detail of the crane's shadow wing catching on the branch of the pine: the translucent amber wing stretching and fraying like thin paper, snow shaken loose, wind streaks.",
+          "background": "The wing caught on a pine branch, fraying amber edge, falling snow, wind streaks.",
+          "emotion": "torn",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "つばさが、えだに ひっかかった。",
+              "text_zh": "翅膀挂在了树枝上。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cold indigo with the amber wing glowing faintly, snow bright.",
+          "composition": "The branch diagonal, the wing at the center caught, snow falling lower left."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rin"
+          ],
+          "location": "pine_wall",
+          "action": "Close-up of Rin's worried face tilted up into the wind: snow on her hood, eyes squinting, lantern flame bent sideways.",
+          "background": "The worried face, snow on the hood, squinting eyes, bent flame.",
+          "emotion": "worry",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "こわれちゃう。",
+              "text_zh": "会坏的。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82,
+              "tail": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold blue on the hood, warm lantern glow on the chin.",
+          "composition": "The face at the center, the lantern flame at the lower left."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Tsuru",
+            "Rin"
+          ],
+          "location": "pine_wall",
+          "action": "Medium low view: Rin reaches up with both arms and lifts the lantern high to the caught shadow, its amber edges flaring back to full shape in the light, the pine leaning over them; exactly two figures.",
+          "background": "The girl lifting the lantern high, the shadow flaring back, the leaning pine.",
+          "emotion": "lifting",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "リンは、ランタンを たかく さしあげた。",
+              "text_zh": "小凛把灯笼高高举起。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Strong warm amber from the raised lantern on the shadow, cold blue beyond.",
+          "composition": "The girl at the lower right arms up, the lantern at the center, the crane shadow above it."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "eaves",
+      "page_role": "quiet",
+      "page_turn": "あさが、くる。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Tsuru",
+            "Rin"
+          ],
+          "location": "eaves",
+          "action": "Wide eye-level view under a temple eave: snow beyond, icicles hanging from the rafters, the crane's shadow resting on the broad plaster wall beside Rin who sits hugging the lantern, exactly two figures.",
+          "background": "Under a temple eave: wooden rafters, hanging icicles, a broad plaster wall glowing faintly in lantern light, snow beyond.",
+          "emotion": "shelter",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おてらの ひさしの したは、しずか。",
+              "text_zh": "寺院屋檐下，很安静。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Dim lantern amber on the wall, cold blue snow light at the edges, icicles glittering.",
+          "composition": "The rafters across the top, the shadow and the girl at the lower center, snow beyond at the left."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Tsuru"
+          ],
+          "location": "eaves",
+          "action": "Close-up from above of the crane's shadow on the plaster wall: its amber color faded to grey, the red crown pale, one wing still frayed, the wall's rough grain showing through.",
+          "background": "Faded crane shadow on rough plaster, pale crown, frayed wing.",
+          "emotion": "fading",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かげは、だんだん うすくなっていく。",
+              "text_zh": "影，越来越淡。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Very faint amber, grey-blue shadow, lantern glow at one edge.",
+          "composition": "The crane shadow at the center, the wall grain visible, a bright wall corner at the right."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Rin"
+          ],
+          "location": "eaves",
+          "action": "Detail of Rin's cupped mittens around the lantern, blowing gently on the flame, the lantern's round ribs bright, a tiny moth of light on the wall beside the shadow.",
+          "background": "Cupped mittens, the lantern ribs, gentle breath, a small light on the wall.",
+          "emotion": "tending",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふう、ふう。",
+              "text_zh": "呼——呼——",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.86
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber from the lantern at the center, cold shadow around.",
+          "composition": "The lantern at the center, the mittens on either side, the wall shadow at the upper right."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Tsuru"
+          ],
+          "location": "eaves",
+          "action": "Close-up of the crane's shadow head turning to Rin, its cut eye brightening, the faded amber warming back along the neck.",
+          "background": "The crane shadow head turning, bright eye, amber returning.",
+          "emotion": "brightening",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かげは、もういちど いろを とりもどした。",
+              "text_zh": "影，又有了颜色。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber returning from the left, cool blue on the right.",
+          "composition": "The crane's head and neck at the center turned left, the warm light edge at the left."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "stage",
+      "page_role": "climax",
+      "page_turn": "ともった。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Rin",
+            "Ji"
+          ],
+          "location": "stage",
+          "action": "Wide low-angle hero view inside a completely empty hall at dawn, no audience and no children anywhere: the screen gone dark, Ji slumped small beside the dead lamp at the right, while Rin bursts in at the open door at the left holding her lantern high, snow blowing off her coat; exactly two people in the whole frame.",
+          "background": "An empty village hall at dawn: a dark cloth screen, an unlit oil lamp on a stool, rows of empty benches, pale snow light at the open door.",
+          "emotion": "the return",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ。リンは、ホールへ かけもどった。",
+              "text_zh": "清晨。小凛跑回了戏棚。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold pale dawn from the left, the lantern the only warm light, the screen dark grey.",
+          "composition": "The girl at the left with the lantern, the old man and lamp at the right, the dark screen centered."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Rin"
+          ],
+          "location": "stage",
+          "action": "Close-up of Rin's determined face: breath smoking, snow melting on her hood, the lantern flame reflected in her eyes.",
+          "background": "The determined face, breath smoke, melting snow, flame in the eyes.",
+          "emotion": "resolve",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "リンは、ランタンを ランプに かざした。",
+              "text_zh": "小凛把灯笼凑到油灯上。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm flame light from below, pale dawn behind.",
+          "composition": "The face at the center, the lantern glow at the lower center."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "stage",
+          "action": "Detail of the lantern's flame touching the oil lamp's wick: a bright spark blooming, the new flame rising, the cloth screen beginning to glow amber from behind.",
+          "background": "Lantern flame touching the wick, spark blooming, new flame, screen glowing.",
+          "emotion": "the spark",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ぼっ。ひが、ついた。",
+              "text_zh": "噗。灯，亮了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "A blooming bright flame at the center, amber spreading across the cloth.",
+          "composition": "The wick at the center, the spark around it, the screen glow at the right."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Tsuru",
+            "Rin",
+            "Ji"
+          ],
+          "location": "stage",
+          "action": "Wide eye-level view of the empty hall, no audience and no children anywhere: the cloth screen blazes amber again and the crane's shadow leaps back onto it with wings wide, while Rin at the left and Ji at the right stand watching; exactly one crane shadow and two people.",
+          "background": "An empty village hall: the cloth screen blazing amber, empty benches in front, no one else present.",
+          "emotion": "back on the screen",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かげが、まくに もどった。",
+              "text_zh": "影子，回到了幕布上。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 3,
+          "lighting": "Rich amber glow filling the hall from the screen, warm highlights on both faces.",
+          "composition": "The crane shadow large at the center of the screen, Rin at the left, Ji at the right, the lamp glowing below."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "stage",
+      "page_role": "afterglow",
+      "page_turn": "また あした。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Tsuru",
+            "Rin",
+            "Ji"
+          ],
+          "location": "stage",
+          "action": "Wide eye-level view of the hall that evening: the screen glowing amber, the crane's shadow dancing with a small girl's shadow on the screen, Ji seated behind holding the rods, rows of children watching; one crane shadow, one girl's shadow, one old man.",
+          "background": "A small shadow-puppet stage in a village hall: a taut cloth screen lit from behind by an oil lamp, bamboo rods, a stool, carved wooden top edge of the stage, rows of small seated children in silhouette. Evening, the screen full of warm light.",
+          "emotion": "the new show",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "よる。あたらしい おどりが はじまった。",
+              "text_zh": "晚上。新的舞开始了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 3,
+          "lighting": "Warm amber screen light across the hall, indigo shadows, children's heads rimmed in gold.",
+          "composition": "The screen at the center with two shadows dancing, Ji behind at the right, children along the bottom."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Rin"
+          ],
+          "location": "stage",
+          "action": "Close-up from above of Rin seated in the front row, her paper lantern on her lap unlit, her face lit by the screen, smiling up.",
+          "background": "Rin's smiling face lit by the screen, unlit lantern on her lap.",
+          "emotion": "happy",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "リンは、いちばん まえで みていた。",
+              "text_zh": "小凛坐在最前面看。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber from the screen above, soft indigo around.",
+          "composition": "The face at the center turned up, the lantern at the lower left."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "stage",
+          "action": "Detail of Ji's thin hands on the bamboo rods behind the screen: the lamp flame steady and full, amber light through the cloth, the crane's shadow leg stepping at the edge.",
+          "background": "Ji's hands on the rods, steady lamp flame, amber cloth glow, the shadow leg.",
+          "emotion": "the old hands",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ジイの ては、まだ つよい。",
+              "text_zh": "老爷爷的手，还很有力。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm amber from the lamp at the center, hands in silhouette with rim light.",
+          "composition": "The hands and rods at the center, the lamp glow at the right, the shadow leg at the left."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Tsuru",
+            "Rin",
+            "Ji"
+          ],
+          "location": "stage",
+          "action": "Big warm final wide panel: the hall at night seen from the back row, the bright screen with the crane and the girl's shadow dancing together, Ji's silhouette behind, children's heads in a row, snow falling outside the open door at the right; one crane shadow, one girl's shadow, one old man.",
+          "background": "A small shadow-puppet stage in a village hall: a taut cloth screen lit from behind by an oil lamp, bamboo rods, a stool, carved wooden top edge of the stage, rows of small seated children in silhouette. Night, snow at the open door, the screen blazing.",
+          "emotion": "good night",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かげは、あかりを わすれない。",
+              "text_zh": "影子，不会忘记光。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 3,
+          "lighting": "Radiant amber screen light, cold indigo snow at the door edge, warm rim on every head.",
+          "composition": "The screen bright at the center-left, the door's snow at the right edge, the audience heads across the bottom."
+        }
+      ]
+    }
+  ]
+}

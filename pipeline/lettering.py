@@ -133,6 +133,20 @@ def wrap_vertical(text: str, max_chars: int) -> list[str]:
                 end -= 1
             cols.append(para[i:end])
             i = end
+    # avoid a lonely 1-2 character tail column (rebalance with the previous column);
+    # only safe within a single paragraph, since newlines are hard breaks
+    if "\n" not in text and len(cols) >= 2 and 0 < len(cols[-1]) <= 2:
+        prev = cols[-2]
+        if len(prev) >= 3:
+            cut = min(len(prev) - 2, max(1, (len(prev) - len(cols[-1])) // 2))
+            for j in range(cut, 0, -1):
+                cand = prev[-j:]
+                if prev[-j - 1].isascii() and prev[-j - 1].isalnum():
+                    continue
+                if cand[0].isascii() and cand[0].isalnum() and cand[0].isdigit():
+                    continue
+                cols[-2], cols[-1] = prev[:-j], prev[-j:] + cols[-1]
+                break
     return cols
 
 

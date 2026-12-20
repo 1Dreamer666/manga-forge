@@ -1,0 +1,46 @@
+{
+  "characters": {
+    "Tsuru": {
+      "name_jp": "ツル",
+      "name_zh": "小鹤",
+      "appearance": "Tsuru, a shadow-puppet crane made of translucent amber leather with jointed wings and neck, a red crown, long thin legs and pierced feather patterns",
+      "personality": "proud and light-footed; it dances best when someone is watching",
+      "sheet_prompt": "Shadow-puppet picture-book character study, one single character only: a crane puppet made of translucent amber-dyed leather with jointed wings and neck, a red crown, long thin legs and ornate pierced feather patterns; backlit on a warm cloth screen, visible screen weave, thin bamboo control rods, deep indigo shadows, amber vermilion and jade palette, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Rin": {
+      "name_jp": "リン",
+      "name_zh": "小凛",
+      "appearance": "Rin, a small girl in a padded indigo winter coat with a fur-trimmed hood, carrying a round paper lantern",
+      "personality": "curious and stubborn; she follows any light to see where it goes",
+      "sheet_prompt": "Shadow-puppet picture-book character study, one single character only: a small girl in a padded indigo winter coat with a fur-trimmed hood holding a round paper lantern; backlit on a warm cloth screen, visible screen weave, translucent dye colors, thin bamboo rods, deep indigo shadows, amber vermilion and jade palette, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Ji": {
+      "name_jp": "ジイ",
+      "name_zh": "老爷爷",
+      "appearance": "Ji, a bent old shadow player with a cloth cap and thin hands, seen mostly as a silhouette behind the lamp",
+      "personality": "quiet and half-blind; he has played the crane every winter for fifty years",
+      "sheet_prompt": "Shadow-puppet picture-book character study, one single character only: a bent old man with a cloth cap and thin nimble hands, a dark silhouette with a few warm translucent highlights; backlit on a warm cloth screen, visible screen weave, deep indigo shadows, amber and vermilion palette, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "stage": {
+      "description": "A small shadow-puppet stage in a village hall: a taut cloth screen lit from behind by an oil lamp, bamboo rods, a stool, carved wooden top edge of the stage, rows of small seated children in silhouette",
+      "prompt": ""
+    },
+    "snow_lane": {
+      "description": "A snowy village lane at night: low tiled roofs, a wooden fence, snow falling, warm window squares, a well and a pine",
+      "prompt": ""
+    },
+    "pine_wall": {
+      "description": "A snowy wall by a pine tree: heavy snow on the branches, a paper banner caught in the tree, long wall shadows, wind-blown snow",
+      "prompt": ""
+    },
+    "eaves": {
+      "description": "Under a temple eave: wooden rafters, hanging icicles, a broad plaster wall glowing faintly in lantern light, snow beyond",
+      "prompt": ""
+    }
+  }
+}
