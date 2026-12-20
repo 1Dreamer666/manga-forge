@@ -1,0 +1,46 @@
+{
+  "characters": {
+    "Hachi": {
+      "name_jp": "ハチ",
+      "name_zh": "小蜜",
+      "appearance": "Hachi, a small worker bee with a fluffy golden thorax, a striped amber-and-brown abdomen, four translucent wings, big shiny compound eyes and two curled antennae",
+      "personality": "eager, wobbly and brave; she cannot dance straight yet, but she never gives up",
+      "sheet_prompt": "Quilled paper filigree picture-book character study, one single character only: a small bee with a fluffy golden thorax, a striped amber-and-brown abdomen, translucent wings and two curled antennae; tightly coiled strips of colored paper standing on edge, visible coil spirals and paper edges, layered depth with soft shadows on a cream board ground, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Granny": {
+      "name_jp": "おばあちゃんバチ",
+      "name_zh": "蜂奶奶",
+      "appearance": "Granny Bee, a big round elder bee with a silver-furred thorax, a tiny knitted honey-gold shawl, half-closed kind eyes and short dry wings",
+      "personality": "patient and warm; teaches by example, and never scolds a clumsy dancer",
+      "sheet_prompt": "Quilled paper filigree picture-book character study, one single character only: a big round elder bee with a silver-furred thorax, a tiny knitted honey-gold shawl, kind half-closed eyes and short wings; tightly coiled strips of colored paper standing on edge, visible coil spirals and paper edges, layered depth with soft shadows on a cream board ground, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Ten": {
+      "name_jp": "テン",
+      "name_zh": "点点",
+      "appearance": "Ten, a round ladybug with a glossy red dome shell, seven black spots, a small black head with two short antennae and six thin legs",
+      "personality": "calm and practical; small, but steady in a crisis",
+      "sheet_prompt": "Quilled paper filigree picture-book character study, one single character only: a round ladybug with a glossy red dome shell, seven black spots, a small black head with two short antennae and six thin legs; tightly coiled strips of colored paper standing on edge, visible coil spirals and paper edges, layered depth with soft shadows on a cream board ground, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "hive_interior": {
+      "description": "Inside a beehive: walls of golden hexagonal wax cells, a smooth dance floor of wax, amber honey glinting in the light shafts from the entrance, dust motes drifting",
+      "prompt": ""
+    },
+    "flower_meadow": {
+      "description": "A spring flower meadow seen from bee height: giant daisies and sunflowers swaying like towers, clover, poppies, grass bending in the wind, soft hills far away",
+      "prompt": ""
+    },
+    "fog_garden": {
+      "description": "The meadow swallowed by fog: white mist between the stalks, dewy spiderwebs strung between reeds, everything soft and pale, drops beading on every leaf",
+      "prompt": ""
+    },
+    "under_leaf": {
+      "description": "Under a big leaf: a green ceiling above, the fog beading on its edge, soft moss below, the pale blue-grey garden beyond",
+      "prompt": ""
+    }
+  }
+}

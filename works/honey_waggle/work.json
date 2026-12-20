@@ -1,0 +1,73 @@
+{
+  "work_id": "honey_waggle",
+  "title_jp": "はちの おどり",
+  "title_zh": "蜜蜂的舞",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a quilled paper filigree picture-book illustration, tightly coiled and shaped strips of colored paper standing on edge, visible coil spirals and paper edges, layered depth with soft shadows on a cream board ground; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, oil painting impasto, watercolor wash, linocut, batik, paper collage, chalk pastel, embroidery, clean digital lineart, smooth gradient shading, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: quilled paper filigree picture-book look, coiled paper strips standing on edge, visible spirals and paper edges, layered depth and soft shadows on cream board, honey-gold/amber/leaf-green palette, flat hand-made shapes with small paper details, lively hand-made motion with explicit direction of bodies, wings, pollen and fog",
+  "cast_axis": "Hachi is the small worker bee with the fluffy golden thorax and striped abdomen; Granny Bee is the big round elder with the knitted shawl; Ten is the round seven-spotted ladybug. The wind blows from right to left outdoors. Hachi always flies, reaches and dances in the direction she moves. Recurring props: the waggle dance, the honeycomb floor, the pollen baskets, the dew. The palette moves from hive gold to fog grey to sunrise peach.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color quilling one-shot designed around motion and shot continuity (rubric dimension 8). A little bee cannot dance the waggle dance straight. Sent out to gather pollen, she loses the meadow in the fog and gets caught in a dewy spiderweb. A calm ladybug under a leaf helps her think: she waggles her abdomen until the overstretched strand snaps, and tumbles free. At sunrise she lands back at the hive and finally dances the true direction of the sunflower field - her clumsy dance made honest by having lived it. Insect-scale adventure; hive-to-fog-to-sunrise color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Quilled paper filigree picture-book cover illustration on a cream board ground: Hachi the small bee hovers above a giant quilled sunflower, her pollen baskets golden, dew drops on her wings; Granny Bee's round silhouette and the honeycomb glow below; tightly coiled strips of colored paper standing on edge with visible spirals and paper edges, layered depth with soft shadows, honey-gold, amber, leaf-green and cream palette, completely blank empty cream sky across the top third for the title lettering, no text, no letters, no stitched or coiled words, no monogram, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, coiled letters, paper words, monogram, signature, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 12200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A quilled paper filigree picture-book close-up of {who}",
+    "medium": "A quilled paper filigree picture-book illustration of {who}",
+    "wide": "A wide quilled paper filigree picture-book illustration of {who}",
+    "reaction": "A quilled paper filigree picture-book expression portrait of {who}",
+    "detail": "A quilled paper filigree picture-book detail illustration of {who}",
+    "insert": "A quilled paper filigree picture-book detail illustration of {who}",
+    "splash": "A quilled paper filigree picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a quilled paper filigree picture-book illustration: tightly coiled and shaped strips of colored paper standing on edge, visible coil spirals and paper edges, layered depth with soft shadows on a cream board ground, honey-gold, amber, leaf-green and cream palette, flat hand-made shapes with small paper details; hand-made and tactile, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Hive-to-meadow light: golden honeycomb glow, then pale fog grey, then peach sunrise.",
+  "afterword_jp": "『はちの おどり』を よんでいただき、ありがとうございます。\nうまく おどれなくても、とんだ みちは むだに なりません。\nからだが おぼえた ことは、いつか ちゃんと おどりに なります。",
+  "afterword_zh": "感谢阅读《蜜蜂的舞》。\n跳得不好也没关系，飞过的路不会白费。\n身体记住的事，总有一天会变成真正的舞。"
+}

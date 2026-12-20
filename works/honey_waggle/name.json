@@ -1,0 +1,730 @@
+{
+  "work_id": "honey_waggle",
+  "title_jp": "はちの おどり",
+  "title_zh": "蜜蜂的舞",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "hive_interior",
+      "page_role": "hook",
+      "page_turn": "うまく おどれない。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Hachi",
+            "Granny"
+          ],
+          "location": "hive_interior",
+          "action": "Wide low-angle view inside the honeycomb hall: Granny Bee stands at the center of the wax dance floor with her tiny shawl, one front leg raised in a dance step, while Hachi the small fluffy bee stands at the floor's edge with drooping antennae, the golden hexagon cells rising in walls around exactly these two bees, honey glinting.",
+          "background": "Inside a beehive: walls of golden hexagonal wax cells, a smooth dance floor of wax, amber honey glinting in the light shafts from the entrance, dust motes drifting.",
+          "emotion": "the lesson",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "はちは、はねの かわりに おどりで はなす。",
+              "text_zh": "蜜蜂不用翅膀，用舞来“说话”。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm golden light shafts from the entrance at the right, honey glow, soft shadow under the floor edge.",
+          "composition": "Granny large at the center-right, Hachi small at the left edge, the hexagonal wall behind, light shaft diagonal."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hachi"
+          ],
+          "location": "hive_interior",
+          "action": "Close-up of Hachi's face: fuzzy golden fur, two big shiny compound eyes, antennae drooping, her tiny mouth in a worried line; a drop of honey glints behind her.",
+          "background": "The worried bee face, drooping antennae, honey glint.",
+          "emotion": "clumsy",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "ぐるぐる まわると、あしが ごちゃごちゃ。",
+              "text_zh": "一绕圈，脚就乱成一团。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8,
+              "tail": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm honey light from the left, soft shadow on the right.",
+          "composition": "The face filling the frame turned slightly right, one antenna crossing the eye line, honey bokeh behind."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "hive_interior",
+          "action": "Detail of the wax dance floor: six tiny bee feet in a tangle of steps, curved arrow marks pressed into the golden wax pointing right, a thin thread of honey pooling at the edge.",
+          "background": "Six tangled feet, wax arrows, honey pooling.",
+          "emotion": "the tangle",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "八の字が、まるに なっちゃう。",
+              "text_zh": "八字舞，变成了团圆转。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Golden wax glow, the feet in warm light, honey edge glistening.",
+          "composition": "The feet at the center in a knot, arrows curving to the right, honey pool at the lower left."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Hachi",
+            "Granny"
+          ],
+          "location": "hive_interior",
+          "action": "Medium low view at the hive entrance: Granny Bee holds Hachi's cheeks in both front legs, her round face kindly; the entrance opening glows with morning light, Hachi's wings half spread ready to go, exactly two bees.",
+          "background": "Granny's paws on Hachi's cheeks, the glowing entrance, spread wings.",
+          "emotion": "encouraged",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "だいじょうぶ。とんだ ぶんだけ、おどれる。",
+              "text_zh": "没关系。飞过的路，都会变成舞。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.8,
+              "tail": [
+                0.48,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Bright morning light from the entrance at the right, warm hive interior behind.",
+          "composition": "The two bees at the center, Granny at the right holding Hachi's cheeks, the entrance light behind them."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "flower_meadow",
+      "page_role": "action",
+      "page_turn": "はなの うみへ。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Hachi"
+          ],
+          "location": "flower_meadow",
+          "action": "Wide eye-level view from bee height over a spring meadow: giant daisies and sunflowers sway like towers, Hachi the small fluffy bee flies across the frame from right to left, her wings a blur, the wind bending the grass to the left, soft hills far away, exactly one bee in the sky.",
+          "background": "A spring flower meadow seen from bee height: giant daisies and sunflowers swaying like towers, clover, poppies, grass bending in the wind, soft hills far away.",
+          "emotion": "first flight",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "はなの うみを、ひとりで とぶ。",
+              "text_zh": "独自飞进花海。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright spring sun from the right, petals glowing, long cool shadows among the stems.",
+          "composition": "The bee small at the upper right flying left, the sunflower towers rising from the lower edge, hills at the left horizon."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hachi"
+          ],
+          "location": "flower_meadow",
+          "action": "Close-up of Hachi's face in the wind: antennae swept back, cheeks puffed, eyes wide with joy, a pollen mote stuck to her nose.",
+          "background": "The joyful bee face, swept antennae, pollen mote.",
+          "emotion": "joy",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "わあ。",
+              "text_zh": "哇。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm sunlight on the fur from the right, blue sky reflections at the left.",
+          "composition": "The face filling the frame turned left, motion streaks of petals behind."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Hachi"
+          ],
+          "location": "flower_meadow",
+          "action": "Detail of Hachi's hind legs dusted thick with golden pollen: the baskets packed, a sunflower's seed spiral behind, a few pollen grains falling to the left.",
+          "background": "Pollen-packed legs, seed spiral, falling grains.",
+          "emotion": "pollen",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "だんだん、はこが いっぱい。",
+              "text_zh": "花粉篮，渐渐满了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Golden sun on the pollen, deep brown shadow in the seed spiral.",
+          "composition": "The legs at the center, the spiral behind, grains drifting left."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Hachi"
+          ],
+          "location": "flower_meadow",
+          "action": "Medium low view: Hachi spins in a cloud of pollen above a poppy, petals cupping around her, pollen motes swirling to the left, her wings a happy blur.",
+          "background": "Spinning bee, pollen cloud, poppy petals, swirling motes.",
+          "emotion": "delight",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "くるり、くるり。",
+              "text_zh": "转呀，转呀。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm backlight through the poppy petals, the pollen cloud gold.",
+          "composition": "The bee at the upper center, the poppy cup below, the pollen cloud sweeping left."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "fog_garden",
+      "page_role": "escalate",
+      "page_turn": "まいご。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Hachi"
+          ],
+          "location": "fog_garden",
+          "action": "Wide eye-level view as fog rolls over the meadow: white mist swallowing the flowers one by one from the left, Hachi small in the middle hovering, antennae searching, the pale stalks fading into grey, exactly one bee.",
+          "background": "The meadow swallowed by fog: white mist between the stalks, dewy spiderwebs strung between reeds, everything soft and pale, drops beading on every leaf.",
+          "emotion": "the fog",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "きりが でて、はなが きえた。",
+              "text_zh": "雾升起，花不见了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft flat fog light, no shadows, a faint warm patch where the bee hovers.",
+          "composition": "The bee at the center small, the fog bank rolling in from the left, reeds fading at the right."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "fog_garden",
+          "action": "Detail of a dew bead sliding along Hachi's wing edge: the membrane veins visible, fog droplets on the fuzz, the grey garden blurred behind.",
+          "background": "Wing edge, dew bead, membrane veins, fog droplets.",
+          "emotion": "heavy air",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "つばさが、しめって おもい。",
+              "text_zh": "翅膀湿了，好重。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Pale fog light, the dew bead catching a single highlight.",
+          "composition": "The wing diagonal across the frame, the bead at the center, fog bokeh behind."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hachi"
+          ],
+          "location": "fog_garden",
+          "action": "Close-up of Hachi's frightened face: eyes huge, antennae flat, a strand of spider silk catching her leg, fog behind her.",
+          "background": "Frightened face, flat antennae, silk strand on the leg.",
+          "emotion": "caught",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あっ、くっついた。",
+              "text_zh": "啊，被黏住了。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Pale grey fog, a thread glint from the left.",
+          "composition": "The face at the center, the leg at the lower right with the silk strand, fog bokeh."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Hachi"
+          ],
+          "location": "fog_garden",
+          "action": "Medium low view: Hachi caught in a dewy spiderweb strung between two reeds, threads glistening, her wings stuck, the fog behind, exactly one bee.",
+          "background": "The bee in the web, glistening threads, reeds, fog.",
+          "emotion": "stuck",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "もがけば もがくほど、からまる。",
+              "text_zh": "越挣扎，缠得越紧。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dew highlights on the web, flat fog light, the bee's warm gold the only color.",
+          "composition": "The web filling the frame, the bee at the center, reeds vertical at both edges."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "under_leaf",
+      "page_role": "quiet",
+      "page_turn": "おどって、ゆらして。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Hachi",
+            "Ten"
+          ],
+          "location": "under_leaf",
+          "action": "Wide eye-level view under a big leaf: Ten the round ladybug sits drying her wings on the moss, while Hachi hangs in the web beside her, the leaf's edge beaded with fog, exactly the ladybug and the bee.",
+          "background": "Under a big leaf: a green ceiling above, the fog beading on its edge, soft moss below, the pale blue-grey garden beyond.",
+          "emotion": "a quiet helper",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "はっぱの したに、てんとうむしが いた。",
+              "text_zh": "叶子底下，有只瓢虫。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Soft green shade from the leaf above, a pale fog glow at the edges.",
+          "composition": "The ladybug at the lower right on the moss, the bee at the upper left in the web, the leaf edge across the top."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Ten"
+          ],
+          "location": "under_leaf",
+          "action": "Close-up from above of Ten's calm round face: the glossy red dome, black spots, tiny antennae, six thin legs folded neatly.",
+          "background": "The ladybug's calm face, dome, spots, folded legs.",
+          "emotion": "calm",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あわてない、あわてない。",
+              "text_zh": "不慌，不慌。",
+              "pos": [
+                0.6,
+                0.14
+              ],
+              "size": 0.8,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft green-grey shade, one highlight on the dome.",
+          "composition": "The face at the center, the dome filling the upper half, the moss below."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Hachi",
+            "Ten"
+          ],
+          "location": "under_leaf",
+          "action": "Detail of Ten's little legs working at the web strand caught on Hachi's leg: the thread stretching under the pull, Hachi's fuzzy leg braced, a dew drop sliding off the strand.",
+          "background": "Ladybug legs, stretching thread, braced bee leg, sliding dew.",
+          "emotion": "steady work",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "すこしずつ、ほぐして いく。",
+              "text_zh": "一点一点，慢慢解开。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Soft shade, the thread glinting silver, the bee's gold leg warm.",
+          "composition": "The two legs and the thread at the center, the dew drop at the lower left."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hachi"
+          ],
+          "location": "under_leaf",
+          "action": "Close-up of Hachi listening: antennae perked, eyes moving to the side, a faint hum drawn as thin wavy lines in the fog behind her.",
+          "background": "The listening face, perked antennae, hum lines.",
+          "emotion": "listening",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "……おどれ。おどれば、ほどける。",
+              "text_zh": "……跳舞。跳舞，就能解开。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.8,
+              "tail": [
+                0.52,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Fog grey with a warm idea-glow on her face.",
+          "composition": "The face at the center turned right, the hum lines at the upper right."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "fog_garden",
+      "page_role": "climax",
+      "page_turn": "ぶちっ。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Hachi",
+            "Ten"
+          ],
+          "location": "fog_garden",
+          "action": "Wide low-angle hero view: the web shakes as Hachi waggles her abdomen in a desperate dance, Ten braces on the leaf edge below, the strands vibrating in rings, the fog tearing open above them with a pale break of light, exactly the bee and the ladybug.",
+          "background": "The meadow swallowed by fog: white mist between the stalks, dewy spiderwebs strung between reeds, everything soft and pale, drops beading on every leaf. A vibrating web, a tear of light in the fog.",
+          "emotion": "the dance",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ハチは、おどりはじめた。",
+              "text_zh": "小蜜开始跳舞。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Flat fog with a growing warm break at the top, dew sparks on the vibrating threads.",
+          "composition": "The bee at the upper center in the web, the ladybug small at the lower right, the light break at the top."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hachi"
+          ],
+          "location": "fog_garden",
+          "action": "Close-up of Hachi's determined face: abdomen mid-waggle, wings straining, eyes narrowed, a strand of silk across her cheek.",
+          "background": "Determined face, waggle, straining wings, silk across the cheek.",
+          "emotion": "determination",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いち、に、いち、に。",
+              "text_zh": "一、二、一、二。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm break light on one side, fog grey on the other.",
+          "composition": "The face filling the frame, the abdomen waggle hinted at the lower edge, silk diagonal."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "fog_garden",
+          "action": "Detail of the web strand snapping: frayed silk fibers, the broken end curling, a dew drop falling, the pale light behind.",
+          "background": "Frayed fibers, curling end, falling dew, pale light.",
+          "emotion": "the snap",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ぶちっ。",
+              "text_zh": "啪。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Backlit by the fog break, the fibers silver.",
+          "composition": "The snapped strand at the center, the dew drop at the lower right."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Hachi",
+            "Ten"
+          ],
+          "location": "fog_garden",
+          "action": "Wide eye-level view: Hachi tumbles free of the web with her wings catching the air, Ten cheering on the leaf below, the fog breaking with a warm hive-glow far at the left, exactly the bee and the ladybug.",
+          "background": "The meadow swallowed by fog: white mist between the stalks, dewy spiderwebs strung between reeds, everything soft and pale, drops beading on every leaf. The web torn, the fog opening, a warm glow far left.",
+          "emotion": "free",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "とべた。",
+              "text_zh": "飞起来了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.86
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm break light from the left, fog silver at the right.",
+          "composition": "The bee at the upper right tumbling up, the ladybug at the lower left, the glow at the far left."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "hive_interior",
+      "page_role": "afterglow",
+      "page_turn": "おどりの いみ。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Hachi",
+            "Granny"
+          ],
+          "location": "hive_interior",
+          "action": "Wide eye-level view at the hive entrance at sunrise: Granny Bee waits with her shawl, Hachi lands exhausted on the wax step, her pollen baskets full, the sky peach outside, exactly two bees.",
+          "background": "Inside a beehive: walls of golden hexagonal wax cells, a smooth dance floor of wax, amber honey glinting in the light shafts from the entrance, dust motes drifting. Sunrise peach outside the entrance.",
+          "emotion": "home",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ。ハチは、かえって きた。",
+              "text_zh": "清晨。小蜜回来了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Peach sunrise from the entrance, warm hive glow behind.",
+          "composition": "The entrance at the left, Granny waiting at the right, Hachi landing in the middle."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Granny"
+          ],
+          "location": "hive_interior",
+          "action": "Close-up low view of Granny's proud face: round cheeks, eyes crinkled, antennae tilted, the shawl fuzzy at her shoulders.",
+          "background": "The proud face, crinkled eyes, tilted antennae, shawl.",
+          "emotion": "proud",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おかえり。いい かおに なったね。",
+              "text_zh": "欢迎回来。你的脸，变好看了。",
+              "pos": [
+                0.6,
+                0.14
+              ],
+              "size": 0.8,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm honey light, soft shadow under the chin.",
+          "composition": "The face filling the frame, the shawl at the bottom edge."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "hive_interior",
+          "action": "Detail of the dance floor: honey arrows curving across the wax, a tiny foot mid-step, the lines glistening in the light.",
+          "background": "Honey arrows, tiny foot, glistening lines.",
+          "emotion": "the dance",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひだりへ、八の字。",
+              "text_zh": "向左，画八字。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm wax glow, the honey lines bright.",
+          "composition": "The arrows curving from the lower left to the upper right, the foot at the center."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Hachi",
+            "Granny"
+          ],
+          "location": "hive_interior",
+          "action": "One single scene only, inside the honeycomb hall, no second view and no collage: a close view of Hachi dancing on the wax floor, her striped abdomen mid-waggle, wings up, while Granny Bee watches proudly from the edge; the golden hexagon cells fill the background wall, exactly two bees.",
+          "background": "Inside a beehive: walls of golden hexagonal wax cells, a smooth dance floor of wax, amber honey glinting in the light shafts from the entrance, dust motes drifting. The sunflower meadow through the entrance arch.",
+          "emotion": "good morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おどりは、とんだ みちを おぼえている。",
+              "text_zh": "舞里，记着她飞过的路。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant honey-gold from the comb, peach sunrise through the arch, warm highlights.",
+          "composition": "The dancing bee at the center, Granny at the right clapping, the arch at the left, the hexagon walls wide."
+        }
+      ]
+    }
+  ]
+}
