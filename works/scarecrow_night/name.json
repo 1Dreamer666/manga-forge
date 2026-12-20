@@ -1,0 +1,745 @@
+{
+  "work_id": "scarecrow_night",
+  "title_jp": "かかしの夜",
+  "title_zh": "稻草人的夜晚",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "millet_field",
+      "page_role": "hook",
+      "page_turn": "あらしが、くる。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Mugi"
+          ],
+          "location": "millet_field",
+          "action": "Wide low-angle view of the millet field at dusk with the storm rolling in: on the right the tall scarecrow Mugi stands on his wooden cross pole with both straw arms spread along the crossbar, his patched indigo coat and red scarf snapping toward the left in the wind, straw tufts streaming from his cuffs; the millet rows bend left in long waves, the big zelkova at the left edge sways, and a small sparrow nest rocks on a fork of its branch; purple storm clouds pour in from the right over the layered mountains.",
+          "background": "A hillside millet field in late summer dusk: rows of tall millet bending in the wind, a low wooden fence, the scarecrow's wooden cross pole in the middle of the rows, and a big old zelkova tree at the field's edge with a small sparrow nest on a forked branch; heavy indigo storm clouds roll in from the right over layered paper-cut mountains, and a faint ochre band still glows at the horizon.",
+          "emotion": "storm gathering",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あらしが くる よる。",
+              "text_zh": "暴风雨要来的傍晚。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bruised indigo dusk with a thin ochre band at the horizon, cold wind light from the right, deep shadows on the millet.",
+          "composition": "The scarecrow small but upright at the right-center on his pole, the millet waves sweeping left, the zelkova and nest at the upper left, the storm mass filling the upper right."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Mugi"
+          ],
+          "location": "millet_field",
+          "action": "Close-up of Mugi's burlap face in the wind: his round blue button eye and round brown button eye wide, the stitched smile slightly worried, his floppy straw hat brim lifted by the gust, straw fibers fraying out toward the left, the dark storm light behind him.",
+          "background": "Burlap texture, straw hat brim, storm-dark sky behind, a few millet heads whipping past.",
+          "emotion": "watching the nest",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ムギは、かぜの なかを じっと みていた。",
+              "text_zh": "麦秆人在风里，一动不动地望着。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold blue storm light on the burlap, warm straw highlights, one dark shadow across his cheek.",
+          "composition": "Mugi's face filling the frame, the button eyes at the center-left, the straw hat brim sweeping across the top, the sky dark at the right."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "zelkova_nest",
+          "action": "Close-up detail of the small sparrow nest on the forked zelkova branch, shaking hard in the wind: two tiny clawed feet of the chick scrabbling at the woven rim, a tuft of pale-yellow down and one small wing lifted over the edge, a few twigs and dry leaves spinning away to the left; the branch whips right to left.",
+          "background": "Woven sparrow nest, forked zelkova branch, flying twigs, storm sky, torn leaves.",
+          "emotion": "the nest tips",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ぴよっ！",
+              "text_zh": "啾！",
+              "pos": [
+                0.62,
+                0.2
+              ],
+              "size": 0.9,
+              "tail": [
+                0.5,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cold grey-blue storm light, the nest rim lit from the right, deep shadow under the branch.",
+          "composition": "The nest at the center, the chick's wing and feet at its left rim, the branch sweeping diagonally from lower right to upper left."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Mugi",
+            "Piyo"
+          ],
+          "location": "millet_field",
+          "action": "The tiny chick Piyo tumbles out of the air and lands in the millet stalks with a puff of paper dust, rolling over twice; Mugi's long scarecrow shadow and one straw hand reach toward the left foreground from his pole behind, the millet bending all around, small down feathers drifting.",
+          "background": "Millet stalks bending left, paper dust puff, tiny down feathers, the cross pole behind.",
+          "emotion": "small fallen thing",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ぴよっ、ぴよっ！",
+              "text_zh": "啾、啾！",
+              "pos": [
+                0.28,
+                0.16
+              ],
+              "size": 0.86,
+              "tail": [
+                0.46,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Dim indigo dusk, the ochre horizon glow behind the millet, the chick a small pale spark.",
+          "composition": "The chick tiny at the lower center-left in the millet, Mugi's shadow and reaching straw hand entering from the right, tall stalks framing."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "millet_field",
+      "page_role": "action",
+      "page_turn": "ムギは、ぽるを おりた。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Mugi"
+          ],
+          "location": "millet_field",
+          "action": "Wide low-angle view of the millet field in the first gust of rain: Mugi wrenches himself off the wooden cross pole, his straw legs kicking free, one straw hand still gripping the pole while his coat and red scarf billow out to the left; the pole tilts behind him, the millet rows bend, and the first paper-strip rain slants from the upper right.",
+          "background": "A hillside millet field in late summer dusk: rows of tall millet bending in the wind, a low wooden fence, the scarecrow's wooden cross pole in the middle of the rows, and a big old zelkova tree at the field's edge with a small sparrow nest on a forked branch; heavy indigo storm clouds roll in from the right over layered paper-cut mountains, and a faint ochre band still glows at the horizon. First slanting rain strips, the wooden cross pole tilting.",
+          "emotion": "breaking free",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ムギは、ぽるを おりた。",
+              "text_zh": "麦秆人，从木杆上下来了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold storm light, wet sheen on the paper layers, the ochre horizon glowing behind.",
+          "composition": "Mugi large at the right-center pulling off the pole, the pole diagonal behind him, the field sweeping left, rain entering from the upper right."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Mugi"
+          ],
+          "location": "millet_field",
+          "action": "Close-up of Mugi's straw-bound hands tearing the last rope knot from the wooden pole: thick rope fibers snapping one by one, splinters flying to the left, straw sticking out between his fingers, the patched indigo sleeve pulled taut.",
+          "background": "Rope knot, wooden pole, flying splinters, straw fibers, storm rain.",
+          "emotion": "the pole lets go",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ぎり、ぎり、と ロープが なった。",
+              "text_zh": "绳子“吱呀、吱呀”地响。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Hard cold light on the rope and hands, deep shadow in the wood grain.",
+          "composition": "The hands and knot filling the center, the pole vertical at the right, splinters flying left."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "millet_field",
+          "action": "Close-up detail of the scarecrow's straw-bound foot stepping down into the muddy millet row: the straw ankle tied with twine sinking into the wet furrow, mud splashing outward, a puddle trembling with rain rings, millet stubble at the edges.",
+          "background": "Muddy furrow, straw ankle with twine, splashing mud, rain rings, millet stubble.",
+          "emotion": "first step",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "はじめての、いっぽ。",
+              "text_zh": "第一步。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cold rainy light, the puddle reflecting a pale ochre stripe of sky.",
+          "composition": "The straw foot sinking at the center, mud splash radiating right, stubble framing the bottom."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Mugi"
+          ],
+          "location": "millet_field",
+          "action": "Medium low view: Mugi lurches forward through the millet toward the fallen chick, both straw arms stretched out ahead of him, his patched coat flapping behind to the right, red scarf whipping, his burlap face tilted down with the stitched smile open in effort; the chick is a tiny pale dot among the stalks at the left foreground, and rain strips cut the scene.",
+          "background": "Millet stalks parting around his legs, rain strips, storm sky, the chick small and pale at the left.",
+          "emotion": "lurching forward",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "どうか、まにあってくれ。",
+              "text_zh": "拜托，还来得及。",
+              "pos": [
+                0.36,
+                0.16
+              ],
+              "size": 0.8,
+              "tail": [
+                0.5,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold storm light with a warm ochre edge behind the scarecrow, rain glowing as it slants.",
+          "composition": "Mugi leaning forward from the right, arms reaching left toward the tiny chick, the millet closing behind him, motion from right to left."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "millet_field",
+      "page_role": "escalate",
+      "page_turn": "あめが、はげしくなる。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Mugi",
+            "Piyo"
+          ],
+          "location": "millet_field",
+          "action": "Wide eye-level view: the storm bursts over the millet field, rain pouring in long strips from the upper right, the millet flattened to the left, the chick Piyo crouched in a brimming puddle at the center with its down plastered down, and Mugi bent low over it from the right, one straw arm shielding the chick while his patched coat streams behind him.",
+          "background": "A hillside millet field in late summer dusk: rows of tall millet bending in the wind, a low wooden fence, the scarecrow's wooden cross pole in the middle of the rows, and a big old zelkova tree at the field's edge with a small sparrow nest on a forked branch; heavy indigo storm clouds roll in from the right over layered paper-cut mountains, and a faint ochre band still glows at the horizon. Heavy rain strips, a wide puddle, flattened millet.",
+          "emotion": "shielding",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あめが、いきなり はげしくなった。",
+              "text_zh": "雨，忽然大了起来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Dark indigo storm light, rain streaks catching a pale grey edge, the puddle reflecting ochre.",
+          "composition": "Mugi bent over the chick at the center, the puddle low at the center-left, rain sweeping diagonally from upper right to lower left."
+        },
+        {
+          "id": "p03_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Mugi",
+            "Piyo"
+          ],
+          "location": "millet_field",
+          "action": "Close-up from above: Mugi's big straw hand cupped around the soaked chick, the chick tiny in the hollow of his palm looking up with wet tufted head and round black eyes, a drop of rain hanging from one straw finger, the mud below.",
+          "background": "Straw palm, tiny soaked chick, rain drop, mud, millet stubble.",
+          "emotion": "safe in his hand",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ぴよっ……？",
+              "text_zh": "啾……？",
+              "pos": [
+                0.66,
+                0.2
+              ],
+              "size": 0.8,
+              "tail": [
+                0.56,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Soft grey rain light, the straw warm ochre against the mud, the chick pale and bright.",
+          "composition": "The cupped hand at the center, the chick small inside it, straw fingers radiating around, mud at the edges."
+        },
+        {
+          "id": "p03_03",
+          "shot": "detail",
+          "angle": "low",
+          "characters": [],
+          "location": "millet_field",
+          "action": "Detail of a lightning flash: a jagged white-paper bolt ripping across the storm sky, the field and fence below blackened into a sharp paper silhouette, millet heads flattened to the left, one long scarecrow shadow thrown across the mud.",
+          "background": "Paper-cut lightning bolt, blackened field silhouette, storm sky, millet heads.",
+          "emotion": "lightning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ピカッ。",
+              "text_zh": "啪嚓。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Harsh white flash from the upper right, everything else in deep indigo-black silhouette.",
+          "composition": "The lightning bolt jagged from upper right to center, the field silhouette along the bottom, the scarecrow shadow stretching left."
+        },
+        {
+          "id": "p03_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Mugi",
+            "Piyo"
+          ],
+          "location": "millet_field",
+          "action": "Close-up of Mugi hugging the chick against his chest inside his coat: his straw arms wrapped around the tiny bird, the red scarf pulled over it like a blanket, big raindrops running off his hat brim and nose, his stitched smile bent with worry, the storm dark behind.",
+          "background": "Red scarf wrapping the chick, straw arms, burlap chest, rain on the hat brim, storm behind.",
+          "emotion": "holding on",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "だいじょうぶ、だいじょうぶ。",
+              "text_zh": "没事的，没事的。",
+              "pos": [
+                0.52,
+                0.13
+              ],
+              "size": 0.76,
+              "tail": [
+                0.37,
+                0.28
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold blue storm light with a warm red scarf accent, rain highlights along the hat brim.",
+          "composition": "Mugi's face and chest at the center, the chick a small pale bundle at his chest, the hat brim across the top, rain streaming."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "field_hut",
+      "page_role": "quiet",
+      "page_turn": "あめやみまで、ここで。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Mugi"
+          ],
+          "location": "field_hut",
+          "action": "Wide eye-level view of the field hut in the storm: Mugi ducks under the deep thatched eave, his tall figure folded small, one hand braced on the plank wall, straw sticking out of his wet coat, the rain pouring off the roof in long paper strips around him and puddles shining below.",
+          "background": "A small field hut at the edge of the millet field: weathered plank walls, a deep thatched eave, a lean-to stacked with baskets and a hoe, puddles reflecting the storm sky, and rain streaming off the roof in long paper strips.",
+          "emotion": "shelter",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あめやみまで、ここで。",
+              "text_zh": "等雨停，就待在这里。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dim storm dusk under the eave, a faint warm paper lantern glow from inside the hut, wet reflections.",
+          "composition": "Mugi folded under the eave at the right, the hut wall filling the left, rain strips framing the edges."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Mugi",
+            "Piyo"
+          ],
+          "location": "field_hut",
+          "action": "Close-up from above: inside the hut, the chick Piyo nestled in a warm hollow of Mugi's coat pocket, only its fluffy head and beak peeking out, eyes half closed, the red scarf tucked around it; Mugi's straw fingers hover gently beside it.",
+          "background": "Coat pocket, red scarf, straw fingers, warm dim hut interior.",
+          "emotion": "warmed",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ぴよ……",
+              "text_zh": "啾……",
+              "pos": [
+                0.3,
+                0.14
+              ],
+              "size": 0.74,
+              "tail": [
+                0.5,
+                0.44
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm dim ochre lantern light from the left, cool blue storm light at the right edge.",
+          "composition": "The pocket and chick at the center, straw fingers curving from the right, the scarf red rim around the chick."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "field_hut",
+          "action": "Detail of Mugi's straw hands carefully wringing a few drops of rain from a corner of the red scarf into the dark: drops falling one by one, the straw fingers gentle and clumsy, the chick's tiny shadow on the floor boards below.",
+          "background": "Straw fingers, red scarf corner, falling drops, dark floor boards.",
+          "emotion": "careful hands",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ムギは、しゃべれない。",
+              "text_zh": "麦秆人不会说话。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Low warm lantern light, deep shadow around the hands, drops catching small highlights.",
+          "composition": "The hands and scarf at the center, drops falling toward the lower right, boards diagonal behind."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Mugi",
+            "Piyo"
+          ],
+          "location": "field_hut",
+          "action": "Close-up of Mugi looking down at the chick in his pocket: his mismatched button eyes soft and smooth, one round blue button and one round brown button with no cross stitches, the stitched smile curved gently, straw hat pushed back, rain dripping from its brim; the chick peeks out with one round eye, the warm lantern glow on one side and the blue storm light on the other.",
+          "background": "Burlap face, button eyes, straw hat, chick peeking from the pocket, lantern glow and storm blue.",
+          "emotion": "tenderness",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "でんとうの あかりが、ふたりを まるく つつんだ。",
+              "text_zh": "灯笼的光，把两个身影轻轻围住。",
+              "pos": [
+                0.5,
+                0.88
+              ],
+              "size": 0.76
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm ochre lantern light from the left, cool indigo rain light from the right, a soft split down his face.",
+          "composition": "Mugi's face filling the upper half, the chick at the lower center in the pocket, the hat brim across the top."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "zelkova_nest",
+      "page_role": "climax",
+      "page_turn": "すを、めざす。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Mugi"
+          ],
+          "location": "zelkova_nest",
+          "action": "Wide low-angle hero view of the zelkova in the storm: Mugi leans against the twisted trunk with his straw feet braced on the roots, one arm wrapped around the trunk, the other holding the chick close to his chest, his patched coat and red scarf whipping out to the left, leaves tearing away; far above, the small nest tosses on its fork, and lightning forks behind the branches.",
+          "background": "The big old zelkova tree at the field's edge: a thick twisted trunk, forked branches whipping in the storm, a small woven sparrow nest tucked in the fork, and torn leaves flying; beyond it the dark paper-cut mountains and a sky crossed by lightning.",
+          "emotion": "climb to the nest",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "すを、めざす。",
+              "text_zh": "朝鸟巢，去。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold storm light, the trunk black against the pale lightning, the red scarf the only warm spot.",
+          "composition": "The tree trunk rising along the center-right, Mugi clinging low at the left of it, the nest tiny at the upper right, lightning behind."
+        },
+        {
+          "id": "p05_02",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Mugi"
+          ],
+          "location": "zelkova_nest",
+          "action": "Medium low view: Mugi stretches up along the branch, straw legs wrapped around it, one straw hand reaching for the nest above while the other keeps the chick safe against his chest; the branch bends under him, torn leaves flying left, rain streaming down.",
+          "background": "Whipping branch, nest above, torn leaves, rain, storm sky.",
+          "emotion": "reaching up",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "えだは、しなる。",
+              "text_zh": "树枝，被压弯了。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold blue storm light, the nest rim lit pale, deep shadows in the fork.",
+          "composition": "Mugi diagonal along the branch from lower left to upper right, the nest at the upper right, leaves flying left."
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Mugi",
+            "Piyo"
+          ],
+          "location": "zelkova_nest",
+          "action": "Close-up from below: Mugi's straw hand gently placing the chick into the woven nest, the chick tumbling in beside its brothers, and the mother sparrow swooping in with wings spread wide from the right, droplets flying; Mugi's burlap face below, rain running off his hat brim.",
+          "background": "Woven nest, chick, mother sparrow with spread wings, straw hand, rain.",
+          "emotion": "home again",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ぴよっ！ ぴよっ！",
+              "text_zh": "啾！啾！",
+              "pos": [
+                0.2,
+                0.13
+              ],
+              "size": 0.82,
+              "tail": [
+                0.42,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "A pale break in the storm lighting the nest, the mother's wings bright, Mugi's face in shadow below.",
+          "composition": "The nest at the upper center-left, the mother sparrow entering from the right, Mugi's hand and face below, rain streaks."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Mugi"
+          ],
+          "location": "zelkova_nest",
+          "action": "Wide low-angle view: the lightning splits the sky as Mugi slides down the trunk and lands in the mud at its roots, straw scattering, hat knocked askew, red scarf loose, both arms out; the nest above is safe and the mother sparrow circles it, while rain sheets across the field behind.",
+          "background": "Lightning splitting the sky, zelkova trunk, mud, scattered straw, the nest above with the sparrow.",
+          "emotion": "down in the mud",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "どさり。ムギは、どろの うえに すわった。",
+              "text_zh": "扑通。麦秆人，坐进了泥里。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "White lightning flash behind the tree, black trunk silhouette, the mud shining.",
+          "composition": "Mugi small at the lower left at the tree roots, the trunk rising right, the nest at the upper right, lightning across the top."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "millet_field",
+      "page_role": "afterglow",
+      "page_turn": "あさ、かかしは もどっていた。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Mugi",
+            "Kanta"
+          ],
+          "location": "millet_field",
+          "action": "Wide eye-level dawn view of the millet field: the storm has passed, pink-gold mist lies over the rows, and Mugi stands back on his wooden cross pole though crooked and sagging, his hat askew, straw sticking out in every direction; Kanta the old farmer walks the path toward him with a tin lantern, his straw hat and brown work clothes rimmed with gold. Exactly two figures in the whole field: Mugi on his pole at the right and Kanta on the path at the lower left; no other scarecrow, no second Mugi, no extra person anywhere in the rows or on the path.",
+          "background": "A hillside millet field in late summer dusk: rows of tall millet bending in the wind, a low wooden fence, the scarecrow's wooden cross pole in the middle of the rows, and a big old zelkova tree at the field's edge with a small sparrow nest on a forked branch; heavy indigo storm clouds roll in from the right over layered paper-cut mountains, and a faint ochre band still glows at the horizon. Dawn: golden mist over the millet, the storm gone, a clear peach sky.",
+          "emotion": "morning after",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ、かかしは もどっていた。",
+              "text_zh": "清晨，稻草人又回到了原位。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm peach-gold sunrise from the right, long soft shadows across the rows, mist glowing.",
+          "composition": "Mugi on his pole at the right-center, Kanta small on the path at the lower left, the zelkova and nest at the upper left, mist spreading."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Mugi",
+            "Kanta"
+          ],
+          "location": "millet_field",
+          "action": "Close-up low view of Kanta looking up at Mugi: the old farmer's straw hat pushed back, his grey moustache lifted in a puzzled grin, one hand on his hip, the tin lantern in the other; behind him Mugi towers crooked with straw bits hanging and a small white feather caught in his hat band.",
+          "background": "Farmer's face, straw hat, lantern, Mugi's crooked coat behind, dawn sky.",
+          "emotion": "puzzled fondness",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おや、ゆうべは なんの さわぎだい？",
+              "text_zh": "哦？昨晚是闹了什么动静？",
+              "pos": [
+                0.36,
+                0.14
+              ],
+              "size": 0.78,
+              "tail": [
+                0.52,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm golden dawn light on the farmer's face, cool soft shadow behind.",
+          "composition": "Kanta's face at the lower left looking up-right, Mugi's straw-stuffed body behind at the right, the feather visible near the top."
+        },
+        {
+          "id": "p06_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Mugi"
+          ],
+          "location": "millet_field",
+          "action": "Close-up of Mugi's burlap face in the dawn: his blue and brown button eyes calm, the stitched smile content, the straw hat straightened by an unseen hand at the brim, a small white feather tucked into the hat band; warm pink-gold light across the burlap, a few straws sticking out.",
+          "background": "Burlap face, button eyes, stitched smile, straw hat with feather, dawn sky.",
+          "emotion": "quiet pride",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ムギは、なにも はなさない。",
+              "text_zh": "麦秆人什么也没说。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm peach-gold dawn on the left side of his face, cool soft blue on the right.",
+          "composition": "Mugi's face filling the frame, the hat brim across the top with the feather at the right, the button eyes at the center."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Mugi",
+            "Piyo",
+            "Kanta"
+          ],
+          "location": "millet_field",
+          "action": "Big warm final wide panel: the golden morning millet field, Mugi back on his pole with hat and red scarf neat, the zelkova nest above where Piyo stands at the rim with wings out, Kanta walking away down the path with his lantern, the town and layered hills in golden mist beyond, and the first white doves crossing the peach sky.",
+          "background": "Golden dawn field, scarecrow on pole, chick at the nest rim, farmer walking away, town and hills in mist, doves.",
+          "emotion": "good morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おはよう。きょうも、いい あさ。",
+              "text_zh": "早安。今天，也是好天气。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 3,
+          "lighting": "Radiant peach-gold sunrise from the right, warm highlights on straw and millet, crisp indigo shadows.",
+          "composition": "Mugi on his pole at the right-center, the zelkova and nest with the chick at the upper left, Kanta small on the path at the lower left, the field spreading wide."
+        }
+      ]
+    }
+  ]
+}

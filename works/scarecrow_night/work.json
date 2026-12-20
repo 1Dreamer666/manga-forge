@@ -1,0 +1,73 @@
+{
+  "work_id": "scarecrow_night",
+  "title_jp": "かかしの夜",
+  "title_zh": "稻草人的夜晚",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a hand-cut paper collage picture-book illustration, layered construction paper in muted indigo, ochre, moss green and cream, torn and scissor-cut edges with visible paper fibers, subtle drop shadows between the layers, flat shapes with tiny stitched and drawn details, no gradients; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, oil painting impasto, watercolor, clean digital lineart, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: hand-cut paper collage picture-book look, layered construction paper with torn edges and visible fibers, soft drop shadows, muted indigo/ochre/moss/cream palette, flat hand-made shapes with small stitched details, lively hand-made motion with explicit direction of bodies, straw, coat, rain, branches and birds",
+  "cast_axis": "Mugi is the tall scarecrow on the cross pole in the millet field, with a burlap head, one blue and one brown button eye, a stitched smile, a floppy straw hat, a patched indigo coat and a red scarf; Piyo is the tiny pale-yellow sparrow chick that falls from the zelkova nest; Kanta is the old farmer with the straw hat and tin lantern who appears at dawn on page 6. Mugi cannot speak: he only rustles, tilts his head and points with straw hands. The red scarf and the straw hat are the recurring color anchors; the wooden cross pole and the nest are the relay props. Motion continuity: the storm sweeps from right to left, Mugi always lurches in the direction he reaches, and the palette moves from storm indigo to warm lantern-ochre dawn on page 6.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color paper-cut collage one-shot designed around motion and shot continuity (rubric dimension 8). On a stormy evening a scarecrow watches a sparrow chick tumble out of its nest. He wrenches himself off his pole and lurches through the millet in the rising rain, cups the soaked chick in his straw hands, shelters it under his coat in the field hut, climbs the whipping zelkova and puts it back in the nest as lightning splits the sky. At dawn the farmer finds the scarecrow back on his pole, crooked and missing straw, with a small feather in his hat and a singing chick in the nest above: the farmer smiles and straightens his hat. Silent-protagonist picture book; understated warmth, storm-to-dawn color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Hand-cut paper collage picture-book cover illustration: on a stormy dusk millet field, Mugi the scarecrow, a tall gentle figure with a round burlap head, one blue and one brown button eye, a stitched smile, a floppy straw hat, a patched indigo coat and a red scarf, bends forward against the wind, one straw hand cupped to his chest where the tiny pale-yellow sparrow chick Piyo peeks out; millet rows bend to the left, torn storm clouds in indigo and plum roll in from the right, the old zelkova and its nest stand at the left edge, and a warm lantern glow from the field hut rims the scene; layered construction paper with torn edges, visible fibers and soft drop shadows, palette of deep indigo, plum, ochre, moss green, warm cream and vermilion red, clear open storm sky across the top third for the title lettering, no text, no letters, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 8200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A hand-cut paper collage picture-book close-up of {who}",
+    "medium": "A hand-cut paper collage picture-book illustration of {who}",
+    "wide": "A wide hand-cut paper collage picture-book illustration of {who}",
+    "reaction": "A hand-cut paper collage picture-book expression portrait of {who}",
+    "detail": "A hand-cut paper collage picture-book detail illustration of {who}",
+    "insert": "A hand-cut paper collage picture-book detail illustration of {who}",
+    "splash": "A hand-cut paper collage picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a hand-cut paper collage picture-book illustration: layered construction paper shapes with torn and scissor-cut edges, visible paper fibers, subtle drop shadows between the layers, flat muted color fields in indigo, ochre, moss green, plum and cream, with small stitched and drawn details; hand-made and tactile, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Storm-dusk light: bruised indigo and plum clouds with a thin ochre band at the horizon, warming to lantern-gold dawn.",
+  "afterword_jp": "『かかしの夜』を読んでいただきありがとうございます。\nかかしは しゃべれません。でも、だいじなものを まもるために うごけるのです。\nあめの夜の ちいさな できごとを、あなたの こころにも ひとつ おいてください。",
+  "afterword_zh": "感谢阅读《稻草人的夜晚》。\n稻草人不会说话。但为了守住重要的东西，他愿意迈开脚步。\n愿这个雨夜里的小故事，也在你心里留下一个小小的位置。"
+}

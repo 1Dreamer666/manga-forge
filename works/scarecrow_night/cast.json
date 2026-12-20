@@ -1,0 +1,42 @@
+{
+  "characters": {
+    "Mugi": {
+      "name_jp": "ムギ",
+      "name_zh": "麦秆人",
+      "appearance": "Mugi, a tall gentle scarecrow with a round burlap-sack head, one round blue button eye and one round brown button eye, a stitched dark smile, a floppy straw hat, a faded indigo work coat covered in ochre patches over a straw-stuffed body, a red neck scarf, and straw sticking out at his cuffs and ankles",
+      "personality": "silent, kind and stubborn; cannot speak, only rustles and points; would give his last straw to keep a small bird warm",
+      "sheet_prompt": "Hand-cut paper collage picture-book character study, one single character only, half body: a tall gentle scarecrow with a round burlap-sack head, one blue button eye and one brown button eye, a stitched smile, a floppy straw hat, a faded indigo work coat with ochre patches, a red neck scarf, straw at the cuffs; layered construction paper with torn edges, visible fibers and soft drop shadows, muted indigo, ochre, moss and cream, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Piyo": {
+      "name_jp": "ピヨ",
+      "name_zh": "小啾",
+      "appearance": "Piyo, a tiny fluffy sparrow chick with soft pale-yellow down, a tuft on its head, round black eyes, a small orange beak and thin brown legs",
+      "personality": "small, brave and very loud; trusts the scarecrow at once",
+      "sheet_prompt": "Hand-cut paper collage picture-book character study, one single character only: a tiny fluffy sparrow chick with pale-yellow down, a tuft on its head, round black eyes, a small orange beak and thin brown legs; layered construction paper with torn edges, visible fibers and soft drop shadows, muted indigo, ochre, moss and cream, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Kanta": {
+      "name_jp": "カンタ",
+      "name_zh": "康太",
+      "appearance": "Kanta, a weathered old farmer in a straw hat and brown work clothes, with a grey moustache, carrying a tin lantern",
+      "personality": "practical and quietly soft-hearted; talks to his scarecrow like an old friend",
+      "sheet_prompt": "Hand-cut paper collage picture-book character study, one single character only, half body: a weathered old farmer with a grey moustache, a straw hat and brown work clothes, holding a tin lantern; layered construction paper with torn edges, visible fibers and soft drop shadows, muted indigo, ochre, moss and cream, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "millet_field": {
+      "description": "A hillside millet field in late summer dusk: rows of tall millet bending in the wind, a low wooden fence, the scarecrow's cross pole in the middle, and a big old zelkova tree at the field's edge with a small sparrow nest on a forked branch; heavy storm clouds roll in from the right over layered paper-cut mountains",
+      "prompt": ""
+    },
+    "field_hut": {
+      "description": "A small field hut at the edge of the millet field: weathered plank walls, a deep thatched eave, a lean-to stacked with baskets and a hoe, puddles reflecting the storm sky, and rain streaming off the roof in long paper strips",
+      "prompt": ""
+    },
+    "zelkova_nest": {
+      "description": "The big old zelkova tree at the field's edge: a thick twisted trunk, forked branches whipping in the storm, a small woven sparrow nest tucked in the fork, and torn leaves flying; beyond it the dark paper-cut mountains and a sky crossed by lightning",
+      "prompt": ""
+    }
+  }
+}
