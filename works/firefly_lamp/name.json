@@ -1,0 +1,748 @@
+{
+  "work_id": "firefly_lamp",
+  "title_jp": "ほたるの あかり",
+  "title_zh": "萤火虫的灯",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "pond_reeds",
+      "page_role": "hook",
+      "page_turn": "あかりが、きえた。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Wide low-angle view of the mill pond at dusk: Hotaru the tiny firefly flies in from the right trailing a thin amber line of light, its translucent wings spread wide, the reeds bending left in a rising wind, the gold moon path trembling on the dark water below; heavy indigo storm clouds roll in from the upper right over the hills, and a few dragonflies dart away to the left.",
+          "background": "A quiet mill pond at dusk: tall rust-red reeds at the near edge, broad lily pads, dark indigo water with a long gold moon path, low hills and a small water mill beyond, first rain rings on the surface.",
+          "emotion": "dusk flight",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゆうぐれ、ほたるが ひとつ とんでいた。",
+              "text_zh": "黄昏时，一只萤火虫飞了过来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bruised indigo dusk with a thin copper band at the horizon, the firefly's amber trail the only warm point, cold wind light from the right.",
+          "composition": "The firefly small at the upper right with the light trail sweeping left, the moon path below, reeds framing the left edge, storm mass upper right."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Extreme close-up of Hotaru's tail lantern as it sputters: the round amber glass-like bulb flickering with tiny dark crackles, a wisp of dye-dark smoke curling off it, the translucent wing edges blurred beside it, the eyes of the firefly turned back toward it in alarm.",
+          "background": "The lantern bulb, smoky wisp, blurred wing edges, dark storm water behind.",
+          "emotion": "the lantern fails",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あかりが、ちかちか している。",
+              "text_zh": "小灯一闪一闪，快灭了。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "The amber bulb lighting its own close-up from below, deep indigo shadow around, one cold rain glint at the right.",
+          "composition": "The lantern filling the center, the smoke wisp curling to the upper left, the wing edges framing the right."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "pond_reeds",
+          "action": "Detail of the tiny light falling through the reeds: a thin amber streak dropping between tall rust stalks into a shallow puddle, its reflection breaking into wobbling dots, a few seeds and a dry leaf spinning away to the left with the wind.",
+          "background": "Rust reed stalks, a shallow puddle, amber reflection dots, spinning seeds and leaf.",
+          "emotion": "the light drops",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ぽとり。",
+              "text_zh": "啪嗒。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Dim indigo dusk, the amber streak the only warm light, the puddle catching it.",
+          "composition": "The streak falling diagonally from upper right to the puddle at lower center-left, reeds crossing the frame."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Gama"
+          ],
+          "location": "pond_reeds",
+          "action": "Medium low view at the water's edge: Gama the stout pond frog pushes his head out of the duckweed with both front feet planted on a lily pad, heavy-lidded eyes opening wide toward the tiny dim spark in the reeds at the left foreground, his wide mouth croaking; water beads roll off his moss-green back.",
+          "background": "Duckweed, lily pad, reed edge, the tiny spark among the stalks, water beads on the frog's back.",
+          "emotion": "noticing",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ん？ ぴかぴか しているぞ。",
+              "text_zh": "嗯？有什么东西在闪。",
+              "pos": [
+                0.64,
+                0.12
+              ],
+              "size": 0.78,
+              "tail": [
+                0.6,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold dusk blue on the water, a warm amber glint from the reeds at the left reflecting in the frog's eye.",
+          "composition": "The frog at the right-center rising from the water, the tiny spark small at the left in the reeds, the moon path behind."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "pond_reeds",
+      "page_role": "action",
+      "page_turn": "はっぱの かさ。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Wide eye-level view: Gama wades through the shallows holding a big round lily leaf over his head like an umbrella, Hotaru sitting dim on the leaf's center, its wings folded; ripples ring out from the frog's legs, reeds lean left in the wind, and the first rain strips slant from the upper right.",
+          "background": "A quiet mill pond at dusk: tall rust-red reeds at the near edge, broad lily pads, dark indigo water with a long gold moon path, low hills and a small water mill beyond, first rain rings on the surface. First slanting rain strips, ripples around the frog's legs.",
+          "emotion": "shelter offered",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "がまくんは、はっぱの かさを さしかけた。",
+              "text_zh": "阿呱把荷叶伞撑在小萤头上。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold storm light, the leaf glowing translucent green, the firefly's dim amber dot at its center.",
+          "composition": "The frog wading from the right toward the left, the leaf umbrella over both, reeds and the moon path left, rain entering upper right."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Close-up from above: Gama's broad face leaning over the lily leaf, his cheeks puffed round as he blows gently at Hotaru, breath lines curling across the leaf, the firefly tiny and wet with its lantern barely a spark; his green webbed frog hands with wide round toe pads cup the leaf's edge, no human fingers.",
+          "background": "Frog's puffed cheeks, breath lines, wet firefly, leaf veins, webbed hands.",
+          "emotion": "trying to warm it",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ふーっ。ふーっ。けろ。",
+              "text_zh": "呼——呼——呱。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.68,
+              "tail": [
+                0.52,
+                0.32
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Soft green-gold reflected light from the leaf, the amber spark between them, dark water around.",
+          "composition": "The frog's face upper right blowing down-left, the firefly at the center on the leaf, the hands framing the bottom edge."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "pond_reeds",
+          "action": "Detail of the firefly on the leaf: Hotaru's tiny dark body curled, wings folded tight, the tail lantern just a faint ember, rain rings spreading across the leaf surface and one fat drop rolling toward it.",
+          "background": "Leaf surface, rain rings, one fat drop, the faint ember lantern.",
+          "emotion": "still alive",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ちいさな あかりは、まだ きえない。",
+              "text_zh": "小小的光，还没有熄灭。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Dim green-gold leaf light, the ember amber, the rest deep indigo shadow.",
+          "composition": "The firefly at the center, the drop rolling in from the upper right, leaf veins radiating."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Medium low view: Gama strides out across the pond with the leaf held high, legs kicking a wide V of ripples, Hotaru dim on the leaf, the storm wall dark ahead and the moon path glimmering beyond; reeds whip to the left behind him.",
+          "background": "Wide ripples, storm wall ahead, moon path beyond, reeds whipping left.",
+          "emotion": "setting out",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "いけの むこうに、つきが ある。つきの ひかりなら まけやしない。",
+              "text_zh": "池塘那边有月亮。月亮的亮光，一定不会输。",
+              "pos": [
+                0.36,
+                0.14
+              ],
+              "size": 0.78,
+              "tail": [
+                0.5,
+                0.44
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold storm dark ahead, a warm gold moon path on the water beyond, the dim ember on the leaf.",
+          "composition": "The frog at the right-center moving left, the leaf high, the moon path leading to the upper left, storm above."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "pond_water",
+      "page_role": "escalate",
+      "page_turn": "あかりが、しずんだ。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Wide eye-level view as the gust hits the pond: rain pouring in long strips from the upper right, the lily leaf torn out of Gama's hands and flipping over to the left, Hotaru tumbling from it, reeds flattened, the moon path shattered into white chips on the choppy water, the frog lurching after the leaf.",
+          "background": "A quiet mill pond at dusk: tall rust-red reeds at the near edge, broad lily pads, dark indigo water with a long gold moon path, low hills and a small water mill beyond, first rain rings on the surface. Choppy water, torn rain strips, shattered moon path.",
+          "emotion": "the gust hits",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かぜが、いけを ひっくりかえした。",
+              "text_zh": "一阵风，把池子掀翻了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Harsh cold storm light, white rain edges, the moon path in broken chips.",
+          "composition": "The leaf flipping at the center-left, the frog lunging from the right, rain sweeping diagonally, reeds bent flat."
+        },
+        {
+          "id": "p03_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Hotaru"
+          ],
+          "location": "pond_water",
+          "action": "Close-up from above underwater: Hotaru sinking tail-first through the murky green water, its dark body tiny, wings dragging, the faint ember still glowing at its tail, silver bubbles rising past it toward the bright surface far above, weed ribbons swaying.",
+          "background": "Bubbles rising, weed ribbons, bright surface far above, the ember tail.",
+          "emotion": "sinking",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ぽちゃり。あかりが しずんだ。",
+              "text_zh": "扑通。小灯沉了下去。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dim green-blue underwater light from above, the amber ember the only warm point.",
+          "composition": "The firefly small at the lower center sinking, bubbles rising to the upper right, the surface glow at the top."
+        },
+        {
+          "id": "p03_03",
+          "shot": "detail",
+          "angle": "low",
+          "characters": [],
+          "location": "pond_water",
+          "action": "Detail of a quick silver fish darting past: a long fish shadow cutting through the weeds from the right, its pale eye catching the light, a swirl of disturbed silt and bubbles where it turns, small water fleas scattering, the firefly's ember just visible at the lower left edge.",
+          "background": "Fish shadow, pale eye, silt swirl, bubbles, water fleas, the ember at the edge.",
+          "emotion": "a shadow passes",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "さかなの かげが、すっと よぎった。",
+              "text_zh": "鱼的影子，嗖地掠过。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cold silver-green underwater glints, deep shadow behind the fish, a faint amber edge.",
+          "composition": "The fish cutting diagonally from the right, the silt swirl at the center, the ember tiny at the lower left."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_water",
+          "action": "Medium low view underwater: Gama plunges down headfirst from the surface, both front legs stretched toward the sinking firefly, bubbles streaming off his cheeks, his heavy-lidded eyes wide open with worry, the moon shaft lighting his back; the firefly small below at the left.",
+          "background": "Bubbles streaming, moon shaft, weed stems, the small sinking firefly below.",
+          "emotion": "diving after it",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "けろっ！",
+              "text_zh": "呱！",
+              "pos": [
+                0.6,
+                0.16
+              ],
+              "size": 0.86,
+              "tail": [
+                0.52,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold green-blue water, a pale moon shaft from above lighting the frog's back, the ember below.",
+          "composition": "The frog diving from the upper right toward the lower left, arms reaching, the firefly small below left, bubbles rising past them."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "lily_shelter",
+      "page_role": "quiet",
+      "page_turn": "はっぱの したは、しずか。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "lily_shelter",
+          "action": "Wide eye-level view under the huge lily pad: Gama sits in the dim shelter with his back against a pebble, both hands cupped together at his chest holding Hotaru, the rain dimpling the water beyond the pad's edge, a round hole of moonlight overhead dropping one pale beam; the fallen reed lantern lies at the left.",
+          "background": "Under a huge round lily pad: a dim green-brown shelter with the ribbed underside above, rain dimpling the water beyond the edge, a round hole of moonlight in the middle, pebbles and a fallen reed lantern on the pond floor.",
+          "emotion": "shelter",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "はっぱの したは、しずかだった。",
+              "text_zh": "荷叶底下，很安静。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Dim green-brown shelter, one pale moon beam from the hole above, the amber ember in the cupped hands.",
+          "composition": "The frog seated at the right-center, the moon beam falling at the center-left, the pad's ribbed underside across the top."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "lily_shelter",
+          "action": "Close-up from above: the firefly lying drenched in Gama's cupped webbed hands, its lantern dark, wings crumpled; the frog's worried face bent over it, one heavy lid lowered, his wide mouth turned down at the corners.",
+          "background": "Cupped webbed hands, drenched firefly, worried frog face, dim water below.",
+          "emotion": "worry",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おや、あかりが もえていない。",
+              "text_zh": "咦，灯没有亮。",
+              "pos": [
+                0.62,
+                0.14
+              ],
+              "size": 0.76,
+              "tail": [
+                0.55,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Dim green shelter light, a faint amber ember between the fingers, the frog's face half in shadow.",
+          "composition": "The hands and firefly at the lower center, the frog's face above them, the pad underside dark across the top."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "lily_shelter",
+          "action": "Detail of the frog's webbed hands holding a single fat dewdrop over the firefly: the drop catches the moonbeam and holds a tiny white moon inside it, one drop already fallen onto the firefly's back, the woven cotton texture of the frog's skin in wax-resist lines.",
+          "background": "Webbed hands, dewdrop with a tiny moon, fallen drop, wax-resist skin lines.",
+          "emotion": "a little moon",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "つゆの なかに、つきが ひとつ。",
+              "text_zh": "露珠里，有一个月亮。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "The moonbeam concentrated on the drop, everything else deep green-brown shadow.",
+          "composition": "The drop at the center between the fingers, the firefly small below, the beam entering from the upper left."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "lily_shelter",
+          "action": "Close-up eye-level of Gama looking up: his heavy-lidded eyes wide, a slow grin spreading on his wide mouth, the moonbeam falling right on his snout, the firefly tiny in one hand held near his chest; the pad's underside dark behind him.",
+          "background": "Frog's upturned face, moonbeam on snout, tiny firefly in hand, dark pad behind.",
+          "emotion": "an idea",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "がまくんは、いいことを おもいついた。",
+              "text_zh": "阿呱想到了一个好主意。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "One pale moonbeam on the frog's face, deep green shadow around, the ember warm in his hand.",
+          "composition": "The frog's face filling the frame looking up-right, the moonbeam diagonal, the firefly at the lower left."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "pond_reeds",
+      "page_role": "climax",
+      "page_turn": "そして、あかりが さいた。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Wide low-angle view: Gama climbs a tall reed stem with his back legs wrapped around it, one hand reaching the top while the other holds Hotaru up toward the enormous gold moon; the reed bends under him, the storm has thinned to drifting clouds, and the moon path shines across the whole pond below.",
+          "background": "A quiet mill pond at dusk: tall rust-red reeds at the near edge, broad lily pads, dark indigo water with a long gold moon path, low hills and a small water mill beyond, first rain rings on the surface. The storm thinning, the enormous moon rising, the reed bending.",
+          "emotion": "climbing to the moon",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "すくめの まえに、つきが のぼった。",
+              "text_zh": "月亮，升到了头顶。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm gold moonlight from above, cool indigo below, the frog's back rimmed in gold.",
+          "composition": "The reed rising from the lower left, the frog at its top center, the moon huge at the upper right, the pond path below."
+        },
+        {
+          "id": "p05_02",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Medium low view at the reed top: Gama holds the firefly out toward the moon on his open green webbed frog palm with wide round toe pads, his face eager; Hotaru stands on the palm with wings half open, looking at the moon, its lantern still dark; the moon fills the background.",
+          "background": "Open palm, firefly, huge moon behind, frog's eager face.",
+          "emotion": "nothing happens",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ほら、おつきは まだまだ おおきいぞ。",
+              "text_zh": "你看，月亮还这么大呢。",
+              "pos": [
+                0.32,
+                0.12
+              ],
+              "size": 0.76,
+              "tail": [
+                0.46,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Gold moonlight washing the palm and the firefly, the frog's face warm-lit from above.",
+          "composition": "The frog at the lower right holding the palm up-left, the firefly small on it, the moon pale and huge behind."
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Close-up from above: the reed bending under Gama's weight, his webbed feet braced against the stem, the firefly knocked loose and hovering beside him with its ember glowing; the moon behind, the pond below.",
+          "background": "Snapping reed tip, slipping feet, flailing arms, tumbling firefly, the pond below.",
+          "emotion": "the slip",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "け、けろっ！",
+              "text_zh": "呱、呱！",
+              "pos": [
+                0.6,
+                0.14
+              ],
+              "size": 0.86,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Gold moon rim light, dark pond below, the reed's pale tip bright.",
+          "composition": "The reed tip at the center, the frog sprawling from it toward the lower right, the firefly tumbling at the left, the moon behind."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Wide low-angle hero view: Gama lands in the pond with a big splash, and Hotaru dives after him, and in that instant its tail lantern blazes gold, throwing a great ring of light across the water; dozens of fireflies in the far reeds answer and light up one by one, the moon above, the splash frozen mid-burst.",
+          "background": "Big splash, blazing ring of light, dozens of answering fireflies, the moon.",
+          "emotion": "the light returns",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "そのとき、あかりが ぱっと さいた。",
+              "text_zh": "就在这时，灯“唰”地亮了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "A blazing amber center, gold ring reflection, deep indigo edges, the moon pale above.",
+          "composition": "The splash at the lower center-right, the blazing firefly at its center, the answering lights scattered across the upper left reeds."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "pond_reeds",
+      "page_role": "afterglow",
+      "page_turn": "あさの いけ。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Wide eye-level dawn view of the pond: the storm gone, peach-gold mist over the water, Gama sitting on a flat rock with his legs dangling, Hotaru resting on his head glowing a soft steady amber; the reeds are still bent from the storm, the water mill's lantern still lit, a heron crosses far away.",
+          "background": "A quiet mill pond at dusk: tall rust-red reeds at the near edge, broad lily pads, dark indigo water with a long gold moon path, low hills and a small water mill beyond, first rain rings on the surface. Dawn: peach-gold mist, still water, bent reeds, the storm gone.",
+          "emotion": "morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさが きた。",
+              "text_zh": "早晨来了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.86
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm peach-gold sunrise from the right, long soft shadows, mist glowing.",
+          "composition": "The two on the rock at the right-center, the moon path fading to the left, the mill small behind, mist spreading."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Gama"
+          ],
+          "location": "pond_reeds",
+          "action": "Close-up low view of Gama's sleepy satisfied face in the dawn: heavy lids half closed, wide mouth in a slow grin, a dragonfly perched on his head, water droplets drying on his moss-green skin.",
+          "background": "Sleepy frog face, half-closed lids, dragonfly on his head, drying droplets.",
+          "emotion": "sleepy warmth",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "けろ。",
+              "text_zh": "呱。",
+              "pos": [
+                0.6,
+                0.14
+              ],
+              "size": 0.82,
+              "tail": [
+                0.54,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm gold sunrise on his face, soft blue shadow under his chin.",
+          "composition": "The face filling the frame, the dragonfly at the top right, the pond blurred behind."
+        },
+        {
+          "id": "p06_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Close-up of Hotaru on the frog's shoulder: its lantern a warm steady amber, wings folded, big black eyes calm, reflected dawn in the lantern, a single tiny dewdrop hanging from an antenna.",
+          "background": "Firefly close-up, warm lantern, folded wings, dewdrop on antenna, dawn reflection.",
+          "emotion": "steady light",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ちいさな あかりは、もう きえない。",
+              "text_zh": "小小的光，再也不会熄灭了。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Peach-gold dawn on the lantern, soft indigo behind.",
+          "composition": "The firefly at the center on a curve of the frog's coat-like skin, the lantern at the lower right, dawn bokeh behind."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Gama",
+            "Hotaru"
+          ],
+          "location": "pond_reeds",
+          "action": "Big warm final wide panel: the golden morning pond, Gama on the rock with Hotaru on his shoulder, the last few fireflies fading into the reeds like stars going out, dragonflies, the water mill's smoke, layered hills in gold mist, and the moon still faint in the peach sky.",
+          "background": "Golden dawn pond, frog and firefly on the rock, fading fireflies, dragonflies, mill smoke, hills, faint moon.",
+          "emotion": "good morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おはよう。きょうも、いい あさ。",
+              "text_zh": "早安。今天，也是好天气。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant peach-gold sunrise from the right, warm highlights on water and reed, crisp indigo shadows.",
+          "composition": "The two on the rock at the right-center, the fading lights upper left, the mill at the left, the pond spreading wide."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "work_id": "firefly_lamp",
+  "title_jp": "ほたるの あかり",
+  "title_zh": "萤火虫的灯",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a hand-dyed batik picture-book illustration on cotton cloth, wax-resist linework with fine crackle veins, soft dye bleeding at the edges, layered indigo, rust, moss and warm gold, visible woven texture, hand-made and tactile; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, oil painting impasto, watercolor wash, paper collage, clean digital lineart, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: hand-dyed batik picture-book look, wax-resist lines with crackle veins, soft dye bleed, woven cotton texture, indigo/rust/moss/gold palette, flat hand-made shapes with small stitched details, lively hand-made motion with explicit direction of bodies, wings, water, reeds and moon path",
+  "cast_axis": "Hotaru is the tiny firefly with a round amber lantern at its tail, translucent wings and big curious eyes; Gama is the stout moss-green pond frog with a cream belly and heavy-lidded kind eyes. Hotaru cannot speak: it only flickers, dims and glows. Gama speaks in short croaks. The amber tail lantern and the gold moon path are the recurring light anchors; the lily leaf and the tall reed are the relay props. Motion continuity: the wind sweeps from right to left, the frog always leans and kicks in the direction he moves, and the palette moves from dusk indigo to storm black to peach-gold dawn.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color batik one-shot designed around motion and shot continuity (rubric dimension 8). At dusk a little firefly's lantern sputters out and it tumbles into the reeds. A gruff pond frog shelters it on a lily leaf, carries it across the pond through a rising storm, dives after it when it sinks, and under the lily pad tries to warm it back. Climbing a tall reed to show it the moon fails: the frog slips and splashes down. The firefly dives after him - and its light blazes back because it stopped worrying about itself. At dawn the two sit on a rock among the last fading lights. Silent-protagonist picture book; understated warmth, dusk-to-dawn color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Hand-dyed batik picture-book cover illustration: on a stormy dusk pond, Gama the stout moss-green frog stands in the shallows holding up a big lily leaf like an umbrella, and beneath it Hotaru the tiny firefly glows warm amber, its round tail lantern the brightest point of the picture; rust reeds bend to the left, indigo storm clouds and rain streaks roll in from the right, a long gold moon path crosses the dark water, and a few answering firefly sparks rise from the far reeds; wax-resist linework with fine crackle veins, soft dye bleed, visible cotton weave, palette of deep indigo, rust, moss green, warm gold and cream, clear open storm sky across the top third for the title lettering, no text, no letters, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 9200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A hand-dyed batik picture-book close-up of {who}",
+    "medium": "A hand-dyed batik picture-book illustration of {who}",
+    "wide": "A wide hand-dyed batik picture-book illustration of {who}",
+    "reaction": "A hand-dyed batik picture-book expression portrait of {who}",
+    "detail": "A hand-dyed batik picture-book detail illustration of {who}",
+    "insert": "A hand-dyed batik picture-book detail illustration of {who}",
+    "splash": "A hand-dyed batik picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a hand-dyed batik picture-book illustration on cotton cloth: wax-resist linework with fine crackle veins, soft dye bleeding at the edges, layered flat color in indigo, rust, moss green and warm gold, visible woven texture and small hand-drawn details; hand-made and tactile, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Pond dusk-to-dawn light: deep indigo water with rust reeds, a warm gold moon path, then peach-gold sunrise.",
+  "afterword_jp": "『ほたるの あかり』を よんでいただき、ありがとうございます。\nあかりは、じぶんのためだけに もえるのでは ありません。\nだれかを しんぱいする こころが、いちばん つよく ひかるのです。",
+  "afterword_zh": "感谢阅读《萤火虫的灯》。\n灯光并不只为照亮自己。\n担心别人的那颗心，才是最亮的光。"
+}

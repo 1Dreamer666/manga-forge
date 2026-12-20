@@ -49,4 +49,5 @@
 
 - F `dawn_bell_pastel`：已完成并提交（`a5a72bb`）；`docs/V11_PROMPT_SYSTEM.md` §14。
 - G `scarecrow_night`：已完成终版；从严均分 **8.61**（第 8 维 8.5），高于 8.5 发布线；58 张候选（54 首轮＋4 重抽），HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §15。
-- H `firefly_lamp`：《ほたるの あかり / 萤火虫的灯》，蜡染 batik 绘本，6 页 24 格已建好，面板批次正在 GPU 上生成。
+- H `firefly_lamp`：已完成终版；从严均分 **8.60**（第 8 维 8.5），高于 8.5 发布线；60 张候选（54 首轮＋6 重抽），HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §16。
+- I `wolf_walk`：《おおかみの さんぽ / 狼的散步》，木刻版画 linocut 绘本，6 页 24 格已建好（`pipeline.qa` 0/0），面板批次正在 GPU 上生成。

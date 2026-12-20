@@ -1,0 +1,34 @@
+{
+  "characters": {
+    "Hotaru": {
+      "name_jp": "ホタル",
+      "name_zh": "小萤",
+      "appearance": "Hotaru, a tiny firefly with a soft dark-brown body, a round amber lantern at its tail, two translucent papery wings, big curious black eyes and thin curved antennae",
+      "personality": "small, stubborn and easily frightened, but braver for a friend than for itself; cannot speak, only flickers and glows",
+      "sheet_prompt": "Hand-dyed batik picture-book character study, one single character only: a tiny firefly with a soft dark-brown body, a round amber lantern at its tail, two translucent papery wings, big curious black eyes and thin curved antennae; wax-resist linework with fine crackle veins, indigo and warm gold dyes on cream cotton, visible weave, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Gama": {
+      "name_jp": "がまくん",
+      "name_zh": "阿呱",
+      "appearance": "Gama, a stout pond frog with moss-green skin, a cream belly, wide kind eyes with heavy lids, short strong legs and a wide croaky mouth",
+      "personality": "gruff, practical and quietly warm; speaks in short croaks, and would rather act than talk",
+      "sheet_prompt": "Hand-dyed batik picture-book character study, one single character only, half body: a stout pond frog with moss-green skin, a cream belly, wide kind eyes with heavy lids and a wide croaky mouth; wax-resist linework with fine crackle veins, indigo, moss and warm gold dyes on cream cotton, visible weave, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "pond_reeds": {
+      "description": "A quiet mill pond at dusk: tall rust-red reeds at the near edge, broad lily pads, dark indigo water with a long gold moon path, low hills and a small water mill beyond, dragonflies and first rain rings on the surface",
+      "prompt": ""
+    },
+    "pond_water": {
+      "description": "Beneath the pond surface: deep indigo-green water, swaying weed ribbons, rising silver bubbles, a pale shaft of moonlight cutting down from above, and quick silver fish shadows passing between the stems",
+      "prompt": ""
+    },
+    "lily_shelter": {
+      "description": "Under a huge round lily pad: a dim green-brown shelter with the pad's ribbed underside above, rain dimpling the water beyond the edge, a round hole of moonlight in the middle, and the pond floor scattered with pebbles and a fallen reed lantern",
+      "prompt": ""
+    }
+  }
+}
