@@ -1,0 +1,38 @@
+{
+  "characters": {
+    "Usa": {
+      "name_jp": "ウサ",
+      "name_zh": "小陶",
+      "appearance": "Usa, a small unfired clay rabbit with pale groggy terracotta, long upright ears with one chipped tip, carved round eyes and a soft stub tail",
+      "personality": "small, breakable and stubborn; it would rather crack than let the fire go out",
+      "sheet_prompt": "Painted terracotta relief picture-book character study, one single character only: a small clay rabbit with pale groggy terracotta, long upright ears with one chipped tip, carved round eyes and a stub tail; matte unfired clay with carved relief, tool marks, grog texture and earth pigments, raking warm light, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Ji": {
+      "name_jp": "ジイ",
+      "name_zh": "陶爷爷",
+      "appearance": "Ji, an old potter with a grey stubble beard, a clay-dusted leather apron, rolled sleeves and slow careful hands",
+      "personality": "quiet and exact; he never throws away a piece that can still be mended",
+      "sheet_prompt": "Painted terracotta relief picture-book character study, one single character only: an old potter with a grey stubble beard, a clay-dusted leather apron and rolled sleeves, hands resting; matte clay relief with carved folds, tool marks, grog texture and earth pigments, raking warm light, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "pottery": {
+      "description": "A potter's workshop at night: shelves of pale unfired clay animals, a kick wheel, buckets of slip, a low brick kiln with a dark mouth, a single oil lamp",
+      "prompt": ""
+    },
+    "yard": {
+      "description": "A potter's yard at night: a woodpile, stacked boards, a stone path, a water barrel, dry grass, the kiln chimney above",
+      "prompt": ""
+    },
+    "eaves": {
+      "description": "Under a broken roof tile leaning on bricks: a dry pocket of ground, drips at the edges, dark wet yard beyond",
+      "prompt": ""
+    },
+    "kiln_mouth": {
+      "description": "The low brick mouth of a wood-fired kiln: soot-black arch, firebricks, a poker, ash on the ground",
+      "prompt": ""
+    }
+  }
+}

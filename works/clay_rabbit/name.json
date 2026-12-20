@@ -1,0 +1,706 @@
+{
+  "work_id": "clay_rabbit",
+  "title_jp": "きんいろの きず",
+  "title_zh": "金色的裂痕",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "pottery",
+      "page_role": "hook",
+      "page_turn": "ひが、きえていく。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Usa",
+            "Ji"
+          ],
+          "location": "pottery",
+          "action": "Wide low-angle view inside a potter's workshop at night: shelves of pale unfired clay animals line the wall, the old potter Ji turns away toward the door with his lamp, and the low brick kiln at the right has only a dull red glow left; exactly one person and one clay rabbit.",
+          "background": "A potter's workshop at night: shelves of pale unfired clay animals, a kick wheel, buckets of slip, a low brick kiln with a dark mouth, a single oil lamp.",
+          "emotion": "night",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "よる。かまの ひが、いまにも きえそうだった。",
+              "text_zh": "夜里。窑火眼看就要熄了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold workshop grey, one warm oil lamp at the left, a dull red glow in the kiln mouth.",
+          "composition": "The potter small at the left with the lamp, the shelves rising at the center, the kiln at the right."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Usa"
+          ],
+          "location": "pottery",
+          "action": "Close-up of Usa the clay rabbit on the shelf: pale groggy terracotta, carved round eyes, one chipped ear tip, clay dust in the carving, the kiln glow reflected in its eye.",
+          "background": "The clay rabbit's face, carved eyes, chipped ear, kiln glow.",
+          "emotion": "watching",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ウサは、まだ やかれていない つちの うさぎ。",
+              "text_zh": "小陶，是还没烧过的泥兔。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dim cold grey with a faint red glint from the kiln at the right.",
+          "composition": "The face filling the frame turned right, the chipped ear at the upper left."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "kiln_mouth",
+          "action": "Detail of the kiln mouth: grey ash over the last embers, one small live coal still red in the middle, soot-black firebricks, a clay scoop lying nearby.",
+          "background": "Grey ash, one live coal, soot bricks, the clay scoop.",
+          "emotion": "the last coal",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ねんりょうの ひは、あと ひとつ。",
+              "text_zh": "只剩下最后一点火种。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "The coal's own red light on the ash, deep shadow in the arch.",
+          "composition": "The coal at the center, the arch around, the scoop at the lower left."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Usa"
+          ],
+          "location": "pottery",
+          "action": "Medium low view: Usa hops down from the shelf with the clay scoop in its paws, ears swept back, clay dust puffing from its feet, the kiln glow ahead at the left.",
+          "background": "The hopping rabbit, the scoop, swept ears, dust puff.",
+          "emotion": "setting out",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ウサは、ひを もっていく ことにした。",
+              "text_zh": "小陶决定，把火带走。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Red kiln glow at the left, cold grey at the right.",
+          "composition": "The rabbit at the upper right hopping down-left, the scoop in its paws, the shelf edge diagonal."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "yard",
+      "page_role": "action",
+      "page_turn": "かぜが、ふく。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Usa"
+          ],
+          "location": "yard",
+          "action": "Wide eye-level view of a potter's yard at night: Usa the clay rabbit is large and clear in the lower center foreground, crossing the stone path toward the left and carrying the glowing coal in the clay scoop, sparks trailing behind it, the woodpile and water barrel in the dark behind, dry grass bending to the left; only one rabbit in the whole image, no second rabbit and no other animal anywhere.",
+          "background": "A potter's yard at night: a woodpile, stacked boards, a stone path, a water barrel, dry grass, the kiln chimney above.",
+          "emotion": "carrying fire",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "つちの うさぎが、ひを はこぶ。",
+              "text_zh": "泥兔，捧着火。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "The coal's orange glow lighting the rabbit from below, cold blue night around.",
+          "composition": "The rabbit small at the lower right walking left, sparks trailing right, the woodpile behind."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Usa"
+          ],
+          "location": "yard",
+          "action": "Close-up of Usa's face lit from below by the coal: carved eyes narrowed, clay cheeks glowing orange, one ear tip already darkened by heat.",
+          "background": "The firelit clay face, narrowed eyes, glowing cheeks, darkened ear.",
+          "emotion": "resolve",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あつい。でも、はなさない。",
+              "text_zh": "很烫。可不能松手。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Strong orange from below, cold blue rim from above.",
+          "composition": "The face filling the frame, the scoop's glow at the bottom edge."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [
+            "Usa"
+          ],
+          "location": "yard",
+          "action": "Detail of Usa's own small pale clay paw gripping the handle of the clay scoop: four short stubby clay fingers with clay dust in the creases, a hairline crack opening across the knuckles, fine clay dust sifting out, the coal glow through the gap; no person, no human hands anywhere in the frame.",
+          "background": "The gripping paw, the hairline crack, clay dust, the glow.",
+          "emotion": "cracking",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひびが、はいってきた。",
+              "text_zh": "裂痕，爬上来了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Orange from the coal at the right, cold blue at the left.",
+          "composition": "The paw at the center, the crack diagonal, the scoop edge at the right."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Usa"
+          ],
+          "location": "yard",
+          "action": "Medium low view: Usa runs left along the path with the scoop held high, the coal flaring in the wind, a stream of sparks sweeping to the left, the kiln chimney ahead.",
+          "background": "The running rabbit, flaring coal, spark stream, the chimney.",
+          "emotion": "running",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かぜで、ひが ゆれる。",
+              "text_zh": "风一吹，火就晃。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Orange flare on the rabbit, sparks bright against the dark.",
+          "composition": "The rabbit at the right running left, sparks streaming left, the chimney at the upper left."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "yard",
+      "page_role": "escalate",
+      "page_turn": "あめだ。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Usa"
+          ],
+          "location": "yard",
+          "action": "Wide eye-level view as rain breaks over the yard: Usa hunches over the scoop to shield the coal, rain streaks slanting from the upper right, steam hissing up, puddles forming on the stones; exactly one clay rabbit.",
+          "background": "A potter's yard at night: a woodpile, stacked boards, a stone path, a water barrel, dry grass, the kiln chimney above. Rain streaks, steam, puddles.",
+          "emotion": "the rain",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あめが、ふってきた。",
+              "text_zh": "下雨了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold blue rain light, the coal a small orange point under the hunched body.",
+          "composition": "The rabbit small at the lower center hunched, rain slanting from the upper right, the woodpile dark behind."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "yard",
+          "action": "Detail of raindrops hitting the coal: steam bursting, the coal shrinking and greying at the edges, the wet clay scoop beaded with water.",
+          "background": "Raindrops on the coal, steam, shrinking coal, wet scoop.",
+          "emotion": "hissing",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "じゅっ。ひが、ちいさくなる。",
+              "text_zh": "嗤。火，变小了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Orange core, blue rain highlights, steam pale.",
+          "composition": "The coal at the center, steam rising, the scoop bowl around."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Usa"
+          ],
+          "location": "yard",
+          "action": "Close-up of Usa's frightened face in the wet rain: clay darkened and beaded with water, carved brows drawn up in fear and carved eyes wide.",
+          "background": "The wet clay face, spreading cracks, wide carved eyes.",
+          "emotion": "fear",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "こわれても、ひを まもらなくちゃ。",
+              "text_zh": "就算碎，也要护住火。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.8,
+              "tail": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold blue on the wet clay, a faint orange from below.",
+          "composition": "The face at the center, cracks radiating from the cheek at the left."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Usa"
+          ],
+          "location": "yard",
+          "action": "Medium low view: Usa dives under a broken roof tile leaning on bricks, curling its whole body around the scoop, rain drumming on the tile above.",
+          "background": "The diving rabbit, the leaning tile, the curled body, rain above.",
+          "emotion": "sheltering",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かわらの したに、かけこんだ。",
+              "text_zh": "它钻到了破瓦下面。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dark under the tile with the coal's orange, rain silver at the edges.",
+          "composition": "The tile diagonal across the upper left, the rabbit curled at the lower right, the scoop between."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "eaves",
+      "page_role": "quiet",
+      "page_turn": "もういちど。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Usa"
+          ],
+          "location": "eaves",
+          "action": "Wide eye-level view under the broken tile: a dry pocket of ground, Usa curled around the scoop, the coal almost grey, drips falling at the edges, the wet yard dark beyond; exactly one clay rabbit.",
+          "background": "Under a broken roof tile leaning on bricks: a dry pocket of ground, drips at the edges, dark wet yard beyond.",
+          "emotion": "shelter",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かわらの したは、あめの おとだけ。",
+              "text_zh": "瓦片底下，只剩雨声。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dim grey-green with a faint orange from the scoop.",
+          "composition": "The tile above, the rabbit curled at the center, the wet yard at the left edge."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [],
+          "location": "eaves",
+          "action": "Close-up from above of the coal in the scoop: grey ash creeping over it, one small red eye still burning at the center.",
+          "background": "The coal, grey ash, one red eye.",
+          "emotion": "almost out",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひは、もう ほとんど はいざら。",
+              "text_zh": "火，几乎成了灰。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "The red core the only warm light, ash pale.",
+          "composition": "The coal filling the center, the scoop rim at the edges."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Usa"
+          ],
+          "location": "eaves",
+          "action": "Detail of Usa's cracked paws cupped around the coal, blowing gently: a thin stream of breath, the ash lifting, a tiny flame appearing.",
+          "background": "The cracked paws, the breath, the lifting ash, the tiny flame.",
+          "emotion": "blowing",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふう、ふう。",
+              "text_zh": "呼——呼——",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.86
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "A small orange flame glow on the clay paws, deep shadow around.",
+          "composition": "The paws at the center, the flame at the lower center, the ash drifting up."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Usa"
+          ],
+          "location": "eaves",
+          "action": "Close-up of Usa's face: a soft tired look, clay cracked across the brow, the tiny flame's light in its carved eyes.",
+          "background": "The tired face, cracked brow, flame light in the eyes.",
+          "emotion": "gentle",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "まだ、いける。",
+              "text_zh": "还能撑。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm flame light from below, cold rain blue behind.",
+          "composition": "The face at the center, the flame glow at the bottom edge."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "kiln_mouth",
+      "page_role": "climax",
+      "page_turn": "われた。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Usa"
+          ],
+          "location": "kiln_mouth",
+          "action": "Wide low-angle hero view at the kiln mouth: Usa tips the scoop forward and the burning coal drops into the arch, the fire catching the kindling with a burst of orange, sparks flying up; exactly one clay rabbit.",
+          "background": "The low brick mouth of a wood-fired kiln: soot-black arch, firebricks, a poker, ash on the ground. Fire catching, sparks flying up.",
+          "emotion": "the fire catches",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひが、かまに もどった。",
+              "text_zh": "火，回到了窑里。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "A burst of orange from the arch lighting the rabbit's back, cold night around.",
+          "composition": "The kiln arch at the right, the rabbit at the lower left tipping the scoop, sparks sweeping up."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Usa"
+          ],
+          "location": "kiln_mouth",
+          "action": "Close-up of Usa's face lit by the roaring fire: carved eyes half closed, a deep crack splitting across the cheek, clay flakes lifting.",
+          "background": "The firelit face, half-closed eyes, the deep crack, lifting flakes.",
+          "emotion": "breaking",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ウサの からだに、ひびが はしった。",
+              "text_zh": "裂痕，贯穿了小陶的身体。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Strong orange firelight, harsh clay shadows.",
+          "composition": "The face filling the frame, the crack running from the brow to the jaw."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "kiln_mouth",
+          "action": "Detail of the crack opening: a shard of pale clay separating and falling, the broken edge rough and groggy, firelight behind.",
+          "background": "The opening crack, the falling shard, the rough edge, firelight.",
+          "emotion": "the break",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ぱきん。",
+              "text_zh": "啪。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Firelight from behind, the shard rimmed in orange.",
+          "composition": "The crack diagonal across the frame, the shard at the lower right, fire glow behind."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Usa"
+          ],
+          "location": "kiln_mouth",
+          "action": "Wide eye-level view at dawn: the kiln mouth glowing steadily, Usa lying in two pieces on the ash-strewn ground, the sky pale peach; exactly one broken clay rabbit.",
+          "background": "The low brick mouth of a wood-fired kiln: soot-black arch, firebricks, a poker, ash on the ground. Dawn pale sky, the kiln glowing steadily.",
+          "emotion": "broken",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ。かまは、あたたかいまま。",
+              "text_zh": "清晨。窑，还暖着。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Pale peach dawn, warm orange from the kiln mouth, long soft shadows.",
+          "composition": "The kiln at the upper right, the two clay pieces small at the lower left, the yard wide."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "pottery",
+      "page_role": "afterglow",
+      "page_turn": "きんいろに。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Usa",
+            "Ji"
+          ],
+          "location": "pottery",
+          "action": "Wide eye-level dawn view in the workshop: Ji opens the kiln with tongs, fired animals ringing on the shelf, and the two pale pieces of Usa lie on the bench in front of him; exactly one person and one clay rabbit in two pieces.",
+          "background": "A potter's workshop at night: shelves of pale unfired clay animals, a kick wheel, buckets of slip, a low brick kiln with a dark mouth, a single oil lamp. Dawn light through the door, fired animals on the shelf.",
+          "emotion": "morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ、ジイは かまを あけた。",
+              "text_zh": "早晨，陶爷爷打开了窑。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Peach dawn from the door at the left, warm kiln glow at the right.",
+          "composition": "The potter at the right, the bench with the two pieces at the center, the shelves at the left."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Ji"
+          ],
+          "location": "pottery",
+          "action": "Close-up low view of Ji's hands mixing gold powder into lacquer in a small dish: cracked knuckles, clay dust, the gold glinting.",
+          "background": "The potter's hands, the gold lacquer, cracked knuckles, the dish.",
+          "emotion": "mending",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ジイは、きんの うるしを つくった。",
+              "text_zh": "陶爷爷调好了金漆。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lamp light from the left, the gold bright.",
+          "composition": "The hands at the center, the dish below, the brush at the right."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "pottery",
+          "action": "Detail of the two pieces joined: a thin gold seam running up the pale clay body, the lacquer still wet and shining, a brush resting beside.",
+          "background": "The joined pieces, the gold seam, wet lacquer, the brush.",
+          "emotion": "the gold seam",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "われた ところに、きんを いれた。",
+              "text_zh": "在裂开的地方，描上了金。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm light catching the gold seam, soft shadow on the clay.",
+          "composition": "The seam vertical at the center, the two halves either side, the brush at the lower right."
+        },
+        {
+          "id": "p06_04",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Usa"
+          ],
+          "location": "pottery",
+          "action": "One single scene only, close view: one pale clay rabbit sits alone on a dark wooden table, a bright glowing gold line running up its chest like a kintsugi seam, a small oil lamp at the left, the background plain dark and empty, no shelves, no other animals, no person in frame.",
+          "background": "A potter's workshop at night: shelves of pale unfired clay animals, a kick wheel, buckets of slip, a low brick kiln with a dark mouth, a single oil lamp. Night lamp, the shelf, the gold seam shining.",
+          "emotion": "good night",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "きずは、きんいろの もようになった。",
+              "text_zh": "伤痕，变成了金色的花纹。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lamp gold on the shelf, deep shadow behind, the gold seam brightest.",
+          "composition": "The rabbit at the center on the shelf, the animals around it, the lamp glow at the left."
+        }
+      ]
+    }
+  ]
+}
