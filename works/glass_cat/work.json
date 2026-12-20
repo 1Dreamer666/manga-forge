@@ -1,0 +1,73 @@
+{
+  "work_id": "glass_cat",
+  "title_jp": "あおい かけら",
+  "title_zh": "蓝色的碎片",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a stained-glass picture-book illustration, bold dark lead lines separating translucent jewel-toned glass shapes, subtle glass texture and tiny bubbles, light glowing through from behind, rich saturated colors; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, oil painting impasto, watercolor wash, linocut, batik, quilling, paper collage, embroidery, needle-felted wool, chalk pastel, clean digital lineart, smooth gradient shading, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: stained-glass picture-book look, bold dark lead lines, translucent jewel-toned glass shapes with texture and tiny bubbles, warm light glowing through, deep sapphire / amber / emerald / ruby palette, flat hand-made shapes with small glass details, lively hand-made motion with explicit direction of bodies, shards, rain and wings",
+  "cast_axis": "Nello is the small ginger-and-white workshop cat with the notched ear and striped tail; Kira is the magpie with the iridescent tail and the greedy eye. The wind blows from right to left outdoors. Nello always runs, reaches and tumbles in the direction he moves; Kira always flies ahead of him until the tower, and beside him after. Recurring props: the blue glass shard, the leaded round window, the magpie's shiny hoard. The palette moves from warm workshop jewel-light to rain-dark canal blue to pale dawn.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color stained-glass one-shot designed around motion and shot continuity (rubric dimension 8). A workshop cat knocks a blue glass shard loose; a magpie snatches it; chasing it through the market and onto a rainy canal bridge, the shard falls, the magpie dives and catches it, and both shelter in a bell tower where the cat sees the magpie's hoard. When a gust rings the bell and the nest tips, the cat catches the shard on the stairs, and at dawn he fits it back into the round window while the magpie watches. A story about broken pieces becoming light; workshop-to-rain-to-dawn color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Stained-glass picture-book cover illustration: Nello the ginger-and-white cat sits in front of a glowing round stained-glass window holding the blue shard up in one paw, while Kira the magpie perches above him with her iridescent tail; bold dark lead lines, translucent jewel-toned glass shapes, light glowing through, deep sapphire, amber, emerald and ruby palette, completely blank empty glass sky across the top third for the title lettering, no text, no letters, no leaded words, no monogram, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, leaded letters, glass words, monogram, signature, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 14200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A stained-glass picture-book close-up of {who}",
+    "medium": "A stained-glass picture-book illustration of {who}",
+    "wide": "A wide stained-glass picture-book illustration of {who}",
+    "reaction": "A stained-glass picture-book expression portrait of {who}",
+    "detail": "A stained-glass picture-book detail illustration of {who}",
+    "insert": "A stained-glass picture-book detail illustration of {who}",
+    "splash": "A stained-glass picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a stained-glass picture-book illustration: bold dark lead lines separating translucent jewel-toned glass shapes, subtle glass texture and tiny bubbles, warm light glowing through from behind, rich saturated colors, flat hand-made shapes with small glass details; hand-made and luminous, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Workshop-to-dawn light: jewel-toned window light, then rain-dark canal blue, then pale peach sunrise.",
+  "afterword_jp": "『あおい かけら』を よんでいただき、ありがとうございます。\nこわれた かけらも、はめこめば ひかりに なります。\nあなたの あおも、どこかの まどで かがやきますように。",
+  "afterword_zh": "感谢阅读《蓝色的碎片》。\n碎掉的玻璃，嵌回去也能变成光。\n愿你的那一块蓝色，也在某扇窗上发光。"
+}

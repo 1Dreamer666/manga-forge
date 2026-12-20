@@ -1,0 +1,38 @@
+{
+  "characters": {
+    "Nello": {
+      "name_jp": "ネロ",
+      "name_zh": "尼洛",
+      "appearance": "Nello, a small ginger-and-white workshop cat with a notch in one ear, bright amber eyes and a long striped tail",
+      "personality": "sleepy and stubborn; once he wants something he will tumble after it anywhere",
+      "sheet_prompt": "Stained-glass picture-book character study, one single character only: a small ginger-and-white cat with a notch in one ear, bright amber eyes and a long striped tail; figure built from translucent jewel-toned glass shapes separated by bold dark lead lines, subtle glass texture and tiny bubbles, light glowing through, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Kira": {
+      "name_jp": "キラ",
+      "name_zh": "琪拉",
+      "appearance": "Kira, a magpie with glossy black-and-white feathers, a long iridescent tail and one bright greedy eye",
+      "personality": "vain and acquisitive, but not heartless; shiny things come first, friends a close second",
+      "sheet_prompt": "Stained-glass picture-book character study, one single character only: a magpie with glossy black-and-white feathers, a long iridescent tail and one bright eye; figure built from translucent jewel-toned glass shapes separated by bold dark lead lines, subtle glass texture and tiny bubbles, light glowing through, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "glass_workshop": {
+      "description": "A stained-glass workshop: sheets of colored glass in wooden racks, a workbench with cutters and solder, a round window, glass dust glittering, a cat cushion by the kiln",
+      "prompt": ""
+    },
+    "town_market": {
+      "description": "A cobbled market lane: stalls of fruit and fish, hanging lanterns, striped awnings, puddles reflecting colors",
+      "prompt": ""
+    },
+    "canal_bridge": {
+      "description": "A stone bridge over a canal in the rain: dark water, moored boats, wet railings, long reflections",
+      "prompt": ""
+    },
+    "bell_tower": {
+      "description": "Inside a bell tower: a huge bronze bell, wooden beams, rain at the arched openings, a magpie's nest of shiny things on a beam",
+      "prompt": ""
+    }
+  }
+}

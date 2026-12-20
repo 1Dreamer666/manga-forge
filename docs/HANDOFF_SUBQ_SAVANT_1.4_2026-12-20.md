@@ -54,4 +54,5 @@
 - J `red_thread`：已完成终版；从严均分 **8.63**（第 8 维 8.6），高于 8.5 发布线；`p06_04` 追加重抽 4 轮（12 张），封面重抽 1 轮，HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §18。
 - K `honey_waggle`：已完成终版；从严均分 **8.63**（第 8 维 8.6），高于 8.5 发布线；`p06_04` 追加重抽 1 轮（3 张），HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §19。
 - L `hedgehog_letter`：已完成终版；从严均分 **8.59**（第 8 维 8.6），高于 8.5 发布线；`p04_01` 的 wide 共 5 轮未成功，最终保留 medium 单场景图并如实标记 `establishing`；HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §20。
-- M `glass_cat`：《あおい かけら / 蓝色的碎片》，彩绘玻璃 stained glass 绘本，6 页 24 格已建好（`pipeline.qa` 0/0），面板批次正在 GPU 上生成。
+- M `glass_cat`：已完成终版；主模型逐页复核后从严均分 **8.56**（SubQ 初评 8.61，因「猫脸与眼色跨格漂移」下调），第 8 维 8.6，高于 8.5 发布线；`p06_04` 追加重抽 1 轮（3 张），HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §21。
+- N `star_mouse`：《ほしを ひろう / 捡星星》，泥金手抄本 illuminated manuscript 绘本，6 页 24 格已建好（`pipeline.qa` 0/0）。**环境记录：8001 端口的实例被指向 Comfy Desktop 的模型目录（只剩 MiniMax H3），krea2 在 `F:\TEMP\anime\ComfyUI-MOSS\models`；已用 `C:\NEED_FOR_SYSTEM_CHR\.venv` 在 8002 另起实例（krea2 齐全），批次与放大均通过 `--comfy/--url http://127.0.0.1:8002` 指向它。**

@@ -1,0 +1,728 @@
+{
+  "work_id": "glass_cat",
+  "title_jp": "あおい かけら",
+  "title_zh": "蓝色的碎片",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "glass_workshop",
+      "page_role": "hook",
+      "page_turn": "かけらが、にげた。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nello"
+          ],
+          "location": "glass_workshop",
+          "action": "Wide low-angle view inside a stained-glass workshop: Nello the ginger-and-white cat naps on a cushion by the kiln while racks of colored glass sheets glow around him, a tray of glass shards on the sill above, one blue shard slipping toward the edge; exactly one cat.",
+          "background": "A stained-glass workshop: sheets of colored glass in wooden racks, a workbench with cutters and solder, a round window, glass dust glittering, a cat cushion by the kiln.",
+          "emotion": "nap",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ガラスやの ねこは、ひるねが すき。",
+              "text_zh": "玻璃店的猫，最爱打盹。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Jewel-toned light through the glass racks, warm kiln glow, the blue shard bright.",
+          "composition": "The cat small at the lower right, the glass racks rising at the left, the blue shard at the upper left edge."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nello"
+          ],
+          "location": "glass_workshop",
+          "action": "Close-up of Nello's face snapping awake: one ear flicked back, eyes wide, a blue glint reflected in each pupil, whiskers stiff; the workshop colors bokeh behind.",
+          "background": "The waking face, wide eyes with blue glints, stiff whiskers.",
+          "emotion": "waking",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ぴかっ。",
+              "text_zh": "一亮。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Mixed jewel light on the fur, one strong blue highlight in the eyes.",
+          "composition": "The face filling the frame, the blue glints at the center, colored bokeh behind."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "glass_workshop",
+          "action": "Detail of a blue glass shard on the wooden floor: sharp edges glowing, a ginger paw hovering just above it, glass dust sparkling around; no other objects.",
+          "background": "The blue shard, the hovering ginger paw, glass dust.",
+          "emotion": "the shard",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あおい かけらが、ころがった。",
+              "text_zh": "一块蓝色的碎片，滚走了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "A shaft of blue window light on the floor, the dust glittering.",
+          "composition": "The shard at the center, the paw entering from the right, dust sparkles around."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Nello"
+          ],
+          "location": "glass_workshop",
+          "action": "Medium low view at the shop door: Nello bursts out into the lane, tail up, the blue shard rolling away to the left over the cobbles; the door bell swinging behind him.",
+          "background": "The shop door, the swinging bell, the rolling shard, the cat in pursuit.",
+          "emotion": "running out",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "まって！",
+              "text_zh": "等等！",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84,
+              "tail": [
+                0.62,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm shop light behind, cool morning street ahead, the shard a blue spark.",
+          "composition": "The cat at the lower right running left, the shard at the upper left, the door behind him."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "town_market",
+      "page_role": "action",
+      "page_turn": "とられた！",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Kira"
+          ],
+          "location": "town_market",
+          "action": "Wide eye-level view of a cobbled market lane: Kira the magpie swoops down from a striped awning toward the blue glint on the ground, while Nello runs in from the right; exactly two animals in the lane.",
+          "background": "A cobbled market lane: stalls of fruit and fish, hanging lanterns, striped awnings, puddles reflecting colors.",
+          "emotion": "the snatch",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いちばは、きらきらの かくれんぼ。",
+              "text_zh": "集市，是亮闪闪的捉迷藏。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Morning sun through striped awnings, puddle reflections, the shard a bright point.",
+          "composition": "The magpie diving at the center-left, the cat running at the right, stalls framing both sides."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kira"
+          ],
+          "location": "town_market",
+          "action": "Close-up of Kira the magpie: the blue shard held in her beak, one bright greedy eye, glossy black-and-white feathers, the long iridescent tail behind.",
+          "background": "The magpie's face, the shard in the beak, the greedy eye, the iridescent tail.",
+          "emotion": "greedy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "これ、もらうね。",
+              "text_zh": "这个，我拿走啦。",
+              "pos": [
+                0.6,
+                0.12
+              ],
+              "size": 0.8,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Hard morning sparkle on the glass shard, soft shadow around the eye.",
+          "composition": "The beak and shard at the center, the eye above, the tail sweeping at the right."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [
+            "Nello"
+          ],
+          "location": "town_market",
+          "action": "Detail of Nello's paw stretching up toward the magpie's tail above a market crate, claws spread, the fish stall below, a few feathers drifting.",
+          "background": "The stretching paw, the magpie tail, the crate, drifting feathers.",
+          "emotion": "reaching",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "とどかない、とどかない。",
+              "text_zh": "够不着，够不着。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm market light from the right, the paw rimmed in gold.",
+          "composition": "The paw at the center reaching up, the tail at the upper right, the crate below."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Nello",
+            "Kira"
+          ],
+          "location": "town_market",
+          "action": "Medium low view: Kira flaps away to the left with the shard, Nello leaps after her over a fish stall, the fishmonger's apron flying; exactly two animals.",
+          "background": "The flying magpie, the leaping cat, the fish stall, the flying apron.",
+          "emotion": "chase",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かささぎは、とんでった。",
+              "text_zh": "喜鹊飞走了。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Sun from the right, fish scales glinting, the shard a blue streak.",
+          "composition": "The magpie at the upper left, the cat mid-leap at the center-right, the stall below."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "canal_bridge",
+      "page_role": "escalate",
+      "page_turn": "おちる。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Kira"
+          ],
+          "location": "canal_bridge",
+          "action": "Wide eye-level view on a stone canal bridge in the rain: Kira struggles in the wind above the canal, the shard slipping from her beak, Nello skids onto the wet bridge from the right; exactly two animals.",
+          "background": "A stone bridge over a canal in the rain: dark water, moored boats, wet railings, long reflections.",
+          "emotion": "the rain",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あめが、ふってきた。",
+              "text_zh": "下雨了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Grey rain light, lantern reflections on the canal, the shard the brightest thing.",
+          "composition": "The magpie high at the center-left, the cat at the right on the bridge, the canal dark below."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "canal_bridge",
+          "action": "Detail of the blue shard falling toward the dark canal water below the bridge, rain rings spreading, a boat's lantern reflected.",
+          "background": "The falling shard, rain rings, the dark water, the lantern reflection.",
+          "emotion": "falling",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かけらが、おちる。",
+              "text_zh": "碎片，掉了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cold grey water, the shard a blue spark, warm lantern glint.",
+          "composition": "The shard at the upper center, the water rings below, the bridge edge dark at the top."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nello"
+          ],
+          "location": "canal_bridge",
+          "action": "Close-up of Nello's horrified face at the bridge railing: eyes huge, ears flat, rain in his fur, the canal far below reflected in his eyes.",
+          "background": "The horrified face, flat ears, wet fur, canal reflections in the eyes.",
+          "emotion": "horror",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "あーっ……。",
+              "text_zh": "啊……。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82,
+              "tail": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold rain blue, one warm lantern glint in the eyes.",
+          "composition": "The face at the center above the railing, the canal reflected behind."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Kira"
+          ],
+          "location": "canal_bridge",
+          "action": "Medium low view: Kira dives like an arrow after the falling shard, wings folded, beak open just above the black water; exactly one magpie.",
+          "background": "The diving magpie, folded wings, open beak, black water below.",
+          "emotion": "the catch",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かささぎが、さっと くちばしで すくった。",
+              "text_zh": "喜鹊一叼，把它捞住了。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Rain grey, the water black-green, the shard a blue spark below.",
+          "composition": "The magpie at the upper right diving down-left, the shard at the lower left, the water filling the bottom."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "bell_tower",
+      "page_role": "quiet",
+      "page_turn": "かえして。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Kira"
+          ],
+          "location": "bell_tower",
+          "action": "Wide eye-level view inside a bell tower: rain streaks past the arched openings, the huge bronze bell above, Kira perched on the bell's wooden rim with the blue shard beside her, Nello below shaking water from his fur; exactly two animals.",
+          "background": "Inside a bell tower: a huge bronze bell, wooden beams, rain at the arched openings, a magpie's nest of shiny things on a beam.",
+          "emotion": "shelter",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "とけいとうの なかは、あめのおと。",
+              "text_zh": "钟楼里，只有雨声。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Dim blue rain light from the arches, a warm candle glow near the nest.",
+          "composition": "The bell filling the top, the magpie at the rim, the cat small below at the center."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Kira"
+          ],
+          "location": "bell_tower",
+          "action": "Close-up from above of Kira's head tilted at the shard, beak open, one eye bright, her iridescent tail curling on the beam.",
+          "background": "The tilted head, open beak, bright eye, curling tail.",
+          "emotion": "possessive",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ぼくの たからもの。",
+              "text_zh": "我的宝贝。",
+              "pos": [
+                0.6,
+                0.12
+              ],
+              "size": 0.8,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm candle glow from below, blue rain light at the edges.",
+          "composition": "The head at the upper center, the shard at the lower left, the tail curling at the right."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "bell_tower",
+          "action": "Detail of the magpie's nest on a beam: foil, a ring, buttons, a spoon, and the blue shard in the middle, all glinting in the candle light.",
+          "background": "The nest hoard: foil, ring, buttons, spoon, the blue shard.",
+          "emotion": "the hoard",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "きれいなものが、いっぱい。",
+              "text_zh": "亮闪闪的东西，堆成一小山。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm candle light from the left, each shiny thing with a highlight.",
+          "composition": "The shard at the center, the trinkets around it, the nest twigs at the edges."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nello"
+          ],
+          "location": "bell_tower",
+          "action": "Close-up eye-level of Nello's face looking up: wet fur, soft pleading eyes, one paw lifted; the bell's shadow behind.",
+          "background": "The pleading face, wet fur, lifted paw, bell shadow.",
+          "emotion": "asking",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "かえしてほしいな。",
+              "text_zh": "能还给我吗？",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82,
+              "tail": [
+                0.52,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft blue with warm candle glow on one cheek.",
+          "composition": "The face at the center turned up-right, the paw at the lower edge."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "bell_tower",
+      "page_role": "climax",
+      "page_turn": "つかんだ。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nello",
+            "Kira"
+          ],
+          "location": "bell_tower",
+          "action": "Wide low-angle hero view: a gust slams the bell, the whole frame ringing, the nest tipping on the beam and the blue shard sliding out, Kira flapping, Nello lunging up the stairs; exactly two animals.",
+          "background": "Inside a bell tower: a huge bronze bell, wooden beams, rain at the arched openings, a magpie's nest of shiny things on a beam. The nest tipping, the shard sliding, the bell swinging.",
+          "emotion": "the gust",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かぜが、すずを ゆらした。",
+              "text_zh": "风，摇响了钟。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold storm light through the arches, the bell bronze flashing, the shard bright blue.",
+          "composition": "The bell huge above, the cat on the stairs at the lower left, the magpie at the right, the shard mid-air."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nello"
+          ],
+          "location": "bell_tower",
+          "action": "Close-up of Nello's determined face mid-leap: teeth gritted, ears back, the shard's blue reflected in his eye.",
+          "background": "The determined face, gritted teeth, flattened ears, blue reflection.",
+          "emotion": "determination",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いまだ。",
+              "text_zh": "就是现在。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Blue storm light on one side, warm candle on the other.",
+          "composition": "The face at the center, motion streaks behind, the blue glint in the eye."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "bell_tower",
+          "action": "Detail of a ginger paw closing on the blue shard at the edge of a wooden stair, claws hooked on the glowing glass, wood grain below.",
+          "background": "The paw, the hooked claws, the glowing shard, the wood grain.",
+          "emotion": "caught",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "つかんだ。",
+              "text_zh": "抓住了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "The shard glowing from within, the paw warm ginger.",
+          "composition": "The paw and shard at the center, the stair edge diagonal, wood grain below."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Kira"
+          ],
+          "location": "bell_tower",
+          "action": "Wide eye-level view on the tower stairs: Nello tumbles down with the shard hugged to his chest, Kira flutters beside him, dawn light pouring in through the arches; exactly two animals.",
+          "background": "Inside a bell tower: a huge bronze bell, wooden beams, rain at the arched openings, a magpie's nest of shiny things on a beam. Dawn light in the arches, the two animals on the stairs.",
+          "emotion": "safe",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさの ひかりが、さした。",
+              "text_zh": "清晨的光，照了进来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Pale peach dawn through the arches, warm highlights on the shard.",
+          "composition": "The cat at the lower right tumbling, the magpie above him, the arch light at the left."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "glass_workshop",
+      "page_role": "afterglow",
+      "page_turn": "ひかり。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Kira"
+          ],
+          "location": "glass_workshop",
+          "action": "Wide eye-level dawn view in the workshop: Nello stands at the round window fitting the blue shard back into its lead, Kira on the sill watching, the kiln glowing softly; exactly two animals.",
+          "background": "A stained-glass workshop: sheets of colored glass in wooden racks, a workbench with cutters and solder, a round window, glass dust glittering, a cat cushion by the kiln. Dawn: the round window, the kiln glow.",
+          "emotion": "home",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かけらは、まどに もどった。",
+              "text_zh": "碎片，回到了窗上。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Peach dawn outside, jewel colors inside, the blue shard in place.",
+          "composition": "The cat at the center at the window, the magpie on the sill at the right, the workshop around."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Nello"
+          ],
+          "location": "glass_workshop",
+          "action": "Close-up low view of Nello's face lit from above by the blue glass, his eyes wide and calm, a soft blue glow on his fur.",
+          "background": "The upturned face, blue glass light, calm eyes.",
+          "emotion": "blue light",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あおが、そらに なった。",
+              "text_zh": "蓝色，变成了天空。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Blue light from above, warm amber from below.",
+          "composition": "The face at the center looking up, the blue glow across the brow."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "glass_workshop",
+          "action": "Detail of the repaired round window: the blue shard in its lead lines, light beams streaming through into the room, dust motes.",
+          "background": "The repaired window, the blue shard, lead lines, light beams, dust motes.",
+          "emotion": "the window",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひかりは、みんなを てらす。",
+              "text_zh": "光，照着每一个人。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Strong backlight through the glass, the room in soft shadow.",
+          "composition": "The blue shard at the upper center, the lead lines radiating, the beams sweeping down."
+        },
+        {
+          "id": "p06_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Nello",
+            "Kira"
+          ],
+          "location": "glass_workshop",
+          "action": "One single scene only, a close view of the cushion by the glowing window, no second view and no collage: Nello curls asleep on the cushion, Kira perched on the chair back just above him, colored window light falling across both; exactly two animals.",
+          "background": "A stained-glass workshop: sheets of colored glass in wooden racks, a workbench with cutters and solder, a round window, glass dust glittering, a cat cushion by the kiln. Colored light across the room, the two animals at rest.",
+          "emotion": "good morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おひるねの じかんだ。また、あした。",
+              "text_zh": "该打盹了。明天，再见。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant colored light from the window, warm kiln glow, crisp shadows.",
+          "composition": "The cat at the lower right on the cushion, the magpie on the chair at the left, the window above."
+        }
+      ]
+    }
+  ]
+}
