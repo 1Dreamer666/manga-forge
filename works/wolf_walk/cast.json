@@ -1,0 +1,38 @@
+{
+  "characters": {
+    "Ookami": {
+      "name_jp": "おおかみ",
+      "name_zh": "大狼",
+      "appearance": "Ookami, a big shaggy grey wolf with a long snout, kind amber eyes, one ragged ear, a pale chest and a heavy bushy tail",
+      "personality": "gentle and a little clumsy; he only wants to give flowers, and would rather act than explain",
+      "sheet_prompt": "Hand-carved linocut print character study, one single character only: a big shaggy grey wolf with a long snout, kind amber eyes, one ragged ear, a pale chest and a heavy bushy tail; bold black carved outlines with visible gouge marks, two slightly off-register color layers of vermilion and ochre on cream paper, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Usagi": {
+      "name_jp": "うさぎ",
+      "name_zh": "小兔",
+      "appearance": "Usagi, a small brown hare with long upright ears, a white cotton tail, quick hind legs and a twitchy nose",
+      "personality": "quick, jumpy and kind-hearted; she is scared first and brave second",
+      "sheet_prompt": "Hand-carved linocut print character study, one single character only, half body: a small brown hare with long upright ears, a white cotton tail and a twitchy nose; bold black carved outlines with visible gouge marks, two slightly off-register color layers of vermilion and ochre on cream paper, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "forest_edge": {
+      "description": "The edge of a birch wood at dusk: a low earthen den under a fallen trunk, a flower meadow beyond the trees glowing in the last amber light, swallows wheeling above, petals drifting on the wind",
+      "prompt": ""
+    },
+    "forest_path": {
+      "description": "A winding path through tall birches: ferns and mushrooms at the roots, leaves swirling in the rising wind, dark clouds sliding over the sunset, small animals' tracks in the soft earth",
+      "prompt": ""
+    },
+    "brook_storm": {
+      "description": "A mountain brook in a storm: swollen dark water churning between mossy rocks, a fallen log crossing it, reeds flattened by rain, branches and foam racing downstream, ragged storm sky",
+      "prompt": ""
+    },
+    "willow_shelter": {
+      "description": "Under an overhanging rock shelf beneath a willow: a dim dry pocket of stone, willow curtains dripping at the edges, rain curtains beyond, lightning glowing far away through the leaves",
+      "prompt": ""
+    }
+  }
+}

@@ -1,0 +1,722 @@
+{
+  "work_id": "wolf_walk",
+  "title_jp": "おおかみの さんぽ",
+  "title_zh": "狼的散步",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "forest_edge",
+      "page_role": "hook",
+      "page_turn": "おおかみは、はなを つみに でかけた。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Ookami"
+          ],
+          "location": "forest_edge",
+          "action": "Wide low-angle view at the edge of a birch wood at dusk: Ookami the big shaggy grey wolf stands outside his earthen den with his front paws stretched forward and his chest low in a long stretch, then his snout lifts toward a drift of petals; beyond the trees a flower meadow glows in the last amber light, a woven basket waits by the den mouth, swallows wheel overhead and petals drift to the left on the wind.",
+          "background": "The edge of a birch wood at dusk: a low earthen den under a fallen trunk, a flower meadow beyond the trees glowing in the last amber light, swallows wheeling above, petals drifting on the wind.",
+          "emotion": "dusk waking",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゆうぐれ。おおかみが ねむりから おきた。",
+              "text_zh": "黄昏。大狼从睡梦里醒来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bruised amber dusk with a copper band at the horizon, long shadows from the left, the meadow glow warm beyond the trees.",
+          "composition": "The wolf small at the lower right stretching, the den mouth left, the meadow glow at the upper left, birch trunks framing the edges."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Ookami"
+          ],
+          "location": "forest_edge",
+          "action": "Close-up of Ookami's face as he sniffs the air: his nose wrinkled, whiskers forward, amber eyes soft and curious, one petal catching on his snout; the dusk wood blurred behind him.",
+          "background": "The wolf's muzzle and eyes, a petal on the snout, dusk wood bokeh.",
+          "emotion": "curiosity",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふん、ふん。",
+              "text_zh": "嗅嗅。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber rim light on the fur from the left, cool dusk blue on the right.",
+          "composition": "The face filling the frame turned slightly left, the petal at the center of the snout, soft trunks behind."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "forest_edge",
+          "action": "Detail of a big grey paw lifting the woven basket: a single daisy lies inside it, the carved wooden handle swings, the den's dark mouth and scattered petals behind.",
+          "background": "Woven basket, carved handle, one daisy, grey paw, den mouth, petals.",
+          "emotion": "the basket",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "きれいな はなを、つんで いこう。",
+              "text_zh": "摘些漂亮的花，带回家。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Low amber light from the left, the den's shadow deep behind.",
+          "composition": "The paw and basket at the center, the handle arcing up-right, the den mouth dark at the left."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Ookami"
+          ],
+          "location": "forest_edge",
+          "action": "Medium low view: Ookami pads onto the forest path with the basket in his jaw, his shadow stretching ahead of him, birch trunks leaning over the trail, petals swirling to the left and his bushy tail sweeping to the right.",
+          "background": "Birch trunks, the trail, a long shadow, petals swirling.",
+          "emotion": "setting out",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "そして、もりへ。",
+              "text_zh": "然后，他走进了森林。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.86
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Amber dusk light slanting from the right, cooling blue shadows under the trees.",
+          "composition": "The wolf at the lower right entering, the path trailing to the upper left, trunks rising diagonally."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "forest_path",
+      "page_role": "action",
+      "page_turn": "みんな、にげて いった。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Ookami",
+            "Usagi"
+          ],
+          "location": "forest_path",
+          "action": "Wide eye-level view of a forest clearing: Ookami steps in from the right with one paw raised in a friendly wave, while Usagi the small brown hare bolts to the left, her carrot basket tipping over mid-run; leaves spin in the rising wind, exactly two characters in the clearing.",
+          "background": "A winding path through tall birches: ferns and mushrooms at the roots, leaves swirling in the rising wind, dark clouds sliding over the sunset, small animals' tracks in the soft earth. A tipped carrot basket, spinning leaves.",
+          "emotion": "they flee",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こんにちは、と おおかみは いいかけた。",
+              "text_zh": "“你好呀”，大狼刚要开口。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Amber dusk from the right fading behind the first dark clouds, wind-blown leaves catching the light.",
+          "composition": "The wolf large at the right edge waving, the hare small at the left mid-run, the clearing between them."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Usagi"
+          ],
+          "location": "forest_path",
+          "action": "Close-up from above of Usagi's frightened face mid-run: her long ears flattened back, eyes wide, nose twitching, one hind foot kicking up a puff of dust; the clearing streams behind her.",
+          "background": "The hare's face, flattened ears, dust puff, streaming clearing.",
+          "emotion": "fear",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "うさぎは、あわてて はしった。",
+              "text_zh": "小兔吓得撒腿就跑。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold shadow with one warm streak across the ears, dust gold in the low light.",
+          "composition": "The face at the center turned back over her shoulder, the path streaking to the lower left."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [
+            "Ookami"
+          ],
+          "location": "forest_path",
+          "action": "Detail of Ookami's outstretched paw holding a daisy: the flower bent in the wind, the paw long-clawed but gentle, the tipped carrot basket and scattered carrots at the edge of the frame.",
+          "background": "Outstretched paw, daisy, tipped basket, scattered carrots.",
+          "emotion": "he doesn't understand",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おおかみは、きょとんと した。",
+              "text_zh": "大狼愣住了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber on the paw and flower, shadow around the basket.",
+          "composition": "The paw and daisy at the center reaching left, the basket small at the lower right."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Ookami",
+            "Usagi"
+          ],
+          "location": "forest_path",
+          "action": "Medium low view: Ookami trots after them with the basket bouncing at his neck, petals trailing from his fur, his long shadow chasing the running hare's dust; Usagi small at the left edge still running, ferns bending to the left in the wind and a first dark cloud crossing the sunset.",
+          "background": "Ferns bending, dust, bouncing basket, the small hare at the left edge.",
+          "emotion": "following",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おおかみは、あとを おった。",
+              "text_zh": "大狼跟在后面追。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "The sunset now half swallowed by cloud, a last amber band at the left.",
+          "composition": "The wolf at the right-center trotting left, the hare tiny at the left edge, the path between them."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "brook_storm",
+      "page_role": "escalate",
+      "page_turn": "ぽちゃん。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Ookami",
+            "Usagi"
+          ],
+          "location": "brook_storm",
+          "action": "Wide eye-level view as the storm breaks over the brook: rain slants from the upper right, the swollen water dark and churning, Usagi runs across a mossy fallen log toward the far bank, Ookami behind on the near bank stretching one arm out after her; reeds flatten to the left.",
+          "background": "A mountain brook in a storm: swollen dark water churning between mossy rocks, a fallen log crossing it, reeds flattened by rain, branches and foam racing downstream, ragged storm sky.",
+          "emotion": "the storm breaks",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あめが、いけを たたいた。",
+              "text_zh": "雨点，抽打着水面。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Harsh cold storm light, white rain edges, the brook almost black.",
+          "composition": "The log crossing the frame diagonally, the hare at its center running left, the wolf at the right bank reaching, rain sweeping."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Usagi"
+          ],
+          "location": "brook_storm",
+          "action": "Detail of Usagi's hind foot slipping off the wet log: moss squeezing, claws scrabbling, a spray of rain-ringed water; the log end dark over the current.",
+          "background": "Hind foot, wet moss, scrabble marks, spray, dark current.",
+          "emotion": "the slip",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "つるり。",
+              "text_zh": "呲溜。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold wet glints on moss, the water below in deep shadow.",
+          "composition": "The foot at the upper center slipping left, the log surface diagonal, the water dark at the lower right."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Usagi"
+          ],
+          "location": "brook_storm",
+          "action": "Close-up low angle of Usagi falling toward the dark water: ears up, eyes huge, forepaws spread, raindrops frozen around her; the log above and the white current behind.",
+          "background": "Falling hare, huge eyes, spread paws, frozen raindrops, the log above.",
+          "emotion": "falling",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "うさぎが、おちた。",
+              "text_zh": "小兔掉了下去。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Pale storm sky above, dark water below, the hare rimmed in wet light.",
+          "composition": "The hare at the upper center falling, the water filling the lower two thirds, the log edge at the top."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Ookami"
+          ],
+          "location": "brook_storm",
+          "action": "Medium low view: Ookami lunges down the muddy bank with his basket flung aside, one arm stretched toward the water, his jaw open in a yelp, rain streaming off his fur; the hare's splash ring small in the swirl ahead, exactly the wolf and the hare's splash in the frame.",
+          "background": "Muddy bank, flung basket, stretched arm, rain streaming, the splash ring.",
+          "emotion": "lunging",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "あっ！",
+              "text_zh": "啊！",
+              "pos": [
+                0.62,
+                0.14
+              ],
+              "size": 0.86,
+              "tail": [
+                0.55,
+                0.48
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Storm dark, the white splash the brightest point, the wolf's fur lit from behind.",
+          "composition": "The wolf diving from the upper right toward the lower left, the splash at the lower left, the basket tumbling behind."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "willow_shelter",
+      "page_role": "quiet",
+      "page_turn": "しっぽの なかは、あたたかい。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Ookami",
+            "Usagi"
+          ],
+          "location": "willow_shelter",
+          "action": "Wide eye-level view under an overhanging rock shelf: Ookami sits hunched in the dim, his big bushy tail curled around Usagi like a blanket, only her ears and nose sticking out; rain curtains beyond, a little light seeping through the willow leaves.",
+          "background": "Under an overhanging rock shelf beneath a willow: a dim dry pocket of stone, willow curtains dripping at the edges, rain curtains beyond, lightning glowing far away through the leaves.",
+          "emotion": "shelter",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いわの したは、あめの おとだけ。",
+              "text_zh": "岩石底下，只剩雨声。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Dim grey-green shelter, a thin willow-filtered glow, the rain beyond pale.",
+          "composition": "The wolf seated at the right-center, the tail bundle at his feet left, the rock shelf over all, the rain at the left edge."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Usagi"
+          ],
+          "location": "willow_shelter",
+          "action": "Close-up from above of Usagi peeking out of the grey tail fur: one round eye, twitching nose, wet ears half folded; the wolf's fur strands in carved lines around her.",
+          "background": "The hare peeking, one eye, nose, wet ears, carved fur lines.",
+          "emotion": "peeking",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "うさぎは、そっと かおを だした。",
+              "text_zh": "小兔悄悄探出头。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft dim grey with one warm ochre glint on the nose.",
+          "composition": "The face small at the center of the fur, the tail fluff filling the frame."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Ookami"
+          ],
+          "location": "willow_shelter",
+          "action": "Detail of Ookami's paw pushing a bent daisy across the wet stone toward the tail bundle: a raindrop on the petal, the paw careful and slow.",
+          "background": "The paw, the bent daisy, a raindrop, wet stone, tail fur at the edge.",
+          "emotion": "an offering",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おおかみは、はなを おいた。",
+              "text_zh": "大狼放下一朵花。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "A small ochre glow on the daisy, deep grey around.",
+          "composition": "The daisy at the center, the paw entering from the right, the fur bundle at the lower left."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Ookami"
+          ],
+          "location": "willow_shelter",
+          "action": "Close-up eye-level of Ookami's face: a gentle half smile, soft amber eyes, ears relaxed, rain beading on his fur, lightning glowing far behind the willow leaves.",
+          "background": "The wolf's face, half smile, amber eyes, rain beads, distant lightning.",
+          "emotion": "gentle",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こわがらなくて、いいよ。",
+              "text_zh": "别怕，没关系。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Grey shelter shadow with a distant white lightning glint at the upper left, warm amber in the eyes.",
+          "composition": "The face filling the frame turned slightly left, the willow leaves at the upper edge."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "brook_storm",
+      "page_role": "climax",
+      "page_turn": "おおかみは、ながされた。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Ookami",
+            "Usagi"
+          ],
+          "location": "brook_storm",
+          "action": "Wide low-angle hero view of the flooding brook: Ookami wades chest-deep across the racing water with Usagi clinging to the fur between his shoulders, one arm steadying her, branches and foam swirling past from the right; the far bank close ahead, the storm sky torn above.",
+          "background": "A mountain brook in a storm: swollen dark water churning between mossy rocks, a fallen log crossing it, reeds flattened by rain, branches and foam racing downstream, ragged storm sky. Debris racing downstream, foam rings around the wolf.",
+          "emotion": "crossing",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かわは、ふくれて いた。",
+              "text_zh": "河水涨得又满又急。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Storm dark with a pale break of dawn at the left horizon, white water edges.",
+          "composition": "The wolf lower right wading left, the far bank upper left, the current streaking from the right."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Ookami",
+            "Usagi"
+          ],
+          "location": "brook_storm",
+          "action": "Close-up of Ookami's determined face above the waterline: jaw clenched, ears flat, water up to his chin, Usagi's small paws clutching his ear, foam flecks on his snout.",
+          "background": "The wolf's face, clenched jaw, waterline, small paws on the ear, foam.",
+          "emotion": "determination",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "はなしては、いけない。",
+              "text_zh": "不能放手。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Grey-green water light, foam white, one warm glint in the eye.",
+          "composition": "The face at the center low, the waterline across the lower third, the paws on the ear at the upper right."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "low",
+          "characters": [],
+          "location": "brook_storm",
+          "action": "Detail underwater at the bank: Ookami's claws digging into a half-buried root, silt swirling downstream, bubbles rising, the pale green water pulling to the right.",
+          "background": "Claws, root, swirling silt, bubbles, pale green water.",
+          "emotion": "holding on",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "それでも、おおかみは ふんばった。",
+              "text_zh": "可是大狼死死撑住。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Pale green underwater light, silt gold in the swirl, dark stone behind.",
+          "composition": "The claws and root at the center, silt streaming right, bubbles rising to the upper left."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Ookami",
+            "Usagi"
+          ],
+          "location": "brook_storm",
+          "action": "Wide eye-level view: Ookami heaves Usagi up onto the grassy bank with his last strength while the current drags his hind legs downstream, a big splash ring around him; dawn light just breaking at the horizon.",
+          "background": "A mountain brook in a storm: swollen dark water churning between mossy rocks, a fallen log crossing it, reeds flattened by rain, branches and foam racing downstream, ragged storm sky. A big splash ring, the grassy bank close, dawn at the horizon.",
+          "emotion": "the heave",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "うさぎを、バンクへ おしあげた。",
+              "text_zh": "他先把小兔推上了岸。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold storm fading, a peach band at the horizon, white splash.",
+          "composition": "The wolf at the center-left pushing up, the hare small at the bank upper left, the current dragging right."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "forest_path",
+      "page_role": "afterglow",
+      "page_turn": "おはなは、ひとつ。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Ookami",
+            "Usagi"
+          ],
+          "location": "forest_edge",
+          "action": "Wide eye-level dawn view of the bank: Usagi stands beside Ookami at the water's edge as he clambers out, soaked and blinking; peach mist over the meadow, the storm gone.",
+          "background": "The edge of a birch wood at dusk: a low earthen den under a fallen trunk, a flower meadow beyond the trees glowing in the last amber light, swallows wheeling above, petals drifting on the wind. Dawn: peach mist, wet grass, the storm gone.",
+          "emotion": "pulled out",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ。うさぎが、おおかみを まっていた。",
+              "text_zh": "清晨。小兔在岸边等着大狼。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Peach-gold sunrise from the right, long soft shadows, wet fur glistening.",
+          "composition": "The rabbit at the left pulling, the wolf emerging from the lower right, the misty meadow behind."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Ookami",
+            "Usagi"
+          ],
+          "location": "forest_edge",
+          "action": "Close-up low view: Usagi plants a paw on Ookami's nose, leaning close to look at him, her ears up; the wolf's amber eyes cross trying to see her, surprised and warm.",
+          "background": "A paw on the nose, the hare leaning close, the wolf's crossed eyes.",
+          "emotion": "trust",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "へっくし！",
+              "text_zh": "阿嚏！",
+              "pos": [
+                0.2,
+                0.1
+              ],
+              "size": 0.82,
+              "tail": [
+                0.33,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm peach light on both faces, mist behind.",
+          "composition": "The nose at the center with the small paw on it, the hare at the left, the eyes above."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "forest_edge",
+          "action": "Detail of the wet woven basket on the grass: one surviving daisy floating in the puddle inside it, the carved handle, scattered petals, morning dew.",
+          "background": "Wet basket, one daisy, puddle, carved handle, dew.",
+          "emotion": "one flower left",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "のこった はなは、ひとつ。",
+              "text_zh": "只剩下一朵花。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Peach dawn low light, dew points sparkling.",
+          "composition": "The basket at the center, the daisy in its puddle, petals scattered to the left."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Ookami",
+            "Usagi"
+          ],
+          "location": "forest_edge",
+          "action": "Big warm final wide panel: Ookami sits in the golden meadow with Usagi perched on his back holding up a daisy, the wet basket at their feet; layered birch trunks and peach-gold mist behind, petals drifting left on the morning wind.",
+          "background": "Golden meadow, the two together, the daisy, the basket, birch layers, mist.",
+          "emotion": "good morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おおかみの さんぽは、まだ つづく。",
+              "text_zh": "大狼的散步，还在继续。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant peach-gold sunrise from the right, warm highlights on fur and grass, crisp cool shadows.",
+          "composition": "The wolf at the right-center sitting, the hare on his shoulder, the daisy between them at the center, the meadow wide left."
+        }
+      ]
+    }
+  ]
+}

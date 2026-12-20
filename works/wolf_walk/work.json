@@ -1,0 +1,73 @@
+{
+  "work_id": "wolf_walk",
+  "title_jp": "おおかみの さんぽ",
+  "title_zh": "狼的散步",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a hand-carved linocut print picture-book illustration, bold black ink shapes with visible gouge marks and knife cuts, slightly rough off-register vermilion and ochre color layers, cream paper showing through, hand-pulled print grain; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, oil painting impasto, watercolor wash, chalk pastel, paper collage, batik, clean digital lineart, smooth gradient shading, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: hand-carved linocut print picture-book look, bold black carved outlines with gouge marks, off-register vermilion and ochre layers, cream paper grain, flat hand-made shapes with small carved details, lively hand-made motion with explicit direction of bodies, fur, water, petals and storm",
+  "cast_axis": "Ookami is the big shaggy grey wolf with kind amber eyes, one ragged ear and a bushy tail; Usagi is the small brown hare with long ears and a white cotton tail. The wind blows from right to left in every outdoor scene. Ookami always leans, reaches and runs in the direction he moves; Usagi always runs ahead of him until the rescue, and beside him after. Recurring props: the woven flower basket, the daisy, the mossy log. The palette moves from amber dusk to storm black to peach dawn.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color linocut one-shot designed around motion and shot continuity (rubric dimension 8). A big gentle wolf picks a basket of daisies at dusk and walks into the wood; the hare and the other animals flee in panic from him. In a rising storm the hare slips off a log into the brook; the wolf lunges in, shelters her under a willow rock in the rain, and then carries her across the flooded brook, nearly swept away himself. At dawn the hare hauls him out, and the two share the one surviving daisy. Misunderstood-giant story; no dialogue-heavy pages; dusk-to-dawn color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Hand-carved linocut print picture-book cover illustration: Ookami the big shaggy grey wolf sits in a dawn meadow with Usagi the small brown hare on his shoulder, holding out a single daisy; a wet woven basket at their feet; bold black carved outlines with visible gouge marks, slightly off-register vermilion and ochre layers on cream paper, birch trunks and hints of rain behind, clear open sky across the top third for the title lettering, no text, no letters, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 10200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A hand-carved linocut print close-up of {who}",
+    "medium": "A hand-carved linocut print picture-book illustration of {who}",
+    "wide": "A wide hand-carved linocut print picture-book illustration of {who}",
+    "reaction": "A hand-carved linocut print expression portrait of {who}",
+    "detail": "A hand-carved linocut print detail illustration of {who}",
+    "insert": "A hand-carved linocut print detail illustration of {who}",
+    "splash": "A hand-carved linocut print picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a hand-carved linocut print picture-book illustration: bold black ink shapes with visible gouge marks and knife cuts, slightly rough off-register vermilion and ochre color layers, cream paper grain showing through, flat hand-made shapes and small carved details; hand-made and tactile, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Forest dusk-to-dawn light: amber dusk through birches, then storm dark with wet stone glints, then peach-gold sunrise.",
+  "afterword_jp": "『おおかみの さんぽ』を よんでいただき、ありがとうございます。\nこわい かおを している ひとは、こわい ひとの ことでは ありません。\nゆっくり みれば、おおかみの ポケットにも はなが はいるのです。",
+  "afterword_zh": "感谢阅读《狼的散步》。\n长得凶的人，并不一定是凶的人。\n慢慢看，大灰狼的口袋里也装着花。"
+}
