@@ -1,0 +1,73 @@
+{
+  "work_id": "star_mouse",
+  "title_jp": "ほしを ひろう",
+  "title_zh": "捡星星",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a medieval illuminated-manuscript picture-book illustration, egg tempera colors on vellum, tooled gold leaf, flat medieval perspective, decorated borders of vines and berries with blank cartouches, deep lapis blue, vermilion and gold; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, oil painting impasto, watercolor wash, linocut, batik, quilling, paper collage, embroidery, needle-felted wool, stained glass, chalk pastel, clean digital lineart, smooth gradient shading, blurry, lowres, text, letters, calligraphy, written words, manuscript text, rubrication, monogram, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: medieval illuminated-manuscript picture-book look, egg tempera on vellum, tooled gold leaf highlights, flat perspective, decorated vine-and-berry borders with blank cartouches, deep lapis blue / vermilion / gold / leafy green palette, flat hand-made shapes with small medieval details, lively hand-made motion with explicit direction of bodies, cloaks, wings and wind",
+  "cast_axis": "Sumi is the tiny mouse scribe with the spectacles, ink-stained paws and quill; Tsubame is the barn swallow with the rust throat and forked tail. The wind blows from right to left outdoors. Sumi always runs, climbs and reaches in the direction she moves; Tsubame always flies ahead of her, and beside her at the tower. Recurring props: the glowing inkwell, the star, the quill. The palette moves from candle gold to night lapis to peach dawn.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color illuminated-manuscript one-shot designed around motion and shot continuity (rubric dimension 8). A tiny mouse scribe in a scriptorium sees a star fall into her inkwell; she carries it through the cloister, up the windy hill, and rests with a swallow at the top of the bell tower. At dawn, climbing the bell rope, she lifts the star back into the sky where it becomes the morning star, and returns to her desk to paint a gold star in the margin. A quiet fable about small lights; candle-to-dawn color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Medieval illuminated-manuscript picture-book cover illustration: Sumi the tiny mouse scribe stands on a tall stool beside a slanted desk, holding one long white goose quill up in her right paw, while a small glowing gold star floats above a golden inkwell on the desk; the swallow Tsubame perches on the desk edge; egg-tempera colors on vellum, tooled gold leaf, flat medieval perspective, a decorated vine-and-berry border at the sides with blank cartouches, deep lapis blue, vermilion, leafy green and gold palette, completely blank empty vellum across the top third with no writing and no ruling, no text, no letters, no calligraphy, no monogram, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, calligraphy, manuscript text, rubrication, monogram, signature, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 15200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A medieval illuminated-manuscript picture-book close-up of {who}",
+    "medium": "A medieval illuminated-manuscript picture-book illustration of {who}",
+    "wide": "A wide medieval illuminated-manuscript picture-book illustration of {who}",
+    "reaction": "A medieval illuminated-manuscript picture-book expression portrait of {who}",
+    "detail": "A medieval illuminated-manuscript picture-book detail illustration of {who}",
+    "insert": "A medieval illuminated-manuscript picture-book detail illustration of {who}",
+    "splash": "A medieval illuminated-manuscript picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a medieval illuminated-manuscript picture-book illustration: egg tempera colors on vellum, tooled gold leaf highlights, flat medieval perspective, decorated borders of vines and berries with blank cartouches, rich saturated lapis blue, vermilion, leafy green and gold, flat hand-made shapes with small medieval details; hand-made and luminous, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Candle-to-dawn light: warm candle gold, then cold night lapis, then peach sunrise.",
+  "afterword_jp": "『ほしを ひろう』を よんでいただき、ありがとうございます。\nちいさな ひかりでも、だれかと いっしょなら そらへ かえれます。\nあなたの よるにも、あけの ほしが みつかりますように。",
+  "afterword_zh": "感谢阅读《捡星星》。\n再小的光，有人陪着也能回到天上。\n愿你的夜里，也找得到黎明之星。"
+}

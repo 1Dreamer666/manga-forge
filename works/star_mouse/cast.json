@@ -1,0 +1,38 @@
+{
+  "characters": {
+    "Sumi": {
+      "name_jp": "スミ",
+      "name_zh": "苏米",
+      "appearance": "Sumi, a tiny mouse scribe with ink-stained paws, round spectacles perched on her nose, a chestnut cloak and a quill tucked behind one ear",
+      "personality": "quiet and careful; she would rather carry a whole star than wake anyone",
+      "sheet_prompt": "Medieval illuminated-manuscript character study, one single character only: a tiny mouse scribe with ink-stained paws, round spectacles on her nose, a chestnut cloak and a quill behind one ear; egg-tempera colors on vellum with tooled gold accents, flat medieval perspective, decorated vine-and-berry border with blank cartouches, no text, no letters, no speech bubbles, no other characters",
+      "anchor_prompts": []
+    },
+    "Tsubame": {
+      "name_jp": "ツバメ",
+      "name_zh": "燕子",
+      "appearance": "Tsubame, a barn swallow with a dark blue back, a rust-red throat, a forked tail and quick bright eyes",
+      "personality": "practical and fast; she has flown the whole valley and knows every tall place",
+      "sheet_prompt": "Medieval illuminated-manuscript character study, one single character only: a barn swallow with a dark blue back, a rust-red throat, a forked tail and quick bright eyes; egg-tempera colors on vellum with tooled gold accents, flat medieval perspective, decorated vine-and-berry border with blank cartouches, no text, no letters, no speech bubbles, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "scriptorium": {
+      "description": "A medieval scriptorium at night: tall slanted desks, inkwells, gold-leaf scraps, candles, a vaulted window of tiny panes, a ladder of books",
+      "prompt": ""
+    },
+    "cloister_garden": {
+      "description": "A stone cloister garden at night: arches around a fountain, rosebushes, a starry sky above, wet flagstones",
+      "prompt": ""
+    },
+    "hillside_path": {
+      "description": "A steep hillside path in cold wind: bent grass, a stone stair, thorn bushes, the tower small above",
+      "prompt": ""
+    },
+    "bell_tower": {
+      "description": "The top of a bell tower: open arches, the huge bell, the night sky and a line of hills, straw on the floor",
+      "prompt": ""
+    }
+  }
+}

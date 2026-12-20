@@ -55,4 +55,5 @@
 - K `honey_waggle`：已完成终版；从严均分 **8.63**（第 8 维 8.6），高于 8.5 发布线；`p06_04` 追加重抽 1 轮（3 张），HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §19。
 - L `hedgehog_letter`：已完成终版；从严均分 **8.59**（第 8 维 8.6），高于 8.5 发布线；`p04_01` 的 wide 共 5 轮未成功，最终保留 medium 单场景图并如实标记 `establishing`；HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §20。
 - M `glass_cat`：已完成终版；主模型逐页复核后从严均分 **8.56**（SubQ 初评 8.61，因「猫脸与眼色跨格漂移」下调），第 8 维 8.6，高于 8.5 发布线；`p06_04` 追加重抽 1 轮（3 张），HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §21。
-- N `star_mouse`：《ほしを ひろう / 捡星星》，泥金手抄本 illuminated manuscript 绘本，6 页 24 格已建好（`pipeline.qa` 0/0）。**环境记录：8001 端口的实例被指向 Comfy Desktop 的模型目录（只剩 MiniMax H3），krea2 在 `F:\TEMP\anime\ComfyUI-MOSS\models`；已用 `C:\NEED_FOR_SYSTEM_CHR\.venv` 在 8002 另起实例（krea2 齐全），批次与放大均通过 `--comfy/--url http://127.0.0.1:8002` 指向它。**
+- N `star_mouse`：已完成终版；从严均分 **8.61**（第 8 维 8.6），高于 8.5 发布线；`p05_01` 追加重抽 2 轮（第三轮才去掉多余燕子），`p05_03`／`p03_03`／`p04_02` 各 1 轮，封面 2 轮（回退第一轮 c0），HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §22。
+- O `clay_rabbit`：《きんいろの きず / 金色的裂痕》，陶土浮雕 terracotta relief 绘本，6 页 24 格：3 格重抽（`p02_03` 人手、`p02_01` 双兔、`p06_04` 金缮缝）后 24/24 定选，HD 放大进行中；封面取 c1 已叠字。

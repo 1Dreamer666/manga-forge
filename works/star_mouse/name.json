@@ -1,0 +1,729 @@
+{
+  "work_id": "star_mouse",
+  "title_jp": "ほしを ひろう",
+  "title_zh": "捡星星",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "scriptorium",
+      "page_role": "hook",
+      "page_turn": "ほしが、おちてきた。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Sumi"
+          ],
+          "location": "scriptorium",
+          "action": "Wide low-angle view inside a candlelit scriptorium at night: Sumi the tiny mouse scribe stands on a tall stool at a slanted desk, quill in paw, surrounded by inkwells, gold-leaf scraps and an open book; the vaulted window of tiny panes shows the night sky, exactly one mouse.",
+          "background": "A medieval scriptorium at night: tall slanted desks, inkwells, gold-leaf scraps, candles, a vaulted window of tiny panes, a ladder of books.",
+          "emotion": "night work",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "まよなか。ねずみの スミは、いちばん ほしの ちかい まどで しごとを していた。",
+              "text_zh": "深夜。老鼠苏米在离星星最近的窗边写字。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm candle gold on the desk, cold night blue through the window, gold-leaf scraps glinting.",
+          "composition": "The mouse small at the lower left on the stool, the desk slanting up-right, the window at the upper right."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sumi"
+          ],
+          "location": "scriptorium",
+          "action": "Close-up of Sumi's face: round spectacles, wide eyes, a glow from below reflected in each lens, ink on her cheek, the quill frozen mid-air.",
+          "background": "The spectacled face, wide eyes, glowing lenses, ink on the cheek.",
+          "emotion": "startled",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ぽとん。",
+              "text_zh": "咚。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "A warm gold glow from below, candle light from the left.",
+          "composition": "The face filling the frame, the spectacles at the center, the quill at the right edge."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "scriptorium",
+          "action": "Detail of a glass inkwell on the desk: a tiny star glowing inside the dark ink, gold ripples spreading, a quill hovering above; no other objects.",
+          "background": "The inkwell, the tiny star, gold ripples, the hovering quill.",
+          "emotion": "the star",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いんきつぼに、ほしが ひとつ おちてきた。",
+              "text_zh": "一颗星星，落进了墨水瓶。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "The star's own warm light inside the black ink, candle rim on the glass.",
+          "composition": "The inkwell at the center, the star in the middle of the ink, the quill tip above."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Sumi"
+          ],
+          "location": "scriptorium",
+          "action": "Medium low view at the scriptorium door: Sumi hurries out with the glowing inkwell cradled in both paws, her cloak flying, the candle-lit cloister arches beyond; exactly one mouse.",
+          "background": "The doorway, the cradled inkwell, the flying cloak, the cloister beyond.",
+          "emotion": "hurrying out",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "だれにも いうまえに、かえさなくちゃ！",
+              "text_zh": "在告诉别人之前，得先还回去！",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.8,
+              "tail": [
+                0.62,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm scriptorium light behind, cool blue cloister ahead, the inkwell glowing between.",
+          "composition": "The mouse at the right center running left, the inkwell in her paws, the arches ahead."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "cloister_garden",
+      "page_role": "action",
+      "page_turn": "いっしょに いこう。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Sumi",
+            "Tsubame"
+          ],
+          "location": "cloister_garden",
+          "action": "Wide eye-level view of a stone cloister garden at night: Sumi runs between the arches carrying the glowing inkwell, while Tsubame the swallow perches on the fountain edge; starry sky above the open courtyard, exactly two animals.",
+          "background": "A stone cloister garden at night: arches around a fountain, rosebushes, a starry sky above, wet flagstones.",
+          "emotion": "meeting the swallow",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "なかには、つばめの ツバメが とまっていた。",
+              "text_zh": "院子里，燕子停在喷泉边。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Moon-and-starlight on the flagstones, warm glow from the inkwell, arched shadows.",
+          "composition": "The mouse small at the left running in, the swallow at the fountain in the center-right, arches framing."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Tsubame"
+          ],
+          "location": "cloister_garden",
+          "action": "Close-up of Tsubame the swallow: head tilted, one bright eye fixed on the glow, rust-red throat, the fountain water blurred behind.",
+          "background": "The swallow's tilted head, bright eye, rust throat, fountain bokeh.",
+          "emotion": "curious",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "それ、きみの？",
+              "text_zh": "那个，是你的？",
+              "pos": [
+                0.6,
+                0.12
+              ],
+              "size": 0.8,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool night blue on the feathers, warm glow from below on the throat.",
+          "composition": "The head at the center, the eye on the glow at the lower left, the fountain behind."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [
+            "Sumi"
+          ],
+          "location": "cloister_garden",
+          "action": "Detail of Sumi's paws around the inkwell: the ink dimming, the star smaller, a drop of ink on her cuff, the stone floor below.",
+          "background": "The paws, the dimming inkwell, the smaller star, the ink drop.",
+          "emotion": "dimming",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "でも、ほしは だんだん しずんでいく。",
+              "text_zh": "可是星星，越来越暗。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Faint gold from the inkwell, cold blue around.",
+          "composition": "The paws and inkwell at the center, the ink drop at the lower right."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Sumi",
+            "Tsubame"
+          ],
+          "location": "cloister_garden",
+          "action": "Medium low view: Tsubame flies low ahead to the left, Sumi runs after her through the cloister arches with the inkwell, the garden walls sliding past; exactly two animals.",
+          "background": "The low-flying swallow, the running mouse, the receding arches.",
+          "emotion": "following",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ツバメが、みちを しって いた。",
+              "text_zh": "燕子认得路。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Moonlight from the right, the inkwell a small warm light.",
+          "composition": "The swallow at the upper left, the mouse at the lower right, the arches leading left."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "hillside_path",
+      "page_role": "escalate",
+      "page_turn": "まだ、あかるい。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Sumi",
+            "Tsubame"
+          ],
+          "location": "hillside_path",
+          "action": "Wide eye-level view of a steep hillside path in cold wind: Sumi struggles up the stone stair leaning into the wind, the inkwell's glow thin, Tsubame buffeted above her; the bell tower small at the top, exactly two animals.",
+          "background": "A steep hillside path in cold wind: bent grass, a stone stair, thorn bushes, the tower small above.",
+          "emotion": "the climb",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かぜが、つめたく なって きた。",
+              "text_zh": "风，变冷了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold night blue, thin gold from the inkwell, the tower silhouette against stars.",
+          "composition": "The mouse small at the lower right climbing left-up, the swallow above her, the tower at the upper left."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "hillside_path",
+          "action": "Detail of the inkwell tipping on the stones: black ink spilling, the tiny star rolling out onto the grass, gold streaks in the spill, thorn leaves around.",
+          "background": "The tipping inkwell, the spilling ink, the rolling star, thorn leaves.",
+          "emotion": "the spill",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あっ。いんきが こぼれた。",
+              "text_zh": "哎呀。墨洒了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "The star's warm glow in the black spill, cold moonlight on the stones.",
+          "composition": "The inkwell at the upper right, the star at the center, the spill sweeping to the lower left."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sumi"
+          ],
+          "location": "hillside_path",
+          "action": "Close-up of Sumi's face looking down at the small gold star resting in her cupped grey mouse paws, furred fingers with short claws: wind-blown fur, spectacles askew, eyes wide with worry, the glow small on her cheeks; the quill is tucked behind her ear, not held.",
+          "background": "The worried face, askew spectacles, the tiny star in her paws.",
+          "emotion": "worry",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "ちいさく なっても、まだ ひかっている。",
+              "text_zh": "变小了，可还在亮。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.8,
+              "tail": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm tiny star glow from below, cold wind blue above.",
+          "composition": "The face at the center, the paws with the star at the lower edge."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Sumi",
+            "Tsubame"
+          ],
+          "location": "hillside_path",
+          "action": "Medium low view: Tsubame grips the end of Sumi's scarf in her beak and hauls upward, Sumi leaning forward up the stair with the star cupped in one paw; exactly two animals.",
+          "background": "The swallow pulling the scarf, the climbing mouse, the cupped star.",
+          "emotion": "hauled up",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ツバメは、スミの マフラーを くわえて ひっぱった。",
+              "text_zh": "燕子叼住围巾，帮她往上拉。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold blue with the small warm star, the tower shadow above.",
+          "composition": "The swallow at the upper left pulling, the scarf a diagonal line, the mouse at the lower right."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "bell_tower",
+      "page_role": "quiet",
+      "page_turn": "どうやって、かえす？",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Sumi",
+            "Tsubame"
+          ],
+          "location": "bell_tower",
+          "action": "Wide eye-level view at the top of a bell tower: open arches show the night sky and a line of hills, the huge bell hangs above, Sumi rests against a beam with the star in her lap, Tsubame perched beside her; exactly two animals.",
+          "background": "The top of a bell tower: open arches, the huge bell, the night sky and a line of hills, straw on the floor.",
+          "emotion": "rest",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "とうの いちばん うえで、ふたりは やすんだ。",
+              "text_zh": "在塔顶，两个歇了歇。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Deep night blue through the arches, the star's small warm glow on the straw, the bell in shadow.",
+          "composition": "The bell above, the two animals small at the lower center, the arches wide."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Tsubame"
+          ],
+          "location": "bell_tower",
+          "action": "Close-up of Tsubame the swallow in profile, head tilted back toward the night sky, beak closed and pointed up, one bright eye with tiny star reflections, the tower arch behind her.",
+          "background": "The upturned swallow face, half-open beak, star reflections.",
+          "emotion": "hopeful",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ここからなら、とどくよ。",
+              "text_zh": "从这里，够得着。",
+              "pos": [
+                0.6,
+                0.12
+              ],
+              "size": 0.8,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Starlight from above, soft blue.",
+          "composition": "The head at the center tilted up, the sky at the top edge."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "bell_tower",
+          "action": "Detail of the star cupped in a nest of straw: faint gold light, the mouse's paws around it, one straw strand across the glow.",
+          "background": "The straw nest, the star, the mouse's paws, the straw strand.",
+          "emotion": "the star rests",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ほしは、わらの なかで ねむった。",
+              "text_zh": "星星在草窝里睡着了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "The star's own dim gold, deep shadow around.",
+          "composition": "The star at the center, the paws at the edges, straw radiating."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sumi"
+          ],
+          "location": "bell_tower",
+          "action": "Close-up eye-level of Sumi's face looking up at the bell rope, spectacles catching the starlight, one paw on her chin.",
+          "background": "The thoughtful face, starlit spectacles, the paw at the chin.",
+          "emotion": "thinking",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "どうやって、そらに もどすの？",
+              "text_zh": "怎么才能把它送回天上？",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82,
+              "tail": [
+                0.52,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft starlight, warm star glow from below.",
+          "composition": "The face at the center turned up-left, the bell rope hinted behind."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "bell_tower",
+      "page_role": "climax",
+      "page_turn": "あけの ほし。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Sumi",
+            "Tsubame"
+          ],
+          "location": "bell_tower",
+          "action": "Wide low-angle hero view: a gust swings the great bell, Sumi clings to the bell rope halfway up with the star in her teeth, and Tsubame circles in the arch light; exactly one mouse and exactly one swallow in the whole frame, no second bird anywhere; the mouse wears a plain brown cloak with nothing sticking out of its back, no feathers and no wings on the mouse, dawn just paling the sky.",
+          "background": "The top of a bell tower: open arches, the huge bell, the night sky and a line of hills, straw on the floor. The bell swinging, the rope taut, dawn paling.",
+          "emotion": "the gust",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かぜが、また ふいた。",
+              "text_zh": "风，又吹起来了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold dawn blue from the arches, the star's gold between them, the bell bronze flashing.",
+          "composition": "The bell huge above, the mouse small on the rope at the center, the swallow at the right, the arch light left."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Sumi"
+          ],
+          "location": "bell_tower",
+          "action": "Close-up of Sumi's determined face: teeth gritted around the rope, spectacles crooked, the star's glow on her chin.",
+          "background": "The determined face, the rope, crooked spectacles, the chin glow.",
+          "emotion": "determination",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "スミは、かねの ひもを のぼった。",
+              "text_zh": "苏米爬上了钟绳。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dawn blue on one side, star gold on the other.",
+          "composition": "The face at the center, the rope vertical through the frame."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "bell_tower",
+          "action": "Detail of the small gold star lifting from two small grey mouse paws into the air, a thread of gold trailing, the sky beyond the arch; the paws are furred with short claws and soft grey fur, not human hands.",
+          "background": "The lifting star, the gold thread, the paws below, the arch sky.",
+          "emotion": "release",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ほしは、すうっと うえへ のぼった。",
+              "text_zh": "星星，轻轻地往上飞。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "The star bright at the center, dawn pale behind.",
+          "composition": "The star at the upper center, the paws at the lower edge, the thread between."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Sumi",
+            "Tsubame"
+          ],
+          "location": "bell_tower",
+          "action": "Wide eye-level view from the tower: the morning star hangs bright above the hills, the two tiny animals on the tower floor below, peach dawn light; exactly two animals.",
+          "background": "The top of a bell tower: open arches, the huge bell, the night sky and a line of hills, straw on the floor. The morning star above the hills, peach dawn.",
+          "emotion": "morning star",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あけの ほしが、ひとつ。みんなの うえに。",
+              "text_zh": "黎明之星，升起在大家头顶。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Peach-gold dawn, the star a silver-white point, long soft shadows on the tower floor.",
+          "composition": "The star at the upper center, the hills below it, the two animals tiny at the lower edge."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "scriptorium",
+      "page_role": "afterglow",
+      "page_turn": "また、ばんに。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Sumi",
+            "Tsubame"
+          ],
+          "location": "scriptorium",
+          "action": "Wide eye-level dawn view in the scriptorium: Sumi back at the slanted desk, the empty inkwell before her, a fresh page; Tsubame at the window; exactly two animals.",
+          "background": "A medieval scriptorium at night: tall slanted desks, inkwells, gold-leaf scraps, candles, a vaulted window of tiny panes, a ladder of books. Dawn light through the window, a fresh page.",
+          "emotion": "home",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ。しごとばへ かえってきた。",
+              "text_zh": "早晨。回到了书桌前。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Peach dawn through the window, candles low, warm gold on the page.",
+          "composition": "The mouse at the center at the desk, the swallow at the window at the left, the books behind."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Sumi"
+          ],
+          "location": "scriptorium",
+          "action": "Close-up low view of Sumi's face in the dawn light: ink on her cheek, a soft tired smile, the quill poised.",
+          "background": "The tired smile, ink on the cheek, the poised quill.",
+          "emotion": "content",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふでを もつと、てが しらずに ほしを かいた。",
+              "text_zh": "拿起笔，手不知不觉画起了星星。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm dawn on the face, soft shadow below.",
+          "composition": "The face at the center, the quill entering from the right."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "scriptorium",
+          "action": "Detail of the open page: a single gold star painted in the margin, blank ruled lines, the quill tip still touching the page.",
+          "background": "The gold star, blank lines, the quill tip.",
+          "emotion": "the margin star",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ページの すみに、きんいろの ほし。",
+              "text_zh": "页角上，一颗金星。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Dawn light across the page, the gold star glinting.",
+          "composition": "The star at the lower right margin, the blank lines sweeping left, the quill at the edge."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Sumi",
+            "Tsubame"
+          ],
+          "location": "scriptorium",
+          "action": "Big warm final wide panel: the scriptorium at sunrise, Sumi asleep on her stool with her head on the desk, Tsubame perched on the quill stand, the page with the gold star glowing; exactly two animals.",
+          "background": "A medieval scriptorium at night: tall slanted desks, inkwells, gold-leaf scraps, candles, a vaulted window of tiny panes, a ladder of books. Sunrise, the sleeping mouse, the glowing page.",
+          "emotion": "good morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "また ばんに、ほしが おちてくる。こんどは、ふたりで かえそう。",
+              "text_zh": "夜里，星星还会落下。这次，两个人一起送它回去。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant peach-gold sunrise from the window, warm highlights on the page and fur.",
+          "composition": "The mouse at the lower right asleep, the swallow at the left, the window wide above."
+        }
+      ]
+    }
+  ]
+}
