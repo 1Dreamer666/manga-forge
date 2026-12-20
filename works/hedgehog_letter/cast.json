@@ -1,0 +1,46 @@
+{
+  "characters": {
+    "Tochi": {
+      "name_jp": "トチ",
+      "name_zh": "托奇",
+      "appearance": "Tochi, a small bristly hedgehog postman with warm brown quills tipped in cream, a soft pale belly, round black eyes, a tiny snout and a worn leather satchel",
+      "personality": "earnest and a little breathless; he would rather run after a letter than let it go",
+      "sheet_prompt": "Needle-felted wool picture-book character study, one single character only: a small bristly hedgehog with warm brown quills tipped in cream, a soft pale belly, round black eyes, a tiny snout and a worn leather satchel; soft needle-felted fiber shapes with visible wool texture and fuzzy edges, layered wool depth on a cream felt ground, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Momi": {
+      "name_jp": "モミ",
+      "name_zh": "毛毛",
+      "appearance": "Momi, a red squirrel with a russet coat, a cream chest, tufted ears and a big arching fluffy tail",
+      "personality": "quick and bossy in a friendly way; she sees the shortest path before anyone else",
+      "sheet_prompt": "Needle-felted wool picture-book character study, one single character only: a red squirrel with a russet coat, a cream chest, tufted ears and a big arching fluffy tail; soft needle-felted fiber shapes with visible wool texture and fuzzy edges, layered wool depth on a cream felt ground, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Fukuro": {
+      "name_jp": "フクロウ",
+      "name_zh": "猫头鹰",
+      "appearance": "Fukuro, a big grey owl with soft mottled feathers, huge round half-lidded eyes, a small hooked beak and broad quiet wings",
+      "personality": "slow-spoken and warm; she has seen a hundred letters go by, and knows which ones matter",
+      "sheet_prompt": "Needle-felted wool picture-book character study, one single character only: a big grey owl with soft mottled feathers, huge round half-lidded eyes, a small hooked beak and broad quiet wings; soft needle-felted fiber shapes with visible wool texture and fuzzy edges, layered wool depth on a cream felt ground, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "post_office": {
+      "description": "A little forest post office in a hollow oak: a round window, wooden pigeonholes of letters, a brass scale, a stamp pad, a lantern, a coat peg with a satchel",
+      "prompt": ""
+    },
+    "windy_path": {
+      "description": "A leaf-strewn forest path in autumn wind: golden and crimson maples, a wooden signpost, brambles, mushrooms, leaves racing along the ground",
+      "prompt": ""
+    },
+    "stream_bank": {
+      "description": "A rocky stream bank in the rain: dark quick water, wet stones, a fallen log, ferns, drips from every leaf",
+      "prompt": ""
+    },
+    "owl_tree": {
+      "description": "Under a great old owl tree: roots like benches, a hollow trunk with a round door, hanging moss, mushrooms, a dry shelf of stone",
+      "prompt": ""
+    }
+  }
+}

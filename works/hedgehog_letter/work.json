@@ -1,0 +1,73 @@
+{
+  "work_id": "hedgehog_letter",
+  "title_jp": "かぜの てがみ",
+  "title_zh": "风的信",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a needle-felted wool picture-book illustration, soft felted fiber shapes with visible wool texture and fuzzy edges, layered wool depth on a cream felt ground; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, oil painting impasto, watercolor wash, linocut, batik, quilling, paper collage, embroidery, chalk pastel, clean digital lineart, smooth gradient shading, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: needle-felted wool picture-book look, soft fiber shapes with fuzzy edges, visible needle marks and layered wool depth on cream felt, warm autumn palette of ochre, russet, moss green and cream, flat hand-made shapes with small felted details, lively hand-made motion with explicit direction of bodies, leaves, rain and wind",
+  "cast_axis": "Tochi is the small bristly hedgehog postman with the leather satchel; Momi is the red squirrel with the arching tail; Fukuro is the big grey owl with half-lidded eyes. The wind blows from right to left in every outdoor scene. Tochi always runs, reaches and dives in the direction he moves; Momi runs ahead of him; Fukuro stays still and shelters. Recurring props: the cream envelope with the maple-leaf seal, the satchel, the lantern. The palette moves from amber dusk to rain grey to peach dawn.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color needle-felted wool one-shot designed around motion and shot continuity (rubric dimension 8). Autumn dusk: a gust snatches a strange address-less letter from the hedgehog postman Tochi; he chases it down the windy path with the squirrel Momi, onto the rain-swollen stream, and under the owl tree where Fukuro dries them and reveals the letter is addressed to Tochi himself. When the gust takes it again he dives after it over the water and catches it. At dawn he opens it: a pressed maple leaf and a row of tiny paw-print signatures from the whole forest. A letter story about being thanked; dusk-to-dawn color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Needle-felted wool picture-book cover illustration on cream felt: Tochi the small bristly hedgehog postman with his leather satchel stands at the round door of the hollow-oak post office holding up a cream envelope with a maple-leaf wax seal, autumn leaves racing past him on the wind; Momi the red squirrel watches from a branch above; soft needle-felted fiber shapes with visible wool texture and fuzzy edges, warm autumn palette of ochre, russet, moss green and cream, completely blank empty felt sky across the top third for the title lettering, no text, no letters, no felted words, no monogram, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, felted letters, wool words, monogram, signature, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 13200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A needle-felted wool picture-book close-up of {who}",
+    "medium": "A needle-felted wool picture-book illustration of {who}",
+    "wide": "A wide needle-felted wool picture-book illustration of {who}",
+    "reaction": "A needle-felted wool picture-book expression portrait of {who}",
+    "detail": "A needle-felted wool picture-book detail illustration of {who}",
+    "insert": "A needle-felted wool picture-book detail illustration of {who}",
+    "splash": "A needle-felted wool picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a needle-felted wool picture-book illustration: soft felted fiber shapes with visible wool texture and fuzzy edges, needle marks and layered wool depth on a cream felt ground, warm autumn colors, flat hand-made shapes with small felted details; hand-made and tactile, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Autumn dusk-to-dawn light: amber lantern gold, then rain grey on the stream, then peach sunrise.",
+  "afterword_jp": "『かぜの てがみ』を よんでいただき、ありがとうございます。\nてがみは、だれかを おもう きもちの かたちです。\nいつか かぜが、あなたの てがみも はこんでくれますように。",
+  "afterword_zh": "感谢阅读《风的信》。\n信，是惦记一个人的形状。\n愿风，也把你的信送到。"
+}

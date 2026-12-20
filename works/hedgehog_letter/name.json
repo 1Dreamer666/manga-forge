@@ -1,0 +1,744 @@
+{
+  "work_id": "hedgehog_letter",
+  "title_jp": "かぜの てがみ",
+  "title_zh": "风的信",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "post_office",
+      "page_role": "hook",
+      "page_turn": "てがみが、とんだ。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "post_office",
+          "action": "Wide low-angle view inside a hollow-oak post office: Tochi the small bristly hedgehog postman stands on a stool sorting letters into wooden pigeonholes, his leather satchel on the peg behind; a gust bursts the round door open from the left, letters lifting and swirling in the air, exactly one hedgehog in the room. The shelves hold blank paper and blank labels, with no signs and no lettering anywhere.",
+          "background": "A little forest post office in a hollow oak: a round window, wooden pigeonholes of letters, a brass scale, a stamp pad, a lantern, a coat peg with a satchel.",
+          "emotion": "a gust",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あきの ゆうがた。トチは てがみを ならべていた。",
+              "text_zh": "秋天的傍晚，托奇在整理信件。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern gold inside, cold violet dusk through the round door, the gust pale and bright.",
+          "composition": "The hedgehog small at the center on the stool, pigeonholes at the right, the door left with swirling letters."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "post_office",
+          "action": "Close-up of Tochi's face as a letter slaps onto his nose: round black eyes crossed trying to see it, quills lifting, whiskers bent, the swirl of paper behind him.",
+          "background": "The hedgehog's crossed eyes, the letter on the nose, swirling paper.",
+          "emotion": "startled",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふう、と かぜが ふきこんで、",
+              "text_zh": "呼的一声，风灌了进来，",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Lantern gold from the left, cool dusk from the open door at the right.",
+          "composition": "The face filling the frame, the envelope across the nose at the center, paper streaks behind."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "post_office",
+          "action": "Detail of two small paws holding a cream envelope: nothing written on it, only a wax seal shaped like a maple leaf, one corner lifting in the wind, a blur of paper edges behind.",
+          "background": "Two paws, the cream envelope, the maple-leaf wax seal, a lifting corner.",
+          "emotion": "the strange letter",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あてなの ない てがみが、ひらり。",
+              "text_zh": "一封没写地址的信，飘了起来。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm lantern light, the wax seal catching a copper glint, the wind-blown paper pale.",
+          "composition": "The paws and envelope at the center, the seal turned to the viewer, paper blur at the left."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "post_office",
+          "action": "Medium low view at the doorway: Tochi bursts out after the envelope, satchel bouncing on his flank, one paw stretched forward, the envelope already riding the wind to the left, the lantern swinging behind him.",
+          "background": "The doorway, the bouncing satchel, the stretched paw, the escaping envelope.",
+          "emotion": "running out",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "まってー！",
+              "text_zh": "等等我！",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84,
+              "tail": [
+                0.62,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm doorway light behind him, cold blue dusk ahead, the envelope bright.",
+          "composition": "The hedgehog at the lower right running left, the envelope at the upper left, the lane receding."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "windy_path",
+      "page_role": "action",
+      "page_turn": "まて、まて。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Tochi",
+            "Momi"
+          ],
+          "location": "windy_path",
+          "action": "Wide eye-level view of a leaf-strewn autumn path: the envelope tumbles end over end down the path, Tochi chases from the right, and Momi the red squirrel drops from a maple branch into the run at the left, leaves racing past; exactly two animals in the scene.",
+          "background": "A leaf-strewn forest path in autumn wind: golden and crimson maples, a wooden signpost, brambles, mushrooms, leaves racing along the ground.",
+          "emotion": "the chase",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "てがみは、はっぱの みちを ころがった。",
+              "text_zh": "信在落叶小路上翻滚。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Low amber sun through the maples from the right, long shadows, bright leaves against dark trunks.",
+          "composition": "The envelope small at the center-left tumbling, the hedgehog at the right, the squirrel dropping at the far left, the path receding."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Momi"
+          ],
+          "location": "windy_path",
+          "action": "Close-up of Momi the red squirrel: ears up, cheeks full, one paw pointing ahead, her fluffy tail arched behind her; the path blurred in motion behind.",
+          "background": "The squirrel's excited face, pointing paw, arched tail.",
+          "emotion": "excited",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "そっちだよ！",
+              "text_zh": "那边！",
+              "pos": [
+                0.6,
+                0.12
+              ],
+              "size": 0.82,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber on her fur from the right, cool shadow at the left.",
+          "composition": "The face at the center turned left, the paw pointing to the left edge, tail behind."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "windy_path",
+          "action": "Detail of the envelope snagged on a bramble: one small paw reaching in among the thorns, quills bent forward, the torn corner of paper fluttering; the path dark behind.",
+          "background": "The bramble, the reaching paw, bent quills, the torn paper corner.",
+          "emotion": "almost",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いばらの やぶに、ひっかかって……",
+              "text_zh": "被荆棘丛挂住了……",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dim under the bramble, one amber shaft on the envelope.",
+          "composition": "The paw entering from the right, the envelope at the center in the thorns, dark path behind."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Tochi",
+            "Momi"
+          ],
+          "location": "windy_path",
+          "action": "Medium low view: both animals run hard to the left, Tochi low and bristly with the satchel flapping, Momi bounding ahead with her tail streaming, the envelope riding a spiral of leaves above them; exactly two animals.",
+          "background": "The running pair, flapping satchel, streaming tail, the leaf spiral.",
+          "emotion": "after it",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "また、とんでった。",
+              "text_zh": "又飞走了。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Amber dusk from the right, the first grey cloud sliding in at the left.",
+          "composition": "The hedgehog at the lower right, the squirrel at the center-left, the envelope at the upper left in the leaf spiral."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "stream_bank",
+      "page_role": "escalate",
+      "page_turn": "つるり。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Tochi",
+            "Momi"
+          ],
+          "location": "stream_bank",
+          "action": "Wide eye-level view at a rocky stream bank in the first rain: the envelope lands flat on the quick dark water and drifts away, Tochi skids to a stop at the edge with one paw out, Momi behind him; wet stones and dripping ferns; exactly two animals.",
+          "background": "A rocky stream bank in the rain: dark quick water, wet stones, a fallen log, ferns, drips from every leaf.",
+          "emotion": "on the water",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こんどは、こがわの うえ。",
+              "text_zh": "这回，落在了小溪上。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Flat grey rain light, white rain edges on the dark water, wet stone glints.",
+          "composition": "The envelope small on the water at the center-left, the hedgehog at the right bank, the squirrel behind him."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "stream_bank",
+          "action": "Detail of Tochi's small brown hedgehog paw slipping on a wet mossy stone: claws scrabbling, mud spraying, a raindrop beaded at the edge; the dark water racing below.",
+          "background": "The slipping paw, moss, scrabbles, mud spray, the racing water.",
+          "emotion": "the slip",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あしもとが、つるり。",
+              "text_zh": "脚下一滑。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold wet glints on the moss, the water almost black below.",
+          "composition": "The paw at the center slipping left, the stone surface diagonal, the water at the lower right."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "stream_bank",
+          "action": "Close-up of Tochi's worried face in the rain: eyes wide, quills drooping with water, the envelope tiny and pale on the stream behind him.",
+          "background": "The worried face, wet quills, the pale envelope behind.",
+          "emotion": "fear",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "てがみが……。",
+              "text_zh": "信……。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82,
+              "tail": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Grey rain light, a cold white streak on the water behind.",
+          "composition": "The face at the center turned back over his shoulder, the stream at the upper left."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "stream_bank",
+          "action": "Medium low view: Tochi leaps between two wet rocks in mid-air over the racing water, legs stretched, satchel flying behind, one paw reaching toward the envelope floating at the left edge; exactly one hedgehog.",
+          "background": "The mid-air leap, stretched legs, flying satchel, the envelope at the left.",
+          "emotion": "leaping",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "とどけなくちゃ！",
+              "text_zh": "一定要送到！",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82,
+              "tail": [
+                0.6,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Rain grey, the white water below, the envelope the brightest thing.",
+          "composition": "The hedgehog at the upper right leaping left, the rocks below, the envelope at the far left."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "owl_tree",
+      "page_role": "quiet",
+      "page_turn": "だれへの てがみ？",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Tochi",
+            "Fukuro"
+          ],
+          "location": "owl_tree",
+          "action": "One single scene only, a close view under the owl's wing, no second view and no collage: Fukuro the big grey owl's wing curves like a roof over Tochi, who sits small and wet beneath it; the cream envelope lies open on a mushroom cap in front of them, its maple seal cracked; soft moss ground.",
+          "background": "Under a great old owl tree: roots like benches, a hollow trunk with a round door, hanging moss, mushrooms, a dry shelf of stone.",
+          "emotion": "shelter",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おおきな ふくろうが、つばさで かこんでくれた。",
+              "text_zh": "大猫头鹰用翅膀把他们圈住。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Dim mossy green shelter, a warm lantern glow from the hollow door, pale rain at the edges.",
+          "composition": "The wing and the hedgehog at the center, the owl face at the right, the mushroom with the envelope below.",
+          "establishing": true
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Fukuro"
+          ],
+          "location": "owl_tree",
+          "action": "Close-up from above of Fukuro's calm face: huge round eyes half-lidded, soft feathered brows, her beak turned down toward the letter.",
+          "background": "The owl's calm face, half-lidded eyes, feathered brows, the downward beak.",
+          "emotion": "wise",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "この てがみの あてはね、",
+              "text_zh": "这封信的收信人呀，",
+              "pos": [
+                0.6,
+                0.12
+              ],
+              "size": 0.8,
+              "tail": [
+                0.5,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft green shade, one warm glint in her eyes.",
+          "composition": "The face filling the upper half, the beak at the lower center pointing down."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Fukuro"
+          ],
+          "location": "owl_tree",
+          "action": "Detail of a feathered talon turning the envelope over: the maple-leaf wax seal cracked open, a corner of pressed maple leaf showing inside; raindrops on the dark wood.",
+          "background": "The talon, the cracked seal, the pressed leaf corner, raindrops.",
+          "emotion": "the address",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あてなは、トチ。ゆうびんやさん じしん。",
+              "text_zh": "收信人，是托奇自己。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm hollow-door glow on the envelope, deep shadow around.",
+          "composition": "The talon entering from the right, the envelope at the center, the seal open at the left."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "owl_tree",
+          "action": "Close-up eye-level of Tochi's face: eyes huge and round, quills drying, one paw touching his own chest; the owl's wing shadow and the lantern glow behind.",
+          "background": "The astonished face, drying quills, the paw on the chest.",
+          "emotion": "surprised",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "ぼくに？",
+              "text_zh": "写给我的？",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84,
+              "tail": [
+                0.52,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern from the right, cool green shadow at the left.",
+          "composition": "The face at the center, the paw at the lower edge, the wing shadow across the upper left."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "stream_bank",
+      "page_role": "climax",
+      "page_turn": "つかんだ。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "stream_bank",
+          "action": "Wide low-angle hero view at the stream edge: a second gust whips the envelope up from the moss and out over the rushing water, Tochi lunges from the bank with his whole body stretched like an arrow, one forepaw out; spray and leaves cross the frame; exactly one hedgehog.",
+          "background": "A rocky stream bank in the rain: dark quick water, wet stones, a fallen log, ferns, drips from every leaf. Spray, leaves crossing, the envelope high over the water.",
+          "emotion": "the lunge",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "でも、てがみは また、かぜに さらわれた。",
+              "text_zh": "可是，信又被风卷走了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Rain grey with a pale break above, white water edges, the envelope bright.",
+          "composition": "The hedgehog at the lower right lunging left, the envelope at the upper left, the current streaking below."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "stream_bank",
+          "action": "Close-up of Tochi's face mid-lunge: teeth gritted, one eye squinted, quills flung back, the wet envelope reflected tiny in his eye.",
+          "background": "The determined face, gritted teeth, flung quills, the reflection.",
+          "emotion": "determination",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "まけるもんか。",
+              "text_zh": "我才不服输。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84,
+              "tail": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Grey-blue on one side, the pale break on the other.",
+          "composition": "The face at the center, motion streaks behind, the reflected envelope in the eye."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "stream_bank",
+          "action": "Detail of a small paw closing on the corner of the envelope just above the racing water: spray frozen mid-air, claws hooked on the wet paper, the stream dark below.",
+          "background": "The paw, the hooked claws, the envelope corner, frozen spray, dark water.",
+          "emotion": "caught",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "つかんだ。",
+              "text_zh": "抓住了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cold white spray, the paper warm cream, the water black-green.",
+          "composition": "The paw and envelope at the center, spray radiating, the current at the lower edge."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Tochi",
+            "Momi"
+          ],
+          "location": "stream_bank",
+          "action": "Wide eye-level view on the bank: Tochi rolls onto his back hugging the envelope to his chest, soaked and laughing; Momi skids in beside him with her tail up; the rain thinning and a peach band at the horizon; exactly two animals.",
+          "background": "A rocky stream bank in the rain: dark quick water, wet stones, a fallen log, ferns, drips from every leaf. The rain thinning, peach at the horizon, the two animals on the bank.",
+          "emotion": "saved",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふたりで、ころがって、わらった。",
+              "text_zh": "两个一起滚倒，大笑起来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold rain fading to peach at the horizon, the bank in soft grey.",
+          "composition": "The hedgehog at the lower left on his back, the squirrel at the right edge skidding in, the stream behind."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "post_office",
+      "page_role": "afterglow",
+      "page_turn": "ありがとう。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Tochi",
+            "Momi"
+          ],
+          "location": "post_office",
+          "action": "Wide eye-level dawn view inside the post office: Tochi at his desk lays the wet envelope flat, Momi leans on the desk edge, the round window showing a peach sky, the lantern low; exactly two animals.",
+          "background": "A little forest post office in a hollow oak: a round window, wooden pigeonholes of letters, a brass scale, a stamp pad, a lantern, a coat peg with a satchel. Dawn: peach sky in the round window.",
+          "emotion": "morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ、トチは てがみを ひらいた。",
+              "text_zh": "早晨，托奇拆开了信。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Peach dawn through the round window, warm interior shadows.",
+          "composition": "The hedgehog at the center at the desk, the squirrel at the right edge, the letter between them."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Tochi"
+          ],
+          "location": "post_office",
+          "action": "Close-up low view of Tochi's face as he reads: eyes shining, one paw pressed to his mouth, the paper edge lit warm in his other paw.",
+          "background": "The moved face, paw to the mouth, the lit paper edge.",
+          "emotion": "moved",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "……みんな、ありがとう。",
+              "text_zh": "……谢谢大家。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82,
+              "tail": [
+                0.52,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm peach light on the face from the window, soft shadow below.",
+          "composition": "The face at the center, the paper edge at the lower left, the paw at the mouth."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "post_office",
+          "action": "Detail of the open letter on the desk: a pressed maple leaf, a row of tiny different paw-print signatures in ink, a few wool crumbs; warm morning light.",
+          "background": "The open letter, the pressed leaf, the paw-print signatures, wool crumbs.",
+          "emotion": "the letter",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "もみじの はっぱと、ちいさな あしあと。",
+              "text_zh": "一片枫叶，还有好多小小的脚印。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm morning light from the left, soft shadows in the paper folds.",
+          "composition": "The letter filling the frame, the leaf at the upper center, the paw prints in a row below."
+        },
+        {
+          "id": "p06_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Tochi",
+            "Momi"
+          ],
+          "location": "post_office",
+          "action": "One single scene only, a medium view of the desk corner, no second view and no collage: Tochi's small paws smooth the opened letter on the wooden desk, his mug steaming beside it, Momi's fluffy tail curled in at the edge; warm morning light from the left; exactly two animals.",
+          "background": "A little forest post office in a hollow oak: a round window, wooden pigeonholes of letters, a brass scale, a stamp pad, a lantern, a coat peg with a satchel. Golden morning, steam, the opened letter.",
+          "emotion": "good morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "てがみは、また とどけに いく。こんどの てがみも、かぜに のせて。",
+              "text_zh": "信还会继续送到。下一封，也交给风。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant peach-gold sunrise from the window, warm highlights on the mug and wool.",
+          "composition": "The hedgehog at the right by the stove, the squirrel on the sill at the left, the pinned letter between them."
+        }
+      ]
+    }
+  ]
+}
