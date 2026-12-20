@@ -1,0 +1,73 @@
+{
+  "work_id": "red_thread",
+  "title_jp": "あかい いと",
+  "title_zh": "红线",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a hand-embroidered picture-book illustration on natural linen, wool felt appliqué shapes with visible blanket stitches, French knots, running stitches and cross stitches, embroidered thread texture, visible fabric weave, warm muted palette; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, oil painting impasto, watercolor wash, linocut, batik, paper collage, chalk pastel, clean digital lineart, smooth gradient shading, photograph of embroidery, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: hand-embroidered picture-book look on linen, felt appliqué with blanket stitches, French knots and running stitches, thread texture and fabric weave, warm muted palette of cream, berry red, pine green and honey gold, flat hand-made shapes with small stitched details, lively hand-made motion with explicit direction of bodies, thread, snow and wind",
+  "cast_axis": "Nui is the small grey mouse seamstress in the red apron with the thimble cap and the needle; Hiyo is the tiny pale-yellow chick with the down tuft. The red thread is the through-line: it always unwinds from right to left across the snow, and Nui always runs, reaches and pulls in the direction it goes. The wind blows from right to left outdoors. Recurring props: the red thread, the needle, the thimble, the mitten, the willow root. The palette moves from warm window gold to frost blue to peach dawn.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color embroidery one-shot designed around motion and shot continuity (rubric dimension 8). On a winter evening the mouse seamstress Nui's ball of red thread rolls out into the snow; she follows it through the village lane, across a cracking frozen pond, to a shivering chick tangled in the reeds under a willow. When the ice breaks she ties the thread to a willow root and pulls the chick out of the black water. At dawn she carries it home; the chick sleeps in a teacup while she sews. A quiet rescue story with a strong thread motif; dusk-to-dawn color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Hand-embroidered picture-book cover illustration on natural linen: Nui the small grey mouse seamstress in her red apron stands in front of her mushroom house with the tiny chick Hiyo in her apron pocket, holding up her needle with a long red thread that loops across the snow; wool felt appliqué with visible blanket stitches, French knots and running stitches, warm muted palette, snow-dusted village behind, completely blank empty fabric sky across the top third for the title lettering, no text, no letters, no stitched words, no monogram, no signature, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, stitched letters, embroidered words, monogram, signature, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 5,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 11200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A hand-embroidered picture-book close-up of {who}",
+    "medium": "A hand-embroidered picture-book illustration of {who}",
+    "wide": "A wide hand-embroidered picture-book illustration of {who}",
+    "reaction": "A hand-embroidered picture-book expression portrait of {who}",
+    "detail": "A hand-embroidered picture-book detail illustration of {who}",
+    "insert": "A hand-embroidered picture-book detail illustration of {who}",
+    "splash": "A hand-embroidered picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a hand-embroidered picture-book illustration on natural linen: wool felt appliqué shapes with visible blanket stitches, French knots, running stitches and cross stitches, embroidered thread texture and fabric weave, warm muted colors, flat hand-made shapes with small stitched details; hand-made and tactile, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Winter dusk-to-dawn light: warm window gold, then frost blue on the ice, then peach sunrise.",
+  "afterword_jp": "『あかい いと』を よんでいただき、ありがとうございます。\nいと いっぽんは、どこまででも つづいています。\nだれかが てを のばす かぎり、あかい いとは きれません。",
+  "afterword_zh": "感谢阅读《红线》。\n一根线，可以一直连到很远的地方。\n只要有人愿意伸出手，红线就不会断。"
+}

@@ -51,3 +51,4 @@
 - G `scarecrow_night`：已完成终版；从严均分 **8.61**（第 8 维 8.5），高于 8.5 发布线；58 张候选（54 首轮＋4 重抽），HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §15。
 - H `firefly_lamp`：已完成终版；从严均分 **8.60**（第 8 维 8.5），高于 8.5 发布线；60 张候选（54 首轮＋6 重抽），HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §16。
 - I `wolf_walk`：已完成终版；从严均分 **8.60**（第 8 维 8.6），高于 8.5 发布线；54 张候选无重抽，HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §17。
+- J `red_thread`：已完成终版；从严均分 **8.63**（第 8 维 8.6），高于 8.5 发布线；`p06_04` 追加重抽 4 轮（12 张），封面重抽 1 轮，HD、日/中成页、PDF、QA 全部通过。`docs/V11_PROMPT_SYSTEM.md` §18。

@@ -1,0 +1,718 @@
+{
+  "work_id": "red_thread",
+  "title_jp": "あかい いと",
+  "title_zh": "红线",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "mushroom_house",
+      "page_role": "hook",
+      "page_turn": "いとが、にげた。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nui"
+          ],
+          "location": "mushroom_house",
+          "action": "Wide low-angle view inside the cozy mushroom house at dusk: Nui the small grey mouse sits on a spool stool by the round window sewing, her needle flashing, a long red thread unwinding across the floor toward the open door, the snow outside glowing blue, a lantern on the sill.",
+          "background": "A cozy mushroom house at the edge of a snowy village: a round window with warm light, a spool of red thread on the sill, a snow-covered cap roof, a wooden door with a tiny bell, a lantern by the step.",
+          "emotion": "evening sewing",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゆうぐれ。ノイは いとを とおしていた。",
+              "text_zh": "黄昏。小绣正在穿线。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm window gold inside, cold blue dusk outside, the thread a bright red line between them.",
+          "composition": "The mouse small at the lower left on the spool, the window glow at the right, the red thread sweeping to the open door at the left edge."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [],
+          "location": "mushroom_house",
+          "action": "Close-up from above of the red thread ball rolling out of the door and down the snowy step, the thread unwinding in a long loop behind it, snowflakes settling on the warm red wool.",
+          "background": "The thread ball, the snowy step, the unwinding loop, snowflakes.",
+          "emotion": "the escape",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ころころ。いとまきが、そとに ころがった。",
+              "text_zh": "骨碌碌。线团滚到了门外。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm light from the doorway on the snow, cold blue beyond.",
+          "composition": "The ball at the center rolling left, the thread looping back to the door at the right."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [
+            "Nui"
+          ],
+          "location": "mushroom_house",
+          "action": "Detail of Nui's paw snatching her apron and needle off the table: the silver thimble cap tilted, the needle gleaming, the red thread pulled taut from the door, a half-finished mitten under her paw.",
+          "background": "Paw, apron corner, needle, thimble, taut thread, half-finished mitten.",
+          "emotion": "hurry",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あっ、まって！",
+              "text_zh": "啊，等等！",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.86
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm interior glow, the red thread catching it.",
+          "composition": "The paw at the center, the thread leading out at the left, the mitten at the lower right."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Nui"
+          ],
+          "location": "mushroom_house",
+          "action": "Medium low view: Nui bursts out of the wooden door into the snow in her red apron, one paw holding the thread, the lantern swinging behind her, her breath a little cloud, the snowy lane leading away to the left.",
+          "background": "The door, the swinging lantern, her breath cloud, the snowy lane.",
+          "emotion": "running out",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ノイは、はだしのまま おいかけた。",
+              "text_zh": "小绣就这么追了出去。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm door light behind her, cold blue snow ahead.",
+          "composition": "The mouse at the right center running left, the thread leading her, the lane receding to the upper left."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "snow_lane",
+      "page_role": "action",
+      "page_turn": "いけの ほうへ。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nui"
+          ],
+          "location": "snow_lane",
+          "action": "Wide eye-level view of the snowy lane at dusk: the red thread snakes over the snow between lantern-lit houses, Nui runs after it from the right, her apron flapping, the mitten clothesline swaying in the wind to the left, exactly one mouse in the lane.",
+          "background": "A snowy village lane at dusk: low wooden houses with paper lanterns, a clothesline of mittens, snow banks, a wooden fence, smoke rising from chimneys, footprints in the snow.",
+          "emotion": "following the thread",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いとは、いけの ほうへ のびていた。",
+              "text_zh": "红线一直延伸到池塘那边。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm paper lanterns against blue dusk snow, the thread a bright line.",
+          "composition": "The thread winding from the lower right to the upper left, the mouse small at the right, the lane receding."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nui"
+          ],
+          "location": "snow_lane",
+          "action": "Close-up of Nui's face as she runs: ears back, eyes wide on the thread, breath puffing, a snowflake caught on her whiskers, the lane lights blurred behind.",
+          "background": "The running face, breath puff, snowflake on whiskers, blurred lanterns.",
+          "emotion": "chasing",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふう、ふう。",
+              "text_zh": "呼、呼。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern glints on her fur from the right, blue dusk on the left.",
+          "composition": "The face filling the frame turned left, the thread just visible at the left edge."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "eye",
+          "characters": [],
+          "location": "snow_lane",
+          "action": "Detail of the red thread winding around a wooden fence rail: snow on the slats, the thread looping once and pulling away, tiny footprints below in the snow.",
+          "background": "Fence rail, snow, looping thread, tiny footprints.",
+          "emotion": "over the fence",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふわり、と いとは かきねを こえた。",
+              "text_zh": "轻轻一下，红线翻过了篱笆。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Blue snow light, the red thread vivid.",
+          "composition": "The rail diagonal, the thread looping at the center, footprints at the lower left."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Nui"
+          ],
+          "location": "snow_lane",
+          "action": "Medium low view: Nui climbs over the fence, her apron caught on a splinter, one hind leg waving in the air, the thread stretched ahead toward the dark frozen pond, the lane lanterns behind her.",
+          "background": "The fence, caught apron, waving leg, thread ahead, pond dark in the distance.",
+          "emotion": "clumsy",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "よいしょ、よいしょ。",
+              "text_zh": "嘿咻、嘿咻。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Lantern warmth behind, the pond a dark blue ahead.",
+          "composition": "The mouse at the center straddling the rail, the thread leading to the upper left, the pond dark at the horizon."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "frozen_pond",
+      "page_role": "escalate",
+      "page_turn": "みし、といった。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nui"
+          ],
+          "location": "frozen_pond",
+          "action": "Wide eye-level view of the frozen pond at night: the red thread crosses the pale ice toward the willow island, Nui steps onto the ice from the right bank, a long white crack shooting ahead of her boot, the moon glinting on the surface, reeds at the edges.",
+          "background": "A frozen pond at night: pale blue ice with white cracks, reeds at the edges, a willow on a small island, moon glints on the surface, snow drifting across the ice.",
+          "emotion": "stepping onto the ice",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いけは、こおっていた。",
+              "text_zh": "池塘结冰了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Pale moon blue on the ice, the thread warm red, long shadows.",
+          "composition": "The mouse small at the right edge, the thread crossing the ice to the willow at the upper left, the crack a white line between."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Nui"
+          ],
+          "location": "frozen_pond",
+          "action": "Detail of Nui's boot on the ice: a white fracture line spreading under the sole, frost crystals, the red thread crossing the toe of the boot, the dark water faintly visible below the pale surface.",
+          "background": "Boot, fracture lines, frost crystals, the thread, dark water below.",
+          "emotion": "it creaks",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "みし。",
+              "text_zh": "咔嚓。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.9
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold blue underlight from the ice, the thread warm.",
+          "composition": "The boot at the center, the crack radiating to the upper left, the thread crossing at the lower right."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Nui"
+          ],
+          "location": "frozen_pond",
+          "action": "Close-up low angle of Nui's frightened face: arms spread wide for balance, one hind foot lifted, eyes huge, the ice gleaming below her chin, the thread still wrapped in her paw.",
+          "background": "The frightened face, spread arms, lifted foot, ice below, thread in paw.",
+          "emotion": "fear",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こわい。でも、いとは まだ さきに ある。",
+              "text_zh": "好怕。可是线还在往前。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Pale blue from below, warm red thread glow on her paw.",
+          "composition": "The face at the upper center, the ice filling the lower half, arms out to both edges."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Nui"
+          ],
+          "location": "frozen_pond",
+          "action": "Medium low view: Nui slides flat on her belly across the ice, paws stretched forward, the red thread still held tight in one paw, the willow bank ahead, her apron trailing a long red patch behind her.",
+          "background": "The sliding mouse, stretched paws, the taut thread, the willow bank ahead.",
+          "emotion": "sliding",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "つるつる、すべっていく。",
+              "text_zh": "滋溜溜地滑过去。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Moonlit ice, long blue shadows, the thread bright.",
+          "composition": "The mouse at the lower right sliding to the upper left, the willow bank at the upper left, motion lines in the ice."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "willow_bank",
+      "page_role": "quiet",
+      "page_turn": "ちいさな なきごえ。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nui",
+            "Hiyo"
+          ],
+          "location": "willow_bank",
+          "action": "Wide eye-level view under the willow: the red thread tangled around a tiny pale-yellow chick crouched in the frosted reeds, Nui kneels close with her paws out, the frozen pond pale behind them, snow on the hanging branches.",
+          "background": "The snowy bank under a big willow: dark hanging branches, frosted reeds, the frozen pond behind, a tangle of roots at the edge, snow on every twig.",
+          "emotion": "found",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いとの さきに、ちいさな いきものが いた。",
+              "text_zh": "线的尽头，有个小小的东西。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Dim blue willow shade, a soft warm glow where the thread wraps the chick.",
+          "composition": "The chick small at the center in the reeds, the mouse kneeling from the right, the willow curtain above."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Hiyo"
+          ],
+          "location": "willow_bank",
+          "action": "Close-up from above of the chick: feathers ruffled with frost, one big frightened eye, its tiny beak open in a peep, the red thread looped gently around its wing.",
+          "background": "Frosted feathers, frightened eye, open beak, the thread loop.",
+          "emotion": "peep",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ちち、ちち。",
+              "text_zh": "叽、叽。",
+              "pos": [
+                0.6,
+                0.14
+              ],
+              "size": 0.8,
+              "tail": [
+                0.55,
+                0.46
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold blue with a warm red reflection on the chick's down.",
+          "composition": "The chick filling the center, the thread crossing the lower edge, reeds blurred behind."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Nui"
+          ],
+          "location": "willow_bank",
+          "action": "Detail of Nui's paws unwinding the red thread from the chick's wing: careful claws, the thread loosening loop by loop, the chick's down warm against her grey palm.",
+          "background": "Paws, claws, loosening thread loops, the chick's down.",
+          "emotion": "unwinding",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "だいじょうぶ。ほどいて あげる。",
+              "text_zh": "没事的。我来帮你解开。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft grey-blue, the red thread the warmest thing in the frame.",
+          "composition": "The paws at the center, the chick's wing at the lower left, the thread spiraling out to the right."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nui",
+            "Hiyo"
+          ],
+          "location": "willow_bank",
+          "action": "Close-up eye-level of Nui's face looking down at the chick tucked in her apron pocket: her eyes soft, whiskers lit, the chick's head peeping out, snow falling slowly behind her.",
+          "background": "The mouse's soft face, the chick in the pocket, falling snow.",
+          "emotion": "gentle",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ノイは、ひよを ポケットに いれた。",
+              "text_zh": "小绣把小啾放进了口袋。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Soft blue-grey with warm lantern-red from the apron.",
+          "composition": "The face at the upper right, the pocket with the chick at the lower left, snow bokeh."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "frozen_pond",
+      "page_role": "climax",
+      "page_turn": "いとが、いのちを つないだ。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nui",
+            "Hiyo"
+          ],
+          "location": "frozen_pond",
+          "action": "Wide low-angle hero view: the ice has broken between the bank and the mouse: Nui lies flat at the edge of the shattered ice holding the red thread tied to the willow root, Hiyo the chick bobbing in the black water, white ice shards tilting around them, moonlit spray.",
+          "background": "A frozen pond at night: pale blue ice with white cracks, reeds at the edges, a willow on a small island, moon glints on the surface, snow drifting across the ice. Shattered ice plates, black open water, the willow root behind.",
+          "emotion": "the ice breaks",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ばりん。こおりが、われる。",
+              "text_zh": "哗啦。冰面裂开了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold moon white on the ice, black water, the red thread vivid.",
+          "composition": "The mouse at the upper right on the ice edge, the chick small in the water at the lower left, the thread a red line between them."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nui"
+          ],
+          "location": "frozen_pond",
+          "action": "Close-up of Nui's face straining: teeth clenched, one eye squinting, her paw hand over hand on the red thread, the thread taut and cutting into her fingers, dark water reflected in her eyes.",
+          "background": "The straining face, clenched teeth, taut thread, water reflections.",
+          "emotion": "pulling",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひっぱれ、ひっぱれ。",
+              "text_zh": "拉呀，拉呀。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold blue on one side, warm red thread light on the other.",
+          "composition": "The face at the center, the thread running diagonally from the lower left to the upper right through her paw."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Hiyo"
+          ],
+          "location": "frozen_pond",
+          "action": "Detail of the chick in the black water: one wing up, bubbles rising, the red thread wrapped around its little body, its eye round and terrified.",
+          "background": "The chick, one wing up, bubbles, the thread wrapped, the terrified eye.",
+          "emotion": "in the water",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ぴ、ぴい！",
+              "text_zh": "啾、啾！",
+              "pos": [
+                0.6,
+                0.14
+              ],
+              "size": 0.84,
+              "tail": [
+                0.55,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Deep black water, a moon glint, the red thread glowing.",
+          "composition": "The chick at the center, the thread taut to the upper right, bubbles at the lower left."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nui",
+            "Hiyo"
+          ],
+          "location": "frozen_pond",
+          "action": "Wide eye-level view: Nui hauls the soaking chick onto the snowy bank and both collapse, the thread slack across the broken ice behind them, the willow hanging over, dawn just paling the horizon.",
+          "background": "A frozen pond at night: pale blue ice with white cracks, reeds at the edges, a willow on a small island, moon glints on the surface, snow drifting across the ice. The broken ice field behind, the bank in front, dawn paling.",
+          "emotion": "safe",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふたりは、バンクに たおれた。",
+              "text_zh": "两个都瘫倒在岸上。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Cold blue with a faint peach at the horizon, the thread red across the ice.",
+          "composition": "The two small at the lower right on the bank, the broken ice leading back to the upper left, the willow dark above."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "mushroom_house",
+      "page_role": "afterglow",
+      "page_turn": "いとのはしは、まだ つづく。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nui",
+            "Hiyo"
+          ],
+          "location": "mushroom_house",
+          "action": "Wide eye-level dawn view of the snowy lane: Nui trudges home with the chick in her mitten, the red thread trailing behind them across the snow like a path home, the mushroom house small ahead with its window glowing, peach sky above.",
+          "background": "A cozy mushroom house at the edge of a snowy village: a round window with warm light, a spool of red thread on the sill, a snow-covered cap roof, a wooden door with a tiny bell, a lantern by the step. Dawn: peach sky, the thread path in the snow.",
+          "emotion": "home again",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ。ノイは、ひよを てぶくろに いれて かえった。",
+              "text_zh": "清晨。小绣把小啾塞进手套带回家。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Peach dawn from the right, warm window light ahead, long blue shadows.",
+          "composition": "The mouse at the right walking left, the thread trailing back to the right edge, the mushroom house at the upper left."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Hiyo"
+          ],
+          "location": "mushroom_house",
+          "action": "Close-up from above of the chick asleep in a teacup by the stove: wrapped in a tiny patchwork quilt, only its head showing, feathers drying, a wisp of steam rising.",
+          "background": "Teacup, patchwork quilt, sleeping chick, steam.",
+          "emotion": "warm at last",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひよは、カップの なかで ねむった。",
+              "text_zh": "小啾在茶杯里睡着了。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm stove glow from the left, soft shadows.",
+          "composition": "The teacup at the center, the quilt tucked, the stove light at the left edge."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "mushroom_house",
+          "action": "Detail of the window sill in the morning: the finished red mitten, a spool of thread with the end still loose, a needle stuck in a pin cushion, frost flowers on the glass.",
+          "background": "Finished mitten, spool, needle, pin cushion, frost flowers.",
+          "emotion": "the mitten",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "てぶくろは、ひとつ できあがった。",
+              "text_zh": "一只手套，做好了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Peach morning light through frost, warm interior shadows.",
+          "composition": "The mitten at the center, the spool at the right, the frost at the upper left."
+        },
+        {
+          "id": "p06_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nui",
+            "Hiyo"
+          ],
+          "location": "mushroom_house",
+          "action": "One single scene only, outdoors, no interior view and no collage: Nui sits on the snowy doorstep of her mushroom house in the peach morning, the chick asleep in the teacup beside her, the red thread looping from her needle across the snow; the village lane and hills behind her.",
+          "background": "A cozy mushroom house at the edge of a snowy village: a round window with warm light, a spool of red thread on the sill, a snow-covered cap roof, a wooden door with a tiny bell, a lantern by the step. Golden morning, the cozy room, the thread looping.",
+          "emotion": "good morning",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いとのはしは、まだ つづく。",
+              "text_zh": "线的尽头，还没有到头。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Radiant peach-gold sunrise from the window, warm highlights on the thread, crisp interior shadows.",
+          "composition": "The mouse at the right by the window, the teacup at the left, the thread arcing between them, the village wide outside."
+        }
+      ]
+    }
+  ]
+}

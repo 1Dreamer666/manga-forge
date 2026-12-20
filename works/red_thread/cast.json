@@ -1,0 +1,38 @@
+{
+  "characters": {
+    "Nui": {
+      "name_jp": "ノイ",
+      "name_zh": "小绣",
+      "appearance": "Nui, a small grey mouse seamstress with round pink ears, a red apron, a silver thimble cap, thin whiskers and a long red thread trailing from her needle",
+      "personality": "busy, warm and easily startled, but she never lets go of a thread once she has it",
+      "sheet_prompt": "Hand-embroidered picture-book character study on natural linen, one single character only: a small grey mouse with round pink ears, a red apron, a silver thimble cap and thin whiskers, a needle with a long red thread; wool felt appliqué with visible blanket stitches, French knots and running stitches, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Hiyo": {
+      "name_jp": "ひよ",
+      "name_zh": "小啾",
+      "appearance": "Hiyo, a tiny pale-yellow chick with a tuft of down on its head, round black eyes, a small orange beak and stubby wings",
+      "personality": "very small and very cold; it only peeps, and trusts whoever is warm",
+      "sheet_prompt": "Hand-embroidered picture-book character study on natural linen, one single character only: a tiny pale-yellow chick with a tuft of down on its head, round black eyes, a small orange beak and stubby wings; wool felt appliqué with visible blanket stitches and French knots, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "mushroom_house": {
+      "description": "A cozy mushroom house at the edge of a snowy village: a round window with warm light, a spool of red thread on the sill, a snow-covered cap roof, a wooden door with a tiny bell, a lantern by the step",
+      "prompt": ""
+    },
+    "snow_lane": {
+      "description": "A snowy village lane at dusk: low wooden houses with paper lanterns, a clothesline of mittens, snow banks, a wooden fence, smoke rising from chimneys, footprints in the snow",
+      "prompt": ""
+    },
+    "frozen_pond": {
+      "description": "A frozen pond at night: pale blue ice with white cracks, reeds at the edges, a willow on a small island, moon glints on the surface, snow drifting across the ice",
+      "prompt": ""
+    },
+    "willow_bank": {
+      "description": "The snowy bank under a big willow: dark hanging branches, frosted reeds, the frozen pond behind, a tangle of roots at the edge, snow on every twig",
+      "prompt": ""
+    }
+  }
+}
