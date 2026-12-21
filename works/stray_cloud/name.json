@@ -1,0 +1,769 @@
+{
+  "work_id": "stray_cloud",
+  "title_jp": "はぐれぐも",
+  "title_zh": "迷路的云",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "olive_terrace",
+      "page_role": "hook",
+      "page_turn": "みずを のませれば、あめを ふらせる？",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "olive_terrace",
+          "action": "Wide low-angle view of a dry terraced hillside above a tiny whitewashed hill town, one single scene: Nino, a young shepherdess in a lapis-blue headscarf and ochre cape, stands at the lower right gripping her tall wooden crook and looking up at a gnarled olive tree at the left; tangled high in its branches is Nubo, a pillow-sized living cream-white cumulus cloud with tiny dot eyes and puff-hands, no animal features, a few silver drops leaking from it onto the cracked earth; a dry-stone basin sits empty below the tree, a single clay flask beside it; exactly one girl and one small cloud.",
+          "background": "A dry terraced hillside above a tiny whitewashed hill town: cracked ochre earth, a gnarled olive tree with silver-green leaves, a low dry-stone basin, and a burnished gold-leaf sky. The whole background is flat burnished gold leaf with punched star rosettes.",
+          "emotion": "discovery",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひでりの なつ。 やまの うえで、ニノは ちいさな くもを みつけた。",
+              "text_zh": "旱夏。山坡上，尼诺发现了一朵小云。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Parched gold-leaf daylight, dry ochre earth, a faint cool cream glow from the little cloud.",
+          "composition": "The gnarled olive tree at the left with Nubo tangled in its upper branches, Nino at the lower right looking up, the empty basin and flask between them."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nino"
+          ],
+          "location": "olive_terrace",
+          "action": "Close-up of Nino's sun-browned face tilted up toward the olive branches: wide dark eyes full of wonder, dark curls escaping her lapis-blue headscarf, a vermilion ribbon at her neck, lips parted, one hand raised to shade her brow.",
+          "background": "Olive branch tips framing the upper edge, a flat burnished gold-leaf ground behind her.",
+          "emotion": "wonder",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "かわいい… でも、なぜ こんな ところに？",
+              "text_zh": "好可爱……可它怎么会在这种地方？",
+              "pos": [
+                0.76,
+                0.17
+              ],
+              "size": 0.85,
+              "tail": [
+                0.57,
+                0.33
+              ],
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm gold ground, soft cream highlight on her face from above.",
+          "composition": "Her upturned face at the center-left in three-quarter view, olive leaves at upper left, open gold ground at the right."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Nubo"
+          ],
+          "location": "olive_terrace",
+          "action": "Detail of the small living cloud Nubo caught in the olive tree's forked branches: its round cream-white body squeezed between silver-green olive leaves, soft curled edges trembling, tiny dark dot eyes wide with worry, stubby puff-hands gripping a twig, several tiny drops slipping from its belly into the dust; the tree bark drawn with fine dark umber contours.",
+          "background": "Gnarled olive bark and silver-green leaves around it, a flat burnished gold-leaf sky behind.",
+          "emotion": "caught",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あめを ふらせる はずの くもは、オリーブの えだに からまっていた。",
+              "text_zh": "本该下雨的云，被缠在橄榄树枝上了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Gold ground, cool cream glow from the cloud lighting the leaves.",
+          "composition": "Nubo at the center between two forked branches, leaves framing the top and right, gold sky at the left."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "olive_terrace",
+          "action": "Medium low-angle view: Nino stands on tiptoe at the right, both arms raised, gently lifting Nubo down from the olive branches with both hands under its round body; the cloud settles into her arms, still dripping a few bright drops, her ochre cape swinging; her wooden crook leans against the tree trunk; exactly one girl and one small cloud.",
+          "background": "A dry terraced hillside above a tiny whitewashed hill town: cracked ochre earth, a gnarled olive tree with silver-green leaves, a low dry-stone basin, and a burnished gold-leaf sky. A few drops sparkle midair; the whole background is burnished gold leaf.",
+          "emotion": "rescue",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ニノは そっと ほどいて、だきあげた。",
+              "text_zh": "尼诺轻轻解开它，把它抱了下来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm gold ground, soft cream glow on Nino's raised arms and chin.",
+          "composition": "Nino at the right lifting Nubo at the center, the olive trunk and crook at the left, drops falling toward the dry basin below."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "village_well",
+      "page_role": "action",
+      "page_turn": "そのとき、あつい かぜが ふいた。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "village_well",
+          "action": "Wide eye-level view of the whitewashed village square, one single scene: Nino walks at the left carrying her crook and cradling Nubo, the pillow-sized living cloud, against her ochre cape; ahead at the center-right stands the dry stone well with its wooden windlass and rope, a row of empty clay jars beside it; no other people, gold-leaf sky and cubic white houses around the square; exactly one girl and one small cloud.",
+          "background": "A small village square of whitewashed cubic houses: a dry stone well with a wooden windlass and rope, cracked mud at the bottom, empty clay jars, and a burnished gold-leaf sky. The well mouth is dark and dry; the flat gold-leaf sky has punched star rosettes.",
+          "emotion": "hope",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ニノは くもを つれて、からからに かわいた むらの いどへ いった。",
+              "text_zh": "尼诺带着云，来到村子干涸的井边。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Parched gold-leaf light, dusty ochre shadows, faint cream glow from Nubo in her arms.",
+          "composition": "Nino entering from the left, the dry well at center-right, empty jars at the far right, white houses framing both sides."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "village_well",
+          "action": "Close-up of Nino at the left holding Nubo out over the stone well mouth with both hands, her face worried and coaxing; the little cloud squeezes its dot eyes shut and strains, cheeks puffed, one single large clear drop forming at its bottom; Nino's lapis headscarf and vermilion ribbon bright against the gold ground.",
+          "background": "Rough pale stone well rim across the lower edge, a dark dry shaft below, burnished gold-leaf sky behind.",
+          "emotion": "trying",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おちてる みずは、これだけ…？",
+              "text_zh": "落下来的水，只有这么一点……？",
+              "pos": [
+                0.78,
+                0.18
+              ],
+              "size": 0.85,
+              "tail": [
+                0.4,
+                0.335
+              ],
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold ground, the single drop catching a bright cream highlight.",
+          "composition": "Nino's face at the left looking down at Nubo at the center-right over the well rim, the drop below the cloud."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "village_well",
+          "action": "Detail of the dry stone well bottom seen from above: cracked pale mud, a few dry pebbles, and in the center one tiny round puddle made by a single falling drop, its surface holding a small perfect reflection of burnished gold sky; no water beyond it.",
+          "background": "Curved stone well shaft walls framing the dark dry bottom, a thin rope hanging at the right edge.",
+          "emotion": "not enough",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "くもは ちからを ふりしぼっても、しずく ひとつぶ しか おとせない。",
+              "text_zh": "小云拼尽全力，也只挤出一滴。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Dark shaft with a bright gold reflection in the tiny puddle.",
+          "composition": "The tiny puddle at the center of the cracked bottom, stone walls encircling it, hanging rope at the right."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "village_well",
+          "action": "Medium low-angle view: at the well, Nino at the left turns her head as a sudden hot wind sweeps across the square, her headscarf ribbon and ochre cape whipping to the right; Nubo is torn from her cupped hands and tumbles upward toward the upper right, eyes squeezed, puff-hands flailing; a spiral of golden dust and dry leaves rises; exactly one girl and one small cloud.",
+          "background": "A small village square of whitewashed cubic houses: a dry stone well with a wooden windlass and rope, cracked mud at the bottom, empty clay jars, and a burnished gold-leaf sky. A hot dry wind swirls dust and dry leaves up into the gold-leaf sky.",
+          "emotion": "startled",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "そのとき、あつい かぜが ふき、くもを そらの うえへ さらっていった。",
+              "text_zh": "就在这时，热风刮起，把小云卷上了天。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold ground, swirling pale dust catching warm light.",
+          "composition": "Nino at the lower left reaching up, Nubo tumbling at the upper right inside a spiral of dust, the well rim at the lower left corner.",
+          "negative": "calm air, still cape, no wind"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "wind_ridge",
+      "page_role": "escalate",
+      "page_turn": "こわれた かべの かげで、ふたりは かぜを しのぐ。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "wind_ridge",
+          "action": "Wide low-angle view of the steep ridge path above the town: ancient stone steps climb from the lower left toward the upper right between wind-bent olive trees; Nino runs up the steps at the lower left, crook in one hand, ochre cape and cream tunic streaming, reaching upward; high above at the upper center-right Nubo tumbles away in a rush of wind, a thread of drops trailing; exactly one girl and one small cloud.",
+          "background": "A steep ridge path above the town: ancient uneven stone steps, wind-bent olive trees, dry golden grass and a crumbling stone wall, under a wide gold-leaf sky. The background is flat burnished gold leaf with long sweeping wind lines and loose olive leaves.",
+          "emotion": "chase",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ニノは くもを おいかけて、かぜの はたけへ かけた。",
+              "text_zh": "尼诺追着云，跑上风之坡。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold-leaf glare, long wind-swept dust streaks, cool cream glint from the cloud.",
+          "composition": "Stone steps rising diagonally from lower left to upper right, Nino small at lower left climbing, Nubo high near upper right, bent olive trees framing both sides."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Nubo"
+          ],
+          "location": "wind_ridge",
+          "action": "Detail of Nubo tumbling helplessly in a gust above the ridge: its round cream-white body stretched sideways, tiny dot eyes dizzy, stubby puff-hands flailing, a few bright drops pulled off its belly into the wind, dry grass and olive leaves swirling around it.",
+          "background": "Wind-bent olive twigs and golden dust streaks, flat burnished gold-leaf sky behind.",
+          "emotion": "dizzy",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "くもは かぜに なびき、いまにも とんでいきそうだ。",
+              "text_zh": "小云被风吹得直打转，眼看就要飞走。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Gold ground, wind-streaked dust, cool cream glow around Nubo.",
+          "composition": "Nubo at the center-right stretched by the wind, swirling leaves trailing toward the left."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nino"
+          ],
+          "location": "wind_ridge",
+          "action": "Close-up of Nino on the ridge path: hair whipping across her cheek beneath the lapis-blue headscarf, eyes narrowed against the wind and fixed upward, mouth open in a desperate shout, one arm reaching up past the top of the frame, her vermilion ribbon flying sideways.",
+          "background": "Wind-bent olive leaves and dusty golden sky behind her, flat gold-leaf ground with wind lines.",
+          "emotion": "plea",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "まって！ いっしょに かえるの！",
+              "text_zh": "等等！我们一起回家！",
+              "pos": [
+                0.22,
+                0.16
+              ],
+              "size": 0.85,
+              "tail": [
+                0.47,
+                0.31
+              ],
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold ground, pale dust light across her face.",
+          "composition": "Nino's face at the center-left looking up-right, her raised arm and crook at the upper right, wind-torn ribbon at the left."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "wind_ridge",
+          "action": "Medium low-angle hero moment: from a jutting rock at the left, Nino leaps out into the windy air and catches Nubo against her chest with one arm, her wooden crook hooked around the cloud's other side; her ochre cape billows wide like a sail, headscarf ribbons flying, sandals just leaving the rock; Nubo clings to her shoulder, eyes wide; exactly one girl and one small cloud.",
+          "background": "A steep ridge path above the town: ancient uneven stone steps, wind-bent olive trees, dry golden grass and a crumbling stone wall, under a wide gold-leaf sky. The flat gold-leaf sky fills the upper half, with wind lines and flying leaves; the town far below at the right edge.",
+          "emotion": "caught",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ニノは いわの うえから とびつき、くもを つかまえた。",
+              "text_zh": "尼诺从岩石上一跃而起，抓住了小云。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Burnished gold sky behind, warm cream glow between the girl and cloud, dust below.",
+          "composition": "Nino and Nubo at the center-left mid-leap, the cape sweeping right, the rock at the lower left, open gold sky at the right.",
+          "negative": "standing still, empty hands, missing cloud"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "stone_shelter",
+      "page_role": "quiet",
+      "page_turn": "いちばん たかい ところへ いこう。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "stone_shelter",
+          "action": "Wide eye-level view in the lee of the ruined stone shepherd's wall, one single scene: Nino sits on a low stone bench at the lower left, knees drawn up, cradling Nubo inside the folds of her ochre cape against her chest; her wooden crook rests against the tumbled stones at the right; dry grass bends outside in the wind; only one girl and one small cloud, quiet and sheltered.",
+          "background": "The lee of a ruined stone shepherd's wall on the ridge: tumbled pale stones, a narrow stone bench, dry grass and the gold-leaf sky beyond. The wall fills the left third; the gold-leaf sky and racing cloud shadows show beyond the broken stones at the right.",
+          "emotion": "refuge",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こわれた いしの かべの かげで、ふたりは かぜを しのいだ。",
+              "text_zh": "在残破石墙的背风处，她们一起躲风。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold ground, subdued amber shade behind the wall, soft cream glow from the cloud in her cape.",
+          "composition": "Nino seated at lower left, the sheltering stone wall behind her and at the right, a slice of windy gold sky at the upper right."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "stone_shelter",
+          "action": "Close-up of Nino looking down at Nubo cradled in the crook of her arm: the little cloud nestled against her cream tunic and ochre cape, eyes closed, its round body rising and falling slightly, a single drop trembling at its edge; Nino's face calm and tender, lips softly closed, a strand of dark hair across her cheek.",
+          "background": "Folded ochre woven cape folds and pale linen on her shoulder, rough stone wall blurred behind, gold ground beyond.",
+          "emotion": "tenderness",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ニノは くもを マントに くるみ、ちいさな いきを ついた。",
+              "text_zh": "尼诺把云裹进披风，轻轻喘着气。",
+              "pos": [
+                0.18,
+                0.8
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft cream glow from Nubo lighting Nino's chin and cheek, gold ground around.",
+          "composition": "Nino's face at the upper left looking down at Nubo at the lower center-right, her arm curving around it."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "stone_shelter",
+          "action": "Detail of Nino's cupped brown hands tipping a small clay flask to Nubo's tiny mouth: a thin stream of clear water runs into the cloud; Nubo's dot eyes brighten and its round cream body swells visibly larger, its soft curls plumping out with a warm cream-gold rim glow; Nino's ochre sleeve and vermilion sash at the left edge.",
+          "background": "Rough stone bench below, a second empty clay jar beside it, flat gold-leaf sky behind.",
+          "emotion": "nourished",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "すいとうの みずを ふくませると、くもは すこし おおきくなった。",
+              "text_zh": "喂它喝了水壶里的水，小云长大了一点。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold ground, clear water sparkling, warm cream-gold glow swelling around the cloud.",
+          "composition": "Flask and hands entering from the left, Nubo at the center-right drinking, drops and glow around its rim."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nino"
+          ],
+          "location": "stone_shelter",
+          "action": "Close-up of Nino's face lit from below by Nubo's warm cream-gold glow: her eyes bright with resolve and hope, lapis headscarf framing her cheeks, the curl of her wooden crook just visible at the right edge, a faint smile forming as she speaks.",
+          "background": "Flat burnished gold-leaf ground behind her with a few star rosettes, stone wall shadow at the upper left.",
+          "emotion": "resolve",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "だいじょうぶ。 いちばん たかい ところへ いこう。",
+              "text_zh": "没关系。我们去最高的地方。",
+              "pos": [
+                0.17,
+                0.79
+              ],
+              "size": 0.84,
+              "tail": [
+                0.47,
+                0.53
+              ],
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm cream-gold glow from below on her chin and eyes, dark umber shadows.",
+          "composition": "Her face at the center in three-quarter view looking down-left toward the glow, crook at the right."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "summit",
+      "page_role": "climax",
+      "page_turn": "あめが ふりそそぎ、やまに にじが かかった。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "summit",
+          "action": "Wide low-angle hero view of the rocky summit, one single scene: Nino stands on the flat rock platform beside the small stone cairn at the lower left, stretched on tiptoe with both arms raised high, lifting Nubo up into a spiraling column of cool rising wind; the little cloud begins to swell at the center of the sky, edges curling, ringed by swirling lapis-blue and cream cloud bands; the tiny whitewashed hill town and dry terraced groves lie far below at the lower right; exactly one girl and one small cloud.",
+          "background": "The rocky summit above the valley: a small ancient stone cairn and a flat rock platform overlooking the tiny whitewashed town and terraced olive groves far below, under a burnished gold-leaf sky. The upper half is a vast burnished gold-leaf sky with punched stars, a few small stylized clouds gathering.",
+          "emotion": "offering",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "やまの ちょうじょうで、ニノは くもを そらへ たかく ささげた。",
+              "text_zh": "在山顶，尼诺把小云高高举向天空。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Burnished gold sky, cool lapis cloud spiral rising, warm cream-gold glow from Nubo on Nino's upturned face.",
+          "composition": "Nino small at the lower left-center with arms up, Nubo rising at the center, the town tiny at the lower right, sweeping gold sky above."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nino"
+          ],
+          "location": "summit",
+          "action": "Close-up of Nino's upturned face on the summit: lapis-blue headscarf fluttering, dark curls whipping, eyes shining with golden cloud light, mouth open in a joyful shout, both shoulders lifted with her raised arms just out of frame.",
+          "background": "Swirling lapis and cream cloud edges and burnished gold-leaf sky behind her.",
+          "emotion": "hope",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "とんでいけ！ むらに あめを！",
+              "text_zh": "飞起来吧！给村子下雨吧！",
+              "pos": [
+                0.22,
+                0.79
+              ],
+              "size": 0.85,
+              "tail": [
+                0.5,
+                0.35
+              ],
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Radiant gold ground and warm cream-gold light from above, lapis reflections in her eyes.",
+          "composition": "Her face at the center tilted up, headscarf sweeping to the left, cloud swirls at the upper right."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Nubo"
+          ],
+          "location": "summit",
+          "action": "Detail of Nubo swelling into a great rain cloud: its round cream-white body ballooning huge at the center, soft curls billowing outward into lapis-blue and pearl shadow, tiny dark dot eyes bright, stubby puff-hands spread wide, the first heavy silver-gold raindrops beginning to fall from its belly; gold rim light tracing every curl; Nino's upturned fingertips just visible at the bottom edge.",
+          "background": "A spiral of lapis-blue and cream storm clouds fills the panel around it, with streaks of gold-leaf sky at the edges.",
+          "emotion": "becoming",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "くもは かぜを いっぱい すいこみ、おおきな あまぐもに そだった。",
+              "text_zh": "小云吸满风，长成了一朵大大的雨云。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool lapis storm light, glowing cream-gold rim on the swelling cloud, bright drops.",
+          "composition": "Nubo centered and filling the panel, storm curls spiraling outward, the first rain lines falling at the bottom."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "summit",
+          "action": "Wide low-angle view from the summit over the valley: Nubo is now a huge lapis-and-cream rain cloud spreading across the upper sky, pouring silver-gold rain sheets down over the tiny whitewashed hill town and terraced olive groves below; the dry riverbed and village well fill and glint; a coral-and-gold rainbow arcs from the hill to the town; Nino stands small on the summit rock at the lower left, arms spread wide, face lifted; exactly one girl and one cloud in the sky.",
+          "background": "The rocky summit above the valley: a small ancient stone cairn and a flat rock platform overlooking the tiny whitewashed town and terraced olive groves far below, under a burnished gold-leaf sky. The rain sweeps diagonally down across the valley, the town roofs shine wet, and a rainbow arcs beneath the gold-leaf sky.",
+          "emotion": "release",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あめが ふりそそぎ、いどに みずが あふれ、やまに にじが かかった。",
+              "text_zh": "大雨倾盆，井水满溢，山间挂起彩虹。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Silver-gold rain light on the valley, glowing gold-leaf sky behind the cloud, bright rainbow.",
+          "composition": "Nino small on the summit rock at lower left, the great cloud across the upper center, the town and terraced groves below, rainbow arcing across the lower right."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "wet_terrace",
+      "page_role": "afterglow",
+      "page_turn": "らいねんも、いっしょに あめを ふらせようね。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "wet_terrace",
+          "action": "Wide eye-level view of the rain-washed hillside terrace after the storm, one single scene: Nino stands at the left beside the overflowing stone basin, her ochre cape and lapis headscarf darkened with rain, smiling; Nubo, small again to palm size and glowing softly, floats just above the brimming mirror-still water at the center; the whitewashed town below glistens, a faint coral-and-gold rainbow fading at the right; exactly one girl and one small cloud.",
+          "background": "The rain-washed hillside terrace after the storm: dripping olive leaves, a brimming stone basin of mirror-still water, the whitewashed town below, a faint rainbow and a burnished gold-leaf sky. Droplets fall from the olive leaves; the basin reflects the gold-leaf sky and both figures.",
+          "emotion": "relief",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あめの あと、くもは また てのひら くらいに ちいさくなって もどってきた。",
+              "text_zh": "雨停后，小云又缩回巴掌大小，飞了回来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Clear gold-leaf light after rain, cool reflections in the full basin, a warm cream glow around Nubo.",
+          "composition": "Nino at the left by the olive tree, the full basin at the center with Nubo floating above it, rainbow at the far right over the town."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "wet_terrace",
+          "action": "Close-up looking down at the mirror-still basin water: Nino's smiling reflection looks back from the left, and Nubo's little round reflection glows at the center beside hers; Nubo hovers just above the surface at the right, one puff-hand reaching down to touch the water, sending out a single round ring of ripples; drops hang from the olive leaves above.",
+          "background": "Dark mirror-like water filling the lower half, burnished gold-leaf sky reflected in it, curved stone basin rim at the edges.",
+          "emotion": "delight",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いどの みずは いっぱい。 くもは みずの なかに じぶんの かおを みつけた。",
+              "text_zh": "井水满满。小云在水里看见了自己的脸。",
+              "pos": [
+                0.26,
+                0.43
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold and cream reflections shimmering on the water, bright ripple highlight.",
+          "composition": "Reflections of Nino at the lower left and Nubo at the lower center, the real Nubo at the upper right touching the surface, ripple rings at center."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Nubo"
+          ],
+          "location": "wet_terrace",
+          "action": "Detail of Nubo asleep in the folds of Nino's ochre woven cape, which is folded into a nest on a flat wet rock: the little cloud curled up like a round loaf, dot eyes closed in two happy arcs, a tiny drop at its mouth like a sleepy bubble, warm cream-gold glow softening its curls; Nino's wooden crook and empty clay flask rest beside the nest; water drips from an olive leaf above.",
+          "background": "Wet stone and folds of ochre cloth filling the panel, a glint of the full basin and gold-leaf sky at the upper right.",
+          "emotion": "safe",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "つかれた くもは、ニノの マントの なかで ねむってしまった。",
+              "text_zh": "累坏的小云在尼诺的披风里睡着了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm cream-gold glow from the sleeping cloud, soft gold reflections on wet stone.",
+          "composition": "The cape nest and sleeping Nubo at the center, crook leaning at the left, flask at the right, dripping leaf at the upper left."
+        },
+        {
+          "id": "p06_04",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Nino",
+            "Nubo"
+          ],
+          "location": "wet_terrace",
+          "action": "Close-up low-angle medium view: Nino walks down the terrace path toward the viewer, her wooden crook over one shoulder, cradling the sleeping Nubo inside the folded ochre cape against her chest; her lapis-blue headscarf and vermilion ribbon flutter, her face warm and quietly smiling, eyes on the path ahead; the brimming stone basin and whitewashed town glow behind her under a burnished gold-leaf sky with the last arc of rainbow.",
+          "background": "The rain-washed hillside terrace after the storm: dripping olive leaves, a brimming stone basin of mirror-still water, the whitewashed town below, a faint rainbow and a burnished gold-leaf sky. A faint rainbow and the full basin shine behind her; the gold-leaf sky is dotted with punched star rosettes.",
+          "emotion": "promise",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "「らいねんも、いっしょに あめを ふらせようね。」",
+              "text_zh": "“明年，也一起来下雨吧。”",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm gold-leaf late light, soft cream glow from Nubo in her cape, rainbow glints behind.",
+          "composition": "Nino at the center walking forward, Nubo a small glowing bundle in her cape at her chest, crook diagonal behind her shoulder, basin and town at the lower right."
+        }
+      ]
+    }
+  ]
+}

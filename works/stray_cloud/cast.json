@@ -1,0 +1,51 @@
+{
+  "characters": {
+    "Nino": {
+      "name": "Nino",
+      "name_jp": "ニノ",
+      "name_zh": "尼诺",
+      "species": "human",
+      "appearance": "Nino, a 12-year-old shepherdess with sun-browned skin and a round kind face, dark curly hair peeking from a faded lapis-blue headscarf tied with a vermilion ribbon, a cream linen tunic, a short ochre-yellow woven cape pinned at one shoulder, a vermilion sash, a pale-blue skirt to mid-calf and leather sandals, carrying a tall wooden shepherd's crook with a curled top",
+      "personality": "stubborn, tender and quick on her feet; she never leaves a small creature behind",
+      "sheet_prompt": "",
+      "anchor_prompts": []
+    },
+    "Nubo": {
+      "name": "Nubo",
+      "name_jp": "ヌボ",
+      "name_zh": "努波",
+      "species": "cloud",
+      "species_label": "small living cloud",
+      "appearance": "Nubo, a small living cloud: a floating tuft of cumulus cloud about the size of a pillow, soft irregular vapor curls in cream-white and pale pearl-grey, slightly translucent at the edges, two tiny round dark dot eyes and a small mouth on a round cloud face, two small cloud-puff hands; no animal body, no legs, no ears, no wool, no fur; it drifts weightlessly and leaks tiny drops when worried",
+      "personality": "shy and small, heavy with rain it cannot yet let fall",
+      "sheet_prompt": "",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "olive_terrace": {
+      "description": "A dry terraced hillside high above a tiny whitewashed hill town: cracked ochre earth, a gnarled olive tree with silver-green leaves, a low dry-stone basin, and a burnished gold-leaf sky",
+      "prompt": ""
+    },
+    "village_well": {
+      "description": "A small village square of whitewashed cubic houses: a dry stone well with a wooden windlass and rope, cracked mud at the bottom, empty clay jars, and a gold-leaf sky",
+      "prompt": ""
+    },
+    "wind_ridge": {
+      "description": "A steep ridge path above the town: ancient uneven stone steps, wind-bent olive trees, dry golden grass and a crumbling stone wall, with a wide gold-leaf sky",
+      "prompt": ""
+    },
+    "stone_shelter": {
+      "description": "The lee of a ruined stone shepherd's wall on the ridge: tumbled pale stones, a narrow stone bench, dry grass and a view of the gold-leaf sky beyond",
+      "prompt": ""
+    },
+    "summit": {
+      "description": "The rocky summit above the valley: a small ancient stone cairn, a flat rock platform overlooking the tiny whitewashed town and terraced olive groves far below, under a gold-leaf sky",
+      "prompt": ""
+    },
+    "wet_terrace": {
+      "description": "The rain-washed hillside terrace after the storm: dripping olive leaves, a brimming stone basin full of mirror-still water, the whitewashed town below, a faint rainbow and a burnished gold-leaf sky",
+      "prompt": ""
+    }
+  }
+}

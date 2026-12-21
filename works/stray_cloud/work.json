@@ -1,0 +1,73 @@
+{
+  "work_id": "stray_cloud",
+  "title_jp": "はぐれぐも",
+  "title_zh": "迷路的云",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a medieval gold-ground egg-tempera picture-book panel: matte egg tempera on a gessoed wooden panel, a burnished gold-leaf ground worked in small square strokes, fine dark umber contour lines, long stylized drapery folds, flattened picture-book perspective, mineral pigments of lapis blue, vermilion, ochre yellow, emerald green and pale rose, small punched star rosettes in the gold ground, subtle wood grain and worn gilt at the edges; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d render, cgi, photograph, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, clean digital lineart, smooth gradient shading, oil painting impasto, thick impasto, watercolor wash, loose watercolor, colored pencil, pastel, gouache, linocut, lithograph, woodblock print, risograph, halftone dots, mosaic tesserae, stained glass, illuminated manuscript border, shadow puppet, clay relief, embroidery, neon, halo, nimbus, halo ring, text, letters, inscriptions, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, duplicate cloud, sheep, lamb, goat, animal face, animal ears, animal legs, wool, fur, two views, static stiff pose, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: medieval gold-ground egg-tempera panel picture-book look, burnished gold-leaf ground in small square strokes, matte flat mineral colors of lapis blue, vermilion, ochre, emerald and rose on gessoed wood, fine dark umber contours, long stylized drapery folds, punched star rosettes in the gold, a cream-white living cloud glowing softly, lively physical motion with explicit direction of wind, dust, rain, capes and grass",
+  "cast_axis": "Nino is the shepherdess with the lapis-blue headscarf, cream tunic, ochre cape, vermilion sash and wooden crook; Nubo is the lamb-sized cream-white living cloud with dot eyes and puff-hands. Nino moves left-to-right up the terraces toward the summit; the dry hot wind blows from right to left, then the rain falls straight down over the valley. Recurring props: the wooden crook, the dry stone basin/well, the clay water flask, Nino's ochre cape, a single blue drop from Nubo. The palette moves from parched gold and ochre to storm lapis and teal, then rain-silver, rainbow and warm gold.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color gold-ground tempera one-shot (v11, motion-first). A drought has dried the hill town's only well. On the terrace above the village, young shepherdess Nino finds Nubo, a lamb-sized living cloud tangled in an olive tree. It is heavy with rain it cannot yet let fall; over the village well it manages one drop. A hot dry wind tears it up the ridge; Nino chases it, catches it from a rock, shelters it behind a broken wall, feeds it water from her flask until it grows brighter, then carries it to the summit and lifts it into the cool rising wind. Nubo swells into a great rain cloud and rains over the whole valley; a rainbow rises. Afterward Nubo shrinks back to palm size, drinks rain from the brimming basin and falls asleep in Nino's cape, home to rain again next year.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Medieval gold-ground egg-tempera panel picture-book cover: Nino, a young shepherdess in a lapis-blue headscarf, cream tunic, ochre cape and vermilion sash, stands on a rocky summit at the lower left and lifts Nubo, a pillow-sized living cream-white cumulus cloud with tiny dot eyes and puff-hands, no animal features, high toward a vast lapis-and-cream raincloud; below at the lower right the tiny whitewashed hill town, terraced olive groves and a stone well drink the falling silver-gold rain, and a coral-and-gold rainbow arcs across the valley; flat matte egg tempera on gessoed wood, burnished gold-leaf ground worked in small square strokes with punched star rosettes, fine dark umber contours, long stylized drapery folds, colors of gold, lapis blue, vermilion, ochre, emerald and cream, a completely blank burnished gold-leaf area across the top third for the title lettering, no text, no letters, no inscriptions, no halo, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d render, cgi, photograph, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, painted letters, inscriptions, halo, nimbus, monogram, signature, watermark, extra fingers, bad anatomy, extra characters, duplicate person, duplicate cloud, bright neon, clean white background, frame border, comic panels, woodblock print",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 3,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 21100,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A medieval gold-ground tempera panel, close-up of {who}",
+    "medium": "A medieval gold-ground tempera panel of {who}",
+    "wide": "A wide medieval gold-ground tempera panel of {who}",
+    "reaction": "A medieval gold-ground tempera panel, expression close-up of {who}",
+    "detail": "A medieval gold-ground tempera panel, detail of {who}",
+    "insert": "A medieval gold-ground tempera panel, detail of {who}",
+    "splash": "A medieval gold-ground tempera panel of {who}"
+  },
+  "v11_style_prompt": "The whole image is a medieval gold-ground egg-tempera panel picture: matte egg tempera painted on a gessoed wooden panel, a burnished gold-leaf ground worked in small square strokes, fine dark umber contour lines, long stylized drapery folds, flat mineral pigments of lapis blue, vermilion, ochre yellow, emerald green and pale rose, small punched star rosettes in the gold, faint wood grain and worn gilt at the edges — never glossy digital painting, never 3D, never anime, no halo. Nubo, the little living cloud, is soft cream-white with a warm cream-gold rim glow and tiny dark dot eyes.",
+  "v11_default_lighting": "Flat gold-leaf radiance: parched ochre daylight, lapis storm gloom, warm cream-gold glow from the little cloud, then silver-gold rain and rainbow light.",
+  "afterword_jp": "『はぐれぐも』を よんでいただき、ありがとうございます。\nちいさな くもも、だれかの ために あめを ふらせます。\nあなたの やさしさも、かわいた だれかの いどを みたしますように。",
+  "afterword_zh": "感谢阅读《迷路的云》。\n再小的云，也能为谁下一场雨。\n愿你的温柔，也恰好落进某口干涸的井里。"
+}
