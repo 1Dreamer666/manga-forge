@@ -1,0 +1,43 @@
+{
+  "characters": {
+    "Kin": {
+      "name": "Kin",
+      "name_jp": "キン",
+      "name_zh": "小金",
+      "species": "fish",
+      "species_label": "koi fish",
+      "appearance": "Kin, a small cloisonné enamel koi fish, the one glossy jewel-like object in a matte woodblock-print world: a slender vermilion-orange body covered in glossy vitreous enamel scale cells divided by thin raised gold wires, a flowing fan tail of amber and pearl-white enamel, round gold-ring eyes and a tiny gilt loop on its back",
+      "personality": "bright and brave; it glows brightest when it leads the way",
+      "sheet_prompt": "Cloisonné enamel artwork character study, one single character only: a small koi fish built from glossy vitreous enamel cells in vermilion, orange and amber with a pearl-white fan tail, every cell outlined by a thin raised gold wire, polished glassy surface, deep lapis blue background, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Hana": {
+      "name": "Hana",
+      "name_jp": "ハナ",
+      "name_zh": "小夏",
+      "species": "human",
+      "appearance": "Hana, a young ferry girl drawn in a Japanese woodblock-print picture: a short black bob haircut tied with a vermilion ribbon headband, a pale face, a short indigo-blue kimono with a thin red sash, an amber straw rain cape tied at her back, bare legs with straw sandals, and a long wooden oar",
+      "personality": "steady and quiet; she rows by the feel of the water",
+      "sheet_prompt": "Japanese shin-hanga woodblock print character study on cream washi paper, one single character only: a young girl with a short black bob haircut and a red ribbon headband, a short indigo-blue kimono with a thin red sash, an amber straw rain cape tied at her back, bare legs and straw sandals; fine dark-brown keyblock contours, flat matte mineral colors, faint paper grain and woodgrain, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "boathouse": {
+      "description": "A small wooden boathouse at the edge of a calm bay at dusk: a plank dock, coiled rope, stacked oars, drying nets, a rack of round paper lanterns and still water beyond",
+      "prompt": ""
+    },
+    "bay_fog": {
+      "description": "An open bay at night under thick fog: dark glassy water, lantern buoys swallowed by mist, the far shore only a faint glow, curling fog banks",
+      "prompt": ""
+    },
+    "reed_channel": {
+      "description": "A narrow channel through tall dark reeds and low rocks: floating lily leaves, crooked wooden posts, curling fog and still black water",
+      "prompt": ""
+    },
+    "shrine_cove": {
+      "description": "A small cove at night: a low floating raft-pier with rows of round paper lanterns, a weathered red shrine gate standing on the rocks, dark still water and stars overhead",
+      "prompt": ""
+    }
+  }
+}

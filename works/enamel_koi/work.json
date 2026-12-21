@@ -1,0 +1,73 @@
+{
+  "work_id": "enamel_koi",
+  "title_jp": "しちほうの こい",
+  "title_zh": "七宝鲤",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a Japanese shin-hanga woodblock-print picture-book illustration on cream washi paper: flat matte mineral pigments printed in separate color blocks, fine dark-brown keyblock contour lines, soft bokashi gradations in the sky and water, visible paper fibers, faint woodgrain and slight registration offsets, palette of indigo blue, vermilion, ochre, moss green and cream; only the little cloisonné enamel koi ornament is glossy, its vitreous cells edged with thin raised gold wire; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d render, cgi, photograph, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, clean digital lineart, smooth gradient shading, oil painting impasto, watercolor wash, loose watercolor, colored pencil, crayon, gouache, pastel, linocut, batik, quilling, paper collage, embroidery, needle-felted wool, stained glass, illuminated manuscript, terracotta relief, shadow puppet, mosaic tesserae, chalk pastel, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: shin-hanga woodblock-print look, flat matte mineral colors of indigo blue, vermilion, ochre, moss green and cream on cream washi paper, fine dark-brown keyblock contours, soft bokashi skies, visible paper grain and faint woodgrain, slight registration offsets; the small cloisonné enamel koi glints glossy with raised gold wire as the one shiny object, lively motion with explicit direction of oars, waves, sparks and fog",
+  "cast_axis": "Kin is the small cloisonné enamel koi with the vermilion body, gold-wire scales and pearl-white fan tail; Hana is the young ferry girl with the red ribbon headband, indigo kimono and straw cape. The fog drifts from right to left. Hana rows forward in the direction the boat points; Kin swims and leaps ahead of the bow, its enamel glowing gold when it leads. Recurring props: the wooden oar, the unlit round paper lantern, the cloisonné koi on the bow, the floating lantern raft. The palette moves from dusk indigo to fog charcoal to enamel-gold glow to festival night.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color shin-hanga woodblock-print one-shot (the cloisonné enamel koi is the one glossy object) designed around motion and shot continuity (rubric dimension 8). At dusk a young ferry girl, Hana, rows out across the bay to light the first lantern of the floating lantern festival at the shrine cove. Fog swallows the bay; the current pushes her boat into a dark reed channel and onto a rock. Then the cloisonné enamel koi ornament on her bow comes alive, glowing from within like a jewel lantern, and swims ahead to lead the boat through the reeds. In the cove the koi's glowing tail touches the first lantern's wick, the lanterns light one by one, fireworks bloom, and the koi settles back on the bow with a spark of festival light still inside its enamel. Dusk-to-festival-night color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Japanese shin-hanga woodblock-print cover picture on cream washi paper: a glowing cloisonné enamel koi fish (the one glossy jewel-like object, with a vermilion body, gold-wire scale cells and a pearl-white fan tail) leaps in a golden arc above dark blue water, its enamel lighting the fog gold; below at the lower left a small wooden ferry boat carries a girl with a red ribbon headband, indigo kimono and straw cape beside a row of round paper lanterns, and at the lower right lanterns float on the water; flat matte mineral colors of indigo, vermilion, ochre, moss green and cream, fine dark-brown keyblock outlines, soft bokashi dusk sky, faint paper grain and woodgrain, a completely blank cream-paper sky across the top third for the title lettering, no text, no letters, no printed letters, no monogram, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d render, cgi, photograph, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, painted letters, monogram, signature, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels, mosaic tesserae",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 3,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 20200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A Japanese shin-hanga woodblock print, close-up of {who}",
+    "medium": "A Japanese shin-hanga woodblock print of {who}",
+    "wide": "A wide Japanese shin-hanga woodblock print of {who}",
+    "reaction": "A Japanese shin-hanga woodblock print, expression close-up of {who}",
+    "detail": "A Japanese shin-hanga woodblock print, detail of {who}",
+    "insert": "A Japanese shin-hanga woodblock print, detail of {who}",
+    "splash": "A Japanese shin-hanga woodblock print of {who}"
+  },
+  "v11_style_prompt": "The whole image is a hand-printed Japanese shin-hanga woodblock picture on cream washi paper: flat matte mineral pigments printed in separate color blocks, fine dark-brown keyblock contour lines, soft bokashi gradients in the sky and water, visible paper fibers, faint woodgrain and slight registration offsets, quiet matte printed texture everywhere — never glossy digital painting, never 3D, never anime. The only glossy, shiny object is the little cloisonné enamel koi: its cells glow with vitreous enamel and thin raised gold wire.",
+  "v11_default_lighting": "Dusk-to-festival light through glossy enamel: indigo dusk, fog grey-charcoal, then warm enamel-gold glow and festival fireworks.",
+  "afterword_jp": "『しちほうの こい』を よんでいただき、ありがとうございます。\nくらやみの なかでも、ひかりを ともす ものは います。\nあなたの なかの ひも、だれかの みちを てらしますように。",
+  "afterword_zh": "感谢阅读《七宝鲤》。\n再黑的水里，也有肯为你发光的。\n愿你的光，也能照亮谁的路。"
+}

@@ -1,0 +1,723 @@
+{
+  "work_id": "enamel_koi",
+  "title_jp": "しちほうの こい",
+  "title_zh": "七宝鲤",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "boathouse",
+      "page_role": "hook",
+      "page_turn": "きりが、でてきた。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Hana"
+          ],
+          "location": "boathouse",
+          "action": "Wide low-angle view of a wooden boathouse dock at dusk, one single scene: Hana the young ferry girl with the red ribbon headband and straw rain cape steps into a small wooden ferry boat and sets a big round paper lantern on the bow post, a small cloisonné enamel koi ornament fixed to the bow below it, oars and drying nets on the dock, calm water and a fog bank beyond; exactly one girl, no other people.",
+          "background": "A small wooden boathouse at the edge of a calm bay at dusk: a plank dock, coiled rope, stacked oars, drying nets, a rack of round paper lanterns and still water beyond.",
+          "emotion": "dusk departure",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゆうぐれ。はなは こいの かざりの ふねで わたる。",
+              "text_zh": "黄昏。小夏乘着船头嵌着鲤鱼的小船出发。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dusk indigo with a last band of amber at the horizon, the paper lantern pale and unlit.",
+          "composition": "The dock and boathouse at the left, Hana at the center stepping into the boat, the bow with lantern and koi ornament at the lower right."
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Kin"
+          ],
+          "location": "boathouse",
+          "action": "Close-up of the cloisonné enamel koi ornament fixed on the bow of the wooden boat: tiny cells of jewel-like gloss vitreous enamel in vermilion, orange and amber divided by thin raised gold wires, a fan tail of pearl-white enamel, round gold-ring eye, the polished glassy surface catching the dusk light.",
+          "background": "The cloisonné koi on the bow, vermilion and amber enamel cells, gold wires, pearl tail.",
+          "emotion": "gleaming",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふねの さきに、しちほうの こいが いる。",
+              "text_zh": "船头，嵌着一尾七宝鲤。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Deep indigo dusk, soft amber glints on the glossy enamel.",
+          "composition": "The koi at the center in three-quarter view facing left, the wet wooden bow edge below."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "boathouse",
+          "action": "Detail of a big round paper lantern lying unlit in the bow of the boat: blank white paper ribs, a dry wick in a small brass oil cup, no flame anywhere, the boat's wet plank and a coiled rope beside it.",
+          "background": "The unlit round lantern, blank paper ribs, dry wick, brass oil cup.",
+          "emotion": "unlit",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ともす ひは、まだ ない。",
+              "text_zh": "火，还没有着落。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool indigo dusk, dim highlights on the pale paper.",
+          "composition": "The lantern at the center, the brass cup below it, the rope at the lower right."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Hana"
+          ],
+          "location": "boathouse",
+          "action": "Medium low view: Hana pushes the boat off the dock with her long wooden oar, the ferry boat moving out toward the right, her red ribbon fluttering, the pale fog curling low over the dark bay ahead; exactly one girl.",
+          "background": "Hana pushing off with the oar, ribbon fluttering, fog on the bay.",
+          "emotion": "resolve",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "きりが でても、オールは とまらない。",
+              "text_zh": "雾起了，桨却没有停。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dusk indigo, the dock lantern rack dim behind at the left, fog pale at the right.",
+          "composition": "Hana at the left-center pushing with the oar, the boat sliding right, the fog bank at the right."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "bay_fog",
+      "page_role": "action",
+      "page_turn": "みちが、きえた。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Hana"
+          ],
+          "location": "bay_fog",
+          "action": "Wide eye-level view of an open bay at night under thick fog, one single scene: Hana's small wooden ferry boat glides through curling grey fog, Hana rowing at the stern, the round paper lantern on the bow post pale and unlit, dark glassy water, lantern buoys half swallowed by mist, the far shore only a faint glow; exactly one girl, no other people or boats.",
+          "background": "An open bay at night under thick fog: dark glassy water, lantern buoys swallowed by mist, the far shore only a faint glow, curling fog banks.",
+          "emotion": "fog closes in",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "きりが、ふねを つつむ。",
+              "text_zh": "雾，裹住了小船。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Charcoal grey fog, the boat rimmed in faint pale mist, no warm light.",
+          "composition": "The boat small at the lower center moving left, fog banks filling the frame, the faint shore glow at the upper left."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hana"
+          ],
+          "location": "bay_fog",
+          "action": "Close-up of Hana's face in the fog: wet strands of black hair stuck to her cheek, the red ribbon headband damp, eyes narrowed peering ahead, tiny fog droplets on her lashes, lips pressed.",
+          "background": "Hana's fog-damp face, narrowed eyes, wet bangs, red ribbon.",
+          "emotion": "unease",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "みなとが、みえない…",
+              "text_zh": "看不到港口了……",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82,
+              "tail": [
+                0.5,
+                0.42
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold grey fog light, soft shadow.",
+          "composition": "The face at the center in three-quarter view looking left, the red ribbon at the upper right."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Hana"
+          ],
+          "location": "bay_fog",
+          "action": "Detail of Hana's wooden oar blade dipping into black water: pale rings spreading from the blade, grey fog reflected on the surface, drops dripping from the wet wood, the boat's plank edge at the top.",
+          "background": "The oar blade, spreading rings, fog on black water, dripping wood.",
+          "emotion": "silent rowing",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "オールの おとも、きりに すいこまれる。",
+              "text_zh": "连桨声也被雾吞没了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dark water with pale grey fog reflections, cool glints on the oar.",
+          "composition": "The oar blade entering at the upper right, the rings at the center, dark water around."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Hana"
+          ],
+          "location": "bay_fog",
+          "action": "Medium low view: Hana stands in the ferry boat peering into the fog, one hand on the oar, the bow lantern pale and unlit, the dark silhouettes of lantern buoys vanishing into the mist behind her; exactly one girl.",
+          "background": "Hana peering into fog, oar in hand, unlit lantern, vanishing buoys.",
+          "emotion": "lost",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "みちが、きえた。",
+              "text_zh": "路，看不见了。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.86
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Grey fog dimming the whole frame, faint pale glow at the far left.",
+          "composition": "Hana at the lower right standing in the boat facing left, the bow lantern at the lower left, fog filling the upper frame."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "reed_channel",
+      "page_role": "escalate",
+      "page_turn": "こいが、ひかりで みちを ひらく。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Hana"
+          ],
+          "location": "reed_channel",
+          "action": "Wide eye-level view of a narrow channel through tall dark reeds and low rocks at night, one single scene: Hana's ferry boat is pushed sideways toward a wet rock by the current, Hana bracing the long oar, the unlit round lantern swinging on its bow post, crooked wooden posts and black water among the reeds, fog curling through; exactly one girl.",
+          "background": "A narrow channel through tall dark reeds and low rocks: floating lily leaves, crooked wooden posts, curling fog and still black water.",
+          "emotion": "drifted into the channel",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "くろい ほそみちへ、ふねが ながれこむ。",
+              "text_zh": "小船被雾推进了漆黑的窄水道。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dark charcoal night, pale fog ribbons, deep blue-black water.",
+          "composition": "Tall reeds flanking both sides, the boat small at the center pushed toward a rock at the right, the channel winding to the upper left."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Hana"
+          ],
+          "location": "reed_channel",
+          "action": "Detail of the wooden oar blade striking a wet dark rock at the edge of the channel: the shaft bending, white water churning against the stone, the bow plank of the boat tilting into the frame, lily leaves scattering.",
+          "background": "The oar blade against the wet rock, churning water, tilting bow plank.",
+          "emotion": "the knock",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "オールが いわに あたり、ふねが よこを むく。",
+              "text_zh": "船桨撞上岩石，小船横了过来。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold blue-black night, white foam the brightest thing.",
+          "composition": "The rock at the right, the bending oar diagonal from the upper left, foam at the lower center."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hana"
+          ],
+          "location": "reed_channel",
+          "action": "Close-up of Hana's face in the dark: eyes wide with alarm, lips pressed tight, fog on her bangs, a warm gold light just beginning to glow on her chin and cheek from below.",
+          "background": "Hana's alarmed face, fog-damp bangs, first gold glow from below.",
+          "emotion": "startled",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "そのとき、ふねの さきが ひかった。",
+              "text_zh": "就在这时，船头亮了。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dark night blue around, warm enamel-gold rising from the bottom edge.",
+          "composition": "The face at the center looking down-left, the gold glow along the chin at the bottom."
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Kin",
+            "Hana"
+          ],
+          "location": "reed_channel",
+          "action": "Medium low view: the cloisonné enamel koi lifts off the bow of the boat and hovers just above the black water, glowing from within like a small lantern, every enamel cell bright gold and vermilion, a trail of golden sparks in the fog, Hana small gripping the oar behind it; exactly one koi and one girl.",
+          "background": "The glowing cloisonné koi rising off the bow, golden spark trail, Hana behind with the oar.",
+          "emotion": "the koi wakes",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こいが ひかりを ともし、うかびあがる。",
+              "text_zh": "七宝鲤亮起光来，从船头浮起。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dark reeds and water, the koi a blazing source of warm gold light with sparks.",
+          "composition": "The koi at the center rising left-up, the golden sparks trailing right, Hana and the boat at the lower right."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "reed_channel",
+      "page_role": "quiet",
+      "page_turn": "ほこらの あかりが ちかい。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Kin",
+            "Hana"
+          ],
+          "location": "reed_channel",
+          "action": "Wide eye-level view of the narrow reed channel at night, one single scene: the small glowing koi swims ahead toward the left leaving a golden sparkling wake, the reeds and rocks lit warm gold by its light, Hana's ferry boat follows along the golden path with Hana rowing at the stern, the unlit lantern pale on the bow; exactly one koi and one girl.",
+          "background": "A narrow channel through tall dark reeds and low rocks: floating lily leaves, crooked wooden posts, curling fog and still black water. The water and reeds glowing warm gold along the koi's wake.",
+          "emotion": "led by light",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こいの ひかりを たどり、ふねは すすむ。",
+              "text_zh": "小船追着鲤鱼的亮光前行。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm gold light from the koi rippling over the reeds and water, dark blue night beyond.",
+          "composition": "The glowing koi small at the center-left, the golden wake behind it, Hana's boat at the lower right following."
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Kin"
+          ],
+          "location": "reed_channel",
+          "action": "Close-up from above of the glowing cloisonné koi swimming in dark water: translucent enamel cells glowing like jewels from inside, thin gold wires shining bright, the pearl-white fan tail trailing tiny points of light, rings of gold rippling outward.",
+          "background": "The glowing koi from above, jewel-like enamel cells, bright gold wires, golden ripples.",
+          "emotion": "shining",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こいは、ちいさな とうだいの よう。",
+              "text_zh": "鲤鱼像一座小小的灯塔。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "The koi's own warm golden glow lighting the dark water around it.",
+          "composition": "The koi at the center swimming left, the tail fanning to the right, gold ripples in the surrounding dark water."
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "reed_channel",
+          "action": "Detail of the wet wooden bow of the ferry boat gliding through golden light: the dark water around the bow rippling with a glowing golden wake and tiny sparks, the pale unlit lantern paper catching warm gold highlights on its ribs.",
+          "background": "The bow in golden wake, glowing ripples and sparks, warm highlights on the lantern paper.",
+          "emotion": "gliding",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "みずの うえに、きんいろの みちが ひらく。",
+              "text_zh": "水面上，亮起一条金色的路。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm gold reflections on wet wood and water, deep indigo shadows.",
+          "composition": "The bow tip at the upper right, golden ripples sweeping to the lower left, the lantern edge at the top."
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hana"
+          ],
+          "location": "reed_channel",
+          "action": "Close-up of Hana's face lit warm gold from below by the koi's light: wet hair, wide eyes full of small golden reflections, a soft smile of wonder, fog drifting behind her.",
+          "background": "Hana's wonder-lit face, golden reflections in her eyes, soft smile, drifting fog.",
+          "emotion": "wonder",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "こいちゃん、ありがとう。",
+              "text_zh": "小鲤，谢谢你。",
+              "pos": [
+                0.6,
+                0.12
+              ],
+              "size": 0.84,
+              "tail": [
+                0.45,
+                0.55
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm gold from below, cool indigo night and fog behind.",
+          "composition": "The face at the center turned slightly left-down, the golden glow at the lower left edge."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "shrine_cove",
+      "page_role": "climax",
+      "page_turn": "まつりの よる。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Kin",
+            "Hana"
+          ],
+          "location": "shrine_cove",
+          "action": "Wide low-angle hero view of a small shrine cove at night, one single scene: a low floating raft-pier holds rows of unlit round paper lanterns, a weathered red shrine gate stands on the rocks at the right, the glowing koi leaps in a golden arc from the dark water toward the first lantern on the raft, Hana's wooden boat with Hana at the oar approaching from the left; exactly one koi and one girl, no other people.",
+          "background": "A small cove at night: a low floating raft-pier with rows of round paper lanterns, a weathered red shrine gate standing on the rocks, dark still water and stars overhead.",
+          "emotion": "arrival at the cove",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こいが みずの うえを とび、とうろうへ ちかづく。",
+              "text_zh": "七宝鲤跃出水面，飞向灯笼。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Deep starry indigo night, the koi a blazing golden arc lighting the red gate and the pale lantern row.",
+          "composition": "The red shrine gate at the right, the raft with unlit lanterns at the center, the leaping koi arcing left to right, Hana's boat at the lower left."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Hana"
+          ],
+          "location": "shrine_cove",
+          "action": "Close-up of Hana's radiant face lit gold: eyes wide with a leaping flame reflected in both, an open-mouthed joyful gasp, the red ribbon headband glowing warm, tiny gold sparks drifting.",
+          "background": "Hana's radiant face, flame reflected in her eyes, gold-lit ribbon, drifting sparks.",
+          "emotion": "joy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ついた！",
+              "text_zh": "亮了！",
+              "pos": [
+                0.62,
+                0.14
+              ],
+              "size": 0.92,
+              "tail": [
+                0.4,
+                0.56
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm golden flame light from the lower left, dark blue night behind.",
+          "composition": "The face at the center turned left, the warm glow strongest along the left cheek."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Kin"
+          ],
+          "location": "shrine_cove",
+          "action": "Detail of the glowing cloisonné koi's pearl-white tail-tip touching the wick of the first round paper lantern: a golden flame blooming inside the lantern, the paper ribs glowing warm amber, delicate gold enamel sparks drifting upward.",
+          "background": "The glowing tail-tip at the wick, blooming golden flame, glowing lantern ribs, drifting sparks.",
+          "emotion": "the first light",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "しっぽで ふれて、ひとつめの ひが ともる。",
+              "text_zh": "尾尖一触，第一点火光燃起。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright golden flame at the center, warm orange glow across the paper, dark blue edges.",
+          "composition": "The tail-tip entering at the right, the wick and flame at the center, the lantern ribs arching around."
+        },
+        {
+          "id": "p05_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Kin",
+            "Hana"
+          ],
+          "location": "shrine_cove",
+          "action": "Medium low view: along the floating raft the round paper lanterns light up one by one in a glowing golden row, the glowing koi arcing above them, Hana in her boat lifting both arms, the first fireworks blooming in the night sky and reflecting on the water; exactly one koi and one girl.",
+          "background": "Row of lanterns lighting along the raft, the koi arcing above, Hana raising her arms, first fireworks.",
+          "emotion": "lanterns light",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひが つぎつぎと ともり、まつりが はじまる。",
+              "text_zh": "灯火接连亮起，祭典开始了。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm golden lantern row, colored fireworks above, reflections on dark water.",
+          "composition": "The raft diagonal from the lower left to the center-right with glowing lanterns, the koi above, Hana's boat at the lower left, fireworks at the upper right."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "shrine_cove",
+      "page_role": "afterglow",
+      "page_turn": "また、こいと。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Kin",
+            "Hana"
+          ],
+          "location": "shrine_cove",
+          "action": "Wide eye-level view of the shrine cove festival at night, one single scene: many round paper lanterns float glowing on the water around the raft-pier, gold and blue fireworks bloom in the sky, Hana's wooden boat glides among the lanterns with Hana resting on the oar, the cloisonné koi back in its place on the bow; exactly one girl and one koi.",
+          "background": "A small cove at night: a low floating raft-pier with rows of round paper lanterns, a weathered red shrine gate standing on the rocks, dark still water and stars overhead. Floating glowing lanterns on the water, fireworks in the sky.",
+          "emotion": "festival night",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "みずの うえは、とうろうの ひかりで いっぱい。",
+              "text_zh": "水面上，漂满了灯笼的光。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern glow across the water, brilliant fireworks in the indigo sky.",
+          "composition": "The floating lanterns scattered across the lower half, fireworks at the upper right, Hana's boat at the left-center."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Hana"
+          ],
+          "location": "shrine_cove",
+          "action": "Close-up from above of Hana looking down toward the bow with a soft proud smile, lantern and firework lights reflecting on her upturned face, the red ribbon headband loosened, warm glow across her cheeks.",
+          "background": "Hana's proud smiling face from above, reflections of lanterns and fireworks, loosened red ribbon.",
+          "emotion": "tender",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "はなは、ふねの さきを みおろす。",
+              "text_zh": "小夏低头望向船头。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern and gold firework light from below, cool indigo above.",
+          "composition": "The face at the center tilted down, the red ribbon trailing at the right edge."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Kin"
+          ],
+          "location": "shrine_cove",
+          "action": "Detail of the cloisonné enamel koi back in its place on the bow of the boat: glossy jewel-like enamel cells and thin gold wires, firework sparks reflected in the polished surface, one enamel scale on its flank glowing faintly gold from within.",
+          "background": "The koi on the bow, glossy enamel cells, reflected fireworks, one softly glowing scale.",
+          "emotion": "home again",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こいは、また かざりに もどっていた。",
+              "text_zh": "小鲤回到了装饰的位置上。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern glints and tiny colored firework reflections on the enamel.",
+          "composition": "The koi at the center seen from the side, the wet bow edge below, lantern bokeh behind."
+        },
+        {
+          "id": "p06_04",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Kin"
+          ],
+          "location": "shrine_cove",
+          "action": "Close-up of the cloisonné enamel koi on the bow of the boat at night: its vermilion and amber enamel cells glowing softly with a tiny golden light inside, reflected fireworks glinting in the polished enamel, dark water with drifting lanterns blurred behind.",
+          "background": "The softly glowing cloisonné koi, firework reflections in its enamel, blurred lantern water behind.",
+          "emotion": "afterglow",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "でも、こいの からだに まつりの ひが のこる。",
+              "text_zh": "可它身体里，留住了祭典的光。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft inner gold glow, warm lantern bokeh and cool dark water.",
+          "composition": "The koi large at the center facing left, drifting lantern lights blurred at the right."
+        }
+      ]
+    }
+  ]
+}
