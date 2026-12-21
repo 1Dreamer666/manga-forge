@@ -1,0 +1,73 @@
+{
+  "work_id": "spring_seed",
+  "title_jp": "はるの たね",
+  "title_zh": "春之种",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.9,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: an Art Nouveau botanical picture-book illustration circa 1900, hand-coloured gouache and fine gold-ink line on cream wove paper: elegant whiplash curves, flowing ornamental hair and wind-tossed ribbons, stylized botanical whiplash vines and curling stems, flat muted colors of sage green, dusty rose, coral, ochre, slate blue and cream with warm gold contours, soft paper grain and no lettering; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d render, cgi, photograph, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, clean digital lineart, smooth gradient shading, watercolor wash, loose watercolor, oil painting impasto, thick impasto, colored pencil, pastel, linocut, lithograph, woodblock print, risograph, halftone dots, mosaic tesserae, stained glass, illuminated manuscript, shadow puppet, clay relief, embroidery, neon, halo ring, art nouveau poster lettering, banner, typography, text, letters, inscriptions, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: Art Nouveau botanical gouache picture-book look, whiplash curves, flat muted sage green, dusty rose, coral, ochre, slate blue and cream on cream wove paper, fine warm gold-ink contours, decorative botanical garlands, flowing wavy hair and shawls, swirling snow then drifting petals, lively running and reaching motion with explicit direction of wind, seed flight, water arcs and vines",
+  "cast_axis": "Ivy is the gardener's daughter with long wavy auburn hair, a sage-green shawl with gold fringe, cream puffed-sleeve blouse, coral-rose pleated skirt and olive ankle boots; the single golden seed glows warm gold and trails a thin golden light. Ivy chases the seed from right to left down the snowy market street, then left to right across the canal bridge, then climbs to the fountain where she lifts the sprout high. Wind blows from right to left in the street, snow falls softly until the thaw. Recurring props: the golden seed, wisteria vines, the glass conservatory, the tiered stone fountain. Palette moves from slate blue, snow cream and sage green to dusty rose, coral, warm gold and lilac-gold spring.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color Art Nouveau botanical gouache one-shot (v11, motion-first). In a snowbound city, young gardener's daughter Ivy carries a single last golden seed of spring. A winter gust snatches it from her cupped hands on the rooftop conservatory balcony. She chases it down through the snowy market (green shoots and pink buds wake where it brushes the snow), slips across the frozen canal bridge, and follows it to the old conservatory square, where the seed settles on the frozen fountain. She cups it in her warm palms; it sprouts. She climbs the fountain and lifts the sprout high; it bursts into a great golden blossom, the ice melts, water leaps, wisteria blooms in whiplash arcs and spring returns to the city. In the morning a new golden seed forms in the blossom; Ivy promises the next winter's spring to it.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Art Nouveau botanical picture-book cover illustration circa 1900, gouache and fine gold-ink line on cream wove paper: Ivy, a 12-year-old gardener's daughter with long wavy auburn hair, sage-green shawl with gold fringe, cream puffed-sleeve blouse and coral-rose pleated skirt, stands at the lower left on the rim of a thawing stone fountain, holding a single glowing golden seed high in both cupped hands; the seed blossoms into a great golden flower, sweeping whiplash arcs of dusty-rose and lilac wisteria curl up the fountain and across the top sides, water leaps in bright arcs, snow melts into drifting petals, a glass conservatory and slate city roofs glow warm at lower right; flat muted palette of sage green, dusty rose, coral, ochre, slate blue, lilac-gold and cream, flowing curls and gold contours, a completely blank soft cream-paper area across the top third for the title lettering, no text, no letters, no poster lettering, no inscriptions, no halo ring, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d render, cgi, photograph, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, painted letters, typography, poster lettering, inscriptions, monogram, signature, watermark, halo ring, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels, stained glass, mosaic tesserae",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 3,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 22100,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "An Art Nouveau botanical gouache illustration, close-up of {who}",
+    "medium": "An Art Nouveau botanical gouache illustration of {who}",
+    "wide": "A wide Art Nouveau botanical gouache illustration of {who}",
+    "reaction": "An Art Nouveau botanical gouache illustration, expression close-up of {who}",
+    "detail": "An Art Nouveau botanical gouache illustration, detail of {who}",
+    "insert": "An Art Nouveau botanical gouache illustration, detail of {who}",
+    "splash": "An Art Nouveau botanical gouache illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is an Art Nouveau botanical picture-book illustration circa 1900: flat matte gouache and fine warm gold-ink contours on cream wove paper, elegant whiplash curves, flowing ornamental hair and ribbons, stylized botanical vines, curling stems, petals and snowflakes, muted sage green, dusty rose, coral, ochre, slate blue, lilac-gold and cream, soft paper grain, no lettering and no poster text — never glossy digital painting, never 3D, never anime. The single golden seed glows warm gold and trails a thin golden light.",
+  "v11_default_lighting": "Slate-blue winter snowfall with warm amber conservatory glow, then golden seed light, rose-gold thaw and bright spring morning.",
+  "afterword_jp": "『はるの たね』を よんでいただき、ありがとうございます。\nはるは とおくから やってくるのでは なく、だれかの てのひらから ひらきます。\nあなたの てのひらにも、ちいさな たねが ありますように。",
+  "afterword_zh": "感谢阅读《春之种》。\n春天不是从远方赶来的，它从某个人的掌心里绽开。\n愿你掌心里，也有一颗小小的种子。"
+}

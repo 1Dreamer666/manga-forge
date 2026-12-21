@@ -1,0 +1,40 @@
+{
+  "characters": {
+    "Ivy": {
+      "name": "Ivy",
+      "name_jp": "アイビー",
+      "name_zh": "艾薇",
+      "species": "human",
+      "appearance": "Ivy, a 12-year-old gardener's daughter with a round fair face and a scatter of freckles, large grey-green eyes, long wavy auburn hair falling past her waist, a sage-green knitted shawl with a soft gold fringe, a cream blouse with puffed sleeves, a coral-rose pleated skirt to mid-calf and olive-green ankle boots",
+      "personality": "tender, stubborn and quick to run; she believes a seed is a promise",
+      "sheet_prompt": "",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "rooftop_greenhouse": {
+      "description": "A snowbound rooftop glass conservatory above a slate-grey winter city at dusk: iron balustrade, bare wisteria vines, frozen clay pots, frosted glass panes glowing faintly warm from inside, snow-covered chimneys and roofs beyond",
+      "prompt": ""
+    },
+    "snow_market": {
+      "description": "A narrow cobblestone market street under snow: striped awnings capped with snow, closed wooden stalls, hanging unlit lanterns, bare trees and slate roofs, snowbanks along both sides",
+      "prompt": ""
+    },
+    "canal_bridge": {
+      "description": "An arched old stone bridge over a frozen canal in the snowbound town: iron railings, snow-laden trees, closed shops, tiled roofs and a pale winter sky, the canal ice reflecting the bridge",
+      "prompt": ""
+    },
+    "conservatory_square": {
+      "description": "A small snowy square before an old glass-and-iron conservatory at dusk: a tall frozen fountain with tiered stone basins full of snow at the centre, bare wisteria on iron arches, warm amber light behind the frosted glass doors",
+      "prompt": ""
+    },
+    "fountain_top": {
+      "description": "The frozen stone fountain in the square: three tiers of icy basins, icicles along the rims, bare iron arches and the glass conservatory behind under a clearing winter dusk",
+      "prompt": ""
+    },
+    "spring_square": {
+      "description": "The same square transformed by spring: the fountain flowing with bright water, wisteria garlands in dusty rose and lilac-gold arcs over iron arches, petals drifting, the glass conservatory glowing warm, soft rose-gold morning sky above the roofs",
+      "prompt": ""
+    }
+  }
+}

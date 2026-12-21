@@ -1,0 +1,766 @@
+{
+  "work_id": "spring_seed",
+  "title_jp": "はるの たね",
+  "title_zh": "春之种",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "rooftop_greenhouse",
+      "page_role": "hook",
+      "page_turn": "たねは かぜに のって、まちへ おちていった。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "rooftop_greenhouse",
+          "action": "Wide low-angle view of a snowbound rooftop glass conservatory above a slate-grey winter city, one single scene: Ivy stands at the right on the snowy balcony gripping the iron gatepost, cupping one single glowing golden seed in her bare hands; a gust of wind whips her long wavy auburn hair and sage-green shawl toward the left and tears the golden seed out of her palms, carrying it in a swirl of snowflakes toward the upper left; bare wisteria vines and frozen clay pots line the balustrade, the glass conservatory glows warm behind her, snowy roofs and chimneys below; exactly one girl.",
+          "background": "A snowbound rooftop glass conservatory above a slate-grey winter city at dusk: iron balustrade, bare wisteria vines, frozen clay pots, frosted glass glowing faintly warm, snowy chimneys and roofs beyond. Snow flies diagonally toward the upper left in whiplash swirls; muted art nouveau palette with warm gold accents.",
+          "emotion": "alarm",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふゆの まち。 アイビーは、はるの たねを ひとつ もっていた。",
+              "text_zh": "冬日之城。艾薇有一颗春天的种子。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Slate-blue winter dusk, warm amber glass glow behind Ivy, a bright golden point of seed light at the left.",
+          "composition": "Ivy at the right side of the balcony, the golden seed and snow swirl at the left, wisteria vines framing the top right, city roofs below at the left.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "rooftop_greenhouse",
+          "action": "Close-up of Ivy's face turned sharply toward the left: large grey-green eyes wide with alarm, freckles across her nose, snowflakes caught in her long auburn curls, lips parted, one bare hand still outstretched toward the left, the sage shawl with gold fringe whipped across her shoulder; the escaped golden seed glows just beyond her fingertips at the left edge.",
+          "background": "Warm amber conservatory glass and bare wisteria twigs blurred behind her, snowflakes drifting left.",
+          "emotion": "alarm",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "あっ、たねが…！",
+              "text_zh": "啊，种子……！",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.84,
+              "tail": [
+                0.5,
+                0.44
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold seed light on her outstretched fingers and cheek, cool slate shadows in her hair.",
+          "composition": "Her face at the center-left looking left, outstretched fingers and golden glow at the left edge, curls and shawl sweeping right.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "rooftop_greenhouse",
+          "action": "Detail of the single golden seed tumbling down through snowy air past the roof edge: a small almond of bright warm gold with a hairline seam, trailing a thin golden light and a tiny wisp of green, snowflakes and one bare wisteria tendril curling around it; far below, slate roofs and chimney pots catch the last grey daylight.",
+          "background": "Snowy iron balustrade corner and roof tiles at the upper right, soft slate-blue city roofs far below.",
+          "emotion": "falling",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "たねは かぜに のって、まちへ おちていった。",
+              "text_zh": "种子乘风，向城里落去。",
+              "pos": [
+                0.22,
+                0.16
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Muted slate-blue snow light with the small intense golden seed as the one warm point.",
+          "composition": "The seed at the center with its golden trail spiraling up to the right, rooftops below, snowflakes streaming diagonally left.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "rooftop_greenhouse",
+          "action": "Medium low-angle view on the snowy roof stairs: Ivy bounds down the iron-and-stone steps toward the left, one hand on the railing, the other stretched toward the small golden spark far ahead at the left edge; her auburn hair and sage shawl fly behind her, her coral-rose skirt and olive boots blurred mid-stride; behind her at the right, the open conservatory door spills warm amber light; exactly one girl.",
+          "background": "A snowbound rooftop glass conservatory above a slate-grey winter city at dusk: iron balustrade, bare wisteria vines, frozen clay pots, frosted glass glowing faintly warm, snowy chimneys and roofs beyond. Snow kicks up from her boots in whiplash curls; the golden seed spark glows far at the left.",
+          "emotion": "chase",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "アイビーは すぐに あとを おった。",
+              "text_zh": "艾薇立刻追了上去。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber spill from the open door at right, cool blue snow ahead at left, gold seed spark.",
+          "composition": "Ivy mid-step at the center-right descending left, the open warm doorway behind at the right, the golden spark small at the left edge.",
+          "negative": "standing still, empty hands, extra people, wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "snow_market",
+      "page_role": "action",
+      "page_turn": "かぜは たねを、もっと たかく はこんだ。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "snow_market",
+          "action": "Wide eye-level view of a narrow snowy market street, one single scene: the golden seed floats at the left-center trailing a thin golden light and a ribbon of green shoots; where its glow grazes the snow, tiny wisteria sprouts with dusty-rose buds unfurl along the ground and wall; Ivy runs in from the right side after it, hair and shawl streaming behind; closed striped awnings heavy with snow, stacked wooden stalls and bare trees line the street, warm lantern light just beginning to glow; exactly one girl.",
+          "background": "A narrow cobblestone market street under snow: striped awnings capped with snow, closed wooden stalls, hanging lanterns, bare trees and snowbanks along both sides. Green tendrils and first pink buds trail along the snow at the left where the seed has passed.",
+          "emotion": "hope",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "たねが かすめた ゆきから、ちいさな めが でた。",
+              "text_zh": "种子擦过雪地，冒出小小的嫩芽。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool winter morning snow, the golden seed glowing warm at the left-center, tiny new green leaves bright along the snow.",
+          "composition": "The seed low at the left-center with its trail of green shoots, Ivy running at the right, awnings and stalls framing the street in perspective.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "snow_market",
+          "action": "Close-up of Ivy running hard toward the left: cheeks flushed, freckles bright, grey-green eyes fixed ahead and shining, long auburn hair streaming behind her in whiplash curls, sage shawl flying, a few snowflakes melting into dew on her lashes and curls, mouth open in a breathless call; the golden seed's glow reflects at the left edge of her eyes.",
+          "background": "Snowy market awnings and closed stalls streaked past behind her, snowflakes slanting left.",
+          "emotion": "breathless",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "まって、たね！",
+              "text_zh": "等等，种子！",
+              "pos": [
+                0.36,
+                0.14
+              ],
+              "size": 0.84,
+              "tail": [
+                0.42,
+                0.42
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool blue shadows in her hair, warm gold light at the left on her face, tiny melting dew sparkles.",
+          "composition": "Her face at the center-right inclined left, hair and shawl streaming to the right, golden glow at the left edge.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "snow_market",
+          "action": "Detail of the golden seed skimming low over the snowy cobblestones: its warm light melts a round ring in the snow and one frozen puddle into bright clear water reflecting it; a trail of fresh green wisteria tendrils with tiny dusty-rose buds and two small pale-green leaves runs behind the seed from the right, snowflakes melting into dew.",
+          "background": "Snowy cobblestones and the lower edge of a closed stall, striped awning shadow above.",
+          "emotion": "awakening",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゆきの うえに、はるの あしあとが つづいた。",
+              "text_zh": "雪地上，留下一串春天的足迹。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm gold halo on the wet stones, tiny green leaves luminous against blue snow.",
+          "composition": "The seed at the lower left-center, the curved trail of green shoots sweeping to the lower right, the round melted ring around the seed.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "snow_market",
+          "action": "Medium low-angle view by a market stall: the golden seed is lifted high at the upper left on a whipping gust; Ivy leaps and stretches one arm up toward it, her other hand catching the edge of a snow-covered awning, boots leaving the ground, shawl and hair thrown upward, snow spilling off the awning in a white swirl; exactly one girl.",
+          "background": "A narrow cobblestone market street under snow: striped awnings capped with snow, closed wooden stalls, hanging lanterns, bare trees and snowbanks along both sides. The gust curls snow and a few petals upward toward the upper left.",
+          "emotion": "reaching",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "でも、かぜは たねを もっと たかく はこんだ。",
+              "text_zh": "可风把种子带得更高了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold seed light above at the upper left, cold diffused snow light on her upturned face.",
+          "composition": "Ivy at the lower center reaching up-left, the seed small and bright at the upper left, the snow-covered awning sweeping across the right.",
+          "negative": "standing still, feet planted, empty hands, wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "canal_bridge",
+      "page_role": "escalate",
+      "page_turn": "かぜは たねを、ふるい みどりの いえへ はこんだ。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "canal_bridge",
+          "action": "Wide low-angle view of an arched old stone bridge over a frozen canal, one single scene: the golden seed floats ahead at the left-center above the bridge, golden light dripping onto the ice below; Ivy runs onto the bridge from the right, arms out for balance, her long auburn hair and sage shawl streaming behind her, one olive boot skidding on the frost; snow-laden trees, closed shops and tiled roofs line the frozen canal, the bridge reflected in the pale ice; exactly one girl.",
+          "background": "An arched old stone bridge over a frozen canal in the snowbound town: iron railings, snow-laden trees, closed shops and tiled roofs under a pale winter sky, the ice reflecting the bridge. Snow flurries sweep left; thin green shoots wake in the frost behind the seed.",
+          "emotion": "urgent",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "たねは、こおった みずの うえへ わたっていく。",
+              "text_zh": "种子飘向冰封的河面。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold slate-blue canal light, the seed a bright golden point at the left-center, pale rose on the far roofs.",
+          "composition": "The seed above the bridge crown at the left-center, Ivy at the right side starting onto the bridge, the frozen canal curving below with the bridge reflection, snow trees framing both sides.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p03_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "canal_bridge",
+          "action": "Close-up of Ivy slipping-sliding forward on the icy bridge: one olive boot thrust ahead, arms flung out for balance, freckled face caught between a flinch and a grin, grey-green eyes fixed on the golden light ahead, auburn curls whipping wide, sage shawl and gold fringe flying, a fine spray of snow-dust around her boots.",
+          "background": "Iron bridge railing and snowy roofs behind her, snowflakes streaking diagonally left.",
+          "emotion": "scramble",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "まだ まにあう！",
+              "text_zh": "还来得及！",
+              "pos": [
+                0.15,
+                0.2
+              ],
+              "size": 0.84,
+              "tail": [
+                0.365,
+                0.24
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cold blue snow with the seed's gold glow catching the edge of her cheek and hair.",
+          "composition": "Her sliding figure at the center tilted forward-left, one boot leading at the lower left, curls and shawl streaming right.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p03_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "canal_bridge",
+          "action": "Detail of the golden seed touching the frozen canal: a perfect bright point of gold on the ice, hairline cracks and curling gold-green veins radiating outward from it, and beneath the surface the dark blue water stirs with a small cloud of silver bubbles; snow on the ice glows warm around the seed.",
+          "background": "Frozen canal surface filling the panel, a curved stone bridge edge and iron railing post at the upper right.",
+          "emotion": "awakening",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こおりの したで、たねの ひかりが はしった。",
+              "text_zh": "冰面之下，种子的光在游走。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Deep blue ice with the small intense gold seed at the center, gold-green veins luminous through the frost.",
+          "composition": "The seed at the center, cracks and gold-green veins spiraling outward like a flower, bridge edge at the upper right.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "canal_bridge",
+          "action": "Medium low-angle view at the head of the bridge: a gust lifts the golden seed up toward the old glass conservatory at the upper right; Ivy scrambles up the last snowy stone steps after it, wet coral-rose skirt hem lifted in one hand, the other arm stretched toward the light, snow and petals swirling; exactly one girl.",
+          "background": "An arched old stone bridge over a frozen canal in the snowbound town: iron railings, snow-laden trees, closed shops and tiled roofs under a pale winter sky, the ice reflecting the bridge. The glass conservatory looms warm at the upper right beyond the bridge.",
+          "emotion": "determined",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かぜは たねを、ふるい みどりの いえへ はこんだ。",
+              "text_zh": "风把种子带向那座古老的玻璃温室。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm amber conservatory light ahead, cold blue snow behind on the steps.",
+          "composition": "Ivy climbing at the center-left, the golden seed at the upper right before the glass conservatory dome, the bridge railing at the lower left.",
+          "negative": "standing still, sitting, empty hands, wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "conservatory_square",
+      "page_role": "quiet",
+      "page_turn": "いっしょに、はるを さかせよう。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "conservatory_square",
+          "action": "Wide eye-level view of the small snowy square before the old glass conservatory, one single scene: the tall frozen fountain stands at the centre with snow in its tiered stone basins, bare wisteria climbing iron arches on both sides; the golden seed drifts down from the left and settles on the top rim of the fountain; Ivy approaches from the right along the snow, small beside the fountain, looking up; the conservatory doors glow warm amber behind her; exactly one girl.",
+          "background": "A small snowy square before an old glass-and-iron conservatory at dusk: a tall frozen fountain with tiered stone basins full of snow at the centre, bare wisteria on iron arches and warm amber light behind frosted glass doors. Snowflakes drift slowly; warm amber light spills in long shapes across the snow.",
+          "emotion": "arrival",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "たねは、こおりついた ふんすいの うえに まいおりた。",
+              "text_zh": "种子落在结冰的喷泉上。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Amber conservatory glow, cool blue snow, the seed a small golden star at the top of the fountain.",
+          "composition": "Fountain centred with the seed on its top basin, Ivy small at the right approaching, frosty iron arches framing left and right.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "conservatory_square",
+          "action": "Close-up of Ivy kneeling by the fountain's snowy rim, both hands cupped together around the glowing golden seed she has lifted from the drift; warm gold light from her palms rises onto her freckled face, eyes wide and tender, lips softly parted, snow melting into small bright drops around her fingers; auburn curls and sage shawl catch the glow.",
+          "background": "Frosted stone fountain tier and conservatory glass warmly blurred behind her, snowflakes settling on her hair.",
+          "emotion": "tenderness",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "アイビーは そっと ひろい、てのひらに つつんだ。",
+              "text_zh": "艾薇轻轻捡起，捧在手心。",
+              "pos": [
+                0.2,
+                0.8
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm gold light from her cupped hands on her cheeks and chin, cool blue background.",
+          "composition": "Her face above at the center looking down at her cupped hands with the seed at the lower center, shawl shoulders framing the corners.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "conservatory_square",
+          "action": "Macro detail of ONE single pair of Ivy's own two small pale freckled hands, palms cupped upward side by side, fingers gently curved around a glowing golden seed whose seam has just split into a tiny pale-green sprout with two small leaves; the sprout glows warm gold and spring green between her two palms, a thin whiplash thread of gold light curling upward; only these two hands and ten fingers in the entire frame, both wrists in cream puffed blouse cuffs, snow melting into bright droplets on her fingers; the snow-dusted round stone rim of the fountain just below her hands, soft slate-blue snow bokeh behind; no other person, no second pair of hands, no helper.",
+          "background": "The frosted round stone rim of the tiered fountain below her wrists, cream blouse cuffs and one small edge of sage-green knitted shawl at the lower corners, soft slate-blue snow bokeh, snowflakes melting into dew.",
+          "emotion": "sprouting",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "たねは、てのひらの ぬくもりで めを だした。",
+              "text_zh": "种子在手心的温度里发芽了。",
+              "pos": [
+                0.13,
+                0.78
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm gold and spring-green glow from the sprout lighting her fingers from inside the cupped palms, cool blue snow light around.",
+          "composition": "The two cupped hands and the glowing sprout centered and large, wrists entering from the lower right, gold whiplash light curls rising, fountain stone rim along the bottom edge.",
+          "negative": "extra hands, extra arms, third hand, fourth hand, second pair of hands, another person's hand, second person, adult hands, large man hands, dark-skinned hands, green sleeve arm, brown sleeve, holding hands with someone, helper, two people, face, full figure, extra fingers, six fingers, deformed hands, mutation, wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "conservatory_square",
+          "action": "Close-up of Ivy lifting her face with a soft, steady smile of resolve, eyes bright with gold light from the sprout in her hands below the frame edge, snowflakes drifting through her long wavy hair, sage shawl and gold fringe glowing warm; behind her the frosted glass conservatory and bare wisteria arc.",
+          "background": "Frosted glass conservatory panes and one curling bare wisteria branch behind her, snowflakes.",
+          "emotion": "resolve",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "いっしょに、はるを さかせよう。",
+              "text_zh": "我们一起，让春天开花吧。",
+              "pos": [
+                0.18,
+                0.17
+              ],
+              "size": 0.85,
+              "tail": [
+                0.38,
+                0.57
+              ],
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm gold light from below on her chin and eyes, cool rose and slate behind.",
+          "composition": "Her face at the center tilted slightly down toward the glow below, curls framing right, shawl at the lower corners.",
+          "negative": "wisteria blossoms, purple flower clusters, blooming vines, open flowers, petals falling"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "fountain_top",
+      "page_role": "climax",
+      "page_turn": "こおりが とけ、みずが ふきあがり、まちに はるが もどった。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "fountain_top",
+          "action": "Wide low-angle hero view of the frozen fountain in the square, one single scene: Ivy stands on the fountain's middle stone rim at the lower left-center, lifting the sprouting golden seed high above her head in both cupped hands; the seed bursts into a bright golden star of light, and great whiplash arcs of wisteria vines with dusty-rose and lilac blossoms spiral up the tiers and sweep outward, whipping snow off the iron arches into swirling petals; the glass conservatory glows behind; exactly one girl.",
+          "background": "The tiered stone fountain in the square: icy basins, icicles along the rims, bare iron arches and the glass conservatory behind under a clearing winter dusk. Vines and gold light lines spiral outward like a Art Nouveau arabesque, snow and first petals whirling.",
+          "emotion": "burst",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "アイビーは、ふんすいの うえで たねを たかく かかげた。",
+              "text_zh": "艾薇在喷泉上，把种子高高举起。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Radiant warm gold and rose light from the raised seed above, cool blue snow at the corners turning to pink.",
+          "composition": "The fountain rising from the bottom center, Ivy small at the left-center on its rim with arms raised, the burst of gold at the upper center, whiplash wisteria arcs sweeping left and right."
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "fountain_top",
+          "action": "Close-up of Ivy's upturned face lit by the golden burst above: freckled cheeks glowing rose-gold, grey-green eyes wide and shining, mouth open in a joyful call, long auburn hair and gold-fringed sage shawl whirling upward around her; petals and snowflakes spiral together against a luminous rose-gold sky.",
+          "background": "Rose-gold light and whirling petals behind her, a curling wisteria vine at one corner.",
+          "emotion": "joy",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "さけ、はるの たね！",
+              "text_zh": "开花吧，春天的种子！",
+              "pos": [
+                0.8,
+                0.17
+              ],
+              "size": 0.8,
+              "tail": [
+                0.54,
+                0.3
+              ],
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright warm gold and rose from above, sparkling motes, coral glow on her lips and cheeks.",
+          "composition": "Her face centered and tilted upward, hair and shawl sweeping in whiplash curves to both sides, petals spiraling."
+        },
+        {
+          "id": "p05_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "fountain_top",
+          "action": "Detail of the golden seed blooming into a great flower of light at the centre: layered petals of warm gold, coral and dusty rose unfurling around a bright core, fine gold stamens and curling whiplash filaments, wisteria sprays in lilac and rose spiraling outward; falling snowflakes turn into petals as they near the glow.",
+          "background": "A luminous whorl of gold, coral, rose and pale sage fills the panel, snow melting into petals at the edges.",
+          "emotion": "bloom",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "たねは、ひかりの はなに なった。",
+              "text_zh": "种子化作了一朵光的花。",
+              "pos": [
+                0.23,
+                0.16
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Intense warm gold from the blossom's heart, coral-rose outer glow, tiny floating sparks and petals.",
+          "composition": "The gold-coral flower at the center, petals and wisteria spirals radiating outward in whiplash curves."
+        },
+        {
+          "id": "p05_04",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "fountain_top",
+          "action": "Wide low-angle view of the whole square thawing: the fountain's tiers overflow with bright leaping water in high arcs, icicles gone, wisteria garlands in full dusty-rose and lilac bloom sweeping across the iron arches and up the glass conservatory in whiplash curves; snow has turned to falling petals and warm rain, morning sun breaks rose-gold over the roofs; Ivy stands small on the fountain rim at the lower left with both arms spread wide and face lifted; exactly one girl.",
+          "background": "The same square transformed by spring: the fountain flowing with bright water, wisteria garlands in dusty rose and lilac-gold arcs over iron arches, petals drifting, the glass conservatory glowing warm under a rose-gold morning sky. Water arcs and wisteria garlands curl across the foreground; petals drift through the square.",
+          "emotion": "release",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こおりが とけ、みずが ふきあがり、まちに はるが もどった。",
+              "text_zh": "冰融了，水涌起来，春天回到了城里。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Rose-gold morning sun through light rain, brilliant water highlights, warm lilac and coral blossoms.",
+          "composition": "Full thawed fountain and leaping water at the center, Ivy small at the lower left with open arms, wisteria arcs framing the top, conservatory and roofs behind."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "spring_square",
+      "page_role": "afterglow",
+      "page_turn": "つぎの ふゆは、あなたが はるを さかせてね。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "spring_square",
+          "action": "Wide eye-level view of the spring square in full blossom, one single scene: the fountain flows with bright water, its top crowned by a large golden-coral blossom tree, wisteria garlands in dusty rose and lilac-gold sweeping over the iron arches and glass conservatory; Ivy sits on the fountain's low stone rim at the left, trailing one hand in the water, petals drifting around her; warm rose-gold morning light over the wet roofs; exactly one girl.",
+          "background": "The same square transformed by spring: the fountain flowing with bright water, wisteria garlands in dusty rose and lilac-gold arcs over iron arches, petals drifting, the glass conservatory glowing warm under a rose-gold morning sky. Petals drift across the panel; water arcs sparkle.",
+          "emotion": "peace",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ、まちは はなの かおりに つつまれた。",
+              "text_zh": "清晨，花香笼罩了整座城。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Soft rose-gold morning light, warm cream highlights on water, lilac and sage shadows.",
+          "composition": "The blossoming fountain at center, flowering wisteria arcs overhead, Ivy seated at the lower left on the rim, conservatory at the right."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "spring_square",
+          "action": "Close-up looking down into the fountain's bright rippling water: exactly ONE upside-down reflection of Ivy's smiling freckled face at the lower left among floating dusty-rose and coral petals, her auburn reflection-hair spread around it; wisteria garlands in dusty rose and lilac-gold and a golden-coral blossom are reflected across the water at the upper right; her single hand and white puffed sleeve enter from the right edge, one fingertip touching the surface and stirring a round ring of ripples; warm rose-gold spring light, petals floating, clear pale-teal water over the stone rim. Only one reflected face in the water, no second reflected girl, no second reflection.",
+          "background": "Clear fountain water filling the panel, one stone rim with petals at the top edge.",
+          "emotion": "gladness",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふんすいの みずは、はるの いろに かがやいていた。",
+              "text_zh": "喷泉的水，映着春天的颜色。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Rose-gold reflections, bright ripples, petals floating.",
+          "composition": "Ivy's upside-down reflection at the lower left, floating petals and golden blossom reflection at the center-right, ripples at the upper right.",
+          "negative": "two reflections, second reflection, two reflected faces, duplicate reflection, duplicate girl, two girls, extra reflected girl, mirror duplicate, twins, second head"
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "spring_square",
+          "action": "Detail of the great golden-coral blossom on the fountain's crown: among its layered petals a small bright golden seed pod has formed, glowing softly like the first seed; wisteria sprays and curling gold stamens surround it, a few petals drifting down, water arcs rising below.",
+          "background": "Soft rose-gold sky and wisteria garlands behind the blossom.",
+          "emotion": "renewal",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あたらしい たねが、また ひとつ。",
+              "text_zh": "又结出了一颗新的种子。",
+              "pos": [
+                0.23,
+                0.17
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm gold glow from the new seed pod, rose and coral petal shadows.",
+          "composition": "The new golden seed pod at the center nested in petals, gold stamens and wisteria curling outward, water spray below."
+        },
+        {
+          "id": "p06_04",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Ivy"
+          ],
+          "location": "spring_square",
+          "action": "Close-up low-angle view of Ivy cupping the new golden seed to her chest with both hands, smiling warmly down at it, auburn curls lifting in the spring breeze, gold-fringed sage shawl and coral-rose skirt bright; behind her the blossoming fountain, wisteria garlands and warm glass conservatory glow under a rose-gold morning sky.",
+          "background": "The same square transformed by spring: the fountain flowing with bright water, wisteria garlands in dusty rose and lilac-gold arcs over iron arches, petals drifting, the glass conservatory glowing warm under a rose-gold morning sky. Petals drift across the foreground; water arcs sparkle behind.",
+          "emotion": "promise",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "「つぎの ふゆは、あなたが はるを さかせてね。」",
+              "text_zh": "“下一个冬天，换你来让春天开花哦。”",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm rose-gold morning light on her face, soft gold seed glow at her chest, lilac-sage background.",
+          "composition": "Ivy at the center-left holding the seed at her chest, the blossoming fountain and wisteria arch behind at the right, petals in the air."
+        }
+      ]
+    }
+  ]
+}
