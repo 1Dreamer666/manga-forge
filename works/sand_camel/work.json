@@ -1,0 +1,73 @@
+{
+  "work_id": "sand_camel",
+  "title_jp": "すなの うた",
+  "title_zh": "沙之歌",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.95,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a vintage ink-line color lithograph picture-book illustration (retro Showa-era storybook lithograph, Japanese woodblock-print-inspired flat color print) on warm cream paper, confident dark sepia ink contours, flat matte mineral color fills of slate indigo, terracotta rose, ochre, moss green and cream, fine stippled and hatched texture, faint paper grain and slight print misregistration; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photorealistic, 3d render, cgi, photograph, realistic skin, glossy digital painting, airbrushed gradient, smooth gradient shading, clean digital vector, cel shading, anime screencap, anime eye highlights, plastic skin, oil painting impasto, watercolor wash, loose watercolor, pencil sketch, linocut, batik, quilling, paper collage, embroidery, needle-felted wool, stained glass, illuminated manuscript, terracotta relief, shadow puppet, mosaic tesserae, colored sand, sand art, storybook clipart, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: vintage ink-line color lithograph picture-book look, confident dark sepia ink contours, flat matte mineral color fills of slate indigo, terracotta rose, ochre, moss green and cream on warm cream paper, fine stippling and hatching, faint paper grain, slight print misregistration, printed hand-made motion with explicit direction of legs, cloth, sand plumes and water",
+  "cast_axis": "Raku is the young sand-colored camel with one hump, knobby knees and the brass bell on a red tasseled cord; Zayd is the old well-keeper with the white beard and indigo turban. The wind blows from right to left outdoors. Raku always walks, digs and reaches in the direction it faces; the bell on its neck swings with every stride. Recurring props: the brass bell, the empty waterskin, the brass dipper, the dry well and the stone ring. The palette moves from rose dawn to ochre noon to storm violet to clear gold sunset.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color vintage ink-line color lithograph picture-book one-shot designed around motion and shot continuity (rubric dimension 8), medium accepted 2026-12-21 after inspecting the batch (retro sepia ink contours, flat matte mineral fills, cream paper grain). In a drought-struck desert town the old well gives only sand. The little camel Raku carries an empty waterskin out across the dunes toward the 'singing well' of the old song. A sandstorm tears off Raku's brass bell; at dawn the bell is found half-buried and its ring is answered from a ring of standing stones under the red cliff. Raku paws the sand, the well wakes and water fountains up. By sunset the town channel runs again with water. A fable about water and the song that finds it; dawn-to-sunset color arc.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Vintage ink-line color lithograph picture-book cover illustration on warm cream paper: Raku a young dromedary camel with exactly one shaggy hump on a flat back and exactly one brass bell hanging from a red tasseled cord at its neck stands on a dune crest across the lower middle, head raised toward a red cliff where a silver thread of spring water rises, and Zayd the old well-keeper in an indigo turban lifts a brass dipper at the lower left; confident dark sepia ink contours, flat matte mineral color fills of indigo, vermilion, saffron yellow, ochre, moss green and cream on warm cream paper, fine stippling, faint paper grain, slight print misregistration, completely blank warm cream paper sky across the top third for the title lettering, no text, no letters, no printed letters, no monogram, no speech bubbles, no watermark.",
+  "cover_negative": "two humps, second hump, bactrian camel, two camels, extra camel, two bells, second bell, bell on the ground, photorealistic, 3d render, cgi, photograph, realistic skin, glossy digital painting, airbrushed gradient, smooth gradient shading, flat vector, cel shading, anime screencap, anime eye highlights, colored sand, sand art, blurry, lowres, text, letters, painted letters, monogram, signature, watermark, extra fingers, bad anatomy, extra characters, duplicate person, bright neon, clean white background, frame border, comic panels, storybook clipart",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 3,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 19200,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A vintage ink-line color lithograph picture-book illustration, close-up of {who}",
+    "medium": "A vintage ink-line color lithograph picture-book illustration of {who}",
+    "wide": "A wide vintage ink-line color lithograph picture-book illustration of {who}",
+    "reaction": "A vintage ink-line color lithograph picture-book illustration, expression close-up of {who}",
+    "detail": "A vintage ink-line color lithograph picture-book illustration, detail of {who}",
+    "insert": "A vintage ink-line color lithograph picture-book illustration, detail of {who}",
+    "splash": "A vintage ink-line color lithograph picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a vintage ink-line color lithograph picture-book illustration printed on warm cream paper: confident dark sepia ink contours, flat matte mineral color fills of slate indigo, terracotta rose, ochre, moss green and cream, fine stippled and hatched shading, faint paper grain, slight print misregistration; a hand-crafted printed illustration, never digital-glossy, 3D or anime.",
+  "v11_default_lighting": "Desert light: rose-gold dawn, blazing ochre noon, violet sandstorm, then clear gold sunset and starry lapis night.",
+  "afterword_jp": "『すなの うた』を よんでいただき、ありがとうございます。\nかわいた すなの なかにも、うたは のこります。\nあなたの こえも、だれかの みずに なりますように。",
+  "afterword_zh": "感谢阅读《沙之歌》。\n干渴的沙里，也留着歌。\n愿你的声音，也能成为谁的甘泉。"
+}

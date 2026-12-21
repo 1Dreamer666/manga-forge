@@ -1,0 +1,748 @@
+{
+  "work_id": "sand_camel",
+  "title_jp": "すなの うた",
+  "title_zh": "沙之歌",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "dry_town",
+      "page_role": "hook",
+      "page_turn": "うたの いどへ。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Raku",
+            "Zayd"
+          ],
+          "location": "dry_town",
+          "action": "Wide low-angle view of a desert town square at dawn, one single scene: a round stone well with a wooden windlass stands at the center, Zayd the old well-keeper bends to peer into the well mouth, and Raku the young sand-colored dromedary camel with exactly one hump and one brass bell stands beside him on the dusty paving with empty white waterskins draped on its hump; the ground around the well is bone-dry cracked earth with dust and dry weeds; exactly one old man and exactly one camel, no other people and no second camel; there is exactly one brass bell in the whole picture, hanging at the camel's neck, and no other bell or brass ornament on the well, windlass or ground.",
+          "background": "A sun-baked desert town square at dawn in flat lithograph color: a round stone well with a wooden windlass and rope, low mud-brick houses, shuttered market stalls, date palms, dusty paving and parched cracked earth, everything bone-dry.",
+          "emotion": "the dry well",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かれた まち。あさ、ザイドは いどを のぞいた。",
+              "text_zh": "井枯了的小镇。清晨，扎伊德探头看井。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Pale rose-gold dawn, long cool shadows, dust in the air.",
+          "composition": "The well at the lower center, Zayd at the left, Raku at the right with the bell, houses behind.",
+          "negative": "water, blue, stream, puddle, river, pool, reflection, canal, aqueduct, two bells, bell on the well, bell on the windlass, second camel, two camels, extra person, extra character"
+        },
+        {
+          "id": "p01_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Zayd"
+          ],
+          "location": "dry_town",
+          "action": "Close-up of Zayd's face above the well mouth: white beard, indigo turban, weathered lines of worry, his hand tilting a brass dipper upside down with a thin trickle of dry sand falling from it, the stone rim below.",
+          "background": "The old well-keeper's face, indigo turban, white beard, the tipped dipper and falling sand.",
+          "emotion": "worry",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "すなしか すくえない…",
+              "text_zh": "只舀得上来沙子……",
+              "pos": [
+                0.62,
+                0.14
+              ],
+              "size": 0.82,
+              "tail": [
+                0.45,
+                0.5
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Rose-gold dawn on one cheek, cool shadow from the turban.",
+          "composition": "The face at the center-left turned right, the dipper at the lower right."
+        },
+        {
+          "id": "p01_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "dry_town",
+          "action": "Detail looking straight down into the stone well: cracked dry clay at the bottom, a small copper dipper lying in fine pale sand, the windlass rope hanging slack, one dry leaf in the dust.",
+          "background": "The view down the well, cracked clay, copper dipper, slack rope, dry leaf.",
+          "emotion": "emptiness",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いどの そこは、かわいた すなだった。",
+              "text_zh": "井底，只有干沙。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool shadow in the well, a dry warm light at the stones' upper rim.",
+          "composition": "The round well mouth centered, the rope dropping from the top center, the dipper at the bottom."
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Raku"
+          ],
+          "location": "dry_town",
+          "action": "Medium low view: Raku the sand-colored camel takes one empty white cloth waterskin in its teeth and steps out through a plain sun-dried mud-brick town gate, the brass bell swinging on its red cord, the dry cracked channel at its feet; the town gate is a simple square gatehouse of flat-roofed sun-baked mud brick with a plain timber lintel and no tiles, date palms and low mud-brick houses beyond; exactly one camel, no person.",
+          "background": "Raku stepping out through the plain mud-brick desert town gate with the white waterskin in its teeth, the swinging bell, the dry cracked channel at the bottom.",
+          "emotion": "resolve",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ラクは うたの いどへ あるきだした。",
+              "text_zh": "拉克朝歌之井走去。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Rosy dawn light through the mud-brick gateway ahead, long shadows behind.",
+          "composition": "Raku at the lower right stepping left through the square mud-brick gate, the bell at its neck, the dry channel at the bottom edge.",
+          "negative": "japanese temple, torii gate, tiled roof, curved roof, pagoda, shoji screen, wooden japanese gate, east asian palace, cherry blossom, sakura, paper lantern, crowd, person, rider, human, water in channel, flowing water"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "dunes",
+      "page_role": "action",
+      "page_turn": "かぜが、うまれた。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Raku"
+          ],
+          "location": "dunes",
+          "action": "Wide eye-level view of open dunes at noon, one single scene: Raku the camel walks along a ridge crest toward the left, small against the great rolling sand, its long shadow and the tiny glint of the brass bell, wind ripples on the dunes; exactly one camel, no other animal and no person.",
+          "background": "Open sand dunes under a huge sky, printed in flat lithograph color: wind-rippled ridges in ochre and cream ink, a line of weathered caravan stakes, dry camel grass, a far ridge on the horizon.",
+          "emotion": "noon crossing",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひる。すなは やけどするほど あつい。",
+              "text_zh": "正午。沙子烫得灼人。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.78
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "White-gold noon glare, pale sky, deep indigo shadows.",
+          "composition": "Raku small at the center-left ridge, the dune sweeping to the right, the sun high at the upper right."
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Raku"
+          ],
+          "location": "dunes",
+          "action": "Close-up of Raku's face in the heat: long lashes half shut, sand dusted on the lashes and brow, the brass bell swinging at the lower edge, the horizon wavering behind.",
+          "background": "The camel's heat-heavy face, dusty lashes, swinging bell, wavering horizon.",
+          "emotion": "thirst",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "みずの おとが きこえる…",
+              "text_zh": "好像听见水声……",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8,
+              "tail": [
+                0.5,
+                0.42
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Harsh noon light from the right, soft sand shadow.",
+          "composition": "The face at the center-left in three-quarter view, the bell at the lower right."
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Raku"
+          ],
+          "location": "dunes",
+          "action": "Detail of Raku's own broad two-toed padded camel feet sliding back half a step on the steep sand slope, sand pouring around the toes, one knobby knee bent above; no human feet, no human shoes.",
+          "background": "Raku's own padded camel feet, sliding sand, knobby knee.",
+          "emotion": "effort",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ひとあしごとに、すなに すいこまれる。",
+              "text_zh": "每迈一步，都陷进沙里。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Hot light raking the slope, the footprints soft-edged.",
+          "composition": "The two feet at the center on the slope, sand streaming down to the lower left, the knee at the upper right."
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Raku"
+          ],
+          "location": "dunes",
+          "action": "Medium low view: Raku crests the dune ridge into a rising wind, the patched saddle blanket flapping, the empty waterskins swinging, a plume of sand streaming from the crest to the right; exactly one camel.",
+          "background": "Raku cresting the ridge, flapping blanket, swinging waterskins, streaming sand plume.",
+          "emotion": "rising wind",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "とおくで、かぜが うまれた。",
+              "text_zh": "远处，起风了。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Noon dimming toward ochre, the sand plume bright.",
+          "composition": "Raku at the upper left on the ridge, the sand plume sweeping right, the slope at the lower right."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "dunes",
+      "page_role": "escalate",
+      "page_turn": "あさ、すなは しずまった。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Raku"
+          ],
+          "location": "dunes",
+          "action": "Wide eye-level view of the dunes under a darkening violet-ochre sky: a towering wall of driving sand sweeps across from the right, Raku braces into the wind leaning left with neck bent and eyes narrowed, the red bell cord whipping, sand streaming off every ridge; exactly one camel.",
+          "background": "Open sand dunes under a huge sky, printed in flat lithograph color: wind-rippled ridges in ochre and cream ink, a line of weathered caravan stakes, dry camel grass, a far ridge on the horizon. A towering sandstorm wall, wind-driven sand.",
+          "emotion": "the storm",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "すなあらしが、きた。",
+              "text_zh": "沙暴来了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.84
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Violet storm gloom, a last ochre glow at the left horizon.",
+          "composition": "The storm wall tall at the right, Raku small at the lower left leaning into the wind, sand streaking horizontally."
+        },
+        {
+          "id": "p03_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [],
+          "location": "dunes",
+          "action": "Detail of the red cord snapping at Raku's collar: the brass bell torn loose and tumbling down the slope in a spray of sand, the frayed red cord whipping above, grains flying; no person, no hand.",
+          "background": "The snapping red cord, the tumbling brass bell, flying sand.",
+          "emotion": "the bell lost",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ちりん。かねが とばされた。",
+              "text_zh": "叮铃。铜铃被风卷走了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Dim violet storm light, the brass bell a bright glint.",
+          "composition": "The cord end at the upper left, the bell tumbling at the center-right, sand streaks across."
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Raku"
+          ],
+          "location": "dunes",
+          "action": "Extreme close-up of Raku's face filling the frame in a howling sandstorm: head lowered, both eyes screwed tightly shut in grief, a single bright tear welling up and rolling down the fur of one cheek, lips pressed together, lashes heavy, sand streaking diagonally across the face from the upper right; no bell, no collar, no halter, no rope on the muzzle; only the camel's face, no person.",
+          "background": "Raku's face in the storm, eyes shut tight, one bright tear on the cheek, sand streaking.",
+          "emotion": "sorrow",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "かねが ないと、いどは おきない…",
+              "text_zh": "没有铃，井不会醒……",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.78,
+              "tail": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dim cold violet-brown storm light, a small highlight on the wet tear.",
+          "composition": "The face fills the center, tilted down, the tear on the cheek at the left, pale sand streaks from the upper right.",
+          "negative": "brass bell, gold bell, bell at the neck, bell on the cord, bell hanging from the camel, second bell, open eyes, staring at viewer, calm expression, smile, halter, bridle, rope on muzzle, collar, saddle, blanket, blue cloth, person, rider, second camel",
+          "appearance_override": {
+            "Raku": "Raku, a young sand-colored camel with long lashes, a soft muzzle and warm ochre fur"
+          }
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Raku"
+          ],
+          "location": "dunes",
+          "action": "Medium low view in the middle of a howling sandstorm, one single scene: a big half-buried boulder fills the left half of the frame, and Raku, a young sand-colored dromedary camel with exactly one hump, has lain down behind it, its body hidden behind the rock, only its long neck and lowered head emerging low beside the boulder, ears flattened back, eyes squeezed shut against the wind, a bare red cord around its neck with no bell; pale sand streams sideways across the whole frame like smoke under a dark violet-brown storm sky; only one camel, no human, no rider, no clothing, no blanket visible, no load visible.",
+          "background": "A dark howling sandstorm around a big half-buried boulder: flying sand streaking sideways like smoke, dust haze, dim violet-ochre storm light, no sun and no blue sky.",
+          "emotion": "enduring",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かぜの なかで、ラクは まっていた。",
+              "text_zh": "风里，拉克等着。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dim stormy violet-brown light, sand streaking horizontally, a dull ochre rim on the boulder.",
+          "composition": "The boulder filling the left half, the camel's lowered head and neck emerging low just right of the boulder at center-right, sand streaming sideways across the frame, big empty storm sky above.",
+          "negative": "brass bell, gold bell, bell at the neck, bell on the cord, bell hanging from the camel, second bell, person, human, rider, boy, girl, robe, cloak, hood, hooded figure, saddle, blue blanket, blanket on the back, pannier, pack, load, luggage, waterskin, white cloth, halter, bridle, second camel, two camels, three camels, extra camel, extra animal, sunny sky, blue sky, bright sun",
+          "appearance_override": {
+            "Raku": "Raku, a young sand-colored dromedary camel with exactly one shaggy hump, knobby knees, long lashes and a bare red cord around its neck with no bell and no brass at all"
+          }
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "storm_rock",
+      "page_role": "quiet",
+      "page_turn": "あかい がけの ふもとへ。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Raku"
+          ],
+          "location": "storm_rock",
+          "action": "Wide eye-level view at dawn beneath a wind-carved sandstone overhang, one single scene: the storm has passed, smooth dunes and pale gold sunrise beyond at the right; Raku, a young sand-colored dromedary camel with exactly one hump, stands in profile facing right at the center of the dry pocket of sand, fully visible from head to tail, its flat empty indigo saddle blanket lying over its back and the bare red cord around its neck with no bell; only one animal in the whole picture, no person, no rider, no blue robe.",
+          "background": "A wind-carved sandstone overhang at the foot of a dune, printed in flat lithograph color: a dry pocket of sand beneath the rock lip, drifted sand, a view out over smooth dunes.",
+          "emotion": "calm after the storm",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "あさ。あたりは しんと していた。",
+              "text_zh": "清晨。四周静得出奇。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Clear pale-gold dawn, soft blue shadows under the rock lip.",
+          "composition": "The rock lip across the top, the single camel standing in profile at the center, the empty dunes and sunrise beyond at the right.",
+          "negative": "brass bell, gold bell, bell at the neck, bell on the cord, bell hanging from the camel, second bell, person, human, rider, blue robe, hood, cloak, second camel, two camels, three camels, extra camel, caravan, extra animal",
+          "appearance_override": {
+            "Raku": "Raku, a young camel with one shaggy hump, knobby knees, long lashes and a patched indigo saddle blanket, a bare red cord around its neck with no bell and no brass at all"
+          }
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Raku"
+          ],
+          "location": "storm_rock",
+          "action": "Close-up from above of Raku's face lifting from the sand: heavy lashes shedding grains, one eye catching a small golden glint below, the bare red cord at the bottom edge with no bell on it.",
+          "background": "Raku's sand-dusted face from above, one eye on a glint, bare red cord with no bell.",
+          "emotion": "noticing",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "なにか、ひかっている。",
+              "text_zh": "有什么，在发亮。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Pale gold dawn light from the side, soft shadow.",
+          "composition": "The face at the center tilted down, the glint at the lower right corner.",
+          "negative": "brass bell, gold bell, bell at the neck, bell on the cord, bell hanging from the camel, second bell",
+          "appearance_override": {
+            "Raku": "Raku, a young camel with one shaggy hump, knobby knees, long lashes and a patched indigo saddle blanket, a bare red cord around its neck with no bell and no brass at all"
+          }
+        },
+        {
+          "id": "p04_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Raku"
+          ],
+          "location": "storm_rock",
+          "action": "Detail of Raku's soft muzzle nosing one brass bell free of the drifted sand, the bell rolling onto its side, the clapper swinging, grains sliding off the polished brass; only the camel's muzzle and that single bell are in the picture, the camel's neck has no bell and the bare red cord is out of frame, no hands, no second bell.",
+          "background": "The camel's muzzle, one brass bell rolling free on the sand, sliding sand grains.",
+          "emotion": "the bell found",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かねは、すぐ そばに おちていた。",
+              "text_zh": "铜铃，就落在旁边。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Dawn light glinting on the brass, pale sand.",
+          "composition": "The muzzle at the upper left, the single bell at the center rolling right, grains trailing.",
+          "negative": "second bell, bell at the neck, bell on the cord, bell hanging from the camel, two bells, bell on the collar, person, hand, human hand",
+          "appearance_override": {
+            "Raku": "Raku, a young camel with one shaggy hump, knobby knees, long lashes and a patched indigo saddle blanket, a bare red cord around its neck with no bell and no brass at all"
+          }
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Raku"
+          ],
+          "location": "storm_rock",
+          "action": "Close-up of the brass bell held against Raku's chin by the red cord, the bell ringing and the red tassel flicking, Raku's eye wide and bright, the dunes behind.",
+          "background": "The ringing brass bell at Raku's chin, flicking red tassel, bright eye.",
+          "emotion": "hope",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ちりん。とおくの いわも こたえた。",
+              "text_zh": "叮铃。远方的岩石也应了一声。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.76
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Clear dawn light, the brass bell shining warm.",
+          "composition": "The bell at the lower center, Raku's face behind it filling the upper frame, the dunes soft at the edges."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "singing_well",
+      "page_role": "climax",
+      "page_turn": "みずが、わいた。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Raku"
+          ],
+          "location": "singing_well",
+          "action": "Wide low-angle hero view of a ring of ancient standing stones under a red cliff, one single scene: Raku stands at the sand-choked well mouth with the brass bell lifted in its teeth and ringing, wind spinning sand into a small whirl around the stone posts; exactly one camel, no person and no other animal.",
+          "background": "A ring of ancient standing stones around a sand-choked well mouth at the foot of a red cliff, printed in flat lithograph color: carved stone posts, wind-blown sand, a bronze ring set in the stone lintel.",
+          "emotion": "the singing well",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "うたの いどは、あかい がけの ふもと。",
+              "text_zh": "歌之井，就在红崖脚下。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Clear morning light on the red cliff, long shadows from the standing stones, brass glinting.",
+          "composition": "The red cliff rising behind, the ring of stones at the center, Raku at the well mouth in the foreground."
+        },
+        {
+          "id": "p05_02",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Raku"
+          ],
+          "location": "singing_well",
+          "action": "Detail of Raku's own broad two-toed padded front foot pawing the sand out of the well mouth: sand sliding away from a dark hollow between the stones, the first wet gleam appearing below; no hands, no human feet.",
+          "background": "Raku's padded foot pawing the sand, the dark hollow, wet gleam between stones.",
+          "emotion": "digging",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ラクは、まえあしで すなを かきだした。",
+              "text_zh": "拉克用前脚把沙子刨开。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Bright morning light, shadows in the hollow, a wet sparkle below.",
+          "composition": "The foot at the upper left pawing down-right, the hollow at the center, sliding sand at the lower edge."
+        },
+        {
+          "id": "p05_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Raku"
+          ],
+          "location": "singing_well",
+          "action": "Close-up of Raku's face bent over the well mouth: eyes wide with reflected silver light, wet droplets on the sand-crusted lashes, the brass bell hanging still, mouth slightly open in wonder.",
+          "background": "Raku's wonder-struck face, silver water light in the eyes, sand-crusted lashes, the bell.",
+          "emotion": "wonder",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かねの おとが、いどの そこに ひびいた。",
+              "text_zh": "铃声，响进了井底。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Silver-blue upward light from the well on the face, warm morning light around.",
+          "composition": "The face at the center looking down, the well's glow at the bottom edge, the bell at the lower left."
+        },
+        {
+          "id": "p05_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Raku"
+          ],
+          "location": "singing_well",
+          "action": "Medium low view: a tall column of clear water fountains up from the well mouth at the center, spray sparkling in the sun; Raku the camel stands at the right with its head raised and a white empty cloth waterskin gripped clearly in its teeth, holding the open mouth of the waterskin up into the falling spray so the skin catches the water, the brass bell swinging on its red cord; exactly one camel.",
+          "background": "The white waterskin held up in Raku's teeth catching the fountain, the water column rising at the center, sparkling spray, swinging bell.",
+          "emotion": "the spring rises",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "うたの いどは、うたうように みずを わかせた。",
+              "text_zh": "歌之井像唱歌一样，涌出了水。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Brilliant sunlit spray, a small rainbow in the mist, blue-white water.",
+          "composition": "Raku at the right holding the white waterskin up in its teeth, the water column rising at the center, the stone ring behind.",
+          "negative": "person, hand, human hand, rider, second camel, extra camel, extra animal"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "dry_town",
+      "page_role": "afterglow",
+      "page_turn": "また あした。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Raku",
+            "Zayd"
+          ],
+          "location": "dry_town",
+          "action": "Wide eye-level view of the desert town square at golden sunset, one single scene: the round stone well brims and the channel runs with shining water, date palms reflected, Zayd lifts a full brass dipper high in one hand, and Raku stands beside him with the brass bell gleaming; exactly one old man and one camel, no other people.",
+          "background": "A desert town square at dawn, printed in flat lithograph color: a round stone well with a wooden windlass and rope, low mud-brick houses, shuttered market stalls, date palms, dusty paving and a stone irrigation ditch running through the square. The well brimming, the channel full of shining water, palms reflected.",
+          "emotion": "water returns",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゆうぐれ、まちの いどに みずが みちた。",
+              "text_zh": "傍晚，镇上的井又满了水。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Clear gold sunset behind the well, long warm shadows, silver glints on the water.",
+          "composition": "The well at the left-center, Zayd at the center lifting the dipper, Raku at the right, palms behind."
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Zayd"
+          ],
+          "location": "dry_town",
+          "action": "Close-up from above of Zayd's weathered hands cupped full of clear water, water spilling between his fingers and sparkling, his patched sleeves, the brass dipper set aside on the stone rim.",
+          "background": "Zayd's cupped hands full of water, spilling sparkle, patched sleeves, the dipper.",
+          "emotion": "joy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "うたの いどは、ほんとうに あったんじゃな。",
+              "text_zh": "歌之井，原来真的存在啊。",
+              "pos": [
+                0.5,
+                0.12
+              ],
+              "size": 0.8,
+              "tail": [
+                0.5,
+                0.55
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold sunset glowing through the water in his hands.",
+          "composition": "The hands at the center, the dipper at the lower right, the stone rim curving around."
+        },
+        {
+          "id": "p06_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Raku"
+          ],
+          "location": "dry_town",
+          "action": "Detail of the town channel with clear water running over dry stones, a few green shoots pushing up at the wet edge, and Raku's own broad padded feet standing in the shallow water with ripples around them; no human feet.",
+          "background": "Water running over stones, green shoots, Raku's padded feet in the shallow channel.",
+          "emotion": "the channel",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "かわいた みぞに、みずの おとが もどった。",
+              "text_zh": "干涸的水渠里，水声回来了。",
+              "pos": [
+                0.5,
+                0.14
+              ],
+              "size": 0.8
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Gold sunset reflections rippling in the channel.",
+          "composition": "The channel running diagonally from the upper left to the lower right, the feet at the lower left, green shoots at the upper right."
+        },
+        {
+          "id": "p06_04",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Raku"
+          ],
+          "location": "dry_town",
+          "action": "Close-up of Raku's sleepy face resting low on its folded knees beside the moonlit channel, both eyes peacefully closed and not looking at the viewer, the brass bell still hanging on its red cord, silver water reflections dancing on the sand-colored fur; one camel.",
+          "background": "Raku's sleepy resting face, eyes peacefully closed, the brass bell, moonlit water reflections.",
+          "emotion": "contentment",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "すなの うたは、みずの おとに かわった。",
+              "text_zh": "沙之歌，变成了水声。",
+              "pos": [
+                0.5,
+                0.1
+              ],
+              "size": 0.82
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Cool lapis night, silver moon glints from the water on the fur, warm ember glint on the bell.",
+          "composition": "The face at the center resting low with closed eyes, the bell at the lower left, the water's silver reflections along the bottom edge.",
+          "negative": "open eyes, wide eyes, staring at viewer, startled"
+        }
+      ]
+    }
+  ]
+}

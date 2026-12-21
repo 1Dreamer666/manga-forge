@@ -51,7 +51,9 @@ class Comfy:
         return r.json()["prompt_id"]
 
     def history(self, prompt_id: str) -> dict | None:
-        r = self.session.get(f"{self.base}/history/{prompt_id}", timeout=30)
+        # ComfyUI's HTTP loop can stall while a heavy batch is on the GPU; wait longer
+        # and let the polling loops below retry transient client timeouts.
+        r = self.session.get(f"{self.base}/history/{prompt_id}", timeout=120)
         r.raise_for_status()
         return r.json().get(prompt_id)
 
@@ -70,7 +72,13 @@ class Comfy:
         pid = self.submit(graph)
         started = time.time()
         while time.time() - started < timeout:
-            h = self.history(pid)
+            try:
+                h = self.history(pid)
+            except requests.RequestException:
+                if time.time() - started >= timeout:
+                    raise
+                time.sleep(poll)
+                continue
             if h:
                 status = h.get("status", {})
                 if status.get("status_str") == "error":
@@ -100,7 +108,13 @@ class Comfy:
         pid = self.submit(graph)
         started = time.time()
         while time.time() - started < timeout:
-            h = self.history(pid)
+            try:
+                h = self.history(pid)
+            except requests.RequestException:
+                if time.time() - started >= timeout:
+                    raise
+                time.sleep(poll)
+                continue
             if h:
                 status = h.get("status", {})
                 if status.get("status_str") == "error":

@@ -1,0 +1,43 @@
+{
+  "characters": {
+    "Raku": {
+      "name": "Raku",
+      "name_jp": "ラク",
+      "name_zh": "拉克",
+      "species": "camel",
+      "species_label": "camel",
+      "appearance": "Raku, a young camel with one shaggy hump, a brass bell hanging from a red tasseled cord around its neck, knobby knees, long lashes and a patched indigo saddle blanket",
+      "personality": "stubborn and patient; it walks toward water without being told",
+      "sheet_prompt": "Vintage ink-line color lithograph picture-book character study on warm cream paper, one single character only: a young camel with one shaggy hump, a brass bell on a red tasseled cord, knobby knees, long lashes and a patched indigo saddle blanket; confident dark sepia ink contours, flat matte mineral color fills of ochre, indigo, vermilion, saffron and cream, fine stipple and hatch texture, faint paper grain, slight print misregistration, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Zayd": {
+      "name": "Zayd",
+      "name_jp": "ザイド",
+      "name_zh": "扎伊德",
+      "species": "human",
+      "appearance": "Zayd, an old well-keeper with a white beard, an indigo turban, a patched robe over a dust-colored shirt and a brass water dipper tucked in his sash",
+      "personality": "slow and weathered; he still half believes the old song of the well",
+      "sheet_prompt": "Vintage ink-line color lithograph picture-book character study on warm cream paper, one single character only: an old well-keeper with a white beard, an indigo turban, a patched robe and a brass water dipper in his sash; confident dark sepia ink contours, flat matte mineral color fills of ochre, indigo, vermilion, saffron and cream, fine stipple and hatch texture, faint paper grain, slight print misregistration, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "dry_town": {
+      "description": "A desert town square at dawn: a round stone well with a wooden windlass and rope, low mud-brick houses, shuttered market stalls, date palms, dusty paving and a dry irrigation channel",
+      "prompt": ""
+    },
+    "dunes": {
+      "description": "Open sand dunes under a huge sky: wind-rippled ridges, a line of weathered caravan stakes, dry camel grass, a far ridge on the horizon",
+      "prompt": ""
+    },
+    "storm_rock": {
+      "description": "A wind-carved sandstone overhang at the foot of a dune: a dry pocket of sand beneath the rock lip, drifted sand, a view out over smooth dunes",
+      "prompt": ""
+    },
+    "singing_well": {
+      "description": "A ring of ancient standing stones around a sand-choked well mouth at the foot of a red cliff: carved stone posts, wind-blown sand, a bronze ring set in the stone lintel",
+      "prompt": ""
+    }
+  }
+}
