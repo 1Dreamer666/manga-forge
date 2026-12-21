@@ -1,0 +1,3211 @@
+{
+  "work_id": "yonkoma_summer_v2",
+  "title_jp": "真夏の幽霊さん 第2巻",
+  "title_zh": "盛夏的幽灵同学 第2卷",
+  "kind": "yonkoma",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "yonkoma",
+      "scene": "beach",
+      "page_turn": "澪第一次看见海：她兴奋得飘起来，结果被浪冲远；颯太游过去才发现——幽灵根本不会溺水。",
+      "strips": [
+        {
+          "title_jp": "その1 海、はじめて",
+          "title_zh": "第1条 第一次看海",
+          "panels": [
+            {
+              "id": "p01_01",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Summer afternoon in Sota's bedroom; Sota lies sprawled on the wooden floor on the right beside the electric fan, sweating and flat-eyed; Mio bursts halfway out of the wall on the left with her turquoise eyes sparkling, both hands raised toward a blue sea poster on the wall; her tiny wisp orb bobs excitedly",
+              "background": "sunlit wooden floor, electric fan, open window with blue sky, a blue sea poster with no readable text Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "sudden summer proposal",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ソウタ！ 海、行こう！",
+                  "text_zh": "颯太！我们去海边吧！",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.52
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "突然すぎるだろ",
+                  "text_zh": "太突然了吧",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.54
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p01_02",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Mio leans close beside Sota from the left with her hands clasped under her chin, eyes sparkling with hope and a small nervous smile; Sota sits on the right leaning away, looking aside with a reluctant frown and a sweat drop; the wisp floats between them",
+              "background": "simple warm room background, soft window light Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "hopeful vs reluctant",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "わたし、海って行ったことないの",
+                  "text_zh": "我还没去过海边呢",
+                  "pos": [
+                    0.28,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.36,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……夏休み、まだ長いしな",
+                  "text_zh": "……暑假还长着呢",
+                  "pos": [
+                    0.76,
+                    0.24
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.54
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p01_03",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Early morning on a coastal road beside a grassy bank; Sota pedals a bicycle toward the right side of the picture, his shirt fluttering; Mio floats alongside him at the left, arms spread and straw hat ribbon streaming, the wisp trailing sparkling dots; the teal sea opens ahead at the right",
+              "background": "coastal road with a white guard rail, green grass, sparkling teal sea and huge bright sky ahead Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "morning excitement",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "うみー！",
+                  "text_zh": "是海——！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.46
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "まだ早いぞ",
+                  "text_zh": "还早呢",
+                  "pos": [
+                    0.76,
+                    0.24
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.54
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "びゅーん",
+                  "text_zh": "呼——",
+                  "pos": [
+                    0.5,
+                    0.72
+                  ],
+                  "size": 56
+                }
+              ]
+            },
+            {
+              "id": "p01_04",
+              "shot": "wide",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Wide view of an empty early-morning beach, one single scene: Sota parks his bicycle at the far left by the sea wall and stands staring at the water; Mio floats up at the center above the wet sand with both arms wide and her straw hat spinning on its ribbon, the wisp sparkling beside her; calm teal waves curl along the shore and the huge sky fills the top of the panel",
+              "background": "empty cream-sand beach, calm teal sea with white wave lines, distant green headland, huge pale morning sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "first sight of the sea",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "わぁ……",
+                  "text_zh": "哇……",
+                  "pos": [
+                    0.24,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.48
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "誰もいないな",
+                  "text_zh": "一个人都没有呢",
+                  "pos": [
+                    0.62,
+                    0.72
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.56,
+                    0.58
+                  ]
+                }
+              ],
+              "quality": "hero"
+            }
+          ]
+        },
+        {
+          "title_jp": "その2 波にさらわれた",
+          "title_zh": "第2条 被浪冲走了",
+          "panels": [
+            {
+              "id": "p01_05",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Late morning at the empty beach; Mio floats on her back in the shallow teal water at the left, lounging in a big coral-red swim ring with a blissful face and her hat dangling behind her; Sota stands on the cream sand at the right spreading a striped beach mat, glancing at her with a flat face; a striped parasol stands behind him",
+              "background": "sunlit cream sand, teal sea, striped parasol, cooler box, bright sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "vacation ease",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ぷかぷか〜",
+                  "text_zh": "漂呀漂～",
+                  "pos": [
+                    0.24,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.5
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "浮き輪、持ってたのか",
+                  "text_zh": "你居然带了泳圈",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.54
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p01_06",
+              "shot": "wide",
+              "angle": "eye",
+              "characters": [
+                "Sota"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "A wide hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Wide view of the bay: far out at the upper right, a tiny coral swim ring has drifted away with only a very small waving girl and her tiny wisp inside it; Sota stands small on the sand at the lower left shading his eyes, water bottle slipping from his hand; the current line curves out to sea. Only one boy in the foreground and one tiny far-away figure in the distant ring, no large girl, no second girl.",
+              "background": "wide teal sea and sky, empty sand in the lower left, white current lines pulling to the right Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "uh-oh",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "……おい、流されてるぞ！",
+                  "text_zh": "……喂，你被冲走了！",
+                  "pos": [
+                    0.28,
+                    0.72
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.4,
+                    0.62
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "きゃー",
+                  "text_zh": "呀——",
+                  "pos": [
+                    0.72,
+                    0.2
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.68,
+                    0.32
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ぷかぷか",
+                  "text_zh": "漂啊漂",
+                  "pos": [
+                    0.72,
+                    0.62
+                  ],
+                  "size": 44
+                }
+              ],
+              "negative": "close-up girl, large Mio in foreground, second girl, duplicate girl, extra character, giant face in foreground"
+            },
+            {
+              "id": "p01_07",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. In the teal water at the right, Sota swims hard toward the right with one arm reaching forward, splashing big coral-red and white splashes; Mio floats calmly just ahead of him at the far right in her ring, chin on her hands, smiling; the wisp bobs over the water",
+              "background": "open teal sea, white splash, huge bright sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "frantic rescue",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "待て！ 戻れ！",
+                  "text_zh": "等等！回来！",
+                  "pos": [
+                    0.3,
+                    0.14
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.42,
+                    0.38
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "ソウタ〜、気持ちいいよ〜",
+                  "text_zh": "颯太～好舒服哦～",
+                  "pos": [
+                    0.72,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.66,
+                    0.32
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ばしゃばしゃ",
+                  "text_zh": "哗啦哗啦",
+                  "pos": [
+                    0.46,
+                    0.76
+                  ],
+                  "size": 52
+                }
+              ]
+            },
+            {
+              "id": "p01_08",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up in the water at eye level: Mio floats on her back in the coral ring at the left, serene and dry, smiling at Sota; Sota hangs over the far side of the ring at the right, hair dripping, panting with his cheek on his arm, glaring at her with half-lidded eyes; the wisp rests on the ring",
+              "background": "teal water and bright sky background Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "deadpan realization",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "……幽霊だもんな",
+                  "text_zh": "……毕竟你是幽灵啊",
+                  "pos": [
+                    0.72,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.68,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "えへへ、初めての海！",
+                  "text_zh": "嘿嘿，第一次的海！",
+                  "pos": [
+                    0.28,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "yonkoma",
+      "scene": "beach",
+      "page_turn": "海边的西瓜与黄昏：颯太发现，让澪开心的办法，原来这么简单。",
+      "strips": [
+        {
+          "title_jp": "その3 スイカ割り",
+          "title_zh": "第3条 劈西瓜",
+          "panels": [
+            {
+              "id": "p01_09",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. On the empty beach under the striped parasol, a whole green-striped watermelon sits on a small wooden board at the center; Sota stands at the right with a towel blindfolded over his eyes and a wooden stick raised in both hands, wobbling; Mio hovers at the left, cupping her hands around her mouth and directing him with a gleeful grin",
+              "background": "cream sand, striped parasol, cooler box, teal sea and bright sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "blindfold game",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "もっと右！ 右だってば！",
+                  "text_zh": "再往右！说了往右嘛！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "右なのか左なのかはっきりしろ！",
+                  "text_zh": "到底是右还是左，说清楚啊！",
+                  "pos": [
+                    0.74,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.42
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p01_10",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Sota swings the stick straight down with a comic whoosh at the right; Mio floats at the left with a mischievous laugh, one hand raised and the other secretly lifting the watermelon a little off its board with ghostly teal motion lines, out of Sota's line of swing",
+              "background": "cream sand, striped parasol, teal sea and sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "cheeky ghost trick",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あははっ",
+                  "text_zh": "啊哈哈",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.46
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ぶんっ",
+                  "text_zh": "呼——",
+                  "pos": [
+                    0.66,
+                    0.58
+                  ],
+                  "size": 58
+                }
+              ]
+            },
+            {
+              "id": "p01_11",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Sota pulls the towel off his eyes at the right, scowling, the stick resting on the sand; Mio floats at the left holding the watermelon high over her head with both hands, grinning innocently; the wisp shining beside the fruit; the wooden board below is untouched",
+              "background": "cream sand, striped parasol, teal sea and bright sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "caught cheating",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "……どこ打たせてんだよ",
+                  "text_zh": "……你让我往哪打啊",
+                  "pos": [
+                    0.72,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.66,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "だっておいしそうなんだもん",
+                  "text_zh": "因为看起来太好吃了嘛",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p01_12",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up under the parasol: Sota holds a cut red watermelon slice out toward Mio at the left with a flat face; Mio leans in with closed eyes, hands behind her back, happily sniffing the slice; the slice does not pass through him; the wisp hovers above the red fruit",
+              "background": "striped parasol shade, cream sand, teal sea glittering behind Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "small kindness",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ほら、匂いだけな",
+                  "text_zh": "喏，只能闻哦",
+                  "pos": [
+                    0.72,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.64,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "フフ、ありがと",
+                  "text_zh": "呵呵，谢谢",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                }
+              ],
+              "quality": "hero"
+            }
+          ]
+        },
+        {
+          "title_jp": "その4 海の幽霊",
+          "title_zh": "第4条 海的幽灵",
+          "panels": [
+            {
+              "id": "p01_13",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Sunset at the empty beach; Mio stands at the edge of the wet sand on the left holding her straw hat to her chest, looking out at the coral-red sun sinking into the teal sea; Sota stands beside her on the right holding two blue bottles of ramune soda; the wisp glows softly between them",
+              "background": "coral sunset sky, teal sea with orange reflections, empty cream sand, distant headland silhouette Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "quiet gratitude",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "海、連れてきてくれてありがと",
+                  "text_zh": "谢谢你带我来海边",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……別に",
+                  "text_zh": "……又没什么",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.44
+                  ]
+                }
+              ],
+              "lighting": "Coral-red sunset rim light on both figures, long teal shadows."
+            },
+            {
+              "id": "p01_14",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up at sunset: Sota pushes the marble stopper into a blue ramune bottle at the right; a small pop of fizz and a yellow spark of light; Mio at the left watches the bottle cap open with sparkling eyes and both hands raised in delight; the wisp jumps",
+              "background": "coral sunset sky, teal sea bokeh Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "small summer sound",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "飲めないけどな",
+                  "text_zh": "不过你喝不了",
+                  "pos": [
+                    0.72,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.66,
+                    0.46
+                  ]
+                },
+                {
+                  "type": "shout",
+                  "text_jp": "封を開ける音、好き！",
+                  "text_zh": "我喜欢开瓶盖的声音！",
+                  "pos": [
+                    0.28,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ポンッ",
+                  "text_zh": "啵",
+                  "pos": [
+                    0.54,
+                    0.34
+                  ],
+                  "size": 50
+                }
+              ]
+            },
+            {
+              "id": "p01_15",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. A sudden sea breeze at sunset lifts Mio's straw hat off her head at the left; Sota reaches over from the right and catches the hat, placing it back on her head with both hands, leaning close; Mio freezes with a surprised blush, both hands up; the wisp spins",
+              "background": "coral sunset sky, teal sea, wind lines lifting sand and hat ribbon Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "flustered closeness",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あ、ありがと",
+                  "text_zh": "啊，谢谢",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.46
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "風、強いな",
+                  "text_zh": "风真大啊",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ふわっ",
+                  "text_zh": "呼",
+                  "pos": [
+                    0.44,
+                    0.24
+                  ],
+                  "size": 46
+                }
+              ]
+            },
+            {
+              "id": "p01_16",
+              "shot": "wide",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "beach",
+              "expected_people": 1,
+              "action": "A wide hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Wide sunset view of the empty beach, one single scene: Sota sits on the sand at the lower left looking out at the sea with a soda bottle in his hand; Mio sits beside him at the lower right, half-transparent in the coral light, her one straw hat resting on her head and her hands folded empty in her lap, the wisp glowing beside her; the huge sun touches the horizon across the teal water. Exactly one straw hat in the whole picture, no hat in her lap, no second hat.",
+              "background": "wide coral sunset, glowing teal sea, long shadows on cream sand, huge sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "end of a summer day",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ね、ソウタ。夏って、まだ続くんだね",
+                  "text_zh": "呐，颯太。夏天还在继续呢",
+                  "pos": [
+                    0.34,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.4,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "当たり前だろ",
+                  "text_zh": "当然啦",
+                  "pos": [
+                    0.78,
+                    0.62
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.72,
+                    0.54
+                  ]
+                }
+              ],
+              "quality": "hero",
+              "lighting": "Coral sunset back light, Mio's edges softly translucent.",
+              "negative": "second hat, extra hat, duplicate hat, hat in lap, hat held in hands, two hats, straw hat on sand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "yonkoma",
+      "scene": "room",
+      "page_turn": "幽灵也要做暑假作业：一支不肯听话的铅笔，把颯太的房间弄得一团糟。",
+      "strips": [
+        {
+          "title_jp": "その5 幽霊にも宿題",
+          "title_zh": "第5条 幽灵也要写作业",
+          "panels": [
+            {
+              "id": "p02_01",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Sota's bedroom in the afternoon; Mio hovers at the left staring down with hollow horrified eyes at a blank worksheet on the desk, a pale teal gloom aura around her, the wisp dim; Sota sits at the low table on the right with a watermelon slice, looking up at her with a flat face",
+              "background": "study desk with blank white worksheets and a pencil, low table, electric fan, bright window Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "ghost meets homework",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ソウタ…これ、なに？",
+                  "text_zh": "颯太……这是什么？",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "夏休みの宿題",
+                  "text_zh": "暑假作业",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.48
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_02",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up: Mio at the left holds the blank worksheet in both trembling hands, tears brimming in her wide turquoise eyes, her straw hat drooping, the wisp drooping like a wilted balloon; Sota at the right rests his chin on his hand with a deeply unimpressed face",
+              "background": "simple warm room background, desk edge at the bottom Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "ghost despair",
+              "bubbles": [
+                {
+                  "type": "shaky",
+                  "text_jp": "わたし、死んでから宿題なんてしてない！",
+                  "text_zh": "我死了以后就没做过作业了啊！",
+                  "pos": [
+                    0.26,
+                    0.14
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "生きててもしてなかったろ",
+                  "text_zh": "活着的时候也没做过吧",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_03",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Study desk by the window: Sota sits on the right bent over his own worksheet, writing with a pencil; Mio leans over his shoulder from the left, watching his pencil tip with wide curious eyes; two blank worksheets side by side, a pencil cup, the wisp hovering close to the paper",
+              "background": "study desk with two blank worksheets, pencil cup, window with blue sky and clouds Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "conspiracy begins",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "とりあえず半分写せ",
+                  "text_zh": "总之先抄一半吧",
+                  "pos": [
+                    0.72,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.64,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "お、おお…共犯者！",
+                  "text_zh": "哦、哦……共犯！",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.46
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_04",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up at the desk: Mio at the left concentrates with a red face and gritted teeth, her ghostly hand trembling around a pencil that keeps slipping through her fingers and wobbling in midair; the wisp strains with little sweat marks; Sota at the right watches with half-lidded eyes",
+              "background": "desk surface, blank worksheet, pencil cup, bright window behind Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "trying to hold a pencil",
+              "bubbles": [
+                {
+                  "type": "shaky",
+                  "text_jp": "う、うぅ…重い…",
+                  "text_zh": "呜、呜呜……好重……",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "気合いで持とうとするな",
+                  "text_zh": "别靠气势硬拿啊",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ぷるぷる",
+                  "text_zh": "抖抖",
+                  "pos": [
+                    0.44,
+                    0.72
+                  ],
+                  "size": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title_jp": "その6 念筆ならぬ念筆",
+          "title_zh": "第6条 幽灵铅笔",
+          "panels": [
+            {
+              "id": "p02_05",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. At the desk, Mio at the left squeezes her eyes shut with effort, both hands framing a pencil that stands upright by itself in the air, glowing with a faint teal aura; on the blank worksheet below it a single wobbly pencil line appears; Sota at the right leans back with flat eyes, holding his own pencil",
+              "background": "desk, blank worksheet with one wavy line, bright window, electric fan Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "small ghostly success",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "で、できた…！",
+                  "text_zh": "写、写出来了……！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "それ、ただの波線だけど",
+                  "text_zh": "不过那只是波浪线吧",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ふわふわ",
+                  "text_zh": "飘啊飘",
+                  "pos": [
+                    0.42,
+                    0.34
+                  ],
+                  "size": 42
+                }
+              ]
+            },
+            {
+              "id": "p02_06",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up: Mio at the left puffs up proudly with a triumphant grin, the floating pencil bobbing beside her; Sota at the right stares at the blank worksheet in his hand, then up at her, deadpan; the wisp glows proudly",
+              "background": "simple room background, desk corner Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "proud vs unimpressed",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "何て書いたんだよ",
+                  "text_zh": "你写了什么啊",
+                  "pos": [
+                    0.72,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.64,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "『がんばります』！",
+                  "text_zh": "「我会努力的」！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "それ、目標だろ",
+                  "text_zh": "那是目标吧",
+                  "pos": [
+                    0.74,
+                    0.58
+                  ],
+                  "size": 0.88,
+                  "tail": [
+                    0.68,
+                    0.66
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_07",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. The bedroom is in chaos: five or six pencils, erasers and loose blank sheets whirl in the air around Mio at the center-left, her long teal hair flying and both hands waving as she tries to stop them; Sota at the right ducks under the flying stationery, holding down his worksheet with both hands, his cowlick flattened",
+              "background": "whirling blank papers, pencils and erasers, electric fan, bright window Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "poltergeist panic",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "部屋が荒れる！ やめろ！",
+                  "text_zh": "房间要被你弄乱了！停下！",
+                  "pos": [
+                    0.72,
+                    0.14
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.64,
+                    0.4
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "あ、あれ？ 止まらない…！",
+                  "text_zh": "啊、咦？停不下来……！",
+                  "pos": [
+                    0.24,
+                    0.14
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.32,
+                    0.42
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ぶわっ",
+                  "text_zh": "哗——",
+                  "pos": [
+                    0.46,
+                    0.5
+                  ],
+                  "size": 56
+                }
+              ]
+            },
+            {
+              "id": "p02_08",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "A hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Medium high-angle view down onto the cluttered bedroom floor after the whirlwind: Sota lies flat on his stomach face-down on the floor at the right, face hidden against the floorboards, a blank white worksheet stuck flat on the back of his head and one pink eraser resting on his back; scattered blank papers, pencils and erasers lie still across the floor; Mio hovers at the left with her hands pressed together in apology and an awkward smile; the wisp peeks out from behind her hat; fan, bookshelf and window behind.",
+              "background": "messy bedroom floor with blank papers and pencils, electric fan, window Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "apology",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "……俺の宿題、消しゴムで消されてる",
+                  "text_zh": "……我的作业，被橡皮擦擦掉了",
+                  "pos": [
+                    0.74,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.68,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "ご、ごめん…",
+                  "text_zh": "对、对不起……",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                }
+              ],
+              "negative": "upright boy, sitting boy, looking at camera, face visible, missing paper, missing eraser, eraser floating in air, standing boy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "yonkoma",
+      "scene": "school",
+      "page_turn": "两个人都抄错了，老师罚他们重做；可这一晚，房间里的灯亮了很久很久。",
+      "strips": [
+        {
+          "title_jp": "その7 二人でやり直し",
+          "title_zh": "第7条 两个人一起重做",
+          "panels": [
+            {
+              "id": "p02_09",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Back at the desk: Sota sits on the right writing on a blank worksheet, brow furrowed; Mio hovers on the left above her own worksheet while her floating pencil copies his lines; the wisp floats between the two papers",
+              "background": "desk with two blank worksheets, pencil cup, electric fan, bright window Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "copying together",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ソウタ、それ合ってる？",
+                  "text_zh": "颯太，那个对吗？",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……たぶん",
+                  "text_zh": "……大概吧",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_10",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up: Sota at the right stops writing and stares at his pencil tip with a suspicious frown and a sweat drop; Mio at the left leans in so close that her cheek nearly touches his shoulder, peeking at the worksheet; the wisp squints too",
+              "background": "desk surface, blank worksheet, warm afternoon light Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "doubt",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "待て、これ符号が…",
+                  "text_zh": "等等，这个符号……",
+                  "pos": [
+                    0.72,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.64,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "えっ",
+                  "text_zh": "诶",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.34,
+                    0.46
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_11",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Mio at the left waves both hands and her floating pencil scribbles over Sota's line with swirling teal motion marks, her eyes determined; Sota at the right leans back and shields his face with his arms, the worksheet flapping between them",
+              "background": "desk with two blank worksheets, swirling teal marks, bright window Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "ghostly confidence",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "わたしの方が合ってるかも！",
+                  "text_zh": "说不定我的才对！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "いや、根拠は！",
+                  "text_zh": "喂，根据呢！",
+                  "pos": [
+                    0.74,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.68,
+                    0.44
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ぐるぐる",
+                  "text_zh": "转转转",
+                  "pos": [
+                    0.44,
+                    0.7
+                  ],
+                  "size": 44
+                }
+              ]
+            },
+            {
+              "id": "p02_12",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Evening in the bedroom, the desk lamp on; Sota at the right holds up two finished blank worksheets with both hands, his face blank; Mio at the left floats with her arms crossed and a smug closed-eye grin, chin high; the wisp shines like a little halo",
+              "background": "desk with finished worksheets, warm lamp light, dark blue window Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "false confidence",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ふふん、完璧！",
+                  "text_zh": "哼哼，完美！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……そうだな",
+                  "text_zh": "……是啊",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ],
+              "quality": "hero",
+              "lighting": "Warm yellow desk lamp glow, deep teal evening shadows."
+            }
+          ]
+        },
+        {
+          "title_jp": "その8 夏休みはまだ終わらない",
+          "title_zh": "第8条 暑假还没结束",
+          "panels": [
+            {
+              "id": "p02_13",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "school",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Empty summer classroom after class; Sota and Mio stand side by side in front of a teacher's desk at the center, two blank worksheets with a big abstract red stamp mark held up from offscreen; a dark teal oppressive aura looms from the upper right offscreen; Sota stiffens and Mio's wisp trembles",
+              "background": "classroom desks, green blackboard, open windows, long afternoon shadows, offscreen dark aura at the upper right Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "teacher's judgment",
+              "bubbles": [
+                {
+                  "type": "box",
+                  "text_jp": "ソウタ。…ミオ",
+                  "text_zh": "颯太。……小澪",
+                  "pos": [
+                    0.64,
+                    0.12
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.9,
+                    0.3
+                  ]
+                },
+                {
+                  "type": "box",
+                  "text_jp": "二人とも、全部やり直しだ",
+                  "text_zh": "你们两个，全部重做",
+                  "pos": [
+                    0.64,
+                    0.4
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.92,
+                    0.48
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "そんな…",
+                  "text_zh": "怎么会……",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 0.86,
+                  "tail": [
+                    0.34,
+                    0.46
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_14",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "school",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up: Mio at the left lets her soul half-rise out of her mouth in a pale teal ghost puff, eyes blank white in shock, hat popping up; Sota at the right slumps forward with his head in one hand, a large sweat drop on his cheek",
+              "background": "classroom background, pale teal ghost puff, window light Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "total defeat",
+              "bubbles": [
+                {
+                  "type": "shaky",
+                  "text_jp": "全部って…！",
+                  "text_zh": "全部……！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "夏休み、もう終わる…",
+                  "text_zh": "暑假要结束了……",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.44
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_15",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Night in Sota's bedroom; Sota sits at the desk on the right writing seriously under the lamp; Mio sits on a floating cushion of air at the left, her own floating pencil scratching at a worksheet, her brow furrowed with determination; the wisp glows like a tiny desk light",
+              "background": "dark room, warm desk lamp, two worksheets, night window with stars Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "determination",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "…やるしかないか",
+                  "text_zh": "……只能做了吗",
+                  "pos": [
+                    0.72,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.64,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "ソウタ、一緒にがんばろうね",
+                  "text_zh": "颯太，一起加油吧",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p02_16",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "room",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up over the desk: Mio at the left holds out a small ghostly fist toward the right with a bright smile; Sota at the right bumps it with his own fist, his knuckles passing slightly through hers with a tiny teal spark; both are smiling, the wisp beaming above them",
+              "background": "warm lamp light, dark room, blank worksheets below Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "fist bump across life and death",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "来年の夏は、宿題なし！",
+                  "text_zh": "明年夏天，不要有作业！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "来年もやるんだよ",
+                  "text_zh": "明年也照样有啊",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.44
+                  ]
+                }
+              ],
+              "quality": "hero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "yonkoma",
+      "scene": "street",
+      "page_turn": "放学时突降骤雨：澪在雨里玩得开心，颯太却把唯一的伞倾向了她。",
+      "strips": [
+        {
+          "title_jp": "その9 夕立",
+          "title_zh": "第9条 骤雨",
+          "panels": [
+            {
+              "id": "p03_01",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. After summer school at the school gate; Sota stands on the right with his school bag, looking up at the sky with a wary frown; Mio hovers at the left beside him, staring up with curiosity; heavy dark teal summer clouds roll in overhead from the left, cutting off the sunlight",
+              "background": "school gate, town street, utility poles, heavy dark teal clouds overhead, hydrangea pots Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "clouds roll in",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あ、雲…",
+                  "text_zh": "啊，云……",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "まずいな",
+                  "text_zh": "不妙啊",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p03_02",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. First big raindrops hit the street; Mio holds out one open palm at the left and laughs as a big drop falls right through her ghostly hand, the wisp glowing brighter in the cool air; Sota at the right hurriedly pulls a folded umbrella from his school bag",
+              "background": "town street, first dark coin-shaped raindrops on the pavement, dark teal clouds Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "first drops",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "わ、雨の匂い！",
+                  "text_zh": "哇，雨的味道！",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "もう降ってるぞ",
+                  "text_zh": "已经下起来了",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.44
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ぽつ ぽつ",
+                  "text_zh": "滴答 滴答",
+                  "pos": [
+                    0.46,
+                    0.68
+                  ],
+                  "size": 46
+                }
+              ]
+            },
+            {
+              "id": "p03_03",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Rain pours in slanted teal lines; Sota stands at the right under a single open coral-red umbrella, holding it with one hand; Mio at the left steps out from under it into the rain with both arms spread wide and eyes closed in joy, drops passing through her and the wisp spinning around her",
+              "background": "rain-soaked town street, teal rain lines, puddles forming, closed shop shutters Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "rain joy",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "あははっ、気持ちいい！",
+                  "text_zh": "啊哈哈，好舒服！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "おい、入ろ",
+                  "text_zh": "喂，进来",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ざああっ",
+                  "text_zh": "哗——",
+                  "pos": [
+                    0.5,
+                    0.12
+                  ],
+                  "size": 52
+                }
+              ],
+              "lighting": "Cool teal rain light, warm coral umbrella the only warm color."
+            },
+            {
+              "id": "p03_04",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Sota at the right holds the coral umbrella over Mio at the left; the rain passes through Mio and falls on Sota's right shoulder, which is already dark with water; Mio points down at a big sparkling puddle at the lower left with a mischievous grin; Sota's cheek twitches",
+              "background": "rainy street, big puddle reflecting the sky at the lower left, shop awning behind Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "umbrella sacrifice",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あ、水たまり！",
+                  "text_zh": "啊，水坑！",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "飛び込むなよ",
+                  "text_zh": "别跳进去啊",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.44
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title_jp": "その10 水たまり",
+          "title_zh": "第10条 水坑",
+          "panels": [
+            {
+              "id": "p03_05",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "A hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Rainy street with a big mirror-flat puddle at the lower left: Mio at the left jumps feet-first into the puddle with a big smile and both arms raised high, her skirt and bare feet sinking into the water; the puddle surface stays perfectly flat and glassy with only tiny round ripples and an upside-down reflection of her startled face, not a single drop or splash. Sota at the right watches from under the SAME bright coral-red umbrella as before, holding its red handle with one hand, flat deadpan look; rain lines fall around them, closed shop shutters behind.",
+              "background": "rainy street, mirror-flat puddle, teal rain lines, closed shop shutters Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "no splash",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "……あれ？",
+                  "text_zh": "……咦？",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.48
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "幽霊だからな",
+                  "text_zh": "因为你是幽灵嘛",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.48
+                  ]
+                }
+              ],
+              "negative": "blue umbrella, teal umbrella, grey umbrella, clear umbrella, big splash, water explosion, water spray, fountain, giant wave, soaked laughing girl"
+            },
+            {
+              "id": "p03_06",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Now Sota at the right jumps into the puddle with both feet, sending a huge fan of teal water up and through Mio at the left; Mio holds her hat and laughs, the water passing through her body; Sota lands with soaked shoes and a deadpan face",
+              "background": "rainy street, huge puddle splash, teal rain lines Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "splash revenge",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "……足元だけな",
+                  "text_zh": "……只有脚边湿了",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                },
+                {
+                  "type": "shout",
+                  "text_jp": "あははっ！ びしょびしょ！",
+                  "text_zh": "啊哈哈！湿透了！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ばしゃっ",
+                  "text_zh": "哗啦",
+                  "pos": [
+                    0.52,
+                    0.44
+                  ],
+                  "size": 56
+                }
+              ]
+            },
+            {
+              "id": "p03_07",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up in the rain: Mio at the left has stopped laughing; she looks down at her dry open palm as teal raindrops pass straight through it and fall away, her smile fading into something quiet and wistful; Sota at the right watches her in silence, the coral umbrella tilted",
+              "background": "rainy street bokeh, teal rain lines, soft gray light Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "a ghost's small loneliness",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "汗もかかないし、濡れもしない",
+                  "text_zh": "不出汗，也淋不湿",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "thought",
+                  "text_jp": "ちょっと、つまんないな",
+                  "text_zh": "有点没意思呢",
+                  "pos": [
+                    0.26,
+                    0.6
+                  ],
+                  "size": 0.86,
+                  "tail": [
+                    0.4,
+                    0.56
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p03_08",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Sota at the right stiffly holds the coral umbrella fully over Mio's head at the left, letting the rain pour onto his own head and shoulders; Mio looks up at the umbrella, then at his soaked face with wide surprised eyes; the wisp glows between them under the umbrella",
+              "background": "rainy street, coral umbrella, teal rain falling on Sota's side Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "a clumsy kindness",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ほら、幽霊用の傘",
+                  "text_zh": "喏，幽灵专用的伞",
+                  "pos": [
+                    0.74,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.66,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "えっ、どういうこと？",
+                  "text_zh": "诶，什么意思？",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                }
+              ],
+              "quality": "hero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "yonkoma",
+      "scene": "street",
+      "page_turn": "雨停了，彩虹出来了；颯太打着喷嚏，澪笑得比彩虹还亮。",
+      "strips": [
+        {
+          "title_jp": "その11 風邪をひく",
+          "title_zh": "第11条 会感冒的",
+          "panels": [
+            {
+              "id": "p03_09",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Under a narrow shop awning on the rainy street; Sota at the right sneezes violently into his elbow, his hair dripping, his shirt clinging wet; Mio at the left hovers close with both hands on her cheeks in alarm, the wisp jittering; rain sheets down beyond the awning",
+              "background": "narrow shop awning, rain curtain beyond, wet pavement, closed shutter Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "caught a chill",
+              "bubbles": [
+                {
+                  "type": "shaky",
+                  "text_jp": "はっくしょい！",
+                  "text_zh": "阿嚏！",
+                  "pos": [
+                    0.74,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.68,
+                    0.38
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "風邪ひいちゃう！",
+                  "text_zh": "会感冒的！",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "くしゅん",
+                  "text_zh": "阿嚏",
+                  "pos": [
+                    0.62,
+                    0.4
+                  ],
+                  "size": 44
+                }
+              ]
+            },
+            {
+              "id": "p03_10",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Mio at the left hugs Sota's wet arm with both arms to warm him; a chilly pale-teal frost aura and little snowflakes leak from her ghost body instead; Sota at the right shivers violently with chattering teeth and frosty breath, his cowlick frozen stiff",
+              "background": "shop awning, rain beyond, chilly teal frost sparkles around them Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "cold comfort",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あっためるね！",
+                  "text_zh": "我给你暖暖！",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "shaky",
+                  "text_jp": "余計に冷たい！",
+                  "text_zh": "更冷了！",
+                  "pos": [
+                    0.76,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.42
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "がたがた",
+                  "text_zh": "抖抖抖",
+                  "pos": [
+                    0.52,
+                    0.74
+                  ],
+                  "size": 42
+                }
+              ]
+            },
+            {
+              "id": "p03_11",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Under the awning: Sota at the right wrings water out of the hem of his shirt with both hands, looking away with a faint embarrassed blush; Mio at the left floats with her hands clasped and a guilty droop to her hat and wisp, eyes apologetic",
+              "background": "shop awning, drizzle beyond, wet street Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "guilty conscience",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ごめんね、傘、わたしばっかり…",
+                  "text_zh": "对不起，伞光顾着我了……",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "いいから。幽霊に風邪は引けねえだろ",
+                  "text_zh": "没关系。反正幽灵也不会感冒",
+                  "pos": [
+                    0.74,
+                    0.16
+                  ],
+                  "size": 0.88,
+                  "tail": [
+                    0.68,
+                    0.4
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p03_12",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up: Mio at the left puffs her cheeks and points a scolding finger at Sota's nose, her eyes serious; Sota at the right leans back with a tiny wry smile and a sweat drop, nose red from the cold; the wisp puffs up like a tiny cloud behind her",
+              "background": "shop awning background, soft gray light Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "scolding",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "ソウタも引くな！",
+                  "text_zh": "你也不许感冒！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "無理だろ",
+                  "text_zh": "不可能吧",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title_jp": "その12 虹の下で",
+          "title_zh": "第12条 在彩虹下",
+          "panels": [
+            {
+              "id": "p03_13",
+              "shot": "wide",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Wide view of the town street as the rain stops: the clouds part, a huge coral-and-yellow rainbow arcs over the wet roofs, puddles shine like mirrors; Sota and Mio stand small at the lower left looking up, the wisp a tiny bright dot; no other people",
+              "background": "wet town street, huge rainbow across the teal sky, shining puddles, utility poles Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "after the storm",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "あ、虹！",
+                  "text_zh": "啊，彩虹！",
+                  "pos": [
+                    0.24,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.46
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……出たな",
+                  "text_zh": "……出来了啊",
+                  "pos": [
+                    0.62,
+                    0.68
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.56,
+                    0.58
+                  ]
+                }
+              ],
+              "quality": "hero"
+            },
+            {
+              "id": "p03_14",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Mio darts forward down the wet street toward the rainbow at the left, her long teal hair and hat ribbon flying, the wisp trailing sparkles; Sota follows at the right at a jog with the closed coral umbrella in one hand, a small smile on his face",
+              "background": "wet street with puddles, rainbow ahead, brightening sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "chasing the rainbow",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "追いかけよう！",
+                  "text_zh": "去追彩虹吧！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "追いつけるか",
+                  "text_zh": "追得上吗",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "たたたっ",
+                  "text_zh": "哒哒哒",
+                  "pos": [
+                    0.46,
+                    0.74
+                  ],
+                  "size": 46
+                }
+              ]
+            },
+            {
+              "id": "p03_15",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up at the end of the street: Mio at the left turns back toward Sota with a soft warm smile, the rainbow glow behind her and her wisp glowing gently; Sota at the right looks at her with a faint surprised softness, holding the closed umbrella",
+              "background": "rainbow light behind Mio, wet street bokeh, warm coral and teal rim light Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "a warm moment",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ソウタ、今日、たのしかったね",
+                  "text_zh": "颯太，今天很开心呢",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……ああ",
+                  "text_zh": "……嗯",
+                  "pos": [
+                    0.76,
+                    0.24
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p03_16",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "street",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Sota at the right sneezes again, nose red, shoulders hunched; Mio at the left bursts out laughing and points at him, her hat bouncing, the wisp giggling in little sparkles; the rainbow still glows behind them",
+              "background": "wet street, rainbow glow, clearing sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "laughter after rain",
+              "bubbles": [
+                {
+                  "type": "shaky",
+                  "text_jp": "はっくしょい",
+                  "text_zh": "阿嚏",
+                  "pos": [
+                    0.74,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.68,
+                    0.38
+                  ]
+                },
+                {
+                  "type": "shout",
+                  "text_jp": "だから風邪！",
+                  "text_zh": "看吧，会感冒的！",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "yonkoma",
+      "scene": "riverbank",
+      "page_turn": "黄昏的河边，线香花火燃起；澪想碰花火，手指却穿了过去。",
+      "strips": [
+        {
+          "title_jp": "その13 線香花火",
+          "title_zh": "第13条 线香烟花",
+          "panels": [
+            {
+              "id": "p04_01",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Evening on the grassy riverbank; Sota stands at the right holding up a small blank paper packet of sparklers and a lighter in one hand, looking at Mio; Mio hovers at the left with her hands behind her back, leaning in to inspect the packet with bright curious eyes; the wisp floats near the packet",
+              "background": "riverbank grass, stone steps, deep teal dusk river, town lights beginning to glow Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "curious",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ほら、買ってきた",
+                  "text_zh": "喏，买来了",
+                  "pos": [
+                    0.74,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.66,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "なにそれ？",
+                  "text_zh": "那是什么？",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_02",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up in the dusk light: Mio at the left clasps her hands under her chin with sparkling turquoise eyes, bouncing with excitement; Sota at the right raises an eyebrow with a small half-smile, holding the blank packet",
+              "background": "teal dusk riverbank background, first stars Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "excited discovery",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "線香花火！ テレビで見たことある！",
+                  "text_zh": "线香烟花！我在电视上见过！",
+                  "pos": [
+                    0.26,
+                    0.14
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.4
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "やったことないのか",
+                  "text_zh": "没玩过吗",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.44
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_03",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. On the stone steps by the river: Sota crouches at the right, clicking the lighter to light one sparkler held in his left hand; a small yellow spark catches; Mio kneels beside him at the left, hands on her knees, leaning in with wide eyes; the wisp hovers over the spark",
+              "background": "stone steps, dark teal river, dusk sky, warm spark light Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "first spark",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "手、出せよ",
+                  "text_zh": "手伸出来",
+                  "pos": [
+                    0.72,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.64,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "え？",
+                  "text_zh": "诶？",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.34,
+                    0.46
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ちっ",
+                  "text_zh": "咔",
+                  "pos": [
+                    0.56,
+                    0.56
+                  ],
+                  "size": 38
+                }
+              ]
+            },
+            {
+              "id": "p04_04",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up: Mio at the left holds out her pale open hand; Sota at the right carefully lays the burning sparkler across her fingers, but it slips straight through her ghost hand and drops toward the stones; Mio's face falls, her eyes round with disappointment; the wisp dims",
+              "background": "stone steps, dusk river, tiny falling spark, warm and teal contrast Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "the ghost problem",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あ…",
+                  "text_zh": "啊……",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……幽霊だったな",
+                  "text_zh": "……你是幽灵来着",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.68,
+                    0.44
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ぽとっ",
+                  "text_zh": "啪嗒",
+                  "pos": [
+                    0.5,
+                    0.66
+                  ],
+                  "size": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title_jp": "その14 一緒に持つ",
+          "title_zh": "第14条 一起拿",
+          "panels": [
+            {
+              "id": "p04_05",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Sota at the right picks up another sparkler, lights it, then holds it out in his right hand toward Mio at the left; Mio cups both pale hands around his hand from above, eyes hopeful; the wisp glows brighter",
+              "background": "stone steps, dusk river, town lights across the water Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "sharing the sparkler",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "じゃ、一緒に持つか",
+                  "text_zh": "那，一起拿吧",
+                  "pos": [
+                    0.74,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.66,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "えへへ、いいの？",
+                  "text_zh": "嘿嘿，可以吗？",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_06",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up of their hands at the center: Sota's warm hand grips the sparkler stick while Mio's pale fingertips hover just above and around his hand, almost touching, with a soft teal ghost glow; the sparkler tip burns with a bright golden ball of sparks; their faces are partly visible at the top edge, both watching",
+              "background": "dark teal river bokeh, golden spark glow on two pairs of hands Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "a warmth that passes through",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あったかい…",
+                  "text_zh": "好暖和……",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.36,
+                    0.38
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "火花の熱だろ",
+                  "text_zh": "是火花的温度吧",
+                  "pos": [
+                    0.74,
+                    0.16
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.64,
+                    0.36
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_07",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Side view on the stone steps: Mio at the left and Sota at the right hold the sparkler together between them; Mio's face is lit warm gold, her eyes reflecting the sparkling light, mouth open in wonder; Sota watches her face instead of the spark, with a quiet small smile",
+              "background": "stone steps, dark river, town lights, golden spark glow between them Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "watching her wonder",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "きれい…",
+                  "text_zh": "好漂亮……",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……ああ",
+                  "text_zh": "……嗯",
+                  "pos": [
+                    0.76,
+                    0.24
+                  ],
+                  "size": 0.88,
+                  "tail": [
+                    0.7,
+                    0.48
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_08",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "A hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up at night on the stone steps beside the dark river: the sparkler's golden ball has just dropped off, leaving a thin curl of pale smoke and a tiny orange ember falling; Mio at the left gasps and reaches after it with a disappointed face; Sota at the right calmly pulls a fresh sparkler stick from the small blank white paper packet held in his other hand, with a tiny smirk. Background is deep indigo night with dark teal river bokeh, blurred warm town lights across the water and dark stone steps behind them; the scene fills the whole panel.",
+              "background": "dark river bokeh, thin smoke wisp, warm versus teal light Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "round two",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "あ、落ちちゃった",
+                  "text_zh": "啊，掉下去了",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "まだあるって",
+                  "text_zh": "还有很多呢",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.44
+                  ]
+                }
+              ],
+              "sfx": [
+                {
+                  "text_jp": "ぱちっ",
+                  "text_zh": "啪",
+                  "pos": [
+                    0.44,
+                    0.46
+                  ],
+                  "size": 40
+                }
+              ],
+              "negative": "white background, blank cream background, empty background, daylight, bright yellow background, isolated on white, cutout"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "yonkoma",
+      "scene": "riverbank",
+      "page_turn": "「来年も、ここでやるぞ」——幽灵的拉钩，比线香花火还要短暂，却比夏天更长。",
+      "strips": [
+        {
+          "title_jp": "その15 来年の夏も",
+          "title_zh": "第15条 明年夏天也",
+          "panels": [
+            {
+              "id": "p04_09",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Night on the stone steps; several spent sparkler sticks lie beside them; Sota at the right lights another sparkler, his face soft; Mio sits at the left hugging her knees, chin on her knees, watching the yellow spark with a quiet smile; the wisp glows beside her hat",
+              "background": "stone steps, dark river, town lights, deep indigo starry sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "the last sparkler",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "夏って、終わるとき、ちょっとさみしいね",
+                  "text_zh": "夏天结束的时候，有点寂寞呢",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "まだ終わってねえだろ",
+                  "text_zh": "还没结束吧",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.7,
+                    0.44
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_10",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up at night: Mio at the left turns her face toward Sota with a gentle but slightly transparent smile, the stars showing faintly through the edge of her hair; her turquoise eyes are calm; the wisp flickers weakly; Sota at the right is out of focus at the frame edge, listening",
+              "background": "deep indigo starry sky, soft teal transparency at Mio's edges, faint spark glow Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "a quiet question",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "わたし、来年の夏、いるかな",
+                  "text_zh": "我明年夏天，还在吗",
+                  "pos": [
+                    0.26,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.36,
+                    0.42
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_11",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Sota at the right looks down at the dying sparkler, jaw tight, then firmly holds out his right pinky finger toward Mio at the left; Mio looks at his little finger, her eyes widening, her hands still around her knees",
+              "background": "night riverbank, starry sky, last orange spark glow between them Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "a promise offered",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "来年も、ここでやるぞ",
+                  "text_zh": "明年也在这里放",
+                  "pos": [
+                    0.72,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.64,
+                    0.42
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "…ゆびきり？",
+                  "text_zh": "……拉钩？",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.46
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_12",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up of their hands at the center: Sota's pinky and Mio's pale pinky hook around each other, her finger passing slightly through his with a gentle teal glow, the tiny wisp resting between their hands like a small star; both faces at the top edge, serious and tender; the last spark glows below",
+              "background": "night river deep indigo bokeh, warm spark light, teal wisp glow Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "pinky promise across life and death",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "幽霊でも、約束は約束だ",
+                  "text_zh": "就算是幽灵，约定也是约定",
+                  "pos": [
+                    0.72,
+                    0.16
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.64,
+                    0.38
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "うん…！",
+                  "text_zh": "嗯……！",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.4
+                  ]
+                }
+              ],
+              "quality": "hero"
+            }
+          ]
+        },
+        {
+          "title_jp": "その16 また、来年",
+          "title_zh": "第16条 明年再见",
+          "panels": [
+            {
+              "id": "p04_13",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Sota",
+                "Mio"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. They stand up from the stone steps; Sota at the right stretches both arms up with a yawn; Mio at the left floats up beside him, patting sand off her skirt, the wisp bright again; the spent sparklers are neatly gathered in Sota's other hand",
+              "background": "night riverbank, stone steps, town lights, starry sky Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "time to go home",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "そろそろ帰るか",
+                  "text_zh": "差不多该回去了吧",
+                  "pos": [
+                    0.72,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.64,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "うん！",
+                  "text_zh": "嗯！",
+                  "pos": [
+                    0.26,
+                    0.2
+                  ],
+                  "size": 0.9,
+                  "tail": [
+                    0.34,
+                    0.46
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_14",
+              "shot": "medium",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Walking home along the dark riverbank path: Sota at the right walks with his hands in his pockets looking ahead; Mio floats backward in front of him at the left, facing him, hands behind her back, smiling; the wisp lights the path between them",
+              "background": "riverbank path, dark river, town lights, stars Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "walking home",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "ねえ、ソウタ",
+                  "text_zh": "呐，颯太",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "ん？",
+                  "text_zh": "嗯？",
+                  "pos": [
+                    0.76,
+                    0.22
+                  ],
+                  "size": 0.88,
+                  "tail": [
+                    0.7,
+                    0.46
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_15",
+              "shot": "close",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Close-up: Mio at the left leans in with a teasing grin, one finger raised and her hat tilted, the wisp puffing up behind her like a tiny flame; Sota at the right gives her a flat sideways look with a sweat drop",
+              "background": "night riverbank, stars, wisp glow Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "teasing promise",
+              "bubbles": [
+                {
+                  "type": "shout",
+                  "text_jp": "約束、破ったら化けて出るからね！",
+                  "text_zh": "要是敢违约，我就化作厉鬼来找你哦！",
+                  "pos": [
+                    0.26,
+                    0.14
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.34,
+                    0.4
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "もう十分出てるだろ…",
+                  "text_zh": "已经够像一个鬼了吧……",
+                  "pos": [
+                    0.76,
+                    0.2
+                  ],
+                  "size": 0.86,
+                  "tail": [
+                    0.68,
+                    0.44
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p04_16",
+              "shot": "wide",
+              "angle": "eye",
+              "characters": [
+                "Mio",
+                "Sota"
+              ],
+              "location": "riverbank",
+              "expected_people": 1,
+              "action": "Hand-printed risograph zine manga panel on rough cream paper: every shape drawn with bold warm-black brush-pen ink contour lines, flat separate riso ink layers in teal blue, coral red and sunflower yellow, dense grainy ink texture, visible halftone dots in the shadows, layers slightly misregistered and overlapping, no smooth gradient. Wide night view of the riverbank and town, one single scene: Sota walks home small at the lower right with his hands in his pockets, and Mio floats beside him at the lower left, her straw hat and glowing wisp clear against the dark; the river reflects the stars and town lights; a few distant sparkles rise from the far bank",
+              "background": "wide indigo night, starry river, town lights, two small figures walking home under the stars Rendered in the same flat riso spot-color ink layers with dense grain, halftone dots and slight misregistration.",
+              "emotion": "next summer is promised",
+              "bubbles": [
+                {
+                  "type": "speech",
+                  "text_jp": "来年の夏も、よろしくね！",
+                  "text_zh": "明年夏天，也请多指教啦！",
+                  "pos": [
+                    0.26,
+                    0.18
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.36,
+                    0.44
+                  ]
+                },
+                {
+                  "type": "speech",
+                  "text_jp": "……おう",
+                  "text_zh": "……哦",
+                  "pos": [
+                    0.76,
+                    0.28
+                  ],
+                  "size": 1.0,
+                  "tail": [
+                    0.68,
+                    0.5
+                  ]
+                }
+              ],
+              "quality": "hero",
+              "lighting": "Deep indigo starry night, warm town lights and one tiny wisp glow."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

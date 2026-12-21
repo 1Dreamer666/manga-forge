@@ -1,0 +1,47 @@
+{
+  "characters": {
+    "Mio": {
+      "name": "Mio",
+      "name_jp": "ミオ",
+      "name_zh": "小澪",
+      "species": "ghost",
+      "species_label": "ghost girl",
+      "appearance": "Mio, a 17-year-old ghost girl with long wavy deep-teal hair reaching her waist, big bright turquoise eyes, pale skin, a white short-sleeved summer sailor blouse with a pale-blue collar and a blue ribbon, a light-blue pleated skirt, a wide straw sunhat with a sky-blue ribbon and a small sunflower on the band, bare feet, and a tiny glowing pale-blue will-o-wisp orb floating near her shoulder",
+      "personality": "cheerful, mischievous, loves summer and snacks, a little lonely; died right before summer vacation and tries to cram every summer joy into one season",
+      "sheet_prompt": "Hand-printed risograph zine character study, one single character only: a cheerful ghost girl with long wavy deep-teal hair, big turquoise eyes, a wide straw sunhat with a sky-blue ribbon and a small sunflower, a white summer sailor blouse with a blue ribbon and a light-blue pleated skirt, a tiny pale-blue wisp orb beside her; bold warm black brush-pen contours, flat teal, coral and sunflower-yellow spot colors, coarse grain and halftone dots, slight ink misregistration on cream paper, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    },
+    "Sota": {
+      "name": "Sota",
+      "name_jp": "ソウタ",
+      "name_zh": "颯太",
+      "species": "human",
+      "appearance": "Sota, a 17-year-old high school boy with short spiky black hair and one stubborn cowlick on top, sharp amber eyes, light tan skin, an open white short-sleeved school shirt over an orange T-shirt with a small white spiral print, dark navy shorts, and a red wristband on his left wrist",
+      "personality": "deadpan, practical, easily annoyed on the outside but kind underneath; the only living person who can see Mio",
+      "sheet_prompt": "Hand-printed risograph zine character study, one single character only: a high school boy with short spiky black hair and a stubborn cowlick, sharp amber eyes, an open white short-sleeved shirt over an orange T-shirt with a small white spiral mark, dark navy shorts and a red wristband; bold warm black brush-pen contours, flat teal, coral and sunflower-yellow spot colors, coarse grain and halftone dots, slight ink misregistration on cream paper, no text, no speech bubbles, no frame, no other characters",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "room": {
+      "description": "Sota's small Japanese bedroom on a summer day: wooden floor, low table with a plate of watermelon slices and a glass of iced tea, an electric fan, a study desk with blank worksheets and a pencil cup, an open window with blue sky and white clouds, pale curtains, a bookshelf",
+      "prompt": ""
+    },
+    "beach": {
+      "description": "An empty sandy beach in the early morning: pale cream sand, calm teal sea with white wave lines, a striped umbrella and a beach mat, a cooler box, a green headland far away, a huge clear summer sky, no other people",
+      "prompt": ""
+    },
+    "school": {
+      "description": "A Japanese high school classroom in summer: rows of wooden desks, a green blackboard, open windows with white curtains and blue sky, a ceiling fan, sunlight patches on the floor",
+      "prompt": ""
+    },
+    "street": {
+      "description": "A quiet Japanese town street after summer school: closed shop shutters, a bus stop, utility poles and power lines, a low shop awning, a stone school gate, hydrangea pots, no other people",
+      "prompt": ""
+    },
+    "riverbank": {
+      "description": "A grassy riverbank in the evening: wide stone steps down to the dark river, a low bridge in the distance, town lights across the water, a deep indigo starry sky, no other people",
+      "prompt": ""
+    }
+  }
+}

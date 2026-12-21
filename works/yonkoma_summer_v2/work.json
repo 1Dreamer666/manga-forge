@@ -1,0 +1,77 @@
+{
+  "work_id": "yonkoma_summer_v2",
+  "title_jp": "真夏の幽霊さん 第2巻",
+  "title_zh": "盛夏的幽灵同学 第2卷",
+  "kind": "yonkoma",
+  "style": "yonkoma",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.85,
+  "default_crop": [
+    0.5,
+    0.42
+  ],
+  "style_prompt": "v11 style: a modern limited-palette flat-colour 4-koma manga panel on warm cream paper, clean warm-brown ink outlines, flat matte spot colours in teal blue, coral orange, sunflower yellow and cream, soft two-tone shadows, subtle paper grain and a light hand-printed zine feel; natural-language scene prose with explicit physical movement and comedic timing.",
+  "negative": "photorealistic, 3d render, cgi, photograph, realistic skin, glossy digital painting, airbrushed gradient, smooth gradient shading, clean digital vector, cel shading, anime screencap, anime eye highlights, plastic skin, oil painting impasto, watercolor wash, loose watercolor, pencil sketch, linocut, batik, quilling, paper collage, embroidery, needle-felted wool, stained glass, illuminated manuscript, terracotta relief, shadow puppet, mosaic tesserae, cloisonne enamel, colored sand, blurry, lowres, text, letters, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, thin colored outlines, soft pastel gradient, faded colors, clean vector anime, gradient mesh, neon, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: cream-paper limited-palette flat-colour 4-koma look, clean warm-brown outlines, flat teal blue, coral orange and sunflower yellow shapes on cream paper with subtle grain, soft warm light, charming expressive faces, lively comedic motion with explicit direction of hair, hat ribbon, skirt, sea waves and rain",
+  "cast_axis": "In two-shots Mio is on the LEFT and Sota is on the RIGHT unless the action says otherwise. Mio's tiny glowing pale-blue will-o-wisp orb always floats near her upper-left shoulder. Mio's straw sunhat with the sky-blue ribbon and sunflower stays on her head outdoors. Sota's cowlick sticks up on top of his head. Mio is a ghost: she floats a little above the ground, rain and water pass through her, and she cannot hold food or a pencil normally. Sota is the only living person who can see her.",
+  "target_panels_per_page": 8,
+  "notes": "v11 4-koma volume 2 (8 pages / 16 strips / 64 panels / four chapters). Prompt drafted toward a hand-printed risograph zine medium, but Krea2 reliably renders this cast in a cream-paper limited-palette flat-colour modern 4-koma look (clean warm-brown outlines, flat teal / coral / orange / sunflower yellow shapes, subtle grain); that actual medium is accepted and recorded. Summer bucket-list sequel: the sea (Mio's first), summer homework (even ghosts must redo it), a sudden shower (Sota gives up his umbrella), and a sparkler pinky-promise for next summer that keeps the ghost girl around for volume 3.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Hand-printed risograph zine cover illustration on warm cream paper, limited spot inks of teal blue, coral red, sunflower yellow and warm black with coarse grain, halftone dots and slight misregistration: Mio the ghost girl with long wavy deep-teal hair, a wide straw sunhat with a sky-blue ribbon and a sunflower, a white summer sailor blouse and a light-blue pleated skirt sits on a beach at dusk at the lower left, and Sota the spiky-haired boy with a cowlick, open white shirt over an orange T-shirt sits beside her at the lower right; they hold one glowing sparkler together between them, golden sparks falling; a coral-red beach umbrella and a watermelon slice on the sand, calm teal waves and a coral sunset behind; a completely blank cream-paper sky across the upper third for title lettering, no text, no letters, no printed letters, no monogram, no speech bubbles, no watermark.",
+  "cover_negative": "photorealistic, 3d render, cgi, photograph, realistic skin, glossy digital painting, airbrushed gradient, smooth gradient shading, flat vector, cel shading, anime screencap, anime eye highlights, extra characters, extra girl, extra boy, duplicate person, two Mios, two Sotas, colored sand, sand art, blurry, lowres, text, letters, painted letters, monogram, signature, watermark, extra fingers, bad anatomy, bright neon, clean white background, frame border, comic panels, storybook clipart",
+  "max_refs": 2,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.5,
+  "panel_steps": 9,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.85,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.64,
+  "hero_steps": 10,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 3,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 12,
+  "seed_base": 21200,
+  "prompt_version": "v11",
+  "fonts_override": {
+    "font_size": 22,
+    "min_font_size": 12
+  },
+  "v11_shot_leads": {
+    "close": "A hand-printed risograph zine manga panel, close-up of {who}",
+    "medium": "A hand-printed risograph zine manga panel of {who}",
+    "wide": "A wide hand-printed risograph zine manga panel of {who}",
+    "reaction": "A hand-printed risograph zine manga panel, expression close-up of {who}",
+    "detail": "A hand-printed risograph zine manga panel, detail of {who}",
+    "insert": "A hand-printed risograph zine manga panel, detail of {who}",
+    "splash": "A hand-printed risograph zine manga panel of {who}"
+  },
+  "v11_style_prompt": "The whole image is a hand-printed risograph zine manga panel on rough cream paper: bold warm-black brush-pen ink contours with thick-and-thin strokes, flat separate riso ink layers of teal blue, coral red and sunflower yellow, dense grainy stipple texture inside every color, visible halftone dots in the shadows, slight ink misregistration and multiply overlap darkening, paper fibers; a hand-made indie print, never digital-glossy, never soft airbrushed anime, no thin colored lineart.",
+  "v11_default_lighting": "Summer light in flat risograph spot colors: bright cream-yellow midday, teal shade, coral sunrise and sunset glows, deep indigo night with yellow spark lights.",
+  "afterword_jp": "『真夏の幽霊さん』第2巻を よんでいただき、ありがとうございます。\n海も、宿題も、夕立も、線香花火も。\n来年の夏の約束は、まだおわりません。",
+  "afterword_zh": "感谢阅读《盛夏的幽灵同学》第2卷。\n海边、作业、骤雨、线香烟花——\n明年夏天的约定，还没有结束。"
+}
