@@ -1,0 +1,73 @@
+{
+  "work_id": "shell_swap",
+  "title_jp": "ぴったりの いえ",
+  "title_zh": "刚刚好的家",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.9,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a painted torn-paper collage picture-book illustration: flat layered cut and torn papers, hand-painted tissue-paper textures with visible paper fibers and brush dabs, soft torn cream edges, matte poster-paint colours of turquoise, deep teal, saffron gold, coral orange, lavender pink, sea green and cream, slight paper shadows between flat layers, no lettering; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photograph, photorealistic, 3d render, cgi, physical paper diorama photo, drop shadow depth, glossy digital painting, airbrushed gradient, smooth gradient shading, plastic skin, anime screencap, crisp cel shading, clean digital vector, thin uniform outlines, ink lineart, oil painting impasto, thick impasto, watercolor wash, gouache, chalk pastel, colored pencil, linocut, woodblock print, risograph, halftone dots, mosaic tesserae, stained glass, embroidery, tapestry, wool, fringe, neon, text, letters, inscriptions, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: painted torn-paper collage picture-book look, flat layered cut and torn painted papers, visible paper fibers and brush dabs, soft torn cream edges, matte poster-paint turquoise, deep teal, saffron gold, coral orange, lavender pink, sea green and cream, playful bouncing and scuttling hermit crabs with explicit direction, torn-paper waves and bubbles, golden sunbeams, sunset glow.",
+  "cast_axis": "Toco is the small coral-orange hermit crab with a cream belly, big round dark eyes and a large coral-red front claw; he starts in a too-small sunflower-yellow and ivory striped spiral shell (tail tip and one claw poking out) and after the swap wears the big rose-pink and cream banded spiral shell. Pico is the tiny lavender-pink hermit crab with two small cream claws and shy round eyes; Pico starts dragging a far-too-big rose-pink and cream banded spiral shell and after the swap wears the snug sunflower-yellow and ivory striped spiral shell. No other creatures live in these scenes: only Toco, Pico, pink sea anemones, coral, sea grass, shells and bubbles. Palette moves from bright turquoise and saffron morning to golden afternoon to orange-rose sunset over lavender water.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color painted torn-paper collage one-shot (v11, motion-first). Toco the hermit crab has outgrown his sunflower-yellow shell: his tail tip and one claw poke out. He sets off across the sandy sea floor to find a shell that fits, but a flat scallop shell is too slippery and a huge rose-pink spiral shell will not budge. From inside that huge shell comes a tiny voice: it belongs to Pico, a tiny hermit crab dragging a shell far too big to walk in. Toco's shell is too small for Toco but just right for Pico; Pico's shell is too big for Pico but just right for Toco. They swap, and both shells fit perfectly; Pico can run at last and Toco can stretch out at last. At sunset the two friends fall asleep side by side in their swapped shells. A shell that is too tight for you may be just right for someone else.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Painted torn-paper collage picture-book cover illustration: on a sunny tide-pool rock at the centre-left stands Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, happily wearing a roomy rose-pink and cream banded spiral shell and waving one claw; beside him at the lower right sits Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, snug in a small sunflower-yellow and ivory striped spiral shell, smiling and waving; turquoise and deep-teal torn-paper waves curl around the rock, clusters of pink and magenta sea anemones, green seaweed ribbons, scattered shells, coral-orange and violet coral, and pearly bubbles fill the foreground; golden morning sun in a soft cream and pale turquoise sky across the top third with lots of blank paper space for the title; flat layered cut and torn painted papers with visible paper fibers and matte brush dabs, soft torn paper edges, matte poster-paint colours; no text, no letters, no typography, no speech bubbles, no watermark, no frame, no border.",
+  "cover_negative": "photograph, photorealistic, 3d render, cgi, physical paper diorama photo, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, painted letters, typography, inscriptions, signature, watermark, frame, border, extra crabs, third hermit crab, extra claws, duplicate character, human, fish, octopus, multiple panels, comic page layout, dark scene",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 3,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 25100,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A painted torn-paper collage picture-book illustration, close-up of {who}",
+    "medium": "A painted torn-paper collage picture-book illustration of {who}",
+    "wide": "A wide painted torn-paper collage picture-book illustration of {who}",
+    "reaction": "A painted torn-paper collage picture-book illustration, expression close-up of {who}",
+    "detail": "A painted torn-paper collage picture-book illustration, detail of {who}",
+    "insert": "A painted torn-paper collage picture-book illustration, detail of {who}",
+    "splash": "A painted torn-paper collage picture-book illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a painted torn-paper collage picture-book illustration: flat layered cut and torn papers, hand-painted tissue-paper textures with visible paper fibers and brush dabs, soft torn cream edges, matte poster-paint colours of turquoise, deep teal, saffron gold, coral orange, lavender pink, sea green and cream, slight paper shadows between flat layers — never a photograph, never 3D, never glossy digital painting, no lettering.",
+  "v11_default_lighting": "Bright turquoise-and-gold morning in the tide pool and on the sandy sea floor with pale torn-paper sunbeams, then warm golden late-afternoon light, then orange-rose sunset over lavender water.",
+  "afterword_jp": "『ぴったりの いえ』を よんでいただき、ありがとうございます。\nだれかにとっては せまくても、だれかにとっては ぴったり。\nあなたの「ぴったり」も、きっと どこかで まっています。",
+  "afterword_zh": "感谢阅读《刚刚好的家》。\n对一个人来说太挤的地方，也许正好温暖另一个人。\n属于你的“刚刚好”，也一定在某个地方等着你。"
+}

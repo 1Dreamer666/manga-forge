@@ -1,0 +1,851 @@
+{
+  "work_id": "shell_swap",
+  "title_jp": "ぴったりの いえ",
+  "title_zh": "刚刚好的家",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "tide_pool",
+      "page_role": "hook",
+      "page_turn": "トコは ぴったりの いえを さがしに でかけました。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Toco"
+          ],
+          "location": "tide_pool",
+          "action": "Wide low-angle view of a sunny tide pool, one single scene: at the left-center Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, stands on a golden sand patch in front of a round grey-green rock, wearing a too-small sunflower-yellow and ivory striped spiral shell perched high and crooked on his back with his tail tip and one claw poking out; around him clusters of pink and magenta sea anemones like torn-paper flowers, scattered little shells and curling turquoise paper waves with cream torn foam; behind, the calm morning sea and a pale warm cream sky; exactly one hermit crab (only Toco), no other creatures.",
+          "background": "A sunny shallow tide pool at the edge of the sea: clear turquoise torn-paper water, golden saffron sand, rounded grey-green and lavender rocks, clusters of pink and magenta sea anemones like torn-paper flowers, waving green seaweed ribbons, scattered little shells, bright morning light.",
+          "emotion": "cheerful",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ちいさな いそべの たまりに、やどかりの トコが すんでいました。",
+              "text_zh": "海边小小的潮池里，住着一只寄居蟹，名叫托科。",
+              "pos": [
+                0.5,
+                0.07
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright golden morning sun from the upper left, warm highlights on the sand, cool turquoise shadows in the paper waves.",
+          "composition": "Toco on the sand patch at the left-center in front of the round rock, anemones and shells along the lower edge, turquoise pool and pale sky across the right half.",
+          "negative": "extra hermit crabs, second hermit crab, extra claws on Toco, oversized shell, giant shell, fish, octopus, people, text"
+        },
+        {
+          "id": "p01_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Toco"
+          ],
+          "location": "tide_pool",
+          "action": "Medium eye-level view beside a round grey-green rock: Toco the coral-orange hermit crab backs up and squirms to tuck himself deeper into his too-small sunflower-yellow and ivory striped spiral shell, big round eyes squeezed shut with effort, coral-red claws tugging at the tight shell rim, his tail tip poking out at the back; a pink sea anemone beside the rock bends as if giggling, a few pearly bubbles rising; exactly one hermit crab (only Toco).",
+          "background": "A round grey-green tide-pool rock, pink and magenta torn-paper sea anemones, waving green seaweed, turquoise water and golden sand.",
+          "emotion": "squeezed",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "うーん、せまいよぉ。",
+              "text_zh": "唔——好挤呀。",
+              "pos": [
+                0.3,
+                0.16
+              ],
+              "size": 0.8,
+              "tail": [
+                0.48,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Soft warm morning light from the left, bright torn-paper highlights on the shell rim.",
+          "composition": "Toco at the centre-left facing right, tight yellow shell on his back, pink anemone at the right edge, bubbles drifting up at the top right.",
+          "negative": "extra hermit crabs, second hermit crab, fish, octopus, people, text, readable letters"
+        },
+        {
+          "id": "p01_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Toco"
+          ],
+          "location": "tide_pool",
+          "action": "Close-up of Toco peeking out of the round opening of his too-small sunflower-yellow and ivory striped spiral shell: big round dark eyes on short stalks looking up hopefully, cream face, one coral-red claw tucked under his chin, the crooked shell rim sitting tight around his belly, his tail tip still poking out behind; soft turquoise paper water, pink anemone arms and golden sand behind.",
+          "background": "Soft turquoise torn-paper water, curling pink anemone arms, golden sand and cream paper sky.",
+          "emotion": "hopeful",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "いえが もう ちいさくて、おしりも はさみも はいりません。",
+              "text_zh": "壳已经太小了，尾巴和钳子都塞不进去。",
+              "pos": [
+                0.24,
+                0.15
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Gentle morning light from above left, cream rim light on the yellow shell opening.",
+          "composition": "Toco's face and shell opening large at the lower center-right, tail tip at the lower left, negative space of soft water and anemone at the upper left.",
+          "negative": "extra hermit crabs, second hermit crab, extra eyes, three eyes, human face, fish, people, text"
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "high",
+          "characters": [
+            "Toco"
+          ],
+          "location": "tide_pool",
+          "action": "Medium view from behind and slightly above: Toco marches off along the edge of the tide pool toward the right, his too-small sunflower-yellow and ivory striped shell rocking on his back, tail tip and one coral-red claw poking out, leaving a trail of tiny round footprints in the golden sand; ahead the pool opens onto the sunny sandy sea floor scattered with tiny shells; pink anemones and grey-green rocks at the left edge; exactly one hermit crab (only Toco).",
+          "background": "Golden sand path along the tide-pool edge, pink anemone clusters and grey-green rocks at the left, turquoise pool water opening toward a bright sandy sea floor at the right.",
+          "emotion": "determined",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "もっと ぴったりの いえ、みつけてくるね。",
+              "text_zh": "我去找一个更合身的家。",
+              "pos": [
+                0.3,
+                0.15
+              ],
+              "size": 0.8,
+              "tail": [
+                0.3,
+                0.15
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm morning sun from the upper right, small crisp paper shadows under Toco's footprints.",
+          "composition": "Toco walking right at the centre-left, footprints trailing to the lower left, open turquoise and sandy path leading toward the upper right.",
+          "negative": "extra hermit crabs, second hermit crab, fish, octopus, people, text, shelf, shop"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_left_3",
+      "scene": "sandy_bottom",
+      "page_role": "action",
+      "page_turn": "その おおきな まきがいの なかから、ちいさな こえが きこえました。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Toco"
+          ],
+          "location": "sandy_bottom",
+          "action": "Wide eye-level view of the sandy sea floor scattered with empty shells, one single scene: clear turquoise water with pale torn-paper sunbeams slanting down onto rippled saffron-gold sand, coral clumps in coral-orange, rose and violet, tufts of green sea grass; small Toco the coral-orange hermit crab, wearing his too-small sunflower-yellow and ivory striped spiral shell, walks at the lower left among many empty shells of different shapes – a flat fan-shaped pink scallop shell at the centre, tiny spiral shells, and a huge rose-pink and cream banded spiral shell resting at the far right; exactly one hermit crab (only Toco), no other creatures.",
+          "background": "Rippled saffron-gold sand, clear turquoise water with pale torn-paper sunbeams slanting down, coral clumps in coral-orange, rose and violet, tufts of green sea grass, scattered empty shells and pebbles.",
+          "emotion": "curious",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "うみの そこには、いろんな いえが おちていました。",
+              "text_zh": "海底落着各种各样的“房子”。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Pale sunbeams slanting from the upper left, bright turquoise water, warm saffron sand.",
+          "composition": "Toco small at the lower left, the flat pink scallop shell at the centre, tiny shells around, the huge rose-pink spiral shell at the far right, coral and sea grass framing the upper corners.",
+          "negative": "extra hermit crabs, second hermit crab, Pico, crab inside any shell, fish, octopus, people, text"
+        },
+        {
+          "id": "p02_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Toco"
+          ],
+          "location": "sandy_bottom",
+          "action": "Medium view on the sand: Toco scrambles onto a flat fan-shaped pink scallop shell and tries to tuck his coral-orange body under it, but the smooth shell tilts and he slides off headfirst across the rippled sand, coral-red claws flailing, big round eyes wide, his too-small sunflower-yellow and ivory striped shell still wobbling on his back; a puff of golden sand and torn-paper motion curls around him; the scallop shell at the right; exactly one hermit crab (only Toco).",
+          "background": "Rippled saffron-gold sand, pale sunbeams, a few coral sprigs and pebbles.",
+          "emotion": "startled",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あっ、つるつる すべるー！",
+              "text_zh": "啊，滑溜溜的——！",
+              "pos": [
+                0.28,
+                0.15
+              ],
+              "size": 0.8,
+              "tail": [
+                0.45,
+                0.32
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright sunbeams from the upper left, soft paper shadows under the sliding crab.",
+          "composition": "Toco sliding headfirst toward the lower left, the flat pink scallop shell upended at the right, sand puff and motion curls trailing behind toward the upper right.",
+          "negative": "extra hermit crabs, second hermit crab, fish, octopus, people, text, boat"
+        },
+        {
+          "id": "p02_03",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Toco"
+          ],
+          "location": "sandy_bottom",
+          "action": "Close-up: Toco plants both coral-red claws against the rim of a huge rose-pink and cream banded spiral shell and pushes with all his might, feet dug into the sand, big round eyes squeezed shut, cheeks puffed, little sweat drops flying; the giant shell does not move an inch; his own too-small sunflower-yellow and ivory shell wobbles on his back; exactly one hermit crab (only Toco), and the giant shell is closed and dark inside with no other crab visible.",
+          "background": "Saffron-gold sand, coral sprigs, pale sunbeams and drifting bubbles.",
+          "emotion": "straining",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "うんしょ、うんしょ… うごかない！",
+              "text_zh": "嘿咻、嘿咻……动也不动！",
+              "pos": [
+                0.3,
+                0.15
+              ],
+              "size": 0.78,
+              "tail": [
+                0.44,
+                0.33
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Strong sunbeam from the upper left, crisp paper shadow in the sand where Toco's feet dig in.",
+          "composition": "Toco small at the lower left pushing toward the right, the huge rose-pink spiral shell filling the right half, sweat drops flying above Toco.",
+          "negative": "extra hermit crabs, second hermit crab, crab inside the giant shell, eyes in shell opening, Pico, fish, people, text"
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Toco"
+          ],
+          "location": "sandy_bottom",
+          "action": "Tall low-angle view on the sandy sea floor: the huge rose-pink and cream banded spiral shell sits at the centre-right on the sand like a big round hill, its dark opening facing the lower left; at the lower left Toco, small in his too-small sunflower-yellow and ivory striped shell, leans against it pushing with both coral-red claws, feet slipping; a few tiny cream sound curls and sparkles drift out of the shell opening; coral clumps, sea grass and bubbles around; exactly one hermit crab (only Toco), the shell opening dark with no other crab visible.",
+          "background": "Rippled saffron-gold sand, tall coral branches in coral-orange and violet, tufts of green sea grass, pale torn-paper sunbeams and drifting bubbles.",
+          "emotion": "curious",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "よいしょ、よいしょ…。",
+              "text_zh": "嘿哟、嘿哟……",
+              "pos": [
+                0.8,
+                0.655
+              ],
+              "size": 0.78,
+              "tail": [
+                0.39,
+                0.725
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Soft sunbeams from the upper left, warm highlight on the rose-pink shell whorls, tiny glow of the sound curls at the shell opening.",
+          "composition": "Toco small at the lower left pushing right, the giant rose-pink spiral shell filling the centre-right and upper right, the dark shell opening at the lower center-right, bubbles and coral at the top left.",
+          "negative": "extra hermit crabs, second hermit crab, crab inside the giant shell, eyes in shell opening, Pico visible, fish, octopus, people, text"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_right_3",
+      "scene": "sandy_bottom",
+      "page_role": "escalate",
+      "page_turn": "その ことばに、ピコの めが ぱっと かがやきました。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Toco",
+            "Pico"
+          ],
+          "location": "sandy_bottom",
+          "action": "Tall low-angle view on the sandy sea floor: the huge rose-pink and cream banded spiral shell lies tilted on the sand at the centre-right, its big dark round opening facing left; peeking out of the huge opening is Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, much smaller than the shell, gripping the rim; at the lower left stands Toco, a small coral-orange hermit crab in his too-small sunflower-yellow and ivory striped shell, one coral-red claw raised, big round eyes wide with surprise; coral clumps, sea grass and drifting bubbles around; exactly two hermit crabs (only Toco and Pico).",
+          "background": "Saffron-gold sand, coral clumps in coral-orange and violet, green sea grass, pale torn-paper sunbeams and drifting pearly bubbles.",
+          "emotion": "surprised",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おおきな いえの なかには、ちいさな やどかりの ピコが いました。",
+              "text_zh": "大大的壳里，住着一只小小的寄居蟹——皮可。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.78,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Pale sunbeams from the upper left, soft glow around the huge shell opening.",
+          "composition": "Pico tiny inside the huge shell opening at the centre-right, the giant rose-pink shell filling the upper right, Toco small at the lower left looking up at Pico, bubbles rising at the upper left.",
+          "negative": "extra hermit crabs, third hermit crab, Toco sitting inside a shell, Pico in a small shell, fish, octopus, people, text"
+        },
+        {
+          "id": "p03_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Pico"
+          ],
+          "location": "sandy_bottom",
+          "action": "Close-up of Pico, the tiny lavender-pink hermit crab, peeking sadly out of the huge dark round opening of the big rose-pink and cream banded spiral shell: two small cream claws resting on the rim, short eye stalks drooping, round dark eyes glossy with one tiny tear, small mouth turned down; the thick shell wall curves around Pico like a big cave; sand and coral softly behind; exactly one hermit crab (only Pico).",
+          "background": "The dark cave-like round opening and thick rose-pink and cream banded rim of the giant spiral shell, soft saffron sand and coral beyond.",
+          "emotion": "worried",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "この いえ、おおきすぎて あるけないの。",
+              "text_zh": "这个家太大了，我走不动。",
+              "pos": [
+                0.3,
+                0.15
+              ],
+              "size": 0.8,
+              "tail": [
+                0.42,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Gentle sunbeam from the left lighting Pico's face, deep soft shadow inside the shell opening.",
+          "composition": "Pico's tiny face and claws at the centre-right inside the huge shell opening, the curving rose-pink shell rim framing the right and top, dark interior at the lower right.",
+          "negative": "extra hermit crabs, second hermit crab, Toco, extra eyes, three eyes, human face, fish, people, text"
+        },
+        {
+          "id": "p03_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Toco"
+          ],
+          "location": "sandy_bottom",
+          "action": "Close-up of Toco, the coral-orange hermit crab, with his too-small sunflower-yellow and ivory striped spiral shell riding high and crooked on his back: he points one big coral-red claw at his own tight shell rim, big round dark eyes soft and sympathetic, small mouth open; soft saffron sand, coral sprigs and bubbles behind; exactly one hermit crab (only Toco).",
+          "background": "Soft saffron-gold sand, coral sprigs in coral-orange and violet, drifting bubbles and pale sunbeams.",
+          "emotion": "sympathetic",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ぼくの いえは、ちいさすぎて はいれないの。",
+              "text_zh": "我的家又太小了，塞不进去。",
+              "pos": [
+                0.3,
+                0.15
+              ],
+              "size": 0.8,
+              "tail": [
+                0.44,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm sunbeam from the right on Toco's face, clean paper shadow under the crooked yellow shell.",
+          "composition": "Toco's face and shell opening large at the centre-right facing left, one coral-red claw pointing at the tight yellow shell rim at the left, bubbles at the upper left.",
+          "negative": "extra hermit crabs, second hermit crab, Pico, extra eyes, three eyes, human face, fish, people, text"
+        },
+        {
+          "id": "p03_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Toco",
+            "Pico"
+          ],
+          "location": "sandy_bottom",
+          "action": "Medium view on the sand: Toco (coral-orange, in his too-small sunflower-yellow and ivory striped shell) and Pico (tiny lavender-pink, in the huge rose-pink and cream banded spiral shell) sit side by side facing each other between their shells, the small yellow shell on Toco's left side and the huge rose-pink shell looming behind Pico at the right; Toco raises one coral-red claw with a bright idea, big round eyes shining, a little torn-paper sparkle above his head; Pico looks up hopefully with small cream claws clasped; exactly two hermit crabs (only Toco and Pico).",
+          "background": "Rippled saffron-gold sand, coral clumps and sea grass, pale sunbeams and floating bubbles.",
+          "emotion": "hopeful",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ねえ、いえ、とりかえっこ しない？",
+              "text_zh": "喂，我们把家换一换好不好？",
+              "pos": [
+                0.3,
+                0.14
+              ],
+              "size": 0.8,
+              "tail": [
+                0.42,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm sunbeams from the upper left, tiny sparkle of light above Toco's raised claw.",
+          "composition": "Toco at the left facing right with one claw raised, Pico at the right in front of the giant rose shell, the two shells framing them at left and right, sparkle above Toco.",
+          "negative": "extra hermit crabs, third hermit crab, extra claws, fish, octopus, people, text"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_left_3",
+      "scene": "sandy_bottom",
+      "page_role": "quiet",
+      "page_turn": "ふたりは いえを とりかえて、ごきげんで かけだしました。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Toco"
+          ],
+          "location": "sandy_bottom",
+          "action": "Medium view on the sand: Toco, the coral-orange hermit crab, backs into the huge dark opening of the rose-pink and cream banded spiral shell, gripping the rim with both coral-red claws, big round eyes squeezed with effort, his old too-small sunflower-yellow and ivory striped shell lying empty beside him at the lower left; a few bubbles and little torn-paper effort curls around; exactly one hermit crab (only Toco), the old yellow shell empty.",
+          "background": "Rippled saffron-gold sand, coral sprigs and sea grass, pale sunbeams and drifting bubbles.",
+          "emotion": "trying",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "よいしょ、よいしょ…。",
+              "text_zh": "嘿哟、嘿哟……",
+              "pos": [
+                0.3,
+                0.16
+              ],
+              "size": 0.8,
+              "tail": [
+                0.3,
+                0.16
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Soft sunbeams from the left, warm highlight on the rose-pink shell rim.",
+          "composition": "Toco half inside the big rose-pink shell opening at the centre-right, the empty small yellow shell at the lower left, bubbles rising at the upper left.",
+          "negative": "extra hermit crabs, second hermit crab, Pico, crab inside the small yellow shell, fish, people, text",
+          "appearance_override": {
+            "Toco": "Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, backing into a big rose-pink and cream banded spiral shell"
+          }
+        },
+        {
+          "id": "p04_02",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Pico"
+          ],
+          "location": "sandy_bottom",
+          "action": "Close-up of Pico, the tiny lavender-pink hermit crab, now tucked snugly inside the small sunflower-yellow and ivory striped spiral shell: Pico's round face and two small cream claws peek out of the opening with a delighted open-mouth smile, round eyes sparkling, the little shell sitting perfectly on Pico's back; the edge of the big empty rose-pink shell at the far right; golden sand, coral and bubbles around; exactly one hermit crab (only Pico).",
+          "background": "Warm golden sand, coral sprigs and soft turquoise water, drifting bubbles.",
+          "emotion": "delight",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あっ、ぴったり！",
+              "text_zh": "啊，刚刚好！",
+              "pos": [
+                0.3,
+                0.16
+              ],
+              "size": 0.82,
+              "tail": [
+                0.44,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright warm sunbeam from above, sparkling paper highlights on the snug yellow shell.",
+          "composition": "Pico's happy face and tiny yellow shell at the centre-left, the big rose-pink shell edge at the far right, bubbles and sparkles at the upper right.",
+          "negative": "extra hermit crabs, second hermit crab, Toco, oversized yellow shell, huge yellow shell, fish, people, text",
+          "appearance_override": {
+            "Pico": "Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, now wearing a snug sunflower-yellow and ivory striped spiral shell"
+          }
+        },
+        {
+          "id": "p04_03",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Toco"
+          ],
+          "location": "sandy_bottom",
+          "action": "Close-up of Toco, the coral-orange hermit crab, now wearing the big rose-pink and cream banded spiral shell: Toco pops his head and both coral-red claws out of the wide roomy opening with a huge happy grin, big round eyes shining, the big shell sitting comfortably on his back; a small pink sea anemone and sea grass beside him, bubbles rising; exactly one hermit crab (only Toco).",
+          "background": "Warm golden sand, a small pink sea anemone and sea grass, soft turquoise water and bubbles.",
+          "emotion": "amazed joy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "わあ、ひろい！",
+              "text_zh": "哇，好宽敞！",
+              "pos": [
+                0.3,
+                0.16
+              ],
+              "size": 0.82,
+              "tail": [
+                0.46,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright warm sunbeam from the left, cheerful highlights on the rose-pink shell whorls.",
+          "composition": "Toco popping out of the big rose-pink shell opening at the centre-right, both claws raised wide, bubbles and sparkles at the upper left.",
+          "negative": "extra hermit crabs, second hermit crab, Pico, tiny rose shell, small rose shell, fish, people, text",
+          "appearance_override": {
+            "Toco": "Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, now wearing a roomy rose-pink and cream banded spiral shell"
+          }
+        },
+        {
+          "id": "p04_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Toco",
+            "Pico"
+          ],
+          "location": "sandy_bottom",
+          "action": "Tall view on the sandy sea floor: Toco (coral-orange, now wearing the big rose-pink and cream banded spiral shell) and Pico (tiny lavender-pink, now wearing the small sunflower-yellow and ivory striped spiral shell) stand face to face on a little hill of golden sand at the centre, both smiling happily, their new shells fitting perfectly; soft torn-paper sunbeams slant down from above, coral clumps, sea grass, pink anemones and drifting bubbles around them; exactly two hermit crabs (only Toco and Pico).",
+          "background": "Rippled saffron-gold sand rising to a small hill, coral clumps in coral-orange and violet, green sea grass, pink sea anemones, pale sunbeams and pearly bubbles.",
+          "emotion": "content",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "トコには おおきな いえ、ピコには ちいさな いえ。ふたりとも、ぴったりです。",
+              "text_zh": "托科住进了大壳，皮可住进了小壳。两个人都刚刚好。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.78,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm sunbeams from the upper centre, gentle glow on both swapped shells, calm soft water above.",
+          "composition": "Toco with the big rose shell at the left-center facing right, Pico with the small yellow shell at the right-center facing left, both on the sand hill in the middle, sunbeams and bubbles filling the tall upper space, coral and anemones at the bottom corners.",
+          "negative": "extra hermit crabs, third hermit crab, Toco in a small yellow shell, Pico in a big rose shell, fish, octopus, people, text",
+          "appearance_override": {
+            "Toco": "Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, now wearing a roomy rose-pink and cream banded spiral shell",
+            "Pico": "Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, now wearing a snug sunflower-yellow and ivory striped spiral shell"
+          }
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "sandy_bottom",
+      "page_role": "climax",
+      "page_turn": "ゆうがたの いそべに、ふたりの わらいごえが ひびきました。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Toco",
+            "Pico"
+          ],
+          "location": "sandy_bottom",
+          "action": "Wide exuberant low-angle view of the sandy sea floor bursting with torn-paper waves of turquoise, deep teal and cream, one single scene: at the left-center Toco, the coral-orange hermit crab wearing his new big rose-pink and cream banded spiral shell, bounds forward along the sand in a happy leap; racing ahead of him at the right, tiny lavender-pink Pico in the snug sunflower-yellow and ivory striped shell zips forward with a joyful bounce; swirling torn-paper current ribbons, coral arches in coral-orange and rose, sea grass, pink anemones and dozens of pearly bubbles sweep from left to right; bright sunbeams slant down from above; exactly two hermit crabs (only Toco and Pico).",
+          "background": "Rippled saffron-gold sand, clear turquoise water with pale torn-paper sunbeams slanting down, coral clumps in coral-orange, rose and violet, tufts of green sea grass, scattered empty shells and pebbles.",
+          "emotion": "joyous",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ふたりは いえを とりかえて、ごきげんで かけだしました。",
+              "text_zh": "两人换了壳，高高兴兴地跑了起来。",
+              "pos": [
+                0.5,
+                0.07
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright golden sunbeams from the upper left, sparkling torn-paper highlights along the sweeping current.",
+          "composition": "Toco leaping forward at the left-center in his big rose shell, Pico zipping ahead at the right in her small yellow shell, swirling turquoise and cream paper currents sweeping left to right across the foreground, bubbles arcing overhead.",
+          "negative": "extra hermit crabs, third hermit crab, Toco in a small yellow shell, Pico in a big rose shell, fish, octopus, people, text",
+          "appearance_override": {
+            "Toco": "Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, now wearing a roomy rose-pink and cream banded spiral shell",
+            "Pico": "Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, now wearing a snug sunflower-yellow and ivory striped spiral shell"
+          }
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Pico"
+          ],
+          "location": "sandy_bottom",
+          "action": "Close-up of tiny lavender-pink Pico racing toward the left at top speed, snug in the small sunflower-yellow and ivory striped spiral shell, round dark eyes shining with joy, small mouth open in a happy laugh, two cream claws pumping, little torn-paper speed lines and bubbles streaming behind toward the right; golden sand and coral sweeping past; exactly one hermit crab (only Pico).",
+          "background": "Golden saffron sand streaking past, coral tips, turquoise torn-paper speed ribbons and pearly bubbles.",
+          "emotion": "thrilled",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "はやい、はやい！ あしが すすむよ！",
+              "text_zh": "好快、好快！脚能跑起来啦！",
+              "pos": [
+                0.42,
+                0.25
+              ],
+              "size": 0.78,
+              "tail": [
+                0.435,
+                0.56
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright sunlit glow from the left, playful paper speed streaks behind.",
+          "composition": "Pico dashing toward the lower left at the centre-right, yellow shell bright, speed lines and bubbles trailing to the upper right.",
+          "negative": "extra hermit crabs, second hermit crab, Toco, big yellow shell, fish, people, text",
+          "appearance_override": {
+            "Pico": "Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, now wearing a snug sunflower-yellow and ivory striped spiral shell"
+          }
+        },
+        {
+          "id": "p05_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Toco"
+          ],
+          "location": "sandy_bottom",
+          "action": "Medium view on the sand: Toco the coral-orange hermit crab twirls around in his big roomy rose-pink and cream banded spiral shell, both coral-red claws stretched out wide, big round eyes closed in bliss, huge grin, little torn-paper swirls and sparkles circling him; coral clumps, sea grass and bubbles behind; exactly one hermit crab (only Toco).",
+          "background": "Rippled saffron-gold sand, coral clumps in coral-orange and violet, sea grass, turquoise torn-paper swirls and bubbles.",
+          "emotion": "blissful",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ひろい、ひろい！ おなかが ゆったり！",
+              "text_zh": "好宽、好宽！肚子舒舒服服！",
+              "pos": [
+                0.3,
+                0.15
+              ],
+              "size": 0.78,
+              "tail": [
+                0.45,
+                0.33
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm golden light from the upper right, joyful sparkles around the big rose shell.",
+          "composition": "Toco spinning in the centre in the big rose-pink shell, claws out wide, paper swirls and sparkles circling, bubbles rising at the upper left.",
+          "negative": "extra hermit crabs, second hermit crab, Pico, small yellow shell, fish, people, text",
+          "appearance_override": {
+            "Toco": "Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, now wearing a roomy rose-pink and cream banded spiral shell"
+          }
+        },
+        {
+          "id": "p05_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Toco",
+            "Pico"
+          ],
+          "location": "sandy_bottom",
+          "action": "Medium view on top of a low coral-covered rock: Toco (coral-orange, big rose-pink and cream banded shell) and Pico (tiny lavender-pink, small sunflower-yellow and ivory striped shell) dance side by side, claws raised, eyes bright, bubbles and little torn-paper sparkles floating around them; pink anemones wave at the base of the rock, turquoise torn-paper waves curl behind, warm late-afternoon light beginning to turn golden; exactly two hermit crabs (only Toco and Pico).",
+          "background": "A low rock covered in pink sea anemones and sea grass, curling turquoise torn-paper waves, coral sprigs, warm golden light spilling from the right.",
+          "emotion": "celebrating",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "やっと、ふたりとも じぶんの いえを みつけたのです。",
+              "text_zh": "终于，两个人都找到了属于自己的家。",
+              "pos": [
+                0.5,
+                0.09
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm late-afternoon golden light from the right, bright bubbles glowing around the dancers.",
+          "composition": "Toco with the big rose shell at the left-center, Pico with the small yellow shell at the right, dancing on the rock top, anemones at the bottom, waves curling behind.",
+          "negative": "extra hermit crabs, third hermit crab, Toco in a small yellow shell, Pico in a big rose shell, fish, people, text",
+          "appearance_override": {
+            "Toco": "Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, now wearing a roomy rose-pink and cream banded spiral shell",
+            "Pico": "Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, now wearing a snug sunflower-yellow and ivory striped spiral shell"
+          }
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "sunset_pool",
+      "page_role": "afterglow",
+      "page_turn": "つぎの あさも、ふたりは なかよく いっしょです。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Toco",
+            "Pico"
+          ],
+          "location": "sunset_pool",
+          "action": "Wide eye-level view of the tide pool at sunset, one single scene: glowing orange, rose-gold and cream torn-paper sky above a calm lavender-turquoise sea, rounded rocks silhouetted warm, pink sea anemones glowing along the edges; on a flat warm rock at the centre-left sits Toco (coral-orange hermit crab in his big rose-pink and cream banded spiral shell), and on a rock just beside him at the lower right sits tiny Pico (lavender-pink, in the snug sunflower-yellow and ivory striped spiral shell), both looking out at the sunset; golden paper-cut reflections ripple on the water, a few early cream stars twinkle above; exactly two hermit crabs (only Toco and Pico).",
+          "background": "Glowing orange and rose-gold torn-paper sky above a calm lavender-turquoise sea, rounded rocks silhouetted warm, pink sea anemones glowing, golden paper-cut reflections rippling on the water, a few early cream stars.",
+          "emotion": "peaceful",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゆうがた、ながい いちにちが おわりました。",
+              "text_zh": "傍晚，漫长的一天结束了。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Glowing orange-rose sunset from the right horizon, lavender reflections on the water, cream stars in the dusk sky.",
+          "composition": "Toco with the big rose shell on the flat rock at the centre-left, Pico with the small yellow shell on a lower rock at the lower right, wide sunset sky and sea filling the upper two-thirds, glowing anemones at the bottom corners.",
+          "negative": "extra hermit crabs, third hermit crab, Toco in a small yellow shell, Pico in a big rose shell, fish, octopus, people, text, daytime sun",
+          "appearance_override": {
+            "Toco": "Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, now wearing a roomy rose-pink and cream banded spiral shell",
+            "Pico": "Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, now wearing a snug sunflower-yellow and ivory striped spiral shell"
+          }
+        },
+        {
+          "id": "p06_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Toco"
+          ],
+          "location": "sunset_pool",
+          "action": "Close-up of Toco, the coral-orange hermit crab, cosily tucked in his big rose-pink and cream banded spiral shell on the warm rock: only his round face, sleepy contented eyes and the tips of his coral-red claws show at the opening, a tiny yawn; warm orange sunset light on the shell whorls, lavender water and a glowing pink anemone softly behind; exactly one hermit crab (only Toco).",
+          "background": "Soft lavender-turquoise sunset water, glowing pink sea anemone arms, warm golden reflections.",
+          "emotion": "sleepy content",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "いい いちにちだったな。",
+              "text_zh": "今天真是好日子。",
+              "pos": [
+                0.3,
+                0.16
+              ],
+              "size": 0.82,
+              "tail": [
+                0.3,
+                0.16
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm orange-rose sunset light from the right rimming the rose shell, soft lavender shadows.",
+          "composition": "Toco's sleepy face at the centre-right inside the big rose shell opening, the shell whorls filling the right, sunset water and anemone at the upper left.",
+          "negative": "extra hermit crabs, second hermit crab, Pico, small yellow shell, wide open eyes, fish, people, text",
+          "appearance_override": {
+            "Toco": "Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, now wearing a roomy rose-pink and cream banded spiral shell"
+          }
+        },
+        {
+          "id": "p06_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Pico"
+          ],
+          "location": "sunset_pool",
+          "action": "Close-up of tiny lavender-pink Pico, snug in the small sunflower-yellow and ivory striped spiral shell, nestled beside the big rose-pink shell whose curved edge shows at the left: round sleepy eyes half closed, two small cream claws folded under the chin, a tiny happy smile; warm orange sunset glow, glowing pink anemone and lavender water behind; exactly one hermit crab (only Pico).",
+          "background": "Lavender-turquoise sunset water, glowing pink anemone, the curved rose-pink edge of Toco's shell at the far left.",
+          "emotion": "sleepy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "おやすみ、トコ。",
+              "text_zh": "晚安，托科。",
+              "pos": [
+                0.3,
+                0.16
+              ],
+              "size": 0.84,
+              "tail": [
+                0.42,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Soft warm orange sunset glow from the right on Pico's face, gentle lavender shadows.",
+          "composition": "Pico's sleepy face and tiny yellow shell at the centre-left, the rose-pink shell edge at the far left, glowing water and anemone at the right.",
+          "negative": "extra hermit crabs, second hermit crab, Toco, big yellow shell, wide open eyes, fish, people, text",
+          "appearance_override": {
+            "Pico": "Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, now wearing a snug sunflower-yellow and ivory striped spiral shell"
+          }
+        },
+        {
+          "id": "p06_04",
+          "shot": "medium",
+          "angle": "high",
+          "characters": [
+            "Toco",
+            "Pico"
+          ],
+          "location": "sunset_pool",
+          "action": "Tall view on the warm flat rock at sunset's end: Toco (coral-orange, in the big rose-pink and cream banded spiral shell) and Pico (tiny lavender-pink, in the small sunflower-yellow and ivory striped spiral shell) are both fast asleep side by side, eyes closed, heads and claws tucked snugly into their shells, the two shells touching; big glowing pink sea anemones, sea grass, a few pearly bubbles and golden sunset ripples around them; the first cream stars in a deep rose-violet sky above; exactly two hermit crabs (only Toco and Pico).",
+          "background": "Glowing orange and rose-gold torn-paper sky above a calm lavender-turquoise sea, rounded rocks silhouetted warm, pink sea anemones glowing, golden paper-cut reflections rippling on the water, a few early cream stars.",
+          "emotion": "peaceful",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "じぶんに せますぎる いえも、だれかに とっては ぴったりの いえ。",
+              "text_zh": "自己嫌小的家，也许正好是别人的刚刚好。",
+              "pos": [
+                0.27,
+                0.13
+              ],
+              "size": 0.78,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm orange lantern-like glow from the sunset horizon fading to deep rose-violet above, soft highlights on the two touching shells.",
+          "composition": "Toco asleep in the big rose shell at the lower left and Pico asleep in the small yellow shell tucked against it at the lower right, both with eyes closed on the flat rock among glowing pink anemones; sunset water at the bottom edge, big rose-violet sky and early stars filling the tall upper half.",
+          "negative": "extra hermit crabs, third hermit crab, Toco in a small yellow shell, Pico in a big rose shell, open eyes, awake, wide eyes, looking at viewer, alert pose, fish, octopus, people, text",
+          "appearance_override": {
+            "Toco": "Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, now wearing a roomy rose-pink and cream banded spiral shell",
+            "Pico": "Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, now wearing a snug sunflower-yellow and ivory striped spiral shell"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "characters": {
+    "Toco": {
+      "name": "Toco",
+      "name_jp": "トコ",
+      "name_zh": "托科",
+      "species": "hermit crab",
+      "species_label": "hermit crab",
+      "appearance": "Toco, a small bright coral-orange hermit crab with a cream belly, two big round dark eyes on short stalks and a large coral-red front claw, wearing a too-small sunflower-yellow and ivory striped spiral shell perched high and crooked on his back",
+      "personality": "curious, cheerful and a little stubborn; his shell has grown too tight",
+      "sheet_prompt": "",
+      "anchor_prompts": []
+    },
+    "Pico": {
+      "name": "Pico",
+      "name_jp": "ピコ",
+      "name_zh": "皮可",
+      "species": "hermit crab",
+      "species_label": "hermit crab",
+      "appearance": "Pico, a tiny lavender-pink hermit crab with two small cream claws, short eye stalks and round shy dark eyes, much smaller than Toco, peeking out of a big rose-pink and cream banded spiral shell that is far too big",
+      "personality": "shy, gentle and determined; dragging a shell much too big for her",
+      "sheet_prompt": "",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "tide_pool": {
+      "description": "A sunny shallow tide pool at the edge of the sea: clear turquoise water, golden saffron sand, rounded grey-green and lavender rocks, clusters of pink and magenta sea anemones like torn-paper flowers, waving green seaweed ribbons, scattered little shells, bright morning light",
+      "prompt": ""
+    },
+    "sandy_bottom": {
+      "description": "The sandy sea floor just beyond the tide pool: rippled saffron-gold sand, clear turquoise water with pale torn-paper sunbeams slanting down, coral clumps in coral-orange, rose and violet, tufts of green sea grass, scattered empty shells and pebbles",
+      "prompt": ""
+    },
+    "sunset_pool": {
+      "description": "The tide pool at sunset: glowing orange and rose-gold sky above a calm lavender-turquoise sea, rounded rocks silhouetted warm, pink sea anemones glowing, golden reflections rippling on the water, a few early cream stars",
+      "prompt": ""
+    }
+  }
+}
