@@ -1,0 +1,808 @@
+{
+  "work_id": "donkey_song",
+  "title_jp": "ろばの うた",
+  "title_zh": "驴子的歌",
+  "kind": "oneshot",
+  "pages": [
+    {
+      "page": 1,
+      "layout": "t4_bleed_hero",
+      "scene": "hill_village",
+      "page_role": "hook",
+      "page_turn": "ところが、ゆうがた、やまに おおきな きりが わいてきた。",
+      "panels": [
+        {
+          "id": "p01_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nello",
+            "Mil"
+          ],
+          "location": "hill_village",
+          "action": "Wide low-angle view of a small hillside village square in warm ochre morning light, one single scene: Nello, a sturdy grey-brown donkey with long floppy ears, stands beside the round stone well at the left-center, his head turned in profile toward the right, jaw dropped, mouth stretched WIDE OPEN in a big bray with a pink tongue showing, eyes bright and crinkled with joy, chest puffed out like a singer; big concentric wavy woven bands of golden, cream and dusty-rose light pour from his open mouth and sweep across the square toward the right; beside him the small white kid goat Mil sits on her haunches on the cobbles at the lower left, ears perked, mouth open in a happy smile, looking up at him; timber-and-stone houses with tiled roofs and a bakery with round loaves in its window frame the square, a cobbled lane winds up to a flowered green hill beyond; exactly one grey-brown donkey and one white kid goat, no people.",
+          "background": "Cobbled village square with a round stone well, a bakery doorway with a warm arched oven and round loaves on the sill, window boxes of daisies, timber-and-stone houses with tiled roofs, a cobbled lane winding up to a flowered green hill. Millefleurs flowers and daisies frame the lower corners; woven stitch texture throughout.",
+          "emotion": "joyful",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "やまの ふもとの ちいさな まち。うたの だいすきな ろば、ネッロが いました。",
+              "text_zh": "山脚下的小镇上，住着一头爱唱歌的驴子——内洛。",
+              "pos": [
+                0.5,
+                0.07
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm ochre morning sun from the upper right, long soft shadows across the cobbles, golden glow on the woven sound-bands.",
+          "composition": "Nello on the well rim at the left-center singing toward the right, golden sound-bands crossing the right half, Mil seated beside him at the lower left, bakery and houses behind, hill rising at the far right.",
+          "negative": "extra donkeys, second donkey, extra goats, second goat, people, villagers, crowd, hats on animals"
+        },
+        {
+          "id": "p01_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rosa",
+            "Pia",
+            "Tino"
+          ],
+          "location": "hill_village",
+          "action": "Medium eye-level view outside the village bakery, all three villagers caught mid-reaction to a huge golden voice arriving from the left: bright golden and dusty-rose woven sound-bands sweep in from the left edge at the height of their heads. At the centre Pia, a girl with two dark braids and a mustard-yellow hooded cape, hunches her shoulders up and CLAMPS BOTH PALMS HARD OVER HER EARS, eyes squeezed shut, mouth open in a laughing wince, her braids flying; at the right Tino, a small boy in a moss-green knitted cap and red scarf, presses BOTH HANDS FLAT OVER HIS OWN EARS, eyes shut tight, one foot lifted; behind the bread counter at the far left Rosa, a round rosy-cheeked baker with silver hair in a bun, white apron and dark green shawl, claps her floury hands over her ears, shoulders raised; on the counter three round loaves bounce in the air above a wooden tray.",
+          "background": "Bakery front with a wooden counter of round crusty loaves, an arched stone oven glowing behind, hanging copper pans, a half-timbered wall and window boxes of daisies.",
+          "emotion": "startled, amused",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ネッロの うた、おおきすぎるよー！",
+              "text_zh": "内洛的歌，太大声啦——！",
+              "pos": [
+                0.3,
+                0.15
+              ],
+              "size": 0.82,
+              "tail": [
+                0.42,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 3,
+          "lighting": "Warm bakery glow at the right, golden sound-bands flickering in from the left edge.",
+          "composition": "Rosa behind the counter at the far left, Pia at the centre, Tino at the right, all three with both hands pressed over their ears, recoiling rightward, round loaves bouncing on the counter, golden sound-bands entering at the left edge.",
+          "negative": "calm, smiling, relaxed, neutral faces, hands holding bread, holding a tray, no hands on ears, portrait, posing politely, happy bakery shop"
+        },
+        {
+          "id": "p01_03",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nello"
+          ],
+          "location": "hill_village",
+          "action": "Close-up profile of Nello's head facing right, singing his heart out: jaw dropped, mouth stretched WIDE OPEN in a big bray with a pink tongue and lower teeth showing, cheek lifted, eyes bright and crinkled with joy, long floppy ears swept back, dark chocolate mane tousled by the sound, red woven halter with a small brass buckle at his cheek; a few concentric golden and dusty-rose sound-bands curl out from his open mouth toward the right edge; a single white daisy trembles on the well rim in the lower foreground.",
+          "background": "Softly blurred village well rim and bakery window with round loaves behind, a flowered hill and morning sky at the right.",
+          "emotion": "blissful",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "でも ネッロは、うたうのが やめられない。",
+              "text_zh": "可是内洛，怎么都停不下来唱歌。",
+              "pos": [
+                0.24,
+                0.15
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm ochre morning light rimming his ears and muzzle, soft shadow under his jaw.",
+          "composition": "Nello's head large at the left-center facing right, mouth open toward the right, sound bands curling to the right edge, daisy at lower left.",
+          "negative": "human face, human hands, extra ears, extra mouth, hat, closed mouth, closed lips, gentle smile, neutral face"
+        },
+        {
+          "id": "p01_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Mil"
+          ],
+          "location": "hill_village",
+          "action": "Medium eye-level view of a winding cobbled path climbing out of the village toward the left: Nello walks uphill toward the left with a springy step, head high, red halter bright, tail swishing; behind him at the lower right Mil the white kid goat trots to catch up, ears bouncing, copper bell swinging on her sky-blue collar, nose lifted toward him; village roofs and chimney smoke below at the right, green flowered slope rising at the left.",
+          "background": "Stony path winding up the hillside between low walls, village roofs, a church spire and chimney smoke far below at the right, wildflowers and a flowered hill at the left, long evening shadows.",
+          "emotion": "cheerful",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ネッロは、しずかな おかの うえへ うたいに いきました。",
+              "text_zh": "内洛决定去安静的山坡上唱歌。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Late ochre-gold afternoon light from the right, soft lavender shadows on the path.",
+          "composition": "Nello striding uphill at the centre-left, Mil trotting behind at the lower right, path leading to the flowered hill at the upper left, village roofs below right."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "t4_big_right_3",
+      "scene": "hilltop_meadow",
+      "page_role": "action",
+      "page_turn": "ゆうがた、やまに しろい きりが わいてきた。",
+      "panels": [
+        {
+          "id": "p02_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Mil"
+          ],
+          "location": "hilltop_meadow",
+          "action": "Tall wide-angle view of the quiet hilltop meadow under a pale gold morning sky, one single vertical scene: at the upper centre Nello stands proudly on a broad grey stone outcrop, head thrown back, jaw dropped, mouth stretched WIDE OPEN in a joyous bray with a pink tongue showing, chest puffed out, and big concentric wavy woven bands of golden, cream and dusty-rose light spiral out from his open mouth across the whole sky; below him at the lower right Mil the small white kid goat leaps high on her hind legs in the tall grasses, ears flying, mouth open in a happy bleat, copper bell swinging on her sky-blue collar, looking up at him; thick millefleurs wildflowers, daisies, poppies and cornflowers fill the lower foreground; rolling flowered hills and blue mountains stretch behind, the tiny village roofs far below at the bottom left; exactly one grey-brown donkey and one white kid goat, no people.",
+          "background": "Hilltop meadow full of daisies, poppies, cornflowers and tall grasses, a broad grey stone outcrop, rolling flowered hills and blue mountains beyond, tiny village roofs far below.",
+          "emotion": "joyful",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おかの うえは、とても しずかでした。",
+              "text_zh": "山坡上非常安静。",
+              "pos": [
+                0.22,
+                0.15
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Clear pale gold morning light, soft blue shadows in the grass, dusty-rose light on the sound-bands.",
+          "composition": "Nello on the stone outcrop at the upper centre singing, concentric sound-bands spiraling across the sky, Mil leaping at the lower right, wildflower slope in the foreground, distant hills and tiny village at the bottom left.",
+          "negative": "extra donkeys, second donkey, extra goats, second goat, people, villagers, buildings in the foreground"
+        },
+        {
+          "id": "p02_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nello"
+          ],
+          "location": "hilltop_meadow",
+          "action": "Close-up of Nello's head and upper neck in profile facing left, singing his heart out: jaw dropped, mouth stretched WIDE OPEN in a big bray with pink tongue and teeth showing, eyes bright and crinkled in joy, long ears flung up, dark chocolate mane lifting, red halter taut; big concentric golden, cream and dusty-rose woven sound-bands burst from his mouth toward the left edge, daisies and grass blades bending in the breeze; far blue mountains behind.",
+          "background": "Soft blue-green meadow and distant blue hills behind, a few daisies and grasses leaning left.",
+          "emotion": "delight",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ひーん、ほー！",
+              "text_zh": "咿——昂——！",
+              "pos": [
+                0.3,
+                0.17
+              ],
+              "size": 0.86,
+              "tail": [
+                0.46,
+                0.36
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Bright gold morning light on his face, cream highlights on the sound-bands.",
+          "composition": "Nello's head at the right-center facing left, open mouth at the left-center, sound-bands sweeping to the left edge, ears and mane lifting toward the right.",
+          "negative": "human face, human teeth, extra mouth, two heads, extra ears, closed mouth, closed lips, gentle smile, neutral face"
+        },
+        {
+          "id": "p02_03",
+          "shot": "detail",
+          "angle": "high",
+          "characters": [
+            "Mil"
+          ],
+          "location": "hilltop_meadow",
+          "action": "Detail of Mil the small white kid goat prancing on her hind legs in the tall meadow grass at the centre: front hooves tucked, short curved horns catching the light, floppy ears flapping, mouth open in a happy bleat, fluffy tail wiggling, small copper bell swinging on its sky-blue ribbon collar; daisies and pink poppies nod around her, a blue butterfly flutters just above her nose; warm woven sound-rings arc overhead.",
+          "background": "Close meadow grasses, daisies, poppies and cornflowers, soft green and gold tapestry hills behind.",
+          "emotion": "glee",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "こやぎの ミルは、ネッロの うたが だいすき。",
+              "text_zh": "小山羊米露最喜欢内洛的歌。",
+              "pos": [
+                0.24,
+                0.15
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm sun from the left, bright rim light on her white fur and copper bell, soft green shadow beneath.",
+          "composition": "Mil upright at the centre, bell and collar in the lower third, butterfly at the upper right, sound-rings arcing across the top.",
+          "negative": "extra goats, second goat, two kids, sheep, lamb, human hands, clothing"
+        },
+        {
+          "id": "p02_04",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Mil"
+          ],
+          "location": "hilltop_meadow",
+          "action": "Medium eye-level view across the meadow: Mil the white kid goat bounds away toward the right after a blue butterfly, body stretched mid-leap, copper bell swinging, ears forward, nose lifted, about to vanish into tall flowers at the right edge; far behind her at the left Nello still sings on the stone outcrop with his eyes closed, a few gold sound-bands floating; tall grass and wildflowers fill the middle ground.",
+          "background": "Meadow of tall grasses and wildflowers, stone outcrop at the far left, blue butterfly at the right edge, rolling hills behind.",
+          "emotion": "distracted",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ミルは、あおい ちょうちょを おいかけて いきました。",
+              "text_zh": "米露追着一只蓝蝴蝶，跑远了。",
+              "pos": [
+                0.5,
+                0.09
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Pale gold afternoon light turning slightly cooler at the edges.",
+          "composition": "Mil mid-leap toward the right at the right half, butterfly at the right edge, Nello small on the outcrop at the far left, flowered slope between.",
+          "negative": "extra goats, second goat, extra donkeys, second donkey, people"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "t4_big_left_3",
+      "scene": "fog_meadow",
+      "page_role": "escalate",
+      "page_turn": "でも、きりが こくて、こえは とどきません。",
+      "panels": [
+        {
+          "id": "p03_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Mil"
+          ],
+          "location": "fog_meadow",
+          "action": "Wide eye-level view of the hilltop meadow swallowed by thick rolling white and indigo fog, one single scene: Nello stands small at the left-center near the stone outcrop, head raised, ears up, mouth open calling into the fog; far away at the lower right, only Mil's small white back and waving tail are visible as she disappears among tall flower stalks, a blue butterfly drifting above her; fog curls cover the hills like woven wool.",
+          "background": "The same meadow drowned in pale white and indigo fog: tall flowers and grasses fading into mist, faint grey outcrop silhouettes, soft woven fog curls.",
+          "emotion": "uneasy",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ゆうがた、まっしろな きりが やまを つつみました。",
+              "text_zh": "傍晚，白茫茫的雾罩住了整座山。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool pale grey-blue fog light, soft warm glow on Nello at the left, tiny copper glint from Mil at the right.",
+          "composition": "Nello small at the left-center facing right, fog filling the middle, Mil tiny at the lower right, high flowers in the foreground.",
+          "negative": "extra donkeys, extra goats, people, second goat, heavy rain, night sky, moon"
+        },
+        {
+          "id": "p03_02",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nello"
+          ],
+          "location": "fog_meadow",
+          "action": "Close-up of Nello turning his head sharply toward the right in the fog: eyes wide and worried, ears swivelled forward, mouth open in a call, red halter bright against the pale fog; fog wisps curl around his neck and mane, a few wildflowers half-hidden below.",
+          "background": "Dense white and indigo fog with faint grass and flower silhouettes, soft woolly texture.",
+          "emotion": "worried",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ミル？ どこだい？",
+              "text_zh": "米露？你在哪儿？",
+              "pos": [
+                0.3,
+                0.15
+              ],
+              "size": 0.84,
+              "tail": [
+                0.44,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Soft cool fog light from above, warm grey highlights on his face.",
+          "composition": "Nello's head at the centre-left facing right, muzzle near the centre, fog and tall grass filling the right edge.",
+          "negative": "human face, human hands, extra ears, two heads"
+        },
+        {
+          "id": "p03_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Rosa",
+            "Pia",
+            "Tino"
+          ],
+          "location": "fog_path",
+          "action": "Medium eye-level view at the foot of the hill path in the fog: Rosa holds a brass lantern high at the left, its warm light cutting a small golden circle in the mist; Pia stands at the centre with both hands cupped around her mouth, calling toward the hill at the upper right; Tino at the right holds a second lantern low and peers upward; all three wear warm cloaks against the cold, fog curling around their ankles, tall dark pines fading behind.",
+          "background": "Stony path at the foot of the hill in thick fog: low stone wall, dark pine silhouettes, wildflowers beside the path, the hill path rising out of sight.",
+          "emotion": "anxious hope",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "ミルー！ どこに いるのー？",
+              "text_zh": "米露——！你在哪儿——？",
+              "pos": [
+                0.775,
+                0.135
+              ],
+              "size": 0.72,
+              "tail": [
+                0.585,
+                0.285
+              ]
+            }
+          ],
+          "expected_people": 3,
+          "lighting": "Warm amber lantern light pooling around the three villagers, cool blue-white fog everywhere else.",
+          "composition": "Rosa with the raised lantern at the left, Pia calling at the centre, Tino with the low lantern at the right, the path disappearing uphill at the upper right.",
+          "negative": "extra people, extra children, second girl, second boy, two lanterns per hand, animals in this panel"
+        },
+        {
+          "id": "p03_04",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Nello"
+          ],
+          "location": "fog_meadow",
+          "action": "Close-up of Nello in the thick fog, head and shoulders filling the panel: one long ear swivelled toward the lower right, eyes wide and listening, nostrils flared, mouth closed; from the lower right corner a small copper bell glows with two tiny golden ring-arcs, its faint chime carried through the fog as a thin dusty-rose wavy thread of light winding toward his ear; fog curls drift across, wildflowers dim at the bottom.",
+          "background": "Pale grey-indigo fog with soft silhouettes of tall grasses and a faint hill; a small glowing copper bell motif at the lower right with tiny chime arcs, no words.",
+          "emotion": "startled hope",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "その とき、きりを とおして、ちいさな すずの おとが きこえました。",
+              "text_zh": "就在这时，雾的深处传来一声小小的铃响。",
+              "pos": [
+                0.27,
+                0.14
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool fog light, a small warm copper-gold glint from the bell at the lower right lighting his cheek and ear.",
+          "composition": "Nello's head large at the centre-left facing right, the bell glint and chime thread at the lower right, fog swirls filling the rest.",
+          "negative": "human face, human hands, extra ears, second donkey, another animal, musical notes"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "t4_big_right_3",
+      "scene": "fog_meadow",
+      "page_role": "quiet",
+      "page_turn": "つぎの しゅんかん、ネッロの うたが やまに ひびいた。",
+      "panels": [
+        {
+          "id": "p04_01",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nello"
+          ],
+          "location": "fog_meadow",
+          "action": "Close-up of Nello standing still in the thick fog, eyes gently closed, head lowered slightly, both long ears angled toward the right listening; his breath forms a small soft cloud, red halter and dark mane beaded with tiny fog droplets; tiny golden chime-ripples drift in the pale fog at the right; he is absolutely still, one hoof lifted.",
+          "background": "Deeply layered white and indigo fog, faint wildflower silhouettes and a soft grey hill shape behind, tiny golden chime-ripples floating at the right.",
+          "emotion": "focused calm",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "…あっちだ。",
+              "text_zh": "……在那边。",
+              "pos": [
+                0.3,
+                0.16
+              ],
+              "size": 0.82,
+              "tail": [
+                0.45,
+                0.33
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Soft cool blue-white fog light from the left, a faint warm gold glow reflecting on his cheek from the chime-ripples.",
+          "composition": "Nello's head and chest large at the centre-left facing right, fog and chime-ripples at the right, one lifted hoof at the lower left.",
+          "negative": "human face, human hands, extra ears, two heads, second donkey"
+        },
+        {
+          "id": "p04_02",
+          "shot": "medium",
+          "angle": "high",
+          "characters": [
+            "Mil"
+          ],
+          "location": "fog_meadow",
+          "action": "Medium high-angle view of Mil crouched alone among tall foggy wildflowers: the small white kid goat is curled low with her legs tucked under, ears drooping, eyes big and scared, copper bell hanging still from her sky-blue collar; tall stems and pale blossoms tower over her, mist weaving between them, a blue butterfly resting on a petal nearby; no other animals.",
+          "background": "Tall flower stalks and broad leaves fading into white-blue fog, soft indigo shadows between stems, tiny white mist flecks.",
+          "emotion": "frightened",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ミルは、たかい はなの なかで、ちいさく ふるえていました。",
+              "text_zh": "米露蹲在高高的花丛里，害怕得直发抖。",
+              "pos": [
+                0.24,
+                0.15
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool dim fog light from above, a faint warm reflection on her copper bell.",
+          "composition": "Mil small and low at the lower centre, tall stems rising on both sides, pale fog above, butterfly on a petal at the upper left.",
+          "negative": "extra goats, second goat, sheep, lamb, people, other animals"
+        },
+        {
+          "id": "p04_03",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Nello"
+          ],
+          "location": "fog_meadow",
+          "action": "Close-up side view of Nello facing right on the grey stone outcrop, filling his lungs for a mighty song: eyes squeezed shut tight, brows knitted, one round cheek puffed out like a full balloon, lips sealed and pressed tightly together, nostrils flared wide, chin lifted, thick neck and chest swelling huge as he sucks in a deep breath; thin curling ribbons of pale indigo fog and tiny gold light motes stream through the air toward his nose from the right edge, grass blades and poppies bending toward him; one front hoof planted firmly on the stone, no other animals.",
+          "background": "Grey stone outcrop edge, bending wildflowers and curling fog streams pulling toward Nello from the right, pale indigo mist behind.",
+          "emotion": "gathering courage",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ネッロは、おおきく いきを すいこみました。",
+              "text_zh": "内洛深深地吸了一口气。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool fog light with a soft golden glow beginning to gather on his chest and muzzle.",
+          "composition": "Nello's head and chest at the centre-left in profile facing right, puffed cheek and sealed lips at the centre, swollen chest at the lower left, fog streams drawn in from the right edge.",
+          "negative": "human face, human hands, extra ears, two heads, second donkey, singing mouth, open mouth, open lips, teeth, tongue, smiling, calm relaxed face, flowers in full bloom, blue sky, sparkles, grin"
+        },
+        {
+          "id": "p04_04",
+          "shot": "close",
+          "angle": "eye",
+          "characters": [
+            "Nello"
+          ],
+          "location": "fog_meadow",
+          "action": "Close-up of Nello's face in three-quarter view facing right, eyes now open and shining with gentle determination, brows set, mouth just opening as he prepares to sing; fog wisps curl back from his muzzle, a few golden sparks gather at the corner of his mouth; warm lantern glows of the village show tiny at the far right edge.",
+          "background": "Soft indigo fog, tiny warm dots of distant lanterns at the far right edge, faint wildflowers at the bottom.",
+          "emotion": "resolute tenderness",
+          "bubbles": [
+            {
+              "type": "thought",
+              "text_jp": "こんどは、とどけ！",
+              "text_zh": "这一次，一定要传到！",
+              "pos": [
+                0.7,
+                0.16
+              ],
+              "size": 0.82,
+              "tail": [
+                0.52,
+                0.36
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Cool blue fog with warm gold highlights growing on his face from the right.",
+          "composition": "Nello's face large at the centre-left facing right, mouth at the centre-right, tiny lantern glows at the far right edge.",
+          "negative": "human face, human hands, extra ears, two heads, wide open mouth, second donkey"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "t4_bleed_hero",
+      "scene": "fog_meadow",
+      "page_role": "climax",
+      "page_turn": "きりが はれ、ミルは ぶじに みつかりました。",
+      "panels": [
+        {
+          "id": "p05_01",
+          "shot": "wide",
+          "angle": "low",
+          "characters": [
+            "Nello",
+            "Mil"
+          ],
+          "location": "fog_meadow",
+          "action": "Wide low-angle hero view of the foggy hilltop bursting open with song, one single scene: Nello stands tall on the grey stone outcrop at the left-center, neck stretched, mouth wide open, ears flung back, singing with all his might; immense concentric woven bands of golden, cream and dusty-rose light blast from his mouth across the whole valley toward the right, pushing the indigo fog apart into curling rolls; tall wildflowers bend flat; far away at the right Mil the white kid goat leaps up from the flowers, ears lifted toward the sound; beyond the parted fog, tiny warm lantern lights of three villagers climb the hill path at the lower right; exactly one grey-brown donkey and one white kid goat, no people in the foreground.",
+          "background": "Stone outcrop and bent wildflowers on the hilltop, thick fog rolling back in great curling rolls, the hill path with tiny lantern lights far below at the right, clearing rose-gold sky and pale hills above.",
+          "emotion": "mighty joy",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "ネッロの うたごえが、きりの やまを ゆらしました。",
+              "text_zh": "内洛的歌声，震动了整座雾山。",
+              "pos": [
+                0.5,
+                0.07
+              ],
+              "size": 0.82,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Brilliant warm gold and rose light from the sound-bands, cool indigo fog at the edges, glowing lantern dots far below.",
+          "composition": "Nello on the outcrop at the left-center facing right, huge sound-bands sweeping across the centre to the right edge, Mil leaping at the mid-right, fog rolls and lantern path at the lower right, clearing sky above.",
+          "negative": "extra donkeys, second donkey, extra goats, second goat, people in the foreground, musical notes, fire, lightning"
+        },
+        {
+          "id": "p05_02",
+          "shot": "close",
+          "angle": "low",
+          "characters": [
+            "Nello"
+          ],
+          "location": "fog_meadow",
+          "action": "Close-up profile of Nello facing left, neck stretched forward, jaw dropped, mouth stretched WIDE OPEN in a full-throated bray with pink tongue and teeth showing, eye bright and fierce with joy, long ears swept back, dark mane flying; thick golden, cream and dusty-rose sound-bands burst from his mouth to the left edge, scattering fog and petals; wildflowers below.",
+          "background": "Parted indigo fog and rose-gold clearing sky behind him, bent wildflowers at the bottom.",
+          "emotion": "full-hearted",
+          "bubbles": [
+            {
+              "type": "shout",
+              "text_jp": "ひーん、ほーーー！",
+              "text_zh": "咿——昂————！",
+              "pos": [
+                0.3,
+                0.15
+              ],
+              "size": 0.86,
+              "tail": [
+                0.45,
+                0.32
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Strong warm gold light from the left on his mouth and cheek, rose rim light on his mane.",
+          "composition": "Nello's head at the right-center facing left, open mouth near the centre, sound-bands filling the left half.",
+          "negative": "human face, human teeth, extra mouth, two heads, extra ears, closed mouth, closed lips, gentle smile, neutral face"
+        },
+        {
+          "id": "p05_03",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Mil"
+          ],
+          "location": "fog_meadow",
+          "action": "Medium view of Mil bursting out of the tall wildflowers toward the left: the small white kid goat leaps high with her front legs stretched out, ears flying, mouth open in a glad bleat, copper bell swinging on its sky-blue collar, petals and grass seeds scattering; behind her the fog curls back into golden-lit rolls.",
+          "background": "Tall wildflowers parting, golden-lit fog rolls behind, pale green meadow.",
+          "emotion": "overjoyed",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "めぇー！",
+              "text_zh": "咩——！",
+              "pos": [
+                0.28,
+                0.16
+              ],
+              "size": 0.84,
+              "tail": [
+                0.44,
+                0.34
+              ]
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Warm gold light from the left, bright rim on her white fur and bell.",
+          "composition": "Mil mid-leap toward the left at the centre-right, bell swinging at her chest, wildflowers and petals bursting around, fog rolling back at the right.",
+          "negative": "extra goats, second goat, sheep, lamb, human hands, clothing, people"
+        },
+        {
+          "id": "p05_04",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Rosa",
+            "Pia",
+            "Tino"
+          ],
+          "location": "fog_path",
+          "action": "Medium low-angle view of the hill path as the fog rolls back: Pia leads at the centre-left, leaning forward and pointing up the path toward the upper right with one arm, her other hand holding a brass lantern, mouth open in a shout, mustard cape flying; behind her Rosa hurries with her dark green shawl flapping and a lantern held high; Tino runs at the right holding his lantern and looking up toward the golden light; the parted fog curls away behind them, the hilltop lit gold at the upper right.",
+          "background": "Stony hill path with low walls and wildflowers, fog peeling away in curls, golden light spilling from the hilltop at the upper right.",
+          "emotion": "urgent joy",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あっちだ！ ネッロの こえ！",
+              "text_zh": "那边！是内洛的声音！",
+              "pos": [
+                0.82,
+                0.145
+              ],
+              "size": 0.62,
+              "tail": [
+                0.73,
+                0.41
+              ]
+            }
+          ],
+          "expected_people": 3,
+          "lighting": "Warm amber lantern glow on the three villagers, cool blue fog behind, bright gold light spilling down from the upper right.",
+          "composition": "Pia pointing toward the upper right at the centre-left, Rosa behind at the left, Tino at the right, path rising to the bright upper right corner.",
+          "negative": "extra people, extra children, second girl, second boy, animals in this panel"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "t4_big_left_3",
+      "scene": "moonlit_hill",
+      "page_role": "afterglow",
+      "page_turn": "つぎの あさも、ネッロの うたが まちに ひびく。",
+      "panels": [
+        {
+          "id": "p06_01",
+          "shot": "wide",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Mil",
+            "Rosa",
+            "Pia",
+            "Tino"
+          ],
+          "location": "moonlit_hill",
+          "action": "Wide eye-level view of the hilltop meadow at night after the fog has cleared, one single scene with EXACTLY THREE people: deep indigo sky full of stars and a big cream moon, a string of small brass lanterns hung between two trees glowing warm gold; at the centre-left Nello the grey-brown donkey stands with Mil the white kid goat perched on his back, a daisy wreath around his ears, his mouth wide open singing, soft golden sound-bands drifting upward from his mouth; at the far left Rosa, the only silver-haired woman, claps her hands and laughs; in front at the centre-bottom Pia the girl with two dark braids and mustard cape dances with both arms raised, seen from behind; at the lower right Tino the small boy in his moss-green cap hops waving a glowing lantern; empty flowered meadow and trees behind them with no one else; white and gold millefleurs flowers shine in the grass; exactly one grey-brown donkey, one white kid goat and three people (only Rosa, Pia and Tino).",
+          "background": "Hilltop meadow at night after the fog has cleared: deep indigo sky full of stars, a big cream moon, small brass lanterns strung between two trees glowing warm gold, white and gold millefleurs shining in the grass, village lights far below.",
+          "emotion": "festive",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "よるの おかで、ちいさな おんがくかいが ひらかれました。",
+              "text_zh": "夜晚的山坡上，开了一场小小的音乐会。",
+              "pos": [
+                0.5,
+                0.07
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 3,
+          "lighting": "Warm golden lantern light pooling on the group, cool indigo starlight and silver moon rim light on the grass.",
+          "composition": "Nello and Mil at the centre-left, Rosa at the far left, Pia dancing at the centre-bottom (back view), Tino at the lower right, lantern string and moon above, starry sky across the top, no one else.",
+          "negative": "extra people, extra children, second girl, second boy, extra donkeys, second donkey, extra goats, second goat, two old women, duplicate Rosa, second silver-haired woman, second woman in green shawl, extra adult, fourth person, crowd, onlookers, guests"
+        },
+        {
+          "id": "p06_02",
+          "shot": "medium",
+          "angle": "eye",
+          "characters": [
+            "Nello",
+            "Mil",
+            "Rosa"
+          ],
+          "location": "moonlit_hill",
+          "action": "Medium view on the quiet hilltop under the stars, only three figures in the whole frame: at the left Rosa, a round rosy-cheeked baker with silver hair in a bun, white apron and dark green fringed shawl, reaches up with both hands to settle a daisy flower crown between Nello's long ears, her face warm with a smile; Nello the grey-brown donkey bows his head, eyes gently closed with a pleased smile, red halter bright; at the lower right Mil the small white kid goat peeks around from behind Nello's shoulder, copper bell glinting on her sky-blue collar; behind them only two small brass lanterns, tall wildflowers, dark trees and a deep indigo starry sky, an empty moonlit meadow with nobody else.",
+          "background": "Empty moonlit meadow, two small glowing brass lanterns, tall wildflowers, dark trees and deep indigo starry sky, no crowd and no people in the background.",
+          "emotion": "tender",
+          "bubbles": [
+            {
+              "type": "speech",
+              "text_jp": "あなたの うたで、ミルが みつかったのね。",
+              "text_zh": "是你的歌声，让我们找到了米露呀。",
+              "pos": [
+                0.185,
+                0.795
+              ],
+              "size": 0.7,
+              "tail": [
+                0.255,
+                0.275
+              ]
+            }
+          ],
+          "expected_people": 1,
+          "lighting": "Warm lantern gold from the left on Rosa's hands and Nello's face, cool blue night behind.",
+          "composition": "Rosa at the left raising the daisy crown with both hands, Nello's head at the centre with the crown landing between his ears, Mil peeking at the lower right, empty meadow and stars behind.",
+          "negative": "crowd, background people, silhouettes of people, audience, guests, onlookers, villagers, partygoers, many people, extra people, second woman, duplicate Rosa, extra hands, third hand, extra goats, second goat, extra donkeys, two flower crowns, blurred figures, bokeh people"
+        },
+        {
+          "id": "p06_03",
+          "shot": "medium",
+          "angle": "low",
+          "characters": [
+            "Nello",
+            "Pia",
+            "Tino"
+          ],
+          "location": "moonlit_hill",
+          "action": "Medium low-angle view of the sing-along on the hilltop: Nello leads at the left with his mouth wide open singing, eyes shining; Pia beside him at the centre throws her head back singing with all her might, braids flying, a small lantern in her hand; Tino at the right stands on tiptoe with his mouth open in a shout and the red scarf flying; golden and dusty-rose sound-bands wind up from all three toward the starry sky.",
+          "background": "Night meadow with glowing lanterns, deep indigo sky, big cream stars, wildflowers at the bottom.",
+          "emotion": "singing out loud",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "みんなも、ネッロの うたを うたいはじめました。",
+              "text_zh": "大家也跟着内洛，一起唱了起来。",
+              "pos": [
+                0.5,
+                0.08
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 2,
+          "lighting": "Warm lantern gold from below, cool starlight above, glowing sound-bands rising.",
+          "composition": "Nello at the left, Pia at the centre, Tino at the right, sound-bands rising to the upper right, wildflowers along the bottom.",
+          "negative": "extra people, extra children, second girl, second boy, extra donkeys, second donkey, animals other than Nello"
+        },
+        {
+          "id": "p06_04",
+          "shot": "close",
+          "angle": "high",
+          "characters": [
+            "Nello",
+            "Mil"
+          ],
+          "location": "moonlit_hill",
+          "action": "Close-up at the end of the night on the hilltop: Nello the grey-brown donkey lies flat on his belly on the soft grass, body stretched across the lower half of the frame, chin resting on his forelegs, one long ear flopped gently, eyes half-closed and content, a daisy crown tilted between his ears; Mil the small white kid goat is curled up fast asleep directly ON TOP of Nello's broad back, right behind his shoulders in the centre of the frame, her nose tucked into her tail, eyes closed, copper bell resting quiet on her sky-blue collar; a few last thin golden sound-bands drift up from Nello's nostrils toward the big cream moon and stars; wildflowers and soft lantern glow around them.",
+          "background": "Night meadow grass with daisies, poppies and soft lantern glow at the edges, deep indigo starry sky and big cream moon above the hill.",
+          "emotion": "peaceful love",
+          "bubbles": [
+            {
+              "type": "narration",
+              "text_jp": "おおきな こえは、だいすきな だれかへ とどく。",
+              "text_zh": "大大的声音，会传到最在乎的人身边。",
+              "pos": [
+                0.26,
+                0.13
+              ],
+              "size": 0.8,
+              "font_size": 22
+            }
+          ],
+          "expected_people": 0,
+          "lighting": "Soft silver-blue moonlight with warm gold lantern glow from the lower left, gentle rim light on both animals.",
+          "composition": "Nello's head and body filling the lower two-thirds of the panel facing right, Mil curled asleep ON TOP of his back at the centre, stars and moon in the upper third.",
+          "negative": "human face, human hands, extra goats, second goat, extra donkeys, two flower crowns, people, goat lying on the grass, goat on the ground, goat behind the donkey, goat far from the donkey, awake goat, open goat eyes"
+        }
+      ]
+    }
+  ]
+}

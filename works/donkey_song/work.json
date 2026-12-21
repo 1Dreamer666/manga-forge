@@ -1,0 +1,73 @@
+{
+  "work_id": "donkey_song",
+  "title_jp": "ろばの うた",
+  "title_zh": "驴子的歌",
+  "kind": "oneshot",
+  "style": "story",
+  "monochrome": false,
+  "languages": [
+    "ja",
+    "zh"
+  ],
+  "page_width": 1400,
+  "page_height": 2000,
+  "panel_border": 5,
+  "show_folio": true,
+  "sfx_scale": 0.9,
+  "default_crop": [
+    0.5,
+    0.4
+  ],
+  "style_prompt": "v11 style: a hand-woven Aubusson millefleurs wool tapestry picture-book illustration: visible warp and weft threads, tiny tapestry stitches, matte wool in muted sage green, dusty rose, ochre gold, indigo blue and ivory, scattered millefleurs sprigs of small flowers and leaves across the ground, flat decorative medieval-modern perspective, soft woven outlines, no fringe, no tassels, no lettering; natural-language scene prose with explicit physical movement and direction.",
+  "negative": "photograph, photorealistic, 3d render, cgi, glossy digital painting, airbrushed gradient, plastic skin, anime screencap, crisp cel shading, flat vector, clean digital lineart, smooth gradient shading, oil painting impasto, thick impasto, watercolor wash, gouache, chalk pastel, colored pencil, linocut, woodblock print, risograph, halftone dots, mosaic tesserae, stained glass, illuminated manuscript, clay relief, embroidery, shadow puppet, fringe, tassels, wall-hanging rod, weaving loom, picture frame, tapestry border, ornamental border, musical notes, clefs, neon, halo ring, text, letters, inscriptions, readable writing, speech bubbles, watermark, extra fingers, bad anatomy, multiple panels, comic page layout, frame border, extra characters, split screen, split panel, collage of many scenes, inset image, duplicate person, two views, static stiff pose, clean white background",
+  "visual_style": "v11 natural-language prompt compilation: Aubusson/millefleurs wool tapestry picture-book look, visible warp and weft, tiny tapestry stitches, matte muted sage green, dusty rose, ochre gold, indigo blue and ivory wool, scattered millefleurs sprigs, flat decorative perspective, stylized rolling hills, stone village roofs, fog woven in ivory curls, Nello's singing drawn as concentric woven gold, cream and dusty-rose sound-bands sweeping from his open mouth, lively running, leaping, listening and singing motion with explicit direction.",
+  "cast_axis": "Nello is the grey-brown donkey with long floppy ears, cream muzzle, dark chocolate mane and red woven halter; Mil is the small white kid goat with short horns, black hooves and a copper bell on a sky-blue collar. Nello sings with his head thrown back and mouth wide open, and his voice is drawn as concentric wavy woven bands of gold, cream and dusty-rose light sweeping from his mouth across the panel. Mil stays near Nello, prancing at his left, then chases a blue butterfly to the right into tall flowers when the fog comes. Rosa, Pia and Tino live in the village below; Pia has two dark braids, a mustard cape and a lantern, Tino a moss-green cap and red scarf, Rosa silver hair in a bun, white apron and a brass lantern. Palette moves from warm ochre morning to pale indigo fog to lantern-gold night under a starry indigo sky. Recurring props: the round stone well, the red halter, Mil's copper bell, brass lanterns, daisies and millefleurs flowers.",
+  "target_panels_per_page": 4,
+  "notes": "6-page full-color Aubusson/millefleurs wool-tapestry one-shot (v11, motion-first). In a small hillside village, Nello the donkey loves to sing, but his voice is so enormous that the baker Rosa and the children Pia and Tino have to cover their ears. Only Mil the white kid goat adores his song. Nello climbs to the quiet hilltop meadow to sing in peace; Mil follows and dances, then chases a blue butterfly into the tall flowers. At dusk a thick white fog swallows the hill: Mil is lost. Rosa, Pia and Tino search with lanterns, calling into the mist. Nello listens hard, hears Mil's tiny copper bell through the fog, takes the deepest breath of his life, and sings with all his might; his huge woven song-bands push the fog open and guide Mil and the villagers to each other. At night the hilltop becomes a little concert under the stars; Rosa crowns Nello with daisies, everyone sings along, and Mil falls asleep on his back. Big voices carry far - far enough to reach the ones you love.",
+  "cover_size": [
+    1024,
+    1536
+  ],
+  "cover_prompt": "Aubusson millefleurs wool tapestry picture-book cover illustration: Nello the grey-brown donkey with long floppy ears, cream muzzle, dark chocolate mane and red woven halter stands proudly at the centre-left on a flowered hilltop under a deep indigo starry sky, head thrown back singing, mouth wide open, great concentric woven bands of gold, cream and dusty-rose sound sweeping up from his mouth into the stars; Mil the small white kid goat with short curved horns and a copper bell on a sky-blue collar curls happily on his back; below at the lower right the little hillside village with warm lit windows, and three tiny villagers – silver-haired Rosa, braided Pia in a mustard cape and little Tino in a moss-green cap – climb the path waving brass lanterns; sage-green millefleurs meadow dotted with daisies, poppies and ochre flowers; visible warp and weft, matte wool, tiny tapestry stitches, flat decorative perspective; a mostly blank soft indigo woven sky area across the top third for the title lettering, with only tiny stars; no text, no letters, no typography, no fringe, no tassels, no border, no speech bubbles, no watermark.",
+  "cover_negative": "photograph, photorealistic, 3d render, cgi, glossy digital painting, airbrushed gradient, anime screencap, flat vector, blurry, lowres, text, letters, painted letters, typography, inscriptions, signature, watermark, fringe, tassels, wall-hanging rod, picture frame, border, halo ring, musical notes, extra fingers, bad anatomy, extra characters, duplicate person, extra donkeys, two donkeys, second goat, multiple panels, comic page layout, stained glass, mosaic tesserae",
+  "max_refs": 3,
+  "panel_mode": "t2i",
+  "text_guard": true,
+  "crowd_policy": "clean",
+  "panel_megapixels": 0.56,
+  "panel_steps": 10,
+  "panel_min_megapixels": 0.42,
+  "max_megapixels": 0.9,
+  "small_megapixels": 0.42,
+  "small_steps": 8,
+  "small_candidates": 2,
+  "hero_megapixels": 0.8,
+  "hero_steps": 11,
+  "hero_candidates": 3,
+  "candidate_default": 2,
+  "panel_batch": 3,
+  "bubble_safe": true,
+  "detail_boost": false,
+  "ref_steps": 10,
+  "ref_size": [
+    1024,
+    1536
+  ],
+  "cover_lora": false,
+  "cover_steps": 13,
+  "seed_base": 24100,
+  "prompt_version": "v11",
+  "v11_shot_leads": {
+    "close": "A hand-woven Aubusson millefleurs wool tapestry illustration, close-up of {who}",
+    "medium": "A hand-woven Aubusson millefleurs wool tapestry illustration of {who}",
+    "wide": "A wide hand-woven Aubusson millefleurs wool tapestry illustration of {who}",
+    "reaction": "A hand-woven Aubusson millefleurs wool tapestry illustration, expression close-up of {who}",
+    "detail": "A hand-woven Aubusson millefleurs wool tapestry illustration, detail of {who}",
+    "insert": "A hand-woven Aubusson millefleurs wool tapestry illustration, detail of {who}",
+    "splash": "A hand-woven Aubusson millefleurs wool tapestry illustration of {who}"
+  },
+  "v11_style_prompt": "The whole image is a hand-woven Aubusson millefleurs wool tapestry picture-book illustration: matte tapestry stitches and visible warp-and-weft weave, muted sage green, dusty rose, ochre gold, indigo blue and ivory wool, scattered millefleurs sprigs, flat decorative medieval-modern perspective, soft woven contours, no fringe, no tassels, no lettering — never a photograph of a rug, never 3D, never glossy digital painting.",
+  "v11_default_lighting": "Warm ochre morning sun over the village, then pale grey-indigo fog, then lantern-gold night under a cream moon and deep starry indigo sky.",
+  "afterword_jp": "『ろばの うた』を よんでいただき、ありがとうございます。\nこえの おおきさは、つよさじゃ なくて、とどけたい きもちの おおきさ。\nあなたの こえも、だれかに とどきますように。",
+  "afterword_zh": "感谢阅读《驴子的歌》。\n声音大，不是因为力气大，而是因为想把心意传得更远。\n愿你的声音，也能传到最在乎的人身边。"
+}

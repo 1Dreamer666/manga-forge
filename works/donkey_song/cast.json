@@ -1,0 +1,75 @@
+{
+  "characters": {
+    "Nello": {
+      "name": "Nello",
+      "name_jp": "ネッロ",
+      "name_zh": "内洛",
+      "species": "donkey",
+      "species_label": "grey-brown donkey",
+      "appearance": "Nello, a sturdy young grey-brown donkey with long floppy ears, a soft cream muzzle, a dark chocolate mane and tail tuft, round gentle dark eyes, and a red woven halter with a small brass buckle",
+      "personality": "big-hearted, loud and completely unembarrassed about loving to sing",
+      "sheet_prompt": "",
+      "anchor_prompts": []
+    },
+    "Mil": {
+      "name": "Mil",
+      "name_jp": "ミル",
+      "name_zh": "米露",
+      "species": "goat",
+      "species_label": "white kid goat",
+      "appearance": "Mil, a small white kid goat with short curved horns, floppy ears, black hooves, a fluffy tail and a small copper bell hanging from a sky-blue ribbon collar",
+      "personality": "curious and bouncy; she thinks Nello's song is the best sound in the world",
+      "sheet_prompt": "",
+      "anchor_prompts": []
+    },
+    "Rosa": {
+      "name": "Rosa",
+      "name_jp": "ローザ",
+      "name_zh": "罗莎",
+      "appearance": "Rosa, a round rosy-cheeked village baker in her sixties with silver hair in a bun, a white apron over a dusty-rose dress and a dark green fringed shawl",
+      "personality": "brisk, kind, always dusted with flour",
+      "sheet_prompt": "",
+      "anchor_prompts": []
+    },
+    "Pia": {
+      "name": "Pia",
+      "name_jp": "ピア",
+      "name_zh": "皮娅",
+      "appearance": "Pia, a lively 8-year-old village girl with two dark braids tied with red ribbons, a mustard-yellow hooded cape, a cream dress and brown lace-up boots",
+      "personality": "first to laugh, first to shout, first up the hill",
+      "sheet_prompt": "",
+      "anchor_prompts": []
+    },
+    "Tino": {
+      "name": "Tino",
+      "name_jp": "ティノ",
+      "name_zh": "蒂诺",
+      "appearance": "Tino, a small 6-year-old village boy with a curly mop of dark hair, a moss-green knitted cap, a cream tunic, brown trousers and a red scarf",
+      "personality": "shy until there is singing, then the loudest of all",
+      "sheet_prompt": "",
+      "anchor_prompts": []
+    }
+  },
+  "locations": {
+    "hill_village": {
+      "description": "A small hillside village of stone and timber houses at the foot of a flowered mountain: a cobbled square with a round stone well, a bakery with an arched oven and round loaves in the window, tiled roofs, a path winding up to the meadow, blue hills beyond",
+      "prompt": ""
+    },
+    "hilltop_meadow": {
+      "description": "A quiet hilltop meadow above the village: a broad grey stone outcrop, tall grasses and millefleurs wildflowers of daisies, poppies and cornflowers, a blue butterfly, rolling flowered hills and blue mountains beyond, tiny village roofs far below",
+      "prompt": ""
+    },
+    "fog_meadow": {
+      "description": "The hilltop meadow swallowed by thick white and indigo fog: tall wildflowers and grass fading into pale blue-grey mist, the grey stone outcrop faintly visible, fog rolling in soft woven curls",
+      "prompt": ""
+    },
+    "fog_path": {
+      "description": "The stony path at the foot of the hill in dense fog: a low stone wall, dark pine silhouettes, wildflowers beside the path, the path rising out of sight uphill",
+      "prompt": ""
+    },
+    "moonlit_hill": {
+      "description": "The hilltop meadow at night after the fog clears: deep indigo starry sky, a large cream moon, small brass lanterns strung between two trees, glowing millefleurs meadow and distant village lights in the valley",
+      "prompt": ""
+    }
+  }
+}
